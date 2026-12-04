@@ -1,7 +1,250 @@
 {
- "generatedAt": "2026-12-03T22:46:23.981Z",
+ "generatedAt": "2026-12-04T01:18:45.101Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-06279067fc262882c2c6",
+   "tags": [],
+   "title": "Fourniture de toutes les denrées alimentaires (à l’exception des boissons et du pain) nécessaires à la préparation des repas élaborés sur le site de Créon",
+   "entity": "mairie de créon",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-04",
+   "summary": "mairie de créon - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103362",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103362"
+  },
+  {
+   "id": "sy-47c6d72da39d4fb9e94f",
+   "tags": [],
+   "title": "Concession de service public pour la gestion du service de téléassistance du Département de Seine-et-Marne",
+   "entity": "Département de Seine-et-Marne",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-16",
+   "summary": "Département de Seine-et-Marne - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103196",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103196"
+  },
+  {
+   "id": "sy-44cffed59c63a1b2c0eb",
+   "tags": [],
+   "title": "Fourniture de candélabres historiques et spécifiques _ Pont de l'Université",
+   "entity": "Ville de Lyon",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-07",
+   "summary": "Ville de Lyon - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103090",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103090"
+  },
+  {
+   "id": "sy-e39d0622484656204c50",
+   "tags": [],
+   "title": "Topographie et bathymétrie pour la carte de l'aléa inondation de l'Eure, de l'amont à la confluence avec la Voise",
+   "entity": "28 - DDT",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-04",
+   "summary": "28 - DDT - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103613",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103613"
+  },
+  {
+   "id": "sy-e0b1c64b0e8b32defce7",
+   "tags": [],
+   "title": "Assistance technique à maîtrise d'ouvrage et à maîtrise d'œuvre publique, dans le domaine des infrastructures de la Direction des Routes et des Ports",
+   "entity": "Conseil Départemental des Bouches du Rhône",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-04",
+   "summary": "Conseil Départemental des Bouches du Rhône - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103102",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103102"
+  },
+  {
+   "id": "sy-b6decd3bf2e9b6a1ae76",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Exploitation et à la maintenance multi-technique et petits travaux de réparation multi-corps d’état sur le périmètre de l’USID de Versailles",
+   "entity": "SID IDF",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-07",
+   "summary": "SID IDF - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103395",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103395"
+  },
+  {
+   "id": "sy-e904f9f79f95c7e179d3",
+   "tags": [],
+   "title": "APPUI A LA GESTION DU RESEAU DE MESURE A HAUTE-FREQUENCE (SONDES) DE LA QUALITE DE L’EAU DU PARC NATUREL MARIN",
+   "entity": "OFFICE FRANCAIS DE LA BIODIVERSITE",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-04",
+   "summary": "OFFICE FRANCAIS DE LA BIODIVERSITE - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103394",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103394"
+  },
+  {
+   "id": "sy-65f41333f3834cc63ffa",
+   "tags": [],
+   "title": "20260180 - AOO - XSTD-3 (2027) - Fourniture de dispositifs médicaux standards à usage unique stériles (soins, chirurgie, gynéco-obstétrique) - Relance 2",
+   "entity": "Centre hospitalier de Valenciennes",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-07",
+   "summary": "Centre hospitalier de Valenciennes - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103138",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103138"
+  },
+  {
+   "id": "sy-959fb6e26b1a873a98f0",
+   "tags": [],
+   "title": "Travaux d'extension et de restructuration des sanitaires, de l'administration et de l'infirmerie au collège Jean Renoir à BOURGES",
+   "entity": "Conseil Départemental du Cher",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2027-01-08",
+   "summary": "Conseil Départemental du Cher - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103236",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103236"
+  },
+  {
+   "id": "sy-c38603c4fafe52375918",
+   "tags": [],
+   "title": "Missions de diagnostics techniques immobiliers sur le patrimoine de Versailles Habitat",
+   "entity": "Versailles Habitat",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-07",
+   "summary": "Versailles Habitat - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103683",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103683"
+  },
+  {
+   "id": "sy-48fa78fb0ee6bc4787f5",
+   "tags": [],
+   "title": "Freelance AV QC Technician - Wordbank",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-03",
+   "deadline": "",
+   "summary": "THE ROLE We are seeking skilled, English-speaking Freelance AV Quality Control Technicians for upcoming projects with one of the worldâs largest streaming platforms. Operating at the level of a Master AV QC Technician, you will ensure promotional marketing creative â including trailers, teasers,",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-freelance-av-qc-technician-wordbank-1138477",
+   "url": "https://remoteok.com/remote-jobs/remote-freelance-av-qc-technician-wordbank-1138477"
+  },
+  {
+   "id": "sy-ef8f8f93327a837bf906",
+   "tags": [],
+   "title": "Senior Vice President, Client Success & Implementation - PeopleGrove",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-03",
+   "deadline": "",
+   "summary": "About the Role PeopleGrove is seeking a Senior Vice President of Client Success & Implementation to lead the full post-sale customer journey, from onboarding and implementation through adoption, renewal, and growth. Reporting directly to the CEO and serving on the executive leadership team, this lea",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-vice-president-client-success-implementation-peoplegrove-1138478",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-vice-president-client-success-implementation-peoplegrove-1138478"
+  },
+  {
+   "id": "sy-69b1e8ba247aa8461211",
+   "tags": [
+    "food",
+    "it"
+   ],
+   "title": "Food Operations Analyst - Foodsmart",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-03",
+   "deadline": "",
+   "summary": "About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition care, behavior change tools, and food benefits to improve member ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-food-operations-analyst-foodsmart-1138479",
+   "url": "https://remoteok.com/remote-jobs/remote-food-operations-analyst-foodsmart-1138479"
+  },
+  {
+   "id": "sy-db5efbf6808487dd5664",
+   "tags": [],
+   "title": "Senior Sales Engineer - San Francisco, Bay Area - Saviynt",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-03",
+   "deadline": "",
+   "summary": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce compliance costs. Built for the AI age, Sa",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-sales-engineer-san-francisco-bay-area-saviynt-1138480",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-sales-engineer-san-francisco-bay-area-saviynt-1138480"
+  },
+  {
+   "id": "sy-b030c3486b1b70f978bd",
+   "tags": [],
+   "title": "Senior Sales Engineer - Bay Area - Saviynt",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-03",
+   "deadline": "",
+   "summary": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce compliance costs. Built for the AI age, Sa",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-sales-engineer-bay-area-saviynt-1138481",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-sales-engineer-bay-area-saviynt-1138481"
+  },
+  {
+   "id": "sy-0e1644a3c19619d4e944",
+   "tags": [],
+   "title": "Werkstudent Influencer Marketing (m/w/d) - Tretmann",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-03",
+   "deadline": "",
+   "summary": "Du studierst, arbeitest gern selbstständig und willst früh Verantwortung übernehmen? Dann baust du mit uns den Influencer-Kanal bei TRETMANN auf. ÜBER TRETMANN Wir sind TRETMANN, eine junge und schnell wachsende Marke für innovative Sportgeräte. Unsere Mission? Hochwertige Rudergeräte, Pedaltrainer ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tretmann/werkstudent-influencer-marketing-berlin-61978",
+   "url": "https://www.arbeitnow.com/jobs/companies/tretmann/werkstudent-influencer-marketing-berlin-61978"
+  },
+  {
+   "id": "sy-e272a59522b34cf26cb6",
+   "tags": [],
+   "title": "Praktikum Influencer Marketing (m/w/d) - Tretmann",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-03",
+   "deadline": "",
+   "summary": "Du studierst, arbeitest gern selbstständig und willst früh Verantwortung übernehmen? Dann baust du mit uns den Influencer-Kanal bei TRETMANN auf. ⠀ ÜBER TRETMANN Wir sind TRETMANN, eine junge und schnell wachsende Marke für innovative Sportgeräte. Unsere Mission? Hochwertige Rudergeräte, Pedaltraine",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tretmann/praktikum-influencer-marketing-berlin-21555",
+   "url": "https://www.arbeitnow.com/jobs/companies/tretmann/praktikum-influencer-marketing-berlin-21555"
+  },
   {
    "id": "sy-f5aacf352dd67552f0ff",
    "tags": [
@@ -1817,20 +2060,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103260"
   },
   {
-   "id": "sy-4616bccfafecbcded325",
-   "tags": [],
-   "title": "ACCORD-CADRE DE TRAITEMENT ET DE COLLECTE DE PLATRE",
-   "entity": "Syndicat Mixte DECOSET",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-24",
-   "deadline": "2026-12-03",
-   "summary": "Syndicat Mixte DECOSET - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102987",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102987"
-  },
-  {
    "id": "sy-b8919739a4d4a2b87488",
    "tags": [],
    "title": "Accompagnement à la gestion administrative et financière, et évaluation des indicateurs d’impact du projet européen EARTH-LIFE (« Engager les acteurs pour la résilience par la santé des sols »)",
@@ -2019,20 +2248,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102569"
   },
   {
-   "id": "sy-4f17baccc473a4fb2eed",
-   "tags": [],
-   "title": "Travaux pour entretien et grosses réparations de chaussées et autres domaines du Département des Alpes de Haute-Provence - Lots 6 à 17",
-   "entity": "Département des Alpes de Haute Provence",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2026-12-03",
-   "summary": "Département des Alpes de Haute Provence - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102436",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102436"
-  },
-  {
    "id": "sy-fc98158f2e413cc33fd6",
    "tags": [],
    "title": "AO \"LINGE\" - LINGE OPERATOIRE, HABILLAGE NON TISSE STERILE ET SETS DE SOIN A USAGE UNIQUE - 2027",
@@ -2061,20 +2276,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103244",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103244"
-  },
-  {
-   "id": "sy-fa2e22cbe053e6b37f1e",
-   "tags": [],
-   "title": "Réhabilitation des réseaux d'eaux usées",
-   "entity": "Commune de Jons (69)",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2026-12-03",
-   "summary": "Commune de Jons (69) - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103209",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103209"
   },
   {
    "id": "sy-39b8f6a596765a5307b8",
@@ -2145,22 +2346,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103389",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103389"
-  },
-  {
-   "id": "sy-5b4f8082a36d3589f3bd",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Acquisition et maintenance de corbeilles compactrices à énergie solaire",
-   "entity": "Ville de Rennes",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2026-12-03",
-   "summary": "Ville de Rennes - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102657",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102657"
   },
   {
    "id": "sy-52d03713d9ff5436ff40",
@@ -4731,20 +4916,6 @@
    "url": "https://www.contractsfinder.service.gov.uk/Notice/3fea91e5-633f-46cc-a903-6f4c1eadfe57"
   },
   {
-   "id": "sy-1ef21b04d084ba649855",
-   "tags": [],
-   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
-   "entity": "East Sussex County Council",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-01",
-   "deadline": "2026-12-03",
-   "summary": "East Sussex County Council - Vehicle type: Saloon 04 seat Passenger Assistant Required: No Proposed Taxi Route: From: TN35 5EG To: ARK Alexandra Academy Helenswood, TN37 7PS Frequency: Monday to Friday Daily School Time: 08:30 - 15:15 This opportunity has been distributed on SProc.net",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/0634f0a3-2c25-44c0-8f03-068527fea473",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/0634f0a3-2c25-44c0-8f03-068527fea473"
-  },
-  {
    "id": "sy-6c112c2f2dccdb393e3c",
    "tags": [],
    "title": "Taxi and MPV (1-8 seats) Passenger Assistant - Taxi and MPV (1-8 seats) Passenger Assistant",
@@ -4773,20 +4944,6 @@
    "sourceName": "UK Contracts Finder",
    "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/db5babc0-ec68-4677-ad95-54886924ae12",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/db5babc0-ec68-4677-ad95-54886924ae12"
-  },
-  {
-   "id": "sy-c7efedbd427851cca94b",
-   "tags": [],
-   "title": "Taxi and MPV (1-8 seats) Passenger Assistant - Taxi and MPV (1-8 seats) Passenger Assistant",
-   "entity": "East Sussex County Council",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-01",
-   "deadline": "2026-12-03",
-   "summary": "East Sussex County Council - Vehicle type: 04 Seat Saloon Passenger Assistant Required: Yes Proposed Taxi Route: From: TN31 7EB To: Little Acorns School, TN30 6SR Frequency: Monday to Friday Daily School Time: 08:40-15:00 Comments for Operator: Very sensitive to loud noises and bright lights _______",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/c6a52f40-cc31-4597-a4d6-cb50ba4a491e",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/c6a52f40-cc31-4597-a4d6-cb50ba4a491e"
   },
   {
    "id": "sy-e856e0457bf37bd5c0d9",
@@ -4953,20 +5110,6 @@
    "url": "https://www.contractsfinder.service.gov.uk/Notice/f166d3f4-735c-4de2-b53a-dcb6a0f838ff"
   },
   {
-   "id": "sy-d7aa8fc7139071c58c31",
-   "tags": [],
-   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
-   "entity": "East Sussex County Council",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-02",
-   "deadline": "2026-12-03",
-   "summary": "East Sussex County Council - Vehicle type: Saloon Passenger Assistant Required: No. Proposed Taxi Route: From: TN3 9JN and TN7 4JE To: Bennett Memorial, TN4 9SH Frequency: Monday to Friday Daily School Time: 08:45-15:35 Comments for Operator: No PA required. This opportunity has been distributed on ",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/0770345d-be99-427a-b55a-3865bf1c6d8a",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/0770345d-be99-427a-b55a-3865bf1c6d8a"
-  },
-  {
    "id": "sy-352744440a7d99c86922",
    "tags": [
     "machinery"
@@ -5120,20 +5263,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102703"
   },
   {
-   "id": "sy-152334b72cbbd0731256",
-   "tags": [],
-   "title": "Fourniture et livraison de vêtements de travail et d'équipements de protection individuelle (EPI) pour les agents de la ville de Tourcoing",
-   "entity": "Mairie de Tourcoing",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-22",
-   "deadline": "2026-12-03",
-   "summary": "Mairie de Tourcoing - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102381",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102381"
-  },
-  {
    "id": "sy-8ce121414cf9e07a07f3",
    "tags": [],
    "title": "Achat de munitions pour l’unité de tir de l’école nationale d’administration pénitentiaire (ÉNAP).",
@@ -5246,20 +5375,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-101472",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101472"
-  },
-  {
-   "id": "sy-e0a3e51a2ad121e7ffb0",
-   "tags": [],
-   "title": "Prestations de services d'assurances dommages aux biens, responsabilité civile, flotte automobile et risques statutaires à destination de la commune de Ghisonaccia",
-   "entity": "MAIRIE DE GHISONACCIA",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-21",
-   "deadline": "2026-12-03",
-   "summary": "MAIRIE DE GHISONACCIA - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-101536",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101536"
   },
   {
    "id": "sy-6478542e1db517782f4f",
