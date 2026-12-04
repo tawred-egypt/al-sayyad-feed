@@ -1,7 +1,408 @@
 {
- "generatedAt": "2026-12-04T03:42:22.597Z",
+ "generatedAt": "2026-12-04T05:14:31.208Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-95b65d9024880ead04fd",
+   "tags": [],
+   "title": "Sales Development Representative, Middle East Market - Abnormal",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-03",
+   "deadline": "",
+   "summary": "About the Role We are hiring the âbest of the bestâ sales professionals who are passionate about their craft and want to continue to excel within our elite sales organization. Our Business Development Representatives will be the âtip of the spearâ in the sales process within an assigned terr",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-sales-development-representative-middle-east-market-abnormal-1138491",
+   "url": "https://remoteok.com/remote-jobs/remote-sales-development-representative-middle-east-market-abnormal-1138491"
+  },
+  {
+   "id": "sy-c124ca05653994e10e4c",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Commercial Account Executive, Acquisition | CA | Remote - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-03",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-commercial-account-executive-acquisition-ca-remote-grafana-labs-1138492",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-commercial-account-executive-acquisition-ca-remote-grafana-labs-1138492"
+  },
+  {
+   "id": "sy-f17b084963a89eadd05f",
+   "tags": [
+    "it"
+   ],
+   "title": "SMB Account Executive | France | Remote - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-03",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-smb-account-executive-france-remote-grafana-labs-1138493",
+   "url": "https://remoteok.com/remote-jobs/remote-smb-account-executive-france-remote-grafana-labs-1138493"
+  },
+  {
+   "id": "sy-f59edae70de16ca35f9e",
+   "tags": [],
+   "title": "Social Media Content Creator (m/w/d) als Werkstudent oder in Teilzeit - Kooku",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Mehr als drei Zeilen liest kaum noch jemand. Deshalb erzählen wir Gewerkschaft in Bildern. Der BDZ, die Deutsche Zoll- und Finanzgewerkschaft, setzt sich für die Beschäftigten beim Zoll und in der Finanzverwaltung ein. Statt langer Rundschreiben machen wir Reels, kurze Videos und Formate für Instagr",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kooku/social-media-content-creator-als-werkstudent-oder-in-teilzeit-mitte-449306",
+   "url": "https://www.arbeitnow.com/jobs/companies/kooku/social-media-content-creator-als-werkstudent-oder-in-teilzeit-mitte-449306"
+  },
+  {
+   "id": "sy-1a2c39b72150fb813e08",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Video Data Capture for AI in Construction (1 Day/Week) - Cloudfactory",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Who We Are At CloudFactory, we are a mission-driven team passionate about unlocking the disruptive potential of AI for the world. By combining advanced technology with a global network of talented experts, we make unusable data usable and inference reliable and trustworthy, driving real-world busine",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-berlin-399982",
+   "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-berlin-399982"
+  },
+  {
+   "id": "sy-bccc0ca620fae01c5db8",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Video Data Capture for AI in Construction (1 Day/Week) - Cloudfactory",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Who We Are At CloudFactory, we are a mission-driven team passionate about unlocking the disruptive potential of AI for the world. By combining advanced technology with a global network of talented experts, we make unusable data usable and inference reliable and trustworthy, driving real-world busine",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-potsdam-269728",
+   "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-potsdam-269728"
+  },
+  {
+   "id": "sy-80e655b71e1f83b9b58f",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Video Data Capture for AI in Construction (1 Day/Week) - Cloudfactory",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Who We Are At CloudFactory, we are a mission-driven team passionate about unlocking the disruptive potential of AI for the world. By combining advanced technology with a global network of talented experts, we make unusable data usable and inference reliable and trustworthy, driving real-world busine",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-oranienburg-273289",
+   "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-oranienburg-273289"
+  },
+  {
+   "id": "sy-6e484a16cd1760d62d70",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Video Data Capture for AI in Construction (1 Day/Week) - Cloudfactory",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Who We Are At CloudFactory, we are a mission-driven team passionate about unlocking the disruptive potential of AI for the world. By combining advanced technology with a global network of talented experts, we make unusable data usable and inference reliable and trustworthy, driving real-world busine",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-konigs-wusterhausen-234335",
+   "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-konigs-wusterhausen-234335"
+  },
+  {
+   "id": "sy-d433290f8c779055416b",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Video Data Capture for AI in Construction (1 Day/Week) - Cloudfactory",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Who We Are At CloudFactory, we are a mission-driven team passionate about unlocking the disruptive potential of AI for the world. By combining advanced technology with a global network of talented experts, we make unusable data usable and inference reliable and trustworthy, driving real-world busine",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-bernau-bei-berlin-115425",
+   "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/video-data-capture-for-ai-in-construction-1-day-week-bernau-bei-berlin-115425"
+  },
+  {
+   "id": "sy-23da68c062b946f1fa9e",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Network Engineer - Europe - Computer World Services",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Computer World Service, Corp. (CWS) is pursuing a new contract opportunity, and this position is contingent upon contract award. CWS seeks a highly qualified Subject Matter Expert (SME) to perform as the Senior Network Engineer - Europe - to provide network (i.e. local, wireless, and wide area netwo",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/computer-world-services/senior-network-engineer-europe-landstuhl-ae-205541",
+   "url": "https://www.arbeitnow.com/jobs/companies/computer-world-services/senior-network-engineer-europe-landstuhl-ae-205541"
+  },
+  {
+   "id": "sy-a4ccc01b2e6cbe23acf7",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Network Engineer – European Union - Computer World Services",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Computer World Service, Corp. (CWS) is seeking a highly qualified Subject Matter Expert (SME) to perform as the Senior Network Engineer to provide network (i.e. local, wireless, and wide area network) sustainment and deployment support services to military hospitals and clinics located throughout th",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/computer-world-services/senior-network-engineer-european-union-germany-216396",
+   "url": "https://www.arbeitnow.com/jobs/companies/computer-world-services/senior-network-engineer-european-union-germany-216396"
+  },
+  {
+   "id": "sy-93d927ba60cefdc0108a",
+   "tags": [],
+   "title": "Sales & Business Development Manager (2026/27 Graduate) - Netlight",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Please read the required qualifications carefully and note that full business-level fluency in German & English is a requirement. Your role You will be a part of the creative and high-performing Engagement Search (ES) Team, one of three core processes at Netlight. Your main responsibility will be ar",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/netlight/sales-business-development-manager-2026-27-graduate-berlin-140427",
+   "url": "https://www.arbeitnow.com/jobs/companies/netlight/sales-business-development-manager-2026-27-graduate-berlin-140427"
+  },
+  {
+   "id": "sy-2753cd0150b0f42fa60f",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Engineering Consultant (2026/27 Graduate) - Netlight",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "What does it mean to be a Consultant at Netlight? Join the Netlight Berlin team as a consultant and be a part of shaping the software products and technical solutions of today and tomorrow alongside your colleagues and clients. Our focus is not just on the digital product, but also on the team and t",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-consultant-2026-27-graduate-berlin-280120",
+   "url": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-consultant-2026-27-graduate-berlin-280120"
+  },
+  {
+   "id": "sy-482209695c4aad09d294",
+   "tags": [],
+   "title": "Talent & Growth Manager (2026/27 Graduate) - Netlight",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Please read the required qualifications carefully and note that full business-level fluency in German & English is a requirement. Your role The industry is referring to a \"war for talent\". There has never been a time when the right people were more in demand and more valuable than it is today. We ar",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/netlight/talent-growth-manager-2026-27-graduate-berlin-465818",
+   "url": "https://www.arbeitnow.com/jobs/companies/netlight/talent-growth-manager-2026-27-graduate-berlin-465818"
+  },
+  {
+   "id": "sy-9da7519a62e0631de987",
+   "tags": [],
+   "title": "(Senior) B2B Sales Manager (m/w/d) - FINN",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Deine Rolle Als B2B Sales Manager:in in unserem Münchner Team spielst du eine entscheidende Rolle für das Wachstum von FINN, indem du die Neukundenakquisition im Geschäftskundenbereich vorantreibst. Du verantwortest den gesamten Vertriebszyklus von der Leadgenerierung bis zum erfolgreichen Abschluss",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/finn/senior-b2b-sales-manager-munich-174531",
+   "url": "https://www.arbeitnow.com/jobs/companies/finn/senior-b2b-sales-manager-munich-174531"
+  },
+  {
+   "id": "sy-ffa20afd377bf9ea57e1",
+   "tags": [],
+   "title": "Senior Data Analyst - Operations (m/f/x) - FINN",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Your Role As Data Analyst in Operations at FINN, you will be at the heart of driving our business operations through data-driven insights. By leveraging advanced analytics tools and techniques, you will uncover trends, forecast outcomes, and provide actionable recommendations that validate the impac",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/finn/senior-data-analyst-operations-germany-346315",
+   "url": "https://www.arbeitnow.com/jobs/companies/finn/senior-data-analyst-operations-germany-346315"
+  },
+  {
+   "id": "sy-636d00f14c1e4a885577",
+   "tags": [],
+   "title": "Senior Sales Development Representative (m/w/d) - FINN",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Your Role Als B2B Sales Development Representative spielst du eine zentrale Rolle im Wachstum von FINN. Du gewinnst neue Geschäftskunden, generierst hochwertige Leads und übergibst diese an unsere erfahrenen Account Executives. Dabei verstehst du die Bedürfnisse unserer Kunden und Kundinnen, begeist",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/finn/senior-sales-development-representative-munich-420059",
+   "url": "https://www.arbeitnow.com/jobs/companies/finn/senior-sales-development-representative-munich-420059"
+  },
+  {
+   "id": "sy-7a4d0427e22e8f9c50fc",
+   "tags": [],
+   "title": "Working Student - B2C Inside Sales (m/w/d) - FINN",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Your Role Als B2C Inside Sales Working Student bist du von dem Erstkontakt bis hin zur Vertragsunterschrift für unsere kleinen Geschäftskund:innen zuständig. Du kümmerst dich um die eingehenden Anfragen dieser, berätst sie in Verkaufsgesprächen und gemeinsamen Meetings, erstellst entsprechende Angeb",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/finn/working-student-b2c-inside-sales-munich-320732",
+   "url": "https://www.arbeitnow.com/jobs/companies/finn/working-student-b2c-inside-sales-munich-320732"
+  },
+  {
+   "id": "sy-7dce122501b854a487f5",
+   "tags": [],
+   "title": "GTM Enablement - Onboarding & Operations - ElevenLabs",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-gtm-enablement-onboarding-operations-244705",
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-gtm-enablement-onboarding-operations-244705"
+  },
+  {
+   "id": "sy-d22d72e2015ac457c16b",
+   "tags": [],
+   "title": "Senior WEG-Verwalter - Steglitz - Ralph",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Ralph baut das Operating System für Wohnimmobilien. Der Markt ist riesig, und er läuft noch größtenteils auf Aktenordnern, Outlook und USB-Sticks. Wir sind der erste AI Property Manager, der auf einem eigenen Operating System läuft, und betreiben Gebäude damit End-to-End. Ralph OS automatisiert Zahl",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ralph/senior-weg-verwalter-steglitz-berlin-128423",
+   "url": "https://www.arbeitnow.com/jobs/companies/ralph/senior-weg-verwalter-steglitz-berlin-128423"
+  },
+  {
+   "id": "sy-713d11357b32d1ef83ac",
+   "tags": [],
+   "title": "Workplace Experience Associate - Berlin - Industrious",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Über das Unternehmen: Industrious ist der führende Premium-Anbieter von flexiblen Arbeitsplatzlösungen und bietet einige der am besten bewerteten Arbeitsorte der Branche. Unser Antrieb ist es, für Teams jeder Größe und in jeder Entwicklungsphase großartige Arbeitserlebnisse zu schaffen - und das gil",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/industrious/workplace-experience-associate-berlin-337495",
+   "url": "https://www.arbeitnow.com/jobs/companies/industrious/workplace-experience-associate-berlin-337495"
+  },
+  {
+   "id": "sy-3c258a9292cd41e8862b",
+   "tags": [
+    "construction",
+    "energy"
+   ],
+   "title": "Fixed Assets Manager (f/m/d) - Focused",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About Focused Energy Focused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A — the largest fully secured Series A in the global fusion industry — we are scaling rapidly across multiple geographies. Based in Germany and the US, we have ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/focused/fixed-assets-manager-darmstadt-499913",
+   "url": "https://www.arbeitnow.com/jobs/companies/focused/fixed-assets-manager-darmstadt-499913"
+  },
+  {
+   "id": "sy-e8d5c737cb49e54afd55",
+   "tags": [
+    "construction",
+    "energy"
+   ],
+   "title": "Accounts Payable Manager (f/m/d) - Focused",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About Focused Energy Focused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A — the largest fully secured Series A in the global fusion industry — we are scaling rapidly across multiple geographies. Based in Germany and the US, we have ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/focused/accounts-payable-manager-berlin-121674",
+   "url": "https://www.arbeitnow.com/jobs/companies/focused/accounts-payable-manager-berlin-121674"
+  },
+  {
+   "id": "sy-abee96d9253b21cafc3b",
+   "tags": [
+    "construction",
+    "energy"
+   ],
+   "title": "Senior Control Systems Engineer (f/m/d) - Focused",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About Focused Energy Focused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A - the largest fully secured Series A in the global fusion industry we are scaling rapidly across multiple geographies. Based in Germany and the US, we have br",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/focused/senior-control-systems-engineer-darmstadt-211744",
+   "url": "https://www.arbeitnow.com/jobs/companies/focused/senior-control-systems-engineer-darmstadt-211744"
+  },
+  {
+   "id": "sy-3722b35a51fbf1e0e540",
+   "tags": [
+    "construction",
+    "energy"
+   ],
+   "title": "Senior Electrical Engineer - Pulsed Power Systems (f/m/d) - Focused",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About Focused Energy Focused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A - the largest fully secured Series A in the global fusion industry we are scaling rapidly across multiple geographies. Based in Germany and the US, we have br",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/focused/senior-electrical-engineer-pulsed-power-systems-darmstadt-194296",
+   "url": "https://www.arbeitnow.com/jobs/companies/focused/senior-electrical-engineer-pulsed-power-systems-darmstadt-194296"
+  },
+  {
+   "id": "sy-8b0a9758042dff9ef12e",
+   "tags": [],
+   "title": "Data Engineer (Senior /Staff level) - Joko",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. Founded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ me",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/joko/remote-data-engineer-senior-staff-level-226028",
+   "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-data-engineer-senior-staff-level-226028"
+  },
   {
    "id": "sy-0f0785f330758243aaa2",
    "tags": [],
