@@ -1,0 +1,38 @@
+name: mirror-egypt-feeds
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mirror
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch public feeds
+        run: |
+          mkdir -p egypt
+          fetch() { curl -fsS --max-time 60 -A "tawred-feed-mirror/1.0" "$1" -o "$2.tmp" && python3 - "$2.tmp" "$3" <<'PY'
+          import json,sys
+          d=json.load(open(sys.argv[1]))
+          n=len(d["items"] if isinstance(d,dict) else d)
+          assert n>=int(sys.argv[2]), (sys.argv[1], n)
+          PY
+          mv "$2.tmp" "$2"; }
+          fetch "https://radar-tawred.duosstr40.workers.dev/feed/radar-tawred.json" egypt/radar.json 20 || true
+          fetch "https://radar-tawred.duosstr40.workers.dev/feed/signals.json" egypt/signals.json 1 || true
+          fetch "https://al-sayyad-eg.duosstr40.workers.dev/feed/al-sayyad-eg.json" egypt/egypt-hunter.json 1 || true
+          rm -f egypt/*.tmp
+      - name: Commit if changed
+        run: |
+          git config user.name "feed-mirror"
+          git config user.email "feed-mirror@users.noreply.github.com"
+          git add egypt
+          git diff --cached --quiet && echo "no change" && exit 0
+          git commit -m "mirror egypt feeds $(date -u +%FT%TZ)"
+          git push
