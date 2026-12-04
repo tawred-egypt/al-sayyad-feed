@@ -1,7 +1,504 @@
 {
- "generatedAt": "2026-12-04T12:06:47.527Z",
+ "generatedAt": "2026-12-04T13:27:13.805Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-eee1d528da591f60d3e4",
+   "tags": [
+    "machinery",
+    "construction",
+    "it"
+   ],
+   "title": "Specialist Engineering Surveying Equipment",
+   "entity": "Ferrovial BAM Rail Systems",
+   "country": "المملكة المتحدة",
+   "type": "tender",
+   "published": "2026-12-04",
+   "deadline": "2026-12-18",
+   "summary": "Ferrovial BAM Rail Systems - FBJV is seeking survey equipment companies to provide high specification engineering surveying equipment and software to support a major UK high-speed rail infrastructure project. Required equipment includes: GNSS equipment Total Stations Mobile Mapping Solutions Rail Su",
+   "sourceName": "UK Contracts Finder",
+   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/da267db4-d324-48b9-a7a7-989c7564998a",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/da267db4-d324-48b9-a7a7-989c7564998a"
+  },
+  {
+   "id": "sy-6ea7f1487a50c0159f59",
+   "tags": [],
+   "title": "Director, Sales - Retail Analytics/Retail Media - NielsenIQ",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-03",
+   "deadline": "",
+   "summary": "Company Description R26_0027946 Location:Â Remote; must be in US at time of application to be considered. Job Description About this job We are seeking an ambitious and results-oriented Director of Sales to join our Retail Merchandising Analytics team. In this individual contributor role, you will d",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-director-sales-retail-analytics-retail-media-nielseniq-1138518",
+   "url": "https://remoteok.com/remote-jobs/remote-director-sales-retail-analytics-retail-media-nielseniq-1138518"
+  },
+  {
+   "id": "sy-6b97c94bbfa773470b87",
+   "tags": [],
+   "title": "Head of Ecosystem Growth - Arbitrum Foundation",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About Arbitrum Foundation The Arbitrum Foundation is dedicated to scaling Ethereum through cutting-edge Layer 2 solutions. Our flagship product, Arbitrum One, an Optimistic Rollup, enables faster, more affordable transactions while maintaining Ethereum’s security and decentralization. We empower dev",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167394-head-of-ecosystem-growth",
+   "url": "https://jobicy.com/jobs/167394-head-of-ecosystem-growth"
+  },
+  {
+   "id": "sy-410294bfb481cc6dfae9",
+   "tags": [],
+   "title": "Sr. Systems Engineer, AV & Enterprise, MEA - NETGEAR",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Role Overview NETGEAR is seeking a technically strong and customer-focused Senior Systems Engineer to support our Professional AV (Pro AV), Enterprise, and IT customers across the Middle East and Africa (MEA). This role combines deep expertise in AV-over-IP and enterprise networking with technical l",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167396-sr-systems-engineer-av-enterprise-mea",
+   "url": "https://jobicy.com/jobs/167396-sr-systems-engineer-av-enterprise-mea"
+  },
+  {
+   "id": "sy-61bc35028ba6d89cde65",
+   "tags": [],
+   "title": "Inside Sales Service Representative - Distro",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Job title: Inside Sales Service Representative Company: Future Tech Enterprise, Inc. Location: Poland preferred Workplace type: Remote Employment type: Full-time Seniority: Entry level Salary: $62,000 USD annually, approximately PLN 240,000 Schedule: 8:00 a.m.–5:00 p.m. Central European Time About t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167397-inside-sales-service-representative",
+   "url": "https://jobicy.com/jobs/167397-inside-sales-service-representative"
+  },
+  {
+   "id": "sy-9062cc932f87d068fcb7",
+   "tags": [],
+   "title": "Technical Support Engineer 2 - Twilio",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167398-technical-support-engineer-2-3",
+   "url": "https://jobicy.com/jobs/167398-technical-support-engineer-2-3"
+  },
+  {
+   "id": "sy-6f528d9bf2c60756136c",
+   "tags": [],
+   "title": "Relationship Manager - Merseyside - Allica Bank",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About Allica Bank Allica is the UK’s fastest growing company - and the fastest-growing financial technology (Fintech) firm ever. Our purpose is to help established SMEs, one of the last major underserved opportunities in Fintech. Established SMEs are the backbone of local communities - representing ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167399-relationship-manager-merseyside",
+   "url": "https://jobicy.com/jobs/167399-relationship-manager-merseyside"
+  },
+  {
+   "id": "sy-1bfef0cc95c56b1c5089",
+   "tags": [],
+   "title": "Europe Learning Partner - Playlab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About Playlab Playlab is a nonprofit technology organization that helps educators and students become critical consumers and creators of AI. We believe an open, community-driven approach is key to realizing the potential of AI in education. We give school communities AI tools and hands-on profession",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167400-europe-learning-partner",
+   "url": "https://jobicy.com/jobs/167400-europe-learning-partner"
+  },
+  {
+   "id": "sy-b12bd47f2b61754c299e",
+   "tags": [],
+   "title": "Head of Foundation - Arbitrum Foundation",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About Arbitrum Foundation The Arbitrum Foundation is dedicated to scaling Ethereum through cutting-edge Layer 2 solutions. Our flagship product, Arbitrum One, an Optimistic Rollup, enables faster, more affordable transactions while maintaining Ethereum’s security and decentralization. We empower dev",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167401-head-of-foundation",
+   "url": "https://jobicy.com/jobs/167401-head-of-foundation"
+  },
+  {
+   "id": "sy-2bb8487d74b0d98a6872",
+   "tags": [],
+   "title": "Patient A.R. Support Specialist - Distro",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Purpose Centralized support role responsible for helping offices with patient billing tasks, including: • Sending statements • Posting payments • Supporting internal collections • Managing collection agency processes The goal is to ensure patient balances are handled accurately, timely, and consiste",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167403-patient-a-r-support-specialist",
+   "url": "https://jobicy.com/jobs/167403-patient-a-r-support-specialist"
+  },
+  {
+   "id": "sy-e28b51e204daff0bc4cb",
+   "tags": [],
+   "title": "Invoice Finance Business Development Manager - Allica Bank",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About Allica Bank Allica is the UK’s fastest growing company - and the fastest-growing financial technology (Fintech) firm ever. Our purpose is to help established SMEs, one of the last major underserved opportunities in Fintech. Established SMEs are the backbone of local communities - representing ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167404-invoice-finance-business-development-manager",
+   "url": "https://jobicy.com/jobs/167404-invoice-finance-business-development-manager"
+  },
+  {
+   "id": "sy-0be26e77a4db9af2de6a",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Manager Legal & Partnerships, Germany - Zeno",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About Zeno Zeno is a legal AI startup building a platform that helps lawyers, notaries and other legal professionals research, review, and draft documents with real legal reasoning, not just text prediction. We’re developing technology that can: Search and retrieve statutes, case law, and commentary",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167405-senior-manager-legal-partnerships-germany",
+   "url": "https://jobicy.com/jobs/167405-senior-manager-legal-partnerships-germany"
+  },
+  {
+   "id": "sy-df3c56960404ab98c6a8",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167406-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote",
+   "url": "https://jobicy.com/jobs/167406-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote"
+  },
+  {
+   "id": "sy-eb397b7885e10dbc37c5",
+   "tags": [],
+   "title": "Senior Social Media Manager/Global Social Media Lead - OKX",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167407-senior-social-media-manager-global-social-media-lead",
+   "url": "https://jobicy.com/jobs/167407-senior-social-media-manager-global-social-media-lead"
+  },
+  {
+   "id": "sy-be5f619fcbd942b5528a",
+   "tags": [
+    "medical"
+   ],
+   "title": "Professional Education Manager - Anteris Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Anteris® Technologies is a global structural heart company dedicated to revolutionizing cardiac care. With offices in Minneapolis, MN, US; Geneva, Switzerland; and Brisbane and Perth, Australia, we have a growing and inclusive team. Our mission is to forge new frontiers in cardiac care by pioneering",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167409-professional-education-manager",
+   "url": "https://jobicy.com/jobs/167409-professional-education-manager"
+  },
+  {
+   "id": "sy-c8aa83f1a715e9be21ca",
+   "tags": [
+    "construction"
+   ],
+   "title": "Enterprise Account Executive, DACH - Sanity",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "At Sanity.io, we’re building the future of AI-powered Content Operations. Our AI Content Operating System gives teams the freedom to model, create, and automate content the way their business works, accelerating digital development and supercharging content operations efficiency. Companies like PUMA",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167410-enterprise-account-executive-dach-9",
+   "url": "https://jobicy.com/jobs/167410-enterprise-account-executive-dach-9"
+  },
+  {
+   "id": "sy-0020cfaef843754d6e90",
+   "tags": [],
+   "title": "Social & Motion Brand Designer - OKX",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167411-social-motion-brand-designer",
+   "url": "https://jobicy.com/jobs/167411-social-motion-brand-designer"
+  },
+  {
+   "id": "sy-448a16a2636fab718434",
+   "tags": [
+    "medical"
+   ],
+   "title": "Research Nurse Coordinator - EU - Anteris Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Anteris® Technologies is a global structural heart company dedicated to revolutionizing cardiac care. With offices in Minneapolis, MN, US; Geneva, Switzerland; and Brisbane and Perth, Australia, we have a growing and inclusive team. Our mission is to forge new frontiers in cardiac care by pioneering",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167412-research-nurse-coordinator-eu",
+   "url": "https://jobicy.com/jobs/167412-research-nurse-coordinator-eu"
+  },
+  {
+   "id": "sy-ed726ae9c6fe9da4bb91",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Solution Architect (German speaking) - Sanity",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "At Sanity.io, we’re building the future of AI-powered Content Operations. Our AI Content Operating System gives teams the freedom to model, create, and automate content the way their business works, accelerating digital development and supercharging content operations efficiency. Companies like PUMA",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167413-senior-solution-architect-german-speaking",
+   "url": "https://jobicy.com/jobs/167413-senior-solution-architect-german-speaking"
+  },
+  {
+   "id": "sy-1db372a67b5ef1a2788c",
+   "tags": [
+    "packaging"
+   ],
+   "title": "Field Sales Representative - Nottingham - Teya",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Field Sales Representative Location: Nottingham, covering Nottingham or surrounding areas such as Derby (fully field-based) £50,000–£90,000 OTE (£30,000–£54,000 base salary + uncapped commission, based on experience) + £800 monthly car allowance and a comprehensive benefits package Hello. We’re Teya",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167414-field-sales-representative-nottingham",
+   "url": "https://jobicy.com/jobs/167414-field-sales-representative-nottingham"
+  },
+  {
+   "id": "sy-12e5347ec25e621061a3",
+   "tags": [
+    "construction",
+    "energy"
+   ],
+   "title": "SMM&Comms Specialist - Solidgate",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Our Mission and Vision At Solidgate, our mission is clear: to empower outstanding entrepreneurs to build exceptional internet companies. We exist to fuel the builders — the ones shaping the digital economy — with the financial infrastructure they deserve. To achieve that, we’re on a bold path: to be",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167415-smm-comms-specialist",
+   "url": "https://jobicy.com/jobs/167415-smm-comms-specialist"
+  },
+  {
+   "id": "sy-7b72458a9e6b7d118a0b",
+   "tags": [],
+   "title": "Customer Success Manager*in - Kundenbetreuung (m/w/d) - CARvinci®",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Du willst nicht Rädchen in einem großen Konzern sein, sondern Verantwortung übernehmen? Bei CARvinci baust du unseren Customer Success mit auf. Du betreust einen festen Stamm an Autohäusern, baust langfristige Beziehungen auf und sorgst dafür, dass sie mit unserer KI-Plattform erfolgreich sind. Dabe",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/carvinci/customer-success-managerin-kundenbetreuung-munster-80406",
+   "url": "https://www.arbeitnow.com/jobs/companies/carvinci/customer-success-managerin-kundenbetreuung-munster-80406"
+  },
+  {
+   "id": "sy-45c05fdf4e3a952b416b",
+   "tags": [],
+   "title": "Junior Systemadministrator (m/w/d) - Kleeblatt Pflegeheime gGmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Auch in der Pflege ist es wichtig, mit guten IT-Systemen zu arbeiten. Wir bei Kleeblatt sind nicht nur in der Verwaltung, sondern auch in den Pflegeheimen IT-technisch sehr gut ausgestattet. In der Pflege arbeiten wir mit neuesten Möglichkeiten zur Dokumentation. Daher brauchen wir kluge Köpfe, die ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kleeblatt-pflegeheime-ggmbh/junior-systemadministrator-ludwigsburg-200332",
+   "url": "https://www.arbeitnow.com/jobs/companies/kleeblatt-pflegeheime-ggmbh/junior-systemadministrator-ludwigsburg-200332"
+  },
+  {
+   "id": "sy-34b79e332f49edfd2ef9",
+   "tags": [],
+   "title": "Filialleiter - gerne Quereinsteiger (m/w/d) - Tipico",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern und das Wetterlebnis für alle Kunden zu verbessern, gehen wir jede Herausforderung wie ein Meisterschaftsspiel an. In unseren Shops sorgen ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tipico/filialleiter-gerne-quereinsteiger-mannheim-146621",
+   "url": "https://www.arbeitnow.com/jobs/companies/tipico/filialleiter-gerne-quereinsteiger-mannheim-146621"
+  },
+  {
+   "id": "sy-dd03d7b909dc2bfb5bb0",
+   "tags": [],
+   "title": "Pre-Sales Consultant Datacenter (m/w/d) - think about IT GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Die thinkGROUP ist eine erfolgreiche Systemhausgruppe, die ständig nach Innovation strebt und großen Wert auf die kontinuierliche Optimierung unserer internen Prozesse legt. Die Nutzung modernster Technologien ist kein Selbstzweck, sondern die Ausprägung unseres Innovationsgeistes und gelebter Kunde",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/pre-sales-consultant-datacenter-bochum-56727",
+   "url": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/pre-sales-consultant-datacenter-bochum-56727"
+  },
+  {
+   "id": "sy-6b396f821422f5ad056e",
+   "tags": [
+    "it"
+   ],
+   "title": "IT-Systemelektroniker (m/w/d) - think about IT GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Die thinkGROUP ist eine erfolgreiche Systemhausgruppe, die ständig nach Innovation strebt und großen Wert auf die kontinuierliche Optimierung unserer internen Prozesse legt. Die Nutzung modernster Technologien ist kein Selbstzweck, sondern die Ausprägung unseres Innovationsgeistes und gelebter Kunde",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/it-systemelektroniker-bochum-12110",
+   "url": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/it-systemelektroniker-bochum-12110"
+  },
+  {
+   "id": "sy-733d420b3661d0bdcfce",
+   "tags": [
+    "it"
+   ],
+   "title": "IT-System Engineer (m/w/d) - think about IT GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Die thinkGROUP ist eine erfolgreiche Systemhausgruppe, die ständig nach Innovation strebt und großen Wert auf die kontinuierliche Optimierung unserer internen Prozesse legt. Die Nutzung modernster Technologien ist kein Selbstzweck, sondern die Ausprägung unseres Innovationsgeistes und gelebter Kunde",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/it-system-engineer-bochum-478662",
+   "url": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/it-system-engineer-bochum-478662"
+  },
+  {
+   "id": "sy-c362bc485b2c93570f88",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior IT Administrator (m/w/d) - think about IT GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Die thinkGROUP ist eine erfolgreiche Systemhausgruppe, die ständig nach Innovation strebt und großen Wert auf die kontinuierliche Optimierung unserer internen Prozesse legt. Die Nutzung modernster Technologien ist kein Selbstzweck, sondern die Ausprägung unseres Innovationsgeistes und gelebter Kunde",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/senior-it-administrator-bochum-370690",
+   "url": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/senior-it-administrator-bochum-370690"
+  },
+  {
+   "id": "sy-915f75768fb765bca8af",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Microsoft Cloud Transformation Architect (m/w/d) - think about IT GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Die thinkGROUP ist eine erfolgreiche Systemhausgruppe, die ständig nach Innovation strebt und großen Wert auf die kontinuierliche Optimierung unserer internen Prozesse legt. Die Nutzung modernster Technologien ist kein Selbstzweck, sondern die Ausprägung unseres Innovationsgeistes und gelebter Kunde",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/senior-microsoft-cloud-transformation-architect-nuremberg-322605",
+   "url": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/senior-microsoft-cloud-transformation-architect-nuremberg-322605"
+  },
+  {
+   "id": "sy-69e4d7094017aaa0a860",
+   "tags": [],
+   "title": "Senior Microsoft AI & Copilot Engineer (m/w/d) - think about IT GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Die thinkGROUP ist eine erfolgreiche Systemhausgruppe, die ständig nach Innovation strebt und großen Wert auf die kontinuierliche Optimierung unserer internen Prozesse legt. Die Nutzung modernster Technologien ist kein Selbstzweck, sondern die Ausprägung unseres Innovationsgeistes und gelebter Kunde",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/senior-microsoft-ai-copilot-engineer-nuremberg-55247",
+   "url": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/senior-microsoft-ai-copilot-engineer-nuremberg-55247"
+  },
+  {
+   "id": "sy-1b432dcb75d2a56f8df3",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Azure Cloud Platform Architect (m/w/d) - think about IT GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Die thinkGROUP ist eine erfolgreiche Systemhausgruppe, die ständig nach Innovation strebt und großen Wert auf die kontinuierliche Optimierung unserer internen Prozesse legt. Die Nutzung modernster Technologien ist kein Selbstzweck, sondern die Ausprägung unseres Innovationsgeistes und gelebter Kunde",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/senior-azure-cloud-platform-architect-nuremberg-30062",
+   "url": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/senior-azure-cloud-platform-architect-nuremberg-30062"
+  },
+  {
+   "id": "sy-52212bc3d9679566e5f5",
+   "tags": [],
+   "title": "IT-Teamleiter (m/w/d) - think about IT GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Bei der INCAS GmbH , einer Tochtergesellschaft der think about IT GmbH und einem seit fast 30 Jahren führenden Unternehmen in der Technologie-, Informations- und Internetbranche, bieten wir Ihnen die einzigartige Möglichkeit, als IT-Teamleiter (m/w/d) Teil unseres dynamischen Teams zu werden. In die",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/it-teamleiter-krefeld-24856",
+   "url": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/it-teamleiter-krefeld-24856"
+  },
+  {
+   "id": "sy-42062da4841bcfde1cbe",
+   "tags": [
+    "construction",
+    "energy",
+    "it"
+   ],
+   "title": "(Senior) Product Designer (m/f/d) - 1KOMMA5˚",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "1KOMMA5° At 1KOMMA5° , we pursue a clear vision: Living on wind and sunlight forever for free . To make this a reality, we are building the energy system of the future with Heartbeat AI. Want to be part of it? We bring together regional craftsmanship and scalable software: We don't think of solar, b",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/1komma50/senior-product-designer-berlin-49784",
+   "url": "https://www.arbeitnow.com/jobs/companies/1komma50/senior-product-designer-berlin-49784"
+  },
   {
    "id": "sy-abaf45a6a3318e683627",
    "tags": [
