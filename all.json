@@ -1,7 +1,541 @@
 {
- "generatedAt": "2026-12-04T23:56:20.955Z",
+ "generatedAt": "2026-12-05T01:23:58.798Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-4aa5b371e5ab10311c4d",
+   "tags": [],
+   "title": "Communes de ST VAIZE et FONTCOUVERTE - Implantation d'une unité de déferrisation sur le site de l'Escambouille et création d'un ensemble de stockage/infiltration sur le site du réservoir de St Vaize",
+   "entity": "Eau17 (17)",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-27",
+   "deadline": "2026-12-17",
+   "summary": "Eau17 (17) - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104666",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104666"
+  },
+  {
+   "id": "sy-8dfe5fe5e41b69fdb1ea",
+   "tags": [],
+   "title": "Installation d’un système de gestion technique du bâtiment et mise en conformité au décret BACS",
+   "entity": "AP-HP Hôpitaux Universitaires de Paris Seine Saint Denis",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-27",
+   "deadline": "2026-12-08",
+   "summary": "AP-HP Hôpitaux Universitaires de Paris Seine Saint Denis - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104525",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104525"
+  },
+  {
+   "id": "sy-c643ea321a5c368d73b6",
+   "tags": [],
+   "title": "Accord-cadre de fourniture de produits d'entretien, de consommables d'hygiène et de matériel de nettoyage pour les sites et équipements de la commune de Mallemort",
+   "entity": "Commune de Mallemort de Provence",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-27",
+   "deadline": "2026-12-07",
+   "summary": "Commune de Mallemort de Provence - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104440",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104440"
+  },
+  {
+   "id": "sy-9a7a7f4caa33b4b1c3d0",
+   "tags": [],
+   "title": "Organisation voyages scolaires 2027",
+   "entity": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-27",
+   "deadline": "2027-01-08",
+   "summary": "LYCEE INTERNATIONAL DE L'EST PARISIEN - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104617",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104617"
+  },
+  {
+   "id": "sy-fc8ee8a0af0c79f9a17b",
+   "tags": [],
+   "title": "Mise en conformité et extension du groupe scolaire de l'Eaubonne",
+   "entity": "Mairie de Dammartin-en-Goële",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-27",
+   "deadline": "2026-12-09",
+   "summary": "Mairie de Dammartin-en-Goële - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103800",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103800"
+  },
+  {
+   "id": "sy-8651629f8c9a546ebf06",
+   "tags": [
+    "it"
+   ],
+   "title": "AMO relative à la création d'un équipement à vocation culturelle multifonction - ERP",
+   "entity": "Commune d'ARACHES LA FRASSE",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-27",
+   "deadline": "2026-12-21",
+   "summary": "Commune d'ARACHES LA FRASSE - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103829",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103829"
+  },
+  {
+   "id": "sy-1c3c97e7765c3a2f165b",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Assurance dommages aux biens, bris de machine et risques annexes - route solaire de Lubersac (2026AFF048)",
+   "entity": "Conseil Départemental de la Corrèze",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-27",
+   "deadline": "2026-12-14",
+   "summary": "Conseil Départemental de la Corrèze - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103794",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103794"
+  },
+  {
+   "id": "sy-f75a584f19620df70483",
+   "tags": [],
+   "title": "Travaux de rénovations thermique, phonique et bâtimentaire du Gymnase du lycée Emile Duclaux (15- Aurillac)",
+   "entity": "Région Auvergne Rhône Alpes",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-27",
+   "deadline": "2026-12-07",
+   "summary": "Région Auvergne Rhône Alpes - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104289",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104289"
+  },
+  {
+   "id": "sy-03952d028d1df344517f",
+   "tags": [],
+   "title": "TRAITEMENT DES INFORMATIONS, MISE EN PAGE, IMPRESSION, CONDITIONNEMENT ET ACHEMINEMENT DES DOCUMENTS DES PUBLICITES DE COLLECTES (AFFICHES ET FLYERS) DES ETABLISSEMENTS DE METROPOLE DE L’EFS",
+   "entity": "ETABLISSEMENT FRANCAIS DU SANG",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-27",
+   "deadline": "2026-12-07",
+   "summary": "ETABLISSEMENT FRANCAIS DU SANG - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103965",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103965"
+  },
+  {
+   "id": "sy-3637f932376ff2dd2479",
+   "tags": [],
+   "title": "MARCHE D'EXPLOITATION DES INSTALLATIONS DE PRODUCTION, DE DISTRIBUTION DE CHAUFFAGE ET D'EAU CHAUDE SANITAIRE COLLECTIVES, DE VENTILATION DE LA RÉSIDENCE AUTONOMIE GABRIEL DANGIEN",
+   "entity": "Centre Communal d'Action Sociale de la Ville d'Eaubonne",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-26",
+   "deadline": "2026-12-18",
+   "summary": "Centre Communal d'Action Sociale de la Ville d'Eaubonne - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103906",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103906"
+  },
+  {
+   "id": "sy-e415bf53c046941a51ba",
+   "tags": [],
+   "title": "Installation de nouveaux canaux de comptage eaux traitées – STEP de Kerpont à Lanester",
+   "entity": "Lorient Agglomération",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-26",
+   "deadline": "2027-01-08",
+   "summary": "Lorient Agglomération - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103907",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103907"
+  },
+  {
+   "id": "sy-4114683cc20861158c79",
+   "tags": [],
+   "title": "FOURNITURE ET LIVRAISON DE PLANTS FORESTIERS POUR LA PLANTATION D’UNE MANGROVE DANS LE CADRE DU PROJET D’EXTENSION DU CENTRE PENITENTIAIRE DE BAIE-MAHAULT (GUADELOUPE)",
+   "entity": "AGENCE PUBLIQUE POUR L'IMMOBILIER DE LA JUSTICE",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-26",
+   "deadline": "2026-12-14",
+   "summary": "AGENCE PUBLIQUE POUR L'IMMOBILIER DE LA JUSTICE - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104097",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104097"
+  },
+  {
+   "id": "sy-47a42c4471547c356954",
+   "tags": [],
+   "title": "Marché de maîtrise d’œuvre pour la réalisation d’une nouvelle déchetterie à Ygos-Saint-Saturnin",
+   "entity": "Syndicat d'élimination des déchets de la Haute Lande",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-26",
+   "deadline": "2026-12-07",
+   "summary": "Syndicat d'élimination des déchets de la Haute Lande - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103793",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103793"
+  },
+  {
+   "id": "sy-fb232ee861e70b73cc4c",
+   "tags": [],
+   "title": "Travaux de réparation du pont BJ8 à Bourgoin Jallieu (38)",
+   "entity": "CAPI - Mandataire agissant au nom et pour le compte de maître d'ouvrage : SARA Aménagement",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-26",
+   "deadline": "2026-12-14",
+   "summary": "CAPI - Mandataire agissant au nom et pour le compte de maître d'ouvrage : SARA Aménagement - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103934",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103934"
+  },
+  {
+   "id": "sy-f673e4eafaee3e1e133c",
+   "tags": [],
+   "title": "Fourniture et acheminement d'électricité pour les sites de la Ville d’Avesnes-sur-Helpe et prestations de services associés",
+   "entity": "COMMUNE D AVESNES SUR HELPE",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-26",
+   "deadline": "2027-11-18",
+   "summary": "COMMUNE D AVESNES SUR HELPE - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104008",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104008"
+  },
+  {
+   "id": "sy-27f623dce14fa5757e5f",
+   "tags": [],
+   "title": "MISSION D’ETUDE PREALABLE DANS LE CADRE DE LA CREATION D’UN BASSIN D’ORAGE SUR LE SYSTEME DE LIMOGES AFIN DE LIMITER LES DEVERSEMENTS DANS LA VIENNE",
+   "entity": "LIMOGES METROPOLE - Communauté urbaine",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-26",
+   "deadline": "2026-12-11",
+   "summary": "LIMOGES METROPOLE - Communauté urbaine - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104057",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104057"
+  },
+  {
+   "id": "sy-46b088d8f42e93fb0d5d",
+   "tags": [],
+   "title": "Travaux de réparation du pont NIV1 à Nivolas-Vermelle (38)",
+   "entity": "CAPI - Mandataire agissant au nom et pour le compte de maître d'ouvrage :SARA Aménagement",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-26",
+   "deadline": "2026-12-14",
+   "summary": "CAPI - Mandataire agissant au nom et pour le compte de maître d'ouvrage :SARA Aménagement - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104121",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104121"
+  },
+  {
+   "id": "sy-98d711743276efc8b990",
+   "tags": [],
+   "title": "Délégation de service public pour l'agrandissement, la rénovation et l'exploitation du Crématorium de Champigny-sur-Marne",
+   "entity": "Sifurep",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-26",
+   "deadline": "2027-01-15",
+   "summary": "Sifurep - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103744",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103744"
+  },
+  {
+   "id": "sy-cdcf6f15fce6e1d09b7b",
+   "tags": [],
+   "title": "Travaux de restauration d'une tourbière tremblante dans le Marais du Grand Hazé sur la commune de Briouze.",
+   "entity": "Monsieur le Président du Conseil départemental de l'Orne - Pôle Infrastructures Territoriales - 27 Boulevard de Strasbourg CS 30528",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-26",
+   "deadline": "2026-12-11",
+   "summary": "Monsieur le Président du Conseil départemental de l'Orne - Pôle Infrastructures Territoriales - 27 Boulevard de Strasbourg CS 30528 - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104070",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104070"
+  },
+  {
+   "id": "sy-3afc18501f3ec3e8902e",
+   "tags": [
+    "construction",
+    "logistics"
+   ],
+   "title": "Construction de la capitainerie du Port de Bonifacio",
+   "entity": "Commune de Bonifacio",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-26",
+   "deadline": "2026-12-09",
+   "summary": "Commune de Bonifacio - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103872",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103872"
+  },
+  {
+   "id": "sy-759ff4fff88df2c9c585",
+   "tags": [],
+   "title": "Fourniture, installation et location avec option d’achat d’un parking modulaire préfabriqué",
+   "entity": "AP-HP Hôpitaux Universitaires de Paris Seine Saint Denis",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-26",
+   "deadline": "2026-12-08",
+   "summary": "AP-HP Hôpitaux Universitaires de Paris Seine Saint Denis - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103868",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103868"
+  },
+  {
+   "id": "sy-78f1e16d64ac960edac4",
+   "tags": [],
+   "title": "Maitrise d'oeuvre pour le renouvellement du Dn 500 eau potable de l'avenue John Kennedy et de la route de Paris sur les communes de Boulogne sur mer et Saint Martin Boulogne",
+   "entity": "Communauté d'agglomération du Boulonnais",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-26",
+   "deadline": "2026-12-14",
+   "summary": "Communauté d'agglomération du Boulonnais - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104031",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104031"
+  },
+  {
+   "id": "sy-9821dcd57c4fc0d7f0f1",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Marché de travaux pour la construction d'un équipement sportif neuf au lycée Santos Dumont à Saint-Cloud (92)",
+   "entity": "Région Ile-de-France",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-09",
+   "summary": "Région Ile-de-France - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103662",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103662"
+  },
+  {
+   "id": "sy-5b03014c02b71216b9c9",
+   "tags": [],
+   "title": "Prestations de restauration collective sur le site de l'ensemble immobilier \"Pascal\"",
+   "entity": "Ministère de l'éducation nationale",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-11",
+   "summary": "Ministère de l'éducation nationale - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103146",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103146"
+  },
+  {
+   "id": "sy-ffa698cc15cd15a103f1",
+   "tags": [],
+   "title": "Groupement de commandes CULHSM / Ville du Havre - Fourniture de châssis de véhicules nus et / ou équipés (neufs ou d'occasion), de pièces détachées châssis et la réalisation de prestations extérieures",
+   "entity": "LE HAVRE SEINE METROPOLE",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-07",
+   "summary": "LE HAVRE SEINE METROPOLE - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103321",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103321"
+  },
+  {
+   "id": "sy-4b9e7f39a3d403c0a428",
+   "tags": [],
+   "title": "Prestations d'entretien, de nettoyage et de gestion des déchets des cours d'eau et ravines sur le territoire de la Cadema",
+   "entity": "Communauté d'Agglomération de Dembéni-Mamoudzou (976)",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-07",
+   "summary": "Communauté d'Agglomération de Dembéni-Mamoudzou (976) - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103185",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103185"
+  },
+  {
+   "id": "sy-58f68b2c49338cb7d0ad",
+   "tags": [],
+   "title": "Acquisition de fourniture de papeterie, matériels et livres à des fins pédagogiques ou éducatives - Groupement de commandes avec la ville d'Arras et la Caisse des écoles de la ville d'Arras",
+   "entity": "MAIRIE ARRAS",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-07",
+   "summary": "MAIRIE ARRAS - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103406",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103406"
+  },
+  {
+   "id": "sy-6964f9257d21c22f85b3",
+   "tags": [],
+   "title": "ACCORD-CADRE À BONS DE COMMANDE POUR DES FOURNITURES COURANTES D'ESPACES VERTS",
+   "entity": "Commune de Taverny",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-25",
+   "deadline": "2026-12-11",
+   "summary": "Commune de Taverny - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103128",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103128"
+  },
+  {
+   "id": "sy-1b867ee961e539540334",
+   "tags": [
+    "food",
+    "it"
+   ],
+   "title": "Director, Outbound Operations & Growth Development - Foodsmart",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition care, behavior change tools, and food benefits to improve member ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
+   "url": "https://remoteok.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528"
+  },
+  {
+   "id": "sy-e4546b4f15757782a71f",
+   "tags": [
+    "construction",
+    "medical"
+   ],
+   "title": "Technical Consultant S 4HANA Enterprise - Ramp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
+   "url": "https://remoteok.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529"
+  },
+  {
+   "id": "sy-88dc83bc794549b8c765",
+   "tags": [
+    "construction",
+    "medical"
+   ],
+   "title": "Technical Consultant Business Central Mid Market - Ramp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
+   "url": "https://remoteok.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530"
+  },
+  {
+   "id": "sy-1953aa26778865ba0a2a",
+   "tags": [
+    "construction",
+    "medical",
+    "it"
+   ],
+   "title": "Infrastructure Engineer - Maximum Technologies, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Maximum is AI infrastructure for banks, delivering an operating system purpose-built for the next century of banking. By embedding intelligence natively at the foundation, Maximum empowers banks to automate complex operations, surface real-time insights, and drive growth with innovative financial pr",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+   "url": "https://remoteok.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532"
+  },
+  {
+   "id": "sy-e1b670d05e41f60347a4",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Backend Engineer, Core Engagement - Raya",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Senior Backend Engineers at Raya love building and operating server software and have been recognized as leaders in past roles. The ideal candidate will have had 6+ years of experience and grown within their organization, demonstrating both results and leadership. You will join the Core Engagement t",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533"
+  },
+  {
+   "id": "sy-ac833fd39d0512273ba8",
+   "tags": [
+    "it"
+   ],
+   "title": "Master Class - Business Consultant - Life Sciences Consulting - Veeva Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Veeva is the industry cloud for Life Sciences. We are enabling agentic biopharma through applications, agents, data, and consulting working together. Learn more about our products, vision, values, and status as a Public Benefit Corporation (PBC) on our website . Â Consulting is changing, and Veeva B",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534",
+   "url": "https://remoteok.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534"
+  },
+  {
+   "id": "sy-b1d4d705c04f5080a0d1",
+   "tags": [],
+   "title": "Mango Live - English Language Coach - Contract (Part-time) - Mango Languages",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Mango Languages is looking for enthusiastic and knowledgeable language instructors for Mango Live, our online live instruction program. In this remote contract position, youâll prepare personalized blended learning assignments and live sessions using proprietary Mango Languages learning tools. You",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-mango-live-english-language-coach-contract-part-time-mango-languages-1138535",
+   "url": "https://remoteok.com/remote-jobs/remote-mango-live-english-language-coach-contract-part-time-mango-languages-1138535"
+  },
+  {
+   "id": "sy-9d0db66b46a87d507c47",
+   "tags": [
+    "it"
+   ],
+   "title": "Sr. Manager, Strategic Program and Project Management - Coalfire",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "About Coalfire Â Coalfire is on a mission to make the world a safer place by solving our clientsâ hardest cybersecurity challenges. We work at the cutting edge of technology to advise, assess, automate, and ultimately help companies navigate the ever-changing cybersecurity landscape. We are headqu",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-sr-manager-strategic-program-and-project-management-coalfire-1138536",
+   "url": "https://remoteok.com/remote-jobs/remote-sr-manager-strategic-program-and-project-management-coalfire-1138536"
+  },
   {
    "id": "sy-70ce2e7f0737cc600a04",
    "tags": [],
@@ -7301,20 +7835,6 @@
    "url": "https://www.arbeitnow.com/jobs/companies/corcepttherapeutics/associate-director-europe-business-analytics-insights-munich-bavaria-249708"
   },
   {
-   "id": "sy-06279067fc262882c2c6",
-   "tags": [],
-   "title": "Fourniture de toutes les denrées alimentaires (à l’exception des boissons et du pain) nécessaires à la préparation des repas élaborés sur le site de Créon",
-   "entity": "mairie de créon",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-25",
-   "deadline": "2026-12-04",
-   "summary": "mairie de créon - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103362",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103362"
-  },
-  {
    "id": "sy-47c6d72da39d4fb9e94f",
    "tags": [],
    "title": "Concession de service public pour la gestion du service de téléassistance du Département de Seine-et-Marne",
@@ -7343,34 +7863,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103090"
   },
   {
-   "id": "sy-e39d0622484656204c50",
-   "tags": [],
-   "title": "Topographie et bathymétrie pour la carte de l'aléa inondation de l'Eure, de l'amont à la confluence avec la Voise",
-   "entity": "28 - DDT",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-25",
-   "deadline": "2026-12-04",
-   "summary": "28 - DDT - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103613",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103613"
-  },
-  {
-   "id": "sy-e0b1c64b0e8b32defce7",
-   "tags": [],
-   "title": "Assistance technique à maîtrise d'ouvrage et à maîtrise d'œuvre publique, dans le domaine des infrastructures de la Direction des Routes et des Ports",
-   "entity": "Conseil Départemental des Bouches du Rhône",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-25",
-   "deadline": "2026-12-04",
-   "summary": "Conseil Départemental des Bouches du Rhône - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103102",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103102"
-  },
-  {
    "id": "sy-b6decd3bf2e9b6a1ae76",
    "tags": [
     "machinery"
@@ -7385,20 +7877,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103395",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103395"
-  },
-  {
-   "id": "sy-e904f9f79f95c7e179d3",
-   "tags": [],
-   "title": "APPUI A LA GESTION DU RESEAU DE MESURE A HAUTE-FREQUENCE (SONDES) DE LA QUALITE DE L’EAU DU PARC NATUREL MARIN",
-   "entity": "OFFICE FRANCAIS DE LA BIODIVERSITE",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-25",
-   "deadline": "2026-12-04",
-   "summary": "OFFICE FRANCAIS DE LA BIODIVERSITE - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103394",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103394"
   },
   {
    "id": "sy-65f41333f3834cc63ffa",
@@ -9316,20 +9794,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103126"
   },
   {
-   "id": "sy-78aa02595c700b230214",
-   "tags": [],
-   "title": "Fourniture de denrées alimentaires-.",
-   "entity": "C3C Ressources et Territoires",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-25",
-   "deadline": "2026-12-04",
-   "summary": "C3C Ressources et Territoires - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103303",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103303"
-  },
-  {
    "id": "sy-93c4b00b3a45c7ad96d2",
    "tags": [],
    "title": "Extension de l'usine de traitement d'eau potable de La Saussaye - Sours (28)",
@@ -9356,20 +9820,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103260",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103260"
-  },
-  {
-   "id": "sy-b8919739a4d4a2b87488",
-   "tags": [],
-   "title": "Accompagnement à la gestion administrative et financière, et évaluation des indicateurs d’impact du projet européen EARTH-LIFE (« Engager les acteurs pour la résilience par la santé des sols »)",
-   "entity": "Direction régionale et interdépartementale de l'environnement, de l'aménagement et des transports d'Ile-de-France (DRIEAT-IF)",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-24",
-   "deadline": "2026-12-04",
-   "summary": "Direction régionale et interdépartementale de l'environnement, de l'aménagement et des transports d'Ile-de-France (DRIEAT-IF) - Avis informatif",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102928",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102928"
   },
   {
    "id": "sy-4571ec9f2c011e67c41a",
@@ -9546,36 +9996,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102569"
   },
   {
-   "id": "sy-fc98158f2e413cc33fd6",
-   "tags": [],
-   "title": "AO \"LINGE\" - LINGE OPERATOIRE, HABILLAGE NON TISSE STERILE ET SETS DE SOIN A USAGE UNIQUE - 2027",
-   "entity": "HUS-Etablissement support du GHT 10",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2026-12-04",
-   "summary": "HUS-Etablissement support du GHT 10 - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102616",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102616"
-  },
-  {
-   "id": "sy-f08f6671d99ae84f7cfd",
-   "tags": [
-    "metals"
-   ],
-   "title": "Fabrication et pose de la scénographie et de la signalétique pour le Centre culturel Bernard Pivot Cavea",
-   "entity": "Communaute De Communes Saône Beaujolais",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2026-12-04",
-   "summary": "Communaute De Communes Saône Beaujolais - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103244",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103244"
-  },
-  {
    "id": "sy-39b8f6a596765a5307b8",
    "tags": [],
    "title": "Acquisition d'une chargeuse sur pneus",
@@ -9646,20 +10066,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103389"
   },
   {
-   "id": "sy-52d03713d9ff5436ff40",
-   "tags": [],
-   "title": "SERVICES D’ASSURANCES POUR LA COMMUNE DE LA VILLE AUX DAMES",
-   "entity": "Commune de La Ville-aux-Dames",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2026-12-04",
-   "summary": "Commune de La Ville-aux-Dames - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103213",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103213"
-  },
-  {
    "id": "sy-f9b79e12d2b8ad3ca67e",
    "tags": [],
    "title": "Travaux Courants Electricite Pour Le Ght Haute Savoie Pays De Gex",
@@ -9672,22 +10078,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103169",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103169"
-  },
-  {
-   "id": "sy-d1ec32aee3fae6931787",
-   "tags": [
-    "agriculture"
-   ],
-   "title": "Marché public de services d'assurances pour les besoins de la Chambre d'Agriculture de l'Aude (Période lots)",
-   "entity": "CHAMBRE DEP D AGRICULTURE DE L AUDE",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2026-12-04",
-   "summary": "CHAMBRE DEP D AGRICULTURE DE L AUDE - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102495",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102495"
   },
   {
    "id": "sy-c788e8f3f9e612750ece",
@@ -9806,20 +10196,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102613",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102613"
-  },
-  {
-   "id": "sy-0525e62992cc6eb1393e",
-   "tags": [],
-   "title": "Renovation Thermique Globale De L'Externat D Du Lycee Les Lombards A Troyes (10000)",
-   "entity": "Région Grand Est",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-22",
-   "deadline": "2026-12-04",
-   "summary": "Région Grand Est - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102593",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102593"
   },
   {
    "id": "sy-1c53844660f20baf69e8",
@@ -12105,22 +12481,6 @@
    "url": "https://www.contractsfinder.service.gov.uk/Notice/087f566f-85e6-47b9-9842-59acd4cc0857"
   },
   {
-   "id": "sy-5adb24c9948648b07d5f",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Procurement of a ventilated diving equipment",
-   "entity": "Chemonics International, Inc.",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-11-30",
-   "deadline": "2026-12-04",
-   "summary": "Chemonics International, Inc. - Chemonics Group UK Limited which is implementing the Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) Project as part of international technical assistance (hereinafter referred to as Chemonics) invites you to submit a Tender for Procurement of a ventilated d",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/6a83f47d-8b78-4400-9351-e08fca66c43e",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/6a83f47d-8b78-4400-9351-e08fca66c43e"
-  },
-  {
    "id": "sy-c06a54256335a515b445",
    "tags": [
     "machinery"
@@ -12212,20 +12572,6 @@
    "sourceName": "UK Contracts Finder",
    "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/3fea91e5-633f-46cc-a903-6f4c1eadfe57",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/3fea91e5-633f-46cc-a903-6f4c1eadfe57"
-  },
-  {
-   "id": "sy-6c112c2f2dccdb393e3c",
-   "tags": [],
-   "title": "Taxi and MPV (1-8 seats) Passenger Assistant - Taxi and MPV (1-8 seats) Passenger Assistant",
-   "entity": "East Sussex County Council",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-01",
-   "deadline": "2026-12-04",
-   "summary": "East Sussex County Council - Vehicle type: Saloon 04 seat Passenger Assistant Required: Yes, Epilepsy trained PA Proposed Taxi Route: From: TN31 7SX To: St Piers School, RH7 6PW Frequency: Monday AM and Friday PM Daily School Time: Monday 09:15 and Friday 15:00 Comments for Operator: ASD and Epileps",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/6c3537d4-9166-4a25-8332-ba2eead0902d",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/6c3537d4-9166-4a25-8332-ba2eead0902d"
   },
   {
    "id": "sy-e05e7b7860c612ae1efb",
@@ -12589,20 +12935,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102391"
   },
   {
-   "id": "sy-6dac687c18b11c64858a",
-   "tags": [],
-   "title": "Marché public de maîtrise d’œuvre pour la réhabilitation de logements",
-   "entity": "Régie des Eaux Gessiennes",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-22",
-   "deadline": "2026-12-04",
-   "summary": "Régie des Eaux Gessiennes - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103033",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103033"
-  },
-  {
    "id": "sy-934c771efd7f1f4fb342",
    "tags": [],
    "title": "Marché de services d’assurances 2027-2030 Groupement de commandes de Montoire-sur-le-Loir",
@@ -12615,20 +12947,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102134",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102134"
-  },
-  {
-   "id": "sy-1b79b5a959019b4e64be",
-   "tags": [],
-   "title": "Réalisation d'un contrôle périodique de toutes les sorbonnes des sites concernés de l'Université de Rouen-Normandie selon la réglementation et les normes en vigueur.",
-   "entity": "Université de Rouen Normandie",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-22",
-   "deadline": "2026-12-04",
-   "summary": "Université de Rouen Normandie - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102334",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102334"
   },
   {
    "id": "sy-c2ce1283525943534b5b",
@@ -12731,62 +13049,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101486"
   },
   {
-   "id": "sy-56d02829ce7efa4a5e2e",
-   "tags": [],
-   "title": "Site de la station de traitement des eaux usées à Doubs - Travaux d'installation d'un dégrilleur sous abri et d'un piège à cailloux",
-   "entity": "Communauté de Communes du Grand Pontarlier",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-21",
-   "deadline": "2026-12-04",
-   "summary": "Communauté de Communes du Grand Pontarlier - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102192",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102192"
-  },
-  {
-   "id": "sy-c9d9eef2e8b9a1f61f26",
-   "tags": [],
-   "title": "Réalisation d'enquêtes et de comptages de trafic transfrontaliers, analyse du trafic ETB",
-   "entity": "Eurodistrict Trinational de Bâle",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-21",
-   "deadline": "2026-12-04",
-   "summary": "Eurodistrict Trinational de Bâle - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-101787",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101787"
-  },
-  {
-   "id": "sy-3877d78d9f8026bd6c8f",
-   "tags": [],
-   "title": "Gestion du réseau, du PR et de la station d'épuration de la commune de Brette-les-Pins",
-   "entity": "Commune de Brette les Pins",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-21",
-   "deadline": "2026-12-04",
-   "summary": "Commune de Brette les Pins - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-101599",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101599"
-  },
-  {
-   "id": "sy-ad12498998d85dd4112c",
-   "tags": [],
-   "title": "Prestation de restauration collective en liaison chaude pour les deux sites de l'établissement. Lieu de réalisation de la prestation : Romillé (35)",
-   "entity": "EHPAD La Vallée",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-21",
-   "deadline": "2026-12-04",
-   "summary": "EHPAD La Vallée - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-101574",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101574"
-  },
-  {
    "id": "sy-99008777e01e4b5d3ae2",
    "tags": [],
    "title": "Travaux de réhabilitation de l’ouvrage sur l’Aube commune de Précy-Saint-Martin (OA 724)-.",
@@ -12859,22 +13121,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101819"
   },
   {
-   "id": "sy-d176c16da2c850fb211a",
-   "tags": [
-    "medical"
-   ],
-   "title": "Missions de diagnostic des barrages anti sargasses publics existants",
-   "entity": "GIP Sargasses - Prévention et Gestion des Sargasses en Martinique",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-21",
-   "deadline": "2026-12-04",
-   "summary": "GIP Sargasses - Prévention et Gestion des Sargasses en Martinique - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-101689",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101689"
-  },
-  {
    "id": "sy-7f6264da8cd50d5a50d2",
    "tags": [],
    "title": "Gestion, aménagement et exploitation des cafétérias, boutiques et installation et exploitation de distributeurs automatiques au sein du Centre Hospitalier Universitaire (CHU) de Dijon-Bourgogne",
@@ -12901,20 +13147,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-101374",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101374"
-  },
-  {
-   "id": "sy-571fd701682c8b28123a",
-   "tags": [],
-   "title": "Assistance aux projets informatiques de la DSI du GIP-MDS",
-   "entity": "GIP MDS",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-20",
-   "deadline": "2026-12-04",
-   "summary": "GIP MDS - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-101193",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101193"
   },
   {
    "id": "sy-160b54c7feb1242eca37",
@@ -12961,20 +13193,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101166"
   },
   {
-   "id": "sy-6039350e3406e06b2156",
-   "tags": [],
-   "title": "Moe pour la rénovation de l'ancienne mairie de la Commune de Servoz",
-   "entity": "Mairie De Servoz",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-20",
-   "deadline": "2026-12-04",
-   "summary": "Mairie De Servoz - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102115",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102115"
-  },
-  {
    "id": "sy-d30670e002ee969b036b",
    "tags": [],
    "title": "Fourniture de jouets pour le Noël des enfants du personnel du Conseil départemental des Alpes de Haute-Provence",
@@ -12987,34 +13205,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-101849",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101849"
-  },
-  {
-   "id": "sy-0f45cd55b442b210cebf",
-   "tags": [],
-   "title": "Techniques d’entretien routier à froid et d’entretien courant de défauts localisés – 4 lots",
-   "entity": "Conseil Départemental des Bouches du Rhône",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-20",
-   "deadline": "2026-12-04",
-   "summary": "Conseil Départemental des Bouches du Rhône - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-101424",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101424"
-  },
-  {
-   "id": "sy-5ab73feb7eb2f92874c0",
-   "tags": [],
-   "title": "Réhabilitation de la coque du sous-marin Flore et de sa structure porteuse",
-   "entity": "Lorient Agglomération",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-20",
-   "deadline": "2026-12-04",
-   "summary": "Lorient Agglomération - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-101940",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101940"
   },
   {
    "id": "sy-5706ea7f7d8e1069731e",
@@ -13033,20 +13223,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101388"
   },
   {
-   "id": "sy-028b8e45bc8afc42cf50",
-   "tags": [],
-   "title": "Réalisation du Schéma Directeur d'Alimentation en Eau Potable et Schéma Directeur d'Assainissement de la commune de Blauzac",
-   "entity": "Commune de Blauzac",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-19",
-   "deadline": "2026-12-04",
-   "summary": "Commune de Blauzac - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-101647",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101647"
-  },
-  {
    "id": "sy-f77374b7d0beab5cbe0a",
    "tags": [],
    "title": "rénovation énergétique de l'école louis gardes à Moissac",
@@ -13059,20 +13235,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-101598",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101598"
-  },
-  {
-   "id": "sy-fa3495e22342522e32fa",
-   "tags": [],
-   "title": "Sécurisation de la traverse de Mussey - Commune de Val d'Ornain (Meuse) Phase 2 - traverse RD1",
-   "entity": "COMMUNE DE VAL D'ORNAIN",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-19",
-   "deadline": "2026-12-04",
-   "summary": "COMMUNE DE VAL D'ORNAIN - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-101304",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-101304"
   },
   {
    "id": "sy-ebac880ab48bb0285215",
