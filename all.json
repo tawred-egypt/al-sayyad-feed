@@ -1,7 +1,651 @@
 {
- "generatedAt": "2026-12-05T13:02:12.074Z",
+ "generatedAt": "2026-12-05T14:11:25.783Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-c9331b556eeb0353e3f0",
+   "tags": [
+    "it"
+   ],
+   "title": "Technical Product Manager - Miratech",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small p",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-technical-product-manager-miratech-1138573",
+   "url": "https://remoteok.com/remote-jobs/remote-technical-product-manager-miratech-1138573"
+  },
+  {
+   "id": "sy-a0739947d7dd516e19de",
+   "tags": [],
+   "title": "Senior Staff Engineer - Nagarro",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts a",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574"
+  },
+  {
+   "id": "sy-07ab6ab1f63c2484956d",
+   "tags": [],
+   "title": "Regional Immigration Fulfillment Manager, EMEA - Manifest Law",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About Manifest Manifest Law is one of the first AI-native corporate immigration firms, and one of the fastest-growing — proof that immigration professionals want to work this way. We handle sophisticated, high-stakes matters for global companies, with technology that removes the busywork rather than",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167497-regional-immigration-fulfillment-manager-emea",
+   "url": "https://jobicy.com/jobs/167497-regional-immigration-fulfillment-manager-emea"
+  },
+  {
+   "id": "sy-f75b3f121a36dd75adf4",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Lead Data Analyst - Aker Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the en",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167498-lead-data-analyst-2",
+   "url": "https://jobicy.com/jobs/167498-lead-data-analyst-2"
+  },
+  {
+   "id": "sy-0c6d32e986db2fa35951",
+   "tags": [],
+   "title": "Regional Immigration Fulfillment Manager, APAC - Manifest Law",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About Manifest Manifest Law is one of the first AI-native corporate immigration firms, and one of the fastest-growing — proof that immigration professionals want to work this way. We handle sophisticated, high-stakes matters for global companies, with technology that removes the busywork rather than",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167500-regional-immigration-fulfillment-manager-apac",
+   "url": "https://jobicy.com/jobs/167500-regional-immigration-fulfillment-manager-apac"
+  },
+  {
+   "id": "sy-00cea518b81910bc3bb5",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Lead Data Engineer - Aker Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the en",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167501-lead-data-engineer-4",
+   "url": "https://jobicy.com/jobs/167501-lead-data-engineer-4"
+  },
+  {
+   "id": "sy-321bd00a6843dc657130",
+   "tags": [
+    "construction",
+    "logistics",
+    "it"
+   ],
+   "title": "Lead Data Engineer (Active SC clearance) - Aker Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the en",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167502-lead-data-engineer-active-sc-clearance",
+   "url": "https://jobicy.com/jobs/167502-lead-data-engineer-active-sc-clearance"
+  },
+  {
+   "id": "sy-18c28232f97a6800c066",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Lead Data Engineer (SC) - Aker Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the en",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167503-lead-data-engineer-sc",
+   "url": "https://jobicy.com/jobs/167503-lead-data-engineer-sc"
+  },
+  {
+   "id": "sy-26625ca4dafbda4bfcfc",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Lead Data Platform Engineer - SC cleared - Aker Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the en",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167504-lead-data-platform-engineer-sc-cleared",
+   "url": "https://jobicy.com/jobs/167504-lead-data-platform-engineer-sc-cleared"
+  },
+  {
+   "id": "sy-0f72c7f539add3e699d7",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Lead QA Engineer - Aker Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the en",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167506-lead-qa-engineer",
+   "url": "https://jobicy.com/jobs/167506-lead-qa-engineer"
+  },
+  {
+   "id": "sy-86c954431859b9395b9c",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Lead Software Engineer (Active SC) - Aker Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the en",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167507-lead-software-engineer-active-sc",
+   "url": "https://jobicy.com/jobs/167507-lead-software-engineer-active-sc"
+  },
+  {
+   "id": "sy-e2ac5fc76db1e651a5b7",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Customer Solutions Architect - KlearNow.AI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "KlearNow.AI is redefining trade compliance and customs brokerage through intelligent automation. Our platform digitizes and accelerates the import/export lifecycle for customs brokers, freight forwarders, and importers. We sit at the intersection of AI, logistics, and regulatory compliance, and we'r",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167508-customer-solutions-architect",
+   "url": "https://jobicy.com/jobs/167508-customer-solutions-architect"
+  },
+  {
+   "id": "sy-b989b39be8c657198cdd",
+   "tags": [
+    "construction",
+    "textiles"
+   ],
+   "title": "Account Executive - Enterprise Insurance - ProductNow",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Who are we We're a tight-knit, collaborative team on a mission to make knowledge accessible to everyone in an organization — building the durable layer where decisions, context, and institutional know-how live so no one is left hunting through Slack or piecing together what happened. If you love wor",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167509-account-executive-enterprise-insurance",
+   "url": "https://jobicy.com/jobs/167509-account-executive-enterprise-insurance"
+  },
+  {
+   "id": "sy-10609c4c1195d6a81d0b",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Sales Executive (Data Solutions) - Wheel",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Senior Sales Executive (Data Solutions) Location: Remote (US) We are Virtual care only works if the infrastructure behind it does. Wheel builds that infrastructure: the systems that let telehealth run at scale for the patients, clinicians, and companies that depend on it. We're not bolting AI onto o",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167512-senior-sales-executive-data-solutions",
+   "url": "https://jobicy.com/jobs/167512-senior-sales-executive-data-solutions"
+  },
+  {
+   "id": "sy-955b6208ce36cd58d819",
+   "tags": [],
+   "title": "Associate Attorney - Tyson &#038; Mendes LLP",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Associate Attorney | Insurance Defense | San Diego Build Your Litigation Career with a Team That Will Help You Grow An active California Bar license is required. You know the fundamentals of litigation. Now you’re ready for more experience, more responsibility, and the opportunity to become a strong",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167513-associate-attorney",
+   "url": "https://jobicy.com/jobs/167513-associate-attorney"
+  },
+  {
+   "id": "sy-8c007d3d43d889530eda",
+   "tags": [
+    "construction"
+   ],
+   "title": "Platform Engineer - GovSignals",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "GovSignals is next-gen acquisition for the Department of War. It can take the government longer to buy a capability than an adversary takes to field one, and we exist to close that gap. We're the only startup managing government contract data with AI in both FedRAMP High and DoW Impact Level 5 envir",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167514-platform-engineer-4",
+   "url": "https://jobicy.com/jobs/167514-platform-engineer-4"
+  },
+  {
+   "id": "sy-53ee3f6276363e9ee9fd",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Product Manager (PayAdmin) - Branch",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About us: Branch is on a mission to empower workers with financial freedom. We do this by helping companies accelerate payments and providing working Americans with accessible, free financial services. We’re committed to building and delivering more inclusive, transparent, and frictionless financial",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167515-senior-product-manager-payadmin",
+   "url": "https://jobicy.com/jobs/167515-senior-product-manager-payadmin"
+  },
+  {
+   "id": "sy-6030b8ab2f7a7fe925b1",
+   "tags": [],
+   "title": "Head of Talent - Fluxon",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Who We Are At Fluxon, we believe that how you build matters as much as what you build. We help businesses navigate their most important technology decisions with confidence, and take responsibility for seeing them through. Founded by ex-Googlers and startup veterans, we’re proud to partner with team",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167516-head-of-talent",
+   "url": "https://jobicy.com/jobs/167516-head-of-talent"
+  },
+  {
+   "id": "sy-ca2a70d47b6e3526ae03",
+   "tags": [
+    "medical",
+    "energy"
+   ],
+   "title": "Home Health Aide (HHA) or Certified Nursing Assistant (CNA) - Giving Home Health Care",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Since 2012, Giving Home Health Care has been supporting individuals impacted by health conditions related to their work in nuclear facilities for the Department of Energy. With a focus on personalized, in-home care, we are committed to assisting those who have dedicated their careers to these vital ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167517-home-health-aide-hha-or-certified-nursing-assistant-cna",
+   "url": "https://jobicy.com/jobs/167517-home-health-aide-hha-or-certified-nursing-assistant-cna"
+  },
+  {
+   "id": "sy-3ea31609aa66669b5791",
+   "tags": [],
+   "title": "Senior Product Manager - Wheel",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Job Title: Senior Product Manager Location: Remote, USA About the Company Wheel is evolving the traditional care ecosystem by equipping the nation's most innovative companies with a premier platform to deliver high-quality virtual care at scale. We offer proven strategies and cutting-edge technologi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167519-senior-product-manager-21",
+   "url": "https://jobicy.com/jobs/167519-senior-product-manager-21"
+  },
+  {
+   "id": "sy-feb39f89b85d8a67de43",
+   "tags": [
+    "it"
+   ],
+   "title": "Fullstack Software Engineer - Amplemarket",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and ch",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167520-fullstack-software-engineer",
+   "url": "https://jobicy.com/jobs/167520-fullstack-software-engineer"
+  },
+  {
+   "id": "sy-d73579004d23f5dfcc33",
+   "tags": [],
+   "title": "Clinical Success Director - Inspiren",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Who We Are Inspiren offers a complete and connected technology ecosystem for senior living. Founded by Michael Wang, a former Green Beret and cardiothoracic nurse, Inspiren was built on the belief that compassionate care and technology can and should coexist. Our integrated solutions fit into existi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167521-clinical-success-director",
+   "url": "https://jobicy.com/jobs/167521-clinical-success-director"
+  },
+  {
+   "id": "sy-027201862b06e59e228c",
+   "tags": [
+    "it"
+   ],
+   "title": "Enterprise Account Executive, Clinics (West Coast region) - Kontakt.io",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About Kontakt.io Inside health systems, where every second can matter, operations are still spread across dozens of disconnected tools and platforms. Kontakt.io is changing that. We combine proprietary hardware, AI-powered intelligence, and deep integrations with the technology health systems alread",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167523-enterprise-account-executive-clinics-west-coast-region",
+   "url": "https://jobicy.com/jobs/167523-enterprise-account-executive-clinics-west-coast-region"
+  },
+  {
+   "id": "sy-512339aae3332904494e",
+   "tags": [],
+   "title": "Growth Marketing Manager - Amplemarket",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and ch",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167524-growth-marketing-manager-8",
+   "url": "https://jobicy.com/jobs/167524-growth-marketing-manager-8"
+  },
+  {
+   "id": "sy-66430890ba69db09a058",
+   "tags": [],
+   "title": "Principal Product Manager, Assisted Living & Memory Care - Inspiren",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Who We Are Inspiren offers a complete and connected technology ecosystem for senior living. Founded by Michael Wang, a former Green Beret and cardiothoracic nurse, Inspiren was built on the belief that compassionate care and technology can and should coexist. Our integrated solutions fit into existi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167525-principal-product-manager-assisted-living-memory-care",
+   "url": "https://jobicy.com/jobs/167525-principal-product-manager-assisted-living-memory-care"
+  },
+  {
+   "id": "sy-bc2cd8195fdbade04378",
+   "tags": [
+    "construction"
+   ],
+   "title": "IT Operations Analyst - UpGuard",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Who are we? At UpGuard, we are replacing manual security bottlenecks with AI-driven precision. Fresh off a US$75M Series C, we are scaling our infrastructure to process around 10 billion risk signals daily. This isn’t just growth; it’s a total reimagining of how the world manages cyber risk. We buil",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167526-it-operations-analyst-2",
+   "url": "https://jobicy.com/jobs/167526-it-operations-analyst-2"
+  },
+  {
+   "id": "sy-65ceff7cef0478c16204",
+   "tags": [
+    "it"
+   ],
+   "title": "Enterprise Account Executive, Clinics (Midwest region) - Kontakt.io",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About Kontakt.io Inside health systems, where every second can matter, operations are still spread across dozens of disconnected tools and platforms. Kontakt.io is changing that. We combine proprietary hardware, AI-powered intelligence, and deep integrations with the technology health systems alread",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167528-enterprise-account-executive-clinics-midwest-region",
+   "url": "https://jobicy.com/jobs/167528-enterprise-account-executive-clinics-midwest-region"
+  },
+  {
+   "id": "sy-6d66de1f6e3f92c52485",
+   "tags": [],
+   "title": "Head of Partnerships - Amplemarket",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and ch",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167529-head-of-partnerships",
+   "url": "https://jobicy.com/jobs/167529-head-of-partnerships"
+  },
+  {
+   "id": "sy-87efbb6c7de5641b0cd3",
+   "tags": [
+    "it"
+   ],
+   "title": "Enterprise Account Executive, Clinics (Northeast region) - Kontakt.io",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About Kontakt.io Inside health systems, where every second can matter, operations are still spread across dozens of disconnected tools and platforms. Kontakt.io is changing that. We combine proprietary hardware, AI-powered intelligence, and deep integrations with the technology health systems alread",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167531-enterprise-account-executive-clinics-northeast-region",
+   "url": "https://jobicy.com/jobs/167531-enterprise-account-executive-clinics-northeast-region"
+  },
+  {
+   "id": "sy-732e70ff5af7d973a2f5",
+   "tags": [],
+   "title": "Operations Specialist - Amplemarket",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and ch",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167532-operations-specialist-2",
+   "url": "https://jobicy.com/jobs/167532-operations-specialist-2"
+  },
+  {
+   "id": "sy-db015d7f8f28109038d0",
+   "tags": [],
+   "title": "Praktikum (m/w/d): Founder's Associate (Fokus Social Media & Content Creation) - belong. cosmetics",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Wer wir sind? belong. cosmetics ist eine 100 % female-founded Clean-Skincare-Brand aus Hamburg – entwickelt für die allersensibelsten Hautzustände. Vegan, hormonfrei, Made in Germany, ohne Duftstoffe, Silikone und alles, was die Haut nicht braucht. Wir sind Ende Mai 2026 gelauncht und mitten in der ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/belong-cosmetics/praktikum-founders-associate-fokus-social-media-content-creation-hamburg-435500",
+   "url": "https://www.arbeitnow.com/jobs/companies/belong-cosmetics/praktikum-founders-associate-fokus-social-media-content-creation-hamburg-435500"
+  },
+  {
+   "id": "sy-3068966bc56f58bb1f74",
+   "tags": [],
+   "title": "Werkstudent Recruiting (m/w/d), Berlin, Germany - Emagine",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Worum geht´s? Um Unterstützung für unser tolles Team in Berlin. Gut gemischt und alle ziehen an einem Strang. Um Dich und Deine Zukunft. Wir bieten Dir eine Plattform, auf der Du erfolgreich sein kannst und professionelles Recruiting erlernst. Was bieten wir Dir? Einen Einstieg und Einblick in das p",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/emagine/werkstudent-recruiting-berlin-germany-495700",
+   "url": "https://www.arbeitnow.com/jobs/companies/emagine/werkstudent-recruiting-berlin-germany-495700"
+  },
+  {
+   "id": "sy-c5ee2f1a4ef89f216439",
+   "tags": [],
+   "title": "Founding Account Executive (DACH) - Condukt",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About Us Condukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity. Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable insights into business verification - u",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-473239",
+   "url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-473239"
+  },
+  {
+   "id": "sy-8ff3aed60546fed19661",
+   "tags": [
+    "construction"
+   ],
+   "title": "Solutions Architect - Zelara.ai",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About Zelara Most CRM marketing still blasts generic messages at scale and calls it \"personalization.\" Our founders experienced this firsthand in senior roles at HelloFresh, Salesforce, Uber, and others. Backed by top-tier VCs, they decided to build a better way. Zelara is an agentic lifecycle marke",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zelaraai/solutions-architect-berlin-157439",
+   "url": "https://www.arbeitnow.com/jobs/companies/zelaraai/solutions-architect-berlin-157439"
+  },
+  {
+   "id": "sy-13e4a1a1f2d24322f88d",
+   "tags": [],
+   "title": "Founding Growth Lead - Zelara.ai",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Why Zelara, why now Lifecycle marketing still runs on static campaigns and broad segments. Zelara replaces that with an AI-native system that learns from every customer interaction and decides the next best message for each individual. Well-known brands in fintech, travel, e-commerce, B2B2C and D2C ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zelaraai/founding-growth-lead-berlin-115284",
+   "url": "https://www.arbeitnow.com/jobs/companies/zelaraai/founding-growth-lead-berlin-115284"
+  },
+  {
+   "id": "sy-24f5ff4689bcfa138ae6",
+   "tags": [],
+   "title": "Fachärztin / Facharzt für Allgemeinmedizin und/oder Innere Medizin (m/w/d) - PraxisEins",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "IHR START BEI PRAXISEINS. Sie haben Medizin studiert, um Patienten zu behandeln und nicht um Formulare auszufüllen, KV-Anfragen zu beantworten und IT-Ausfälle zu managen? Bei PraxisEins haben Sie ein Team hinter sich, das sich darum kümmert. Damit Sie wieder das tun können, wofür Sie angetreten sind",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/praxiseins/facharztin-facharzt-fur-allgemeinmedizin-und-oder-innere-medizin-gelsenkirchen-329949",
+   "url": "https://www.arbeitnow.com/jobs/companies/praxiseins/facharztin-facharzt-fur-allgemeinmedizin-und-oder-innere-medizin-gelsenkirchen-329949"
+  },
+  {
+   "id": "sy-520abe3b6fa7bafa9e23",
+   "tags": [],
+   "title": "Standortleiter (m/f/d) - Buena",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Über Buena Buena baut die Technologie, auf der die Immobilienbranche läuft. Wir machen jeden Teil der Immobilienwirtschaft so nahtlos und transparent wie möglich - vom Finden über das Finanzieren bis zum Verwalten. Dafür übernehmen wir Hausverwaltungen in ganz Deutschland und bauen sie zu Technologi",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/buena/standortleiter-remscheid-38325",
+   "url": "https://www.arbeitnow.com/jobs/companies/buena/standortleiter-remscheid-38325"
+  },
+  {
+   "id": "sy-b502cc8a01eb2b3e5904",
+   "tags": [],
+   "title": "General Manager Hessen (m/f/d) - Buena",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Über Buena Buena (backed by GV) macht alles rund um Immobilien so einfach und transparent wie den Kauf eines ETFs. Ob Suchen, Kaufen oder Finanzieren einer Wohnung. Wir tun das, indem wir Hausverwaltungen in ganz Deutschland übernehmen und in Technologieunternehmen verwandeln. In den vergangenen dre",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/buena/general-manager-hessen-koln-400093",
+   "url": "https://www.arbeitnow.com/jobs/companies/buena/general-manager-hessen-koln-400093"
+  },
+  {
+   "id": "sy-a87a18567503b47bbc63",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "CEO Office Associate - Proxima Fusion GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "WHO WE ARE Proxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are devel",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/ceo-office-associate-munich-331959",
+   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/ceo-office-associate-munich-331959"
+  },
+  {
+   "id": "sy-c48598c72be2fa69e9fd",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Procurement Manager - Proxima Fusion GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "WHO WE ARE Proxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are devel",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/procurement-manager-munich-476434",
+   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/procurement-manager-munich-476434"
+  },
+  {
+   "id": "sy-839198aaf13f17b44359",
+   "tags": [],
+   "title": "Senior Solutions Architect - Security Specialist - Elastic",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p>Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/elastic/senior-solutions-architect-security-specialist-111482",
+   "url": "https://www.arbeitnow.com/jobs/companies/elastic/senior-solutions-architect-security-specialist-111482"
+  },
+  {
+   "id": "sy-757232c17c000279ecbb",
+   "tags": [],
+   "title": "Senior Value Engineer - Elastic",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p>Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/elastic/senior-value-engineer-417664",
+   "url": "https://www.arbeitnow.com/jobs/companies/elastic/senior-value-engineer-417664"
+  },
   {
    "id": "sy-763c1ab5efd057e58cb9",
    "tags": [],
