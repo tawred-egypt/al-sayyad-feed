@@ -1,7 +1,597 @@
 {
- "generatedAt": "2026-12-05T05:06:35.312Z",
+ "generatedAt": "2026-12-05T06:06:15.197Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-f041697343fadc86312f",
+   "tags": [],
+   "title": "Engineering Manager, Reddit Perspectives - Reddit",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximate",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-engineering-manager-reddit-perspectives-reddit-1138548",
+   "url": "https://remoteok.com/remote-jobs/remote-engineering-manager-reddit-perspectives-reddit-1138548"
+  },
+  {
+   "id": "sy-4539d280b5fd18cfbdcd",
+   "tags": [],
+   "title": "Staff Engineer, Mobile - Healthie",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "Our Mission Healthie is an AI-Native, ONC Certified EHR for modern outpatient healthcare.Â Healthie is proud to power clinically excellent healthcare for over 40,000 providers who deliver clinically excellent healthcare - longitudinal and collaboratively, with patient and provider experiences at the",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+   "url": "https://remoteok.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549"
+  },
+  {
+   "id": "sy-86325f69220b39257f3a",
+   "tags": [
+    "it"
+   ],
+   "title": "Strategic Account Executive - ANZ - ClickHouse",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-04",
+   "deadline": "",
+   "summary": "ClickHouse is on a mission to grow a vibrant global user community and accelerate our journey as a cloud first company . Weâre looking for a seasoned Strategic Account Executive to help expand our customer base and shape the future of ClickHouse adoption in Australia. This is an exciting opportuni",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-strategic-account-executive-anz-clickhouse-1138550",
+   "url": "https://remoteok.com/remote-jobs/remote-strategic-account-executive-anz-clickhouse-1138550"
+  },
+  {
+   "id": "sy-c28c4e70d5f81a319d32",
+   "tags": [],
+   "title": "Legal Consultant - M&A (Part-time) - Axiom",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "We are currently on the lookout for Legal Consultants with M&A experience on a part-time basis to join our ranks and support our clients: Lead and support M&A and other corporate transactions, including due diligence, drafting, negotiating and closing, working with external counsel Requirements & Qu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149933-legal-consultant-ma-part-time",
+   "url": "https://jobicy.com/jobs/149933-legal-consultant-ma-part-time"
+  },
+  {
+   "id": "sy-c220030e8011e8ff2032",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Ubuntu Embedded IoT System Engineer - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149975-senior-ubuntu-embedded-iot-system-engineer",
+   "url": "https://jobicy.com/jobs/149975-senior-ubuntu-embedded-iot-system-engineer"
+  },
+  {
+   "id": "sy-d488a930fc74d141b971",
+   "tags": [
+    "it"
+   ],
+   "title": "Engineering Manager - Web - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open-source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers includ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149976-engineering-manager-web",
+   "url": "https://jobicy.com/jobs/149976-engineering-manager-web"
+  },
+  {
+   "id": "sy-c62b089fe842a9ed6113",
+   "tags": [
+    "it"
+   ],
+   "title": "Ubuntu Core Software Engineer - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149996-ubuntu-core-software-engineer",
+   "url": "https://jobicy.com/jobs/149996-ubuntu-core-software-engineer"
+  },
+  {
+   "id": "sy-57fe946a4222cda0aa57",
+   "tags": [],
+   "title": "Chat Support Agent - 15-18/hr - NoGigiddy",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "NoGigiddy, a leading company in the on demand staffing and recruiting industry, is seeking a dedicated and passionate Chat Support Agent to join our remote team. In this role, you will play a vital role in ensuring a positive gig worker experience by providing top-notch customer support through our ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/150068-chat-support-agent-remote-15-18-hr",
+   "url": "https://jobicy.com/jobs/150068-chat-support-agent-remote-15-18-hr"
+  },
+  {
+   "id": "sy-33d31494a6da7de7da45",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "GitOps Engineering Manager - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open-source software and operating systems for global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149939-gitops-engineering-manager",
+   "url": "https://jobicy.com/jobs/149939-gitops-engineering-manager"
+  },
+  {
+   "id": "sy-3046918ab41f18bf66bd",
+   "tags": [
+    "it"
+   ],
+   "title": "Marketing Associate - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149941-marketing-associate",
+   "url": "https://jobicy.com/jobs/149941-marketing-associate"
+  },
+  {
+   "id": "sy-1a2144fdc53d648e70f1",
+   "tags": [
+    "it"
+   ],
+   "title": "Channel Partner Sales Executive, Japan - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149942-channel-partner-sales-executive-japan",
+   "url": "https://jobicy.com/jobs/149942-channel-partner-sales-executive-japan"
+  },
+  {
+   "id": "sy-1904cb2c8cab2c9a743e",
+   "tags": [
+    "packaging",
+    "construction",
+    "it"
+   ],
+   "title": "Software Engineering Manager - Container and Virtualisation Infrastructure - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149973-software-engineering-manager-container-and-virtualisation-infrastructure",
+   "url": "https://jobicy.com/jobs/149973-software-engineering-manager-container-and-virtualisation-infrastructure"
+  },
+  {
+   "id": "sy-a97fbc8aa6970352555c",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Software Engineer - Python/MongoDB - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "We're enabling high-performing, rock-solid MongoDB deployments on any cloud or platform our customers choose. We want to create the world's best open source analog to MongoDB Altas or Amazon DocumentDB, which can be owned, controlled and operated by end-users on their own multi-cloud or on-premise e",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149974-senior-software-engineer-python-mongodb",
+   "url": "https://jobicy.com/jobs/149974-senior-software-engineer-python-mongodb"
+  },
+  {
+   "id": "sy-d6ff08a10eb90348341b",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Developer Relations Engineer - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "As the publisher of Ubuntu we serve millions of developers, building for the cloud, IoT and data science. We aim to make open source easier and more reliable for innovators and enterprises.We have created a new Developer Relations team to engage directly with open source communities and developer-ce",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149993-developer-relations-engineer",
+   "url": "https://jobicy.com/jobs/149993-developer-relations-engineer"
+  },
+  {
+   "id": "sy-7bdf0eb72ed56d2cd2a7",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Design Manager (Infrastructure) - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers includ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149997-senior-design-manager-infrastructure",
+   "url": "https://jobicy.com/jobs/149997-senior-design-manager-infrastructure"
+  },
+  {
+   "id": "sy-89d926b6ee14b21c9cbb",
+   "tags": [
+    "it"
+   ],
+   "title": "International SEO/AEO Manager - BetterHelp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Who are we and why should you join us?BetterHelp is on a mission to remove the traditional barriers to therapy and make mental health care more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy across the globe",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/150057-international-seo-aeo-manager-2",
+   "url": "https://jobicy.com/jobs/150057-international-seo-aeo-manager-2"
+  },
+  {
+   "id": "sy-81494aa3fa4c7ada7df5",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Data/ Java Engineer (AI/LLM Chatbot, Customer Service) - Binance",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Binance is the leading global blockchain ecosystem and cryptocurrency infrastructure provider whose suite of financial products includes the world’s largest digital-asset exchange.Our mission is to accelerate cryptocurrency adoption and increase the freedom of money. If you’re looking for a fast-pac",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/150065-data-java-engineer-ai-llm-chatbot-customer-service",
+   "url": "https://jobicy.com/jobs/150065-data-java-engineer-ai-llm-chatbot-customer-service"
+  },
+  {
+   "id": "sy-b82982b0a71375c4c78c",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Customer Success Engineer, Australia - ExtraHop",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "At ExtraHop, we’re on a mission to protect and empower the connected enterprise. We reveal what is happening in the very infrastructure that sustains businesses, lives, and communities, and ensure the integrity of networks, data, systems, and processes. Organizations rely on ExtraHop to provide visi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/152391-customer-success-engineer-australia",
+   "url": "https://jobicy.com/jobs/152391-customer-success-engineer-australia"
+  },
+  {
+   "id": "sy-f95e947dd9a2f5cbde23",
+   "tags": [],
+   "title": "Manager, People Analytics - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "The Workplace Engineering function sits at the intersection of traditional HR analytics and modern Product Engineering. We transform raw workforce data into a suite of \"People Products\" that drive high performance. We don’t just \"report\" on what happened; we engineer the tools and insights that dete",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149966-manager-people-analytics",
+   "url": "https://jobicy.com/jobs/149966-manager-people-analytics"
+  },
+  {
+   "id": "sy-46c1a168c4efdb7ddd94",
+   "tags": [
+    "it"
+   ],
+   "title": "Linux devices software engineer - snapd - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149969-linux-devices-software-engineer-snapd",
+   "url": "https://jobicy.com/jobs/149969-linux-devices-software-engineer-snapd"
+  },
+  {
+   "id": "sy-578766633704e0cae71c",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Information Systems - Open Source Technical Architect - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers includ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149979-information-systems-open-source-technical-architect",
+   "url": "https://jobicy.com/jobs/149979-information-systems-open-source-technical-architect"
+  },
+  {
+   "id": "sy-3884a7bd012241d0a62c",
+   "tags": [
+    "packaging",
+    "it"
+   ],
+   "title": "Software Architect - Containers / Virtualisation - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers includ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149981-software-architect-containers-virtualisation",
+   "url": "https://jobicy.com/jobs/149981-software-architect-containers-virtualisation"
+  },
+  {
+   "id": "sy-26977965ea4d115cf941",
+   "tags": [
+    "it"
+   ],
+   "title": "Silicon Alliances Ecosystem Development Manager - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149982-silicon-alliances-ecosystem-development-manager",
+   "url": "https://jobicy.com/jobs/149982-silicon-alliances-ecosystem-development-manager"
+  },
+  {
+   "id": "sy-3a4094d01c1559ae028d",
+   "tags": [
+    "it"
+   ],
+   "title": "Design Manager (Visual) - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers includ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149983-design-manager-visual",
+   "url": "https://jobicy.com/jobs/149983-design-manager-visual"
+  },
+  {
+   "id": "sy-ee436efb0594e8aa2e24",
+   "tags": [
+    "it"
+   ],
+   "title": "Python Engineering Manager, Commercial Systems - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open-source software and operating systems for global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149989-python-engineering-manager-commercial-systems",
+   "url": "https://jobicy.com/jobs/149989-python-engineering-manager-commercial-systems"
+  },
+  {
+   "id": "sy-b1ec6715625175c01418",
+   "tags": [
+    "it"
+   ],
+   "title": "Regional SDR Director - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149924-regional-sdr-director",
+   "url": "https://jobicy.com/jobs/149924-regional-sdr-director"
+  },
+  {
+   "id": "sy-4c1e0ef686be46dfb630",
+   "tags": [
+    "it"
+   ],
+   "title": "Ubuntu Linux Kernel Engineer - BIOS/Firmware - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "With a proven track record now spanning decades, Ubuntu is now the go-to Linux distribution for x86/amd64 environments. To stay at the forefront of consumer choice, Canonical - the company behind Ubuntu Linux - is expanding its investment into PC platform stability, reliability, and performance. The",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149940-ubuntu-linux-kernel-engineer-bios-firmware",
+   "url": "https://jobicy.com/jobs/149940-ubuntu-linux-kernel-engineer-bios-firmware"
+  },
+  {
+   "id": "sy-d149e387d9b53eac9862",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Organisational Development Practitioner - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers includ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149961-senior-organisational-development-practitioner",
+   "url": "https://jobicy.com/jobs/149961-senior-organisational-development-practitioner"
+  },
+  {
+   "id": "sy-0e16fa8d6e0e2bc743b6",
+   "tags": [
+    "it"
+   ],
+   "title": "Engineering Manager- Ceph & Distributed Storage - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149970-engineering-manager-ceph-distributed-storage",
+   "url": "https://jobicy.com/jobs/149970-engineering-manager-ceph-distributed-storage"
+  },
+  {
+   "id": "sy-88a0a3a5611dd1e445cf",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Software Engineer - Data Infrastructure - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is building a comprehensive automation suite to provide multi-cloud and on-premise data solutions for the enterprise. The data platform team is a collaborative team that develops a full range of data stores and data technologies, spanning from big data, through NoSQL, cache-layer capabilit",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149971-software-engineer-data-infrastructure",
+   "url": "https://jobicy.com/jobs/149971-software-engineer-data-infrastructure"
+  },
+  {
+   "id": "sy-a5f6bea6214aed2f1a33",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Engineer, Ceph & Distributed Storage - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149972-software-engineer-ceph-distributed-storage",
+   "url": "https://jobicy.com/jobs/149972-software-engineer-ceph-distributed-storage"
+  },
+  {
+   "id": "sy-17d3383b5c8f4b9c4483",
+   "tags": [
+    "it"
+   ],
+   "title": "Engineering Manager for IAM (Identity and Access Management) - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149980-engineering-manager-for-iam-identity-and-access-management",
+   "url": "https://jobicy.com/jobs/149980-engineering-manager-for-iam-identity-and-access-management"
+  },
+  {
+   "id": "sy-03f71bf28911845ffd13",
+   "tags": [
+    "it"
+   ],
+   "title": "Major Accounts Manager - RStudio",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "We are looking for our next Major Accounts Manager to join the Posit team! In this role, you will be proactively identifying and engaging with new customers to share and demonstrate cutting-edge technologies in the rapidly growing Data Science field. Posit creates great software that helps people un",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/152376-major-accounts-manager",
+   "url": "https://jobicy.com/jobs/152376-major-accounts-manager"
+  },
+  {
+   "id": "sy-77a0a1cea11a4e1757f2",
+   "tags": [],
+   "title": "SaaS Onboarding Specialist - Housecall Pro",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Why Housecall Pro? Help us build solutions that build better lives. At Housecall Pro, we show up to work every day to make a difference for real people: the home service professionals that support America’s 100 million homes. We’re all about the Pro, and dedicate our days to helping them streamline ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/152379-saas-onboarding-specialist",
+   "url": "https://jobicy.com/jobs/152379-saas-onboarding-specialist"
+  },
+  {
+   "id": "sy-4d92cfdf20b47bddaa86",
+   "tags": [
+    "machinery",
+    "construction",
+    "it"
+   ],
+   "title": "Partner Success Manager (EMEA) - Litmus",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Who is Litmus Litmus is building the data foundation that powers industrial AI. AI doesn’t work without real-world, contextualized data - Litmus makes that data usable. As AI adoption accelerates, most industrial environments still can’t access or use their operational data. We solve that gap. We’re",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/152394-partner-success-manager-emea",
+   "url": "https://jobicy.com/jobs/152394-partner-success-manager-emea"
+  },
+  {
+   "id": "sy-173df591a7400129a1a3",
+   "tags": [],
+   "title": "Enterprise Customer Success Manager (Japanese speaker) - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "The role of an Enterprise Customer Success Manager at CanonicalCustomer success is a fairly new and strategic department at Canonical, with the objective to reduce risk and churn, facilitate the adoption of new products or services and support expansion within existing accounts. Customer Success Man",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149943-enterprise-customer-success-manager-japanese-speaker",
+   "url": "https://jobicy.com/jobs/149943-enterprise-customer-success-manager-japanese-speaker"
+  },
+  {
+   "id": "sy-063ce06225e3bb9dea0c",
+   "tags": [
+    "it"
+   ],
+   "title": "Golang Engineering Manager, Commercial Systems - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open-source software and operating systems for global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/149984-golang-engineering-manager-commercial-systems",
+   "url": "https://jobicy.com/jobs/149984-golang-engineering-manager-commercial-systems"
+  },
   {
    "id": "sy-db80e943245413a2e6e5",
    "tags": [],
