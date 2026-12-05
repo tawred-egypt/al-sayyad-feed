@@ -1,7 +1,164 @@
 {
- "generatedAt": "2026-12-05T19:57:16.839Z",
+ "generatedAt": "2026-12-05T20:52:10.009Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-785c77eda94a26a0be09",
+   "tags": [],
+   "title": "Senior Technical Recruiter (6-month FTC) - Talentful",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Talentful is shaping the future of how high-growth companies build world-class teams. We partner with some of the fastest-scaling technology businesses to turn talent into a durable competitive advantage and help them win in the market by attracting, engaging, and retaining the top talent who accele",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167576-senior-technical-recruiter-6-month-ftc",
+   "url": "https://jobicy.com/jobs/167576-senior-technical-recruiter-6-month-ftc"
+  },
+  {
+   "id": "sy-3b245b8fb729a6ab6164",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior ICT Technician - Nabu Casa",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About Nabu Casa Nabu Casa is the organisation behind Home Assistant, the world's largest free and open-source smart home platform used by over two million households. Nabu Casa was established in 2018 by the founders and core contributors of Home Assistant, with the intent of making the project sust",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167578-senior-ict-technician",
+   "url": "https://jobicy.com/jobs/167578-senior-ict-technician"
+  },
+  {
+   "id": "sy-0fa921e586ea28497eda",
+   "tags": [],
+   "title": "Product Marketing Manager - GraphAware Solutions - Neo4j",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About Neo4j: Neo4j is the graph intelligence platform that transforms data into knowledge to power the next generation of intelligent applications and AI systems. It includes enterprise-ready knowledge graphs for accurate, explainable, and governed AI; the most comprehensive, trusted, and easy-to-de",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167579-product-marketing-manager-graphaware-solutions",
+   "url": "https://jobicy.com/jobs/167579-product-marketing-manager-graphaware-solutions"
+  },
+  {
+   "id": "sy-f29fa04ccee8d1ac3152",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Technical Support Engineer - Tenable",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167580-technical-support-engineer-11",
+   "url": "https://jobicy.com/jobs/167580-technical-support-engineer-11"
+  },
+  {
+   "id": "sy-14ee33c58a1cf8e8caf0",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Backend Software Engineer (Build Ecosystem team) - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167582-senior-backend-software-engineer-build-ecosystem-team",
+   "url": "https://jobicy.com/jobs/167582-senior-backend-software-engineer-build-ecosystem-team"
+  },
+  {
+   "id": "sy-8fbca193eb1ea8d5ed2b",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Rust Developer - Workato",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About Workato Workato is the leading Control and Execution Platform for Enterprise AI – the neutral platform enterprises trust to put AI to work across their business. Workato unifies data, applications, and processes into a single platform so AI can reliably orchestrate business processes in produc",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167581-senior-rust-developer-2",
+   "url": "https://jobicy.com/jobs/167581-senior-rust-developer-2"
+  },
+  {
+   "id": "sy-58689ce48238a799847a",
+   "tags": [],
+   "title": "Senior GTM Recruiter (6-month FTC) - Talentful",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Talentful is shaping the future of how high-growth companies build world-class teams. We partner with some of the fastest-scaling technology businesses to turn talent into a durable competitive advantage and help them win in the market by attracting, engaging, and retaining the top talent who accele",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167584-senior-gtm-recruiter-6-month-ftc",
+   "url": "https://jobicy.com/jobs/167584-senior-gtm-recruiter-6-month-ftc"
+  },
+  {
+   "id": "sy-df3e326898a99b733485",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Software Engineer in Hardware Infrastructure Observability - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167586-software-engineer-in-hardware-infrastructure-observability-2",
+   "url": "https://jobicy.com/jobs/167586-software-engineer-in-hardware-infrastructure-observability-2"
+  },
+  {
+   "id": "sy-e24a1528a1dad73846eb",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Staff Applied AI Researcher (Agentic Search) - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167589-staff-applied-ai-researcher-agentic-search-2",
+   "url": "https://jobicy.com/jobs/167589-staff-applied-ai-researcher-agentic-search-2"
+  },
+  {
+   "id": "sy-3c3124b686434d28ee39",
+   "tags": [
+    "it"
+   ],
+   "title": "Information Security Engineer - Zscaler",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167590-information-security-engineer-3",
+   "url": "https://jobicy.com/jobs/167590-information-security-engineer-3"
+  },
   {
    "id": "sy-aa0fd4316bc1543a260a",
    "tags": [
