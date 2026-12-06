@@ -1,7 +1,143 @@
 {
- "generatedAt": "2026-12-06T15:48:27.421Z",
+ "generatedAt": "2026-12-06T16:50:57.952Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-f5263656ad6ea8913328",
+   "tags": [
+    "it"
+   ],
+   "title": "AI Engineer / Full-Stack Developer (m/w/d) - Tim&Co",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Wir von Tim & Co , einem Design- und Digitalbüro mit langjähriger Erfahrung in der Entwicklung digitaler Produkte, suchen für ein junges Tech-Startup einen erfahrenen AI Engineer / Full-Stack Developer (m/w/d) . Unser Auftraggeber entwickelt eine innovative, cloudbasierte SaaS-Plattform mit einem st",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/timco/ai-engineer-full-stack-developer-berlin-423233",
+   "url": "https://www.arbeitnow.com/jobs/companies/timco/ai-engineer-full-stack-developer-berlin-423233"
+  },
+  {
+   "id": "sy-427580919b0a19331e77",
+   "tags": [
+    "energy"
+   ],
+   "title": "Founders Associate - Operations - Heidi Systems",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Heidi Systems baut das Energy-OS für Real Estate. Dafür digitalisieren wir einen der letzten großen analogen Märkte Europas und schaffen die Infrastruktur für intelligentes Energiemanagement in Gebäuden. Wo wir stehen 12 Personen Starke Pipeline mit +5.000 aktiven Deals Angel-Runde mit Unicorn-Found",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/heidi-systems/founders-associate-operations-berlin-37252",
+   "url": "https://www.arbeitnow.com/jobs/companies/heidi-systems/founders-associate-operations-berlin-37252"
+  },
+  {
+   "id": "sy-16b5a9ae306206a94442",
+   "tags": [],
+   "title": "Security Engineering Lead (m/w/d) - shopware AG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Shopware ist ein führendes E-Commerce-System , das es Unternehmen weltweit ermöglicht, im digitalen Handel schnell und effizient zu skalieren. Als zukunftsweisende Open-Source-Lösung wird Shopware bereits von einigen der größten europäischen Marken, Einzelhändlern und Herstellern im B2C- und B2B-Ber",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/shopware-ag/remote-security-engineering-lead-schoppingen-62767",
+   "url": "https://www.arbeitnow.com/jobs/companies/shopware-ag/remote-security-engineering-lead-schoppingen-62767"
+  },
+  {
+   "id": "sy-9ecc02914c74a7bf52e1",
+   "tags": [],
+   "title": "Security Engineer (m/w/d) - shopware AG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Shopware ist ein führendes E-Commerce-System , das es Unternehmen weltweit ermöglicht, im digitalen Handel schnell und effizient zu skalieren. Als zukunftsweisende Open-Source-Lösung wird Shopware bereits von einigen der größten europäischen Marken, Einzelhändlern und Herstellern im B2C- und B2B-Ber",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/shopware-ag/remote-security-engineer-schoppingen-34922",
+   "url": "https://www.arbeitnow.com/jobs/companies/shopware-ag/remote-security-engineer-schoppingen-34922"
+  },
+  {
+   "id": "sy-0e7c65780c974d12a662",
+   "tags": [
+    "energy"
+   ],
+   "title": "Senior Thermomechanical Analysis Engineer – Extreme Environments (all genders) - væridion",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Your Mission: As Senior Thermomechanical Analysis Engineer (all genders) you will join VÆRIDION’s Technology division within the Mechanical Design & Integration team and lead the structural, stress, and thermomechanical finite element analysis (FEA) of the propulsion battery system for VÆRIDION’s CS",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-thermomechanical-analysis-engineer-extreme-environments-all-genders-munich-491098",
+   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-thermomechanical-analysis-engineer-extreme-environments-all-genders-munich-491098"
+  },
+  {
+   "id": "sy-fe63ad3efd3741049824",
+   "tags": [
+    "energy"
+   ],
+   "title": "Head of Marketing (all genders) - væridion",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Your Mission: As Head of Marketing (all genders), you will join the VÆRIDION Commercial team and take our Marketing function to the next level. We are developing a battery-electric aircraft for regional flights, a zero-emission, quieter alternative on the short routes where turboprops fly today. To ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/head-of-marketing-all-genders-munich-394114",
+   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/head-of-marketing-all-genders-munich-394114"
+  },
+  {
+   "id": "sy-557bec6fcc7ed949ebc0",
+   "tags": [
+    "construction"
+   ],
+   "title": "Dental Field Trainer (Germany) - Dandy",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach globall",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dandy/remote-dental-field-trainer-germany-256109",
+   "url": "https://www.arbeitnow.com/jobs/companies/dandy/remote-dental-field-trainer-germany-256109"
+  },
+  {
+   "id": "sy-ac51dc9eccc970c6f420",
+   "tags": [],
+   "title": "Senior Applied ML Engineer | Kimchi (Model Router) - Kimchi",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "<h4>Why Kimchi?</h4> <p>Great models are raw ingredients. Kimchi is what happens when you ferment them with good engineering. We started inside CAST AI helping companies run LLMs on their own Kubernetes clusters; today we run our own coding harness on any model you pick, and the router deciding whic",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kimchi/senior-applied-ml-engineer-kimchi-model-router-404382",
+   "url": "https://www.arbeitnow.com/jobs/companies/kimchi/senior-applied-ml-engineer-kimchi-model-router-404382"
+  },
+  {
+   "id": "sy-82e6259c282301eef0d2",
+   "tags": [],
+   "title": "Senior ML Engineer | Kimchi (Inference Stack Optimization) - Kimchi",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "<h4>Why Kimchi?</h4> <p>Great models are raw ingredients. Kimchi is what happens when you ferment them with good engineering. We started inside CAST AI helping companies run LLMs on their own Kubernetes clusters; today we run our own coding harness on any model you pick, and we run the models undern",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-255147",
+   "url": "https://www.arbeitnow.com/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-255147"
+  },
   {
    "id": "sy-ce025ec713187ed77f46",
    "tags": [],
