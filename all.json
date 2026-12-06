@@ -1,7 +1,1083 @@
 {
- "generatedAt": "2026-12-06T07:13:00.359Z",
+ "generatedAt": "2026-12-06T08:54:55.197Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-12a1dddaec0aa34f3da9",
+   "tags": [
+    "it"
+   ],
+   "title": "Head of Solutions Architecture - APJ - ClickHouse",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company. We are seeking an experienced Solutions Architect Leader to continue to build, lead, and scale our Solutions Architecture function across APJ. This is a pivotal role for someone who thrives ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-head-of-solutions-architecture-apj-clickhouse-1138605",
+   "url": "https://remoteok.com/remote-jobs/remote-head-of-solutions-architecture-apj-clickhouse-1138605"
+  },
+  {
+   "id": "sy-1ec78b84dd178eb9c90d",
+   "tags": [
+    "construction"
+   ],
+   "title": "Security Lead (Remote - Europe) - EverAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Our Vision & Products ð EverAI â Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years â Help Us Reach 100M first, 500M next At EverAI , weâre shaping what it means to connect with AI. With 60 million users and",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
+   "url": "https://remoteok.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606"
+  },
+  {
+   "id": "sy-f965c5b14a518a1dd7f0",
+   "tags": [],
+   "title": "Manager, Solution Engineering (Acquisition) - Snowflake",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curiosity, treating AI as a high-trust collabo",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
+   "url": "https://remoteok.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607"
+  },
+  {
+   "id": "sy-95d86102b0d246d86a09",
+   "tags": [],
+   "title": "1 on 1 Math Competition Tutor (Remote in US, Part-Time) - Think Academy US",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Job type: Part-Time (15-20hrs/week) Location: Remote Intended Start Date: As soon as possible Pay Range: $20-$25/hr Who we are: Think Academy US (www.TheThinkAcademy.com), a 100% owned subsidiary of TAL Education Group(NYSE: TAL), is recently established education technology (Ed-Tech) company to pro",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167638-1-on-1-math-competition-tutor-remote-in-us-part-time",
+   "url": "https://jobicy.com/jobs/167638-1-on-1-math-competition-tutor-remote-in-us-part-time"
+  },
+  {
+   "id": "sy-2268c566d312ad09d639",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Product Recruiter - Plaid",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167640-senior-product-recruiter",
+   "url": "https://jobicy.com/jobs/167640-senior-product-recruiter"
+  },
+  {
+   "id": "sy-f066a7daaa76310f7dcc",
+   "tags": [
+    "medical"
+   ],
+   "title": "Coding Consultant Outpatient - PRN - Datavant",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167641-coding-consultant-outpatient-prn-2",
+   "url": "https://jobicy.com/jobs/167641-coding-consultant-outpatient-prn-2"
+  },
+  {
+   "id": "sy-b0ccb41a3059b0a7b5cb",
+   "tags": [],
+   "title": "1-on-1 Math Tutor for Grades 1-4 (US Remote, Part-Time) - Think Academy US",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Job type: Part-Time (15-20hrs/week) Location: Remote in US Intended Start Date: As soon as possible Pay Range: $20–25/hr Who we are: Think Academy US (www.TheThinkAcademy.com), a 100% owned subsidiary of TAL Education Group(NYSE: TAL), is recently established education technology (Ed-Tech) company t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167643-1-on-1-math-tutor-for-grades-1-4-us-remote-part-time",
+   "url": "https://jobicy.com/jobs/167643-1-on-1-math-tutor-for-grades-1-4-us-remote-part-time"
+  },
+  {
+   "id": "sy-b6e2fe3dcff6126cd7b8",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Security Analyst, Security Risk Management - Plaid",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167645-senior-security-analyst-security-risk-management",
+   "url": "https://jobicy.com/jobs/167645-senior-security-analyst-security-risk-management"
+  },
+  {
+   "id": "sy-f361c78d7cf9f24bb31d",
+   "tags": [
+    "construction"
+   ],
+   "title": "(Contract) GTM Recruiter - Plaid",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167650-contract-gtm-recruiter",
+   "url": "https://jobicy.com/jobs/167650-contract-gtm-recruiter"
+  },
+  {
+   "id": "sy-e4c6155c6e421a512bc0",
+   "tags": [
+    "medical"
+   ],
+   "title": "Health Information Specialist I - Datavant",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167651-health-information-specialist-i",
+   "url": "https://jobicy.com/jobs/167651-health-information-specialist-i"
+  },
+  {
+   "id": "sy-786d2914f92398539746",
+   "tags": [],
+   "title": "Early Childhood Math Teacher - Think Academy US",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Job Title: PreK / K Math Teacher Job type: Full-Time - 40 hours/week (W-2) Location: Remote Intended Start Date: Training and Lesson Preparation will begin ASAP. Classes are set to start in the Winter Semester. Who We Are: Think Academy US (www.TheThinkAcademy.com), a 100% owned subsidiary of TAL Ed",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167653-early-childhood-math-teacher",
+   "url": "https://jobicy.com/jobs/167653-early-childhood-math-teacher"
+  },
+  {
+   "id": "sy-f8a2786ee9613beaa57a",
+   "tags": [],
+   "title": "Security Compliance Lead - Plaid",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About the team Plaid’s Security Governance, Risk, and Compliance (GRC) team enables the business by proactively managing information security risk and maintaining effective controls. We partner across the company to keep Plaid’s platform secure, resilient, and aligned with industry and regulatory ex",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167655-security-compliance-lead",
+   "url": "https://jobicy.com/jobs/167655-security-compliance-lead"
+  },
+  {
+   "id": "sy-89451c8bb95d8d598964",
+   "tags": [
+    "medical"
+   ],
+   "title": "Health Information Specialist I - Remote (North Carolina) - Datavant",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167656-health-information-specialist-i-remote-north-carolina",
+   "url": "https://jobicy.com/jobs/167656-health-information-specialist-i-remote-north-carolina"
+  },
+  {
+   "id": "sy-6d5572803d7b9164fab3",
+   "tags": [],
+   "title": "Elementary School Math Teacher - Think Academy US",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Job Type: Full-Time (30–40 hours/week, W2); Location: Remote (U.S. based) Compensation: $35-45/hour for teaching + $16–20/hour for non-teaching/admin time Join Think Academy as a full-time Math Teacher. Teach with a structured, high-quality curriculum, receive paid training, and grow into long-term ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167657-elementary-school-math-teacher",
+   "url": "https://jobicy.com/jobs/167657-elementary-school-math-teacher"
+  },
+  {
+   "id": "sy-a46345ce165eb173c530",
+   "tags": [
+    "construction"
+   ],
+   "title": "(Contract) Recruiter - Plaid",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167659-contract-recruiter-2",
+   "url": "https://jobicy.com/jobs/167659-contract-recruiter-2"
+  },
+  {
+   "id": "sy-cccece6bdaec2c7cdf9a",
+   "tags": [
+    "medical"
+   ],
+   "title": "Inpatient Audit Specialist - Datavant",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167660-inpatient-audit-specialist",
+   "url": "https://jobicy.com/jobs/167660-inpatient-audit-specialist"
+  },
+  {
+   "id": "sy-e7eed1b95521a98a8b52",
+   "tags": [],
+   "title": "Full-Time Remote Math Teacher - Think Academy US",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Job Type: Full-Time (30–40 hours/week, W2); Location: Remote (U.S. based) Compensation: $35-45/hour for teaching + $16–20/hour for non-teaching/admin time Join Think Academy as a full-time Math Teacher. Teach with a structured, high-quality curriculum, receive paid training, and grow into long-term ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167661-full-time-remote-math-teacher",
+   "url": "https://jobicy.com/jobs/167661-full-time-remote-math-teacher"
+  },
+  {
+   "id": "sy-abe887a65c4d6e74e472",
+   "tags": [],
+   "title": "Director of Operations - California - Waymark",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Waymark Waymark is a mission-driven team of healthcare providers, technologists, and builders working to transform care for people with Medicaid benefits. We partner with communities to deliver technology-enabled, human-centered support that helps patients stay healthy and thrive. We’re design",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167662-director-of-operations-california",
+   "url": "https://jobicy.com/jobs/167662-director-of-operations-california"
+  },
+  {
+   "id": "sy-2f46059e19763414611a",
+   "tags": [
+    "construction"
+   ],
+   "title": "Contract Sourcer (GTM) - Plaid",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167663-contract-sourcer-gtm",
+   "url": "https://jobicy.com/jobs/167663-contract-sourcer-gtm"
+  },
+  {
+   "id": "sy-86b8f04a960296e8f8fc",
+   "tags": [
+    "medical"
+   ],
+   "title": "Inpatient Audit Specialist- PRN - Datavant",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world’s health data secure, accessible and actionable, we provide critical data solutions for organizations across the healthcare ecosystem - including providers, health plans, researchers, and life",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167664-inpatient-audit-specialist-prn",
+   "url": "https://jobicy.com/jobs/167664-inpatient-audit-specialist-prn"
+  },
+  {
+   "id": "sy-d07e37cc5cb0b645775f",
+   "tags": [
+    "medical"
+   ],
+   "title": "HEDIS Quality Programs, Principal - Waymark",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Waymark Waymark is a mission-driven team of healthcare providers, technologists, and builders working to transform care for people with Medicaid benefits. We partner with communities to deliver technology-enabled, human-centered support that helps patients stay healthy and thrive. We’re design",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167666-hedis-quality-programs-principal",
+   "url": "https://jobicy.com/jobs/167666-hedis-quality-programs-principal"
+  },
+  {
+   "id": "sy-140b5243ac37f50524fb",
+   "tags": [
+    "construction"
+   ],
+   "title": "Platform Engineer - Polygon Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Polygon Labs Polygon Labs is a global blockchain payments company building and operating infrastructure to move money instantly, reliably, and at internet scale, with the mission to move all money onchain. It is building the Polygon Open Money Stack, an open and integrated stack of services an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167667-platform-engineer-5",
+   "url": "https://jobicy.com/jobs/167667-platform-engineer-5"
+  },
+  {
+   "id": "sy-8c94a5a5872875b86032",
+   "tags": [
+    "energy"
+   ],
+   "title": "Senior Learning Solutions Partner - Skillsoft",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "At Skillsoft, we believe skills fuel growth. Our mission is to empower every organization and every learner to turn constant change into continuous growth. As part of the team, your skills will help organizations understand what skills they have, what they need next, and how to apply them in ways th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167668-senior-learning-solutions-partner-2",
+   "url": "https://jobicy.com/jobs/167668-senior-learning-solutions-partner-2"
+  },
+  {
+   "id": "sy-e4cfcd63c67021570ce3",
+   "tags": [],
+   "title": "Sales Development Representative, Japan - Cresta",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167669-sales-development-representative-japan-2",
+   "url": "https://jobicy.com/jobs/167669-sales-development-representative-japan-2"
+  },
+  {
+   "id": "sy-3fed76f3d7664d25c87c",
+   "tags": [],
+   "title": "Senior QA Engineer - LATAM - Lifted",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "We're looking for a Quality Assurance Engineer to join our growing engineering team. You'll play a key role in ensuring our applications deliver a reliable, high-quality user experience through thoughtful testing and collaboration with developers. This role focuses on functional and regression testi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167671-senior-qa-engineer-latam",
+   "url": "https://jobicy.com/jobs/167671-senior-qa-engineer-latam"
+  },
+  {
+   "id": "sy-6066a1ae04e63901f789",
+   "tags": [
+    "construction"
+   ],
+   "title": "BD Director, Payments (Mexico & Central America) - Polygon Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Polygon Labs Polygon Labs is a global blockchain payments company building and operating infrastructure to move money instantly, reliably, and at internet scale, with the mission to move all money onchain. It is building the Polygon Open Money Stack, an open and integrated stack of services an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167672-bd-director-payments-mexico-central-america",
+   "url": "https://jobicy.com/jobs/167672-bd-director-payments-mexico-central-america"
+  },
+  {
+   "id": "sy-e95ea6cb2815e097d8ba",
+   "tags": [
+    "construction"
+   ],
+   "title": "Sales Engineer - DACH - Doppel",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Doppel Doppel is building the future of social engineering defense. Our AI-native platform uses agentic AI to protect executives, employees, customers, and brands from phishing, impersonation, fraud, and other AI-powered threats across digital channels. We help some of the world’s most recogni",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167673-sales-engineer-dach",
+   "url": "https://jobicy.com/jobs/167673-sales-engineer-dach"
+  },
+  {
+   "id": "sy-c64b6200bd6819a677dc",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "AI Platform Engineer - Polygon Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Polygon Labs Polygon Labs is a global blockchain payments company building and operating infrastructure to move money instantly, reliably, and at internet scale, with the mission to move all money onchain. It is building the Polygon Open Money Stack, an open and integrated stack of services an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167674-ai-platform-engineer-2",
+   "url": "https://jobicy.com/jobs/167674-ai-platform-engineer-2"
+  },
+  {
+   "id": "sy-2c8160a9bd6bbc016eac",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Rust Engineer - Polygon Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Polygon Labs Polygon Labs is a global blockchain payments company building and operating infrastructure to move money instantly, reliably, and at internet scale, with the mission to move all money onchain. It is building the Polygon Open Money Stack, an open and integrated stack of services an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167675-senior-rust-engineer",
+   "url": "https://jobicy.com/jobs/167675-senior-rust-engineer"
+  },
+  {
+   "id": "sy-11292c68ba8509720c43",
+   "tags": [
+    "medical"
+   ],
+   "title": "English to Serbian Linguist for Life Sciences - Welo Global",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Welo Life Sciences Welo Life Sciences, a Welo Global brand, is a specialized language and technology partner serving pharmaceutical, CRO, and medical device organizations operating in regulated global markets. We deliver regulator-ready translation, linguistic validation, and localization solu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167677-english-to-serbian-linguist-for-life-sciences",
+   "url": "https://jobicy.com/jobs/167677-english-to-serbian-linguist-for-life-sciences"
+  },
+  {
+   "id": "sy-d4f217de554cf55fae0f",
+   "tags": [
+    "logistics",
+    "energy"
+   ],
+   "title": "Program Manager - Lunar Energy",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Delivery Manager Lunar Energy is looking for a Program Manager to join our Delivery team and run the live programs and services that our grid services business depends on. You will own day-to-day delivery for clients and partners, help scope how we operate in new programs before we commit, and take ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167678-program-manager-3",
+   "url": "https://jobicy.com/jobs/167678-program-manager-3"
+  },
+  {
+   "id": "sy-9e4e6dff4747746b8616",
+   "tags": [
+    "it"
+   ],
+   "title": "Research Engineer: Clinical Simulation & Agent Evals - League",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About League League is one of the fastest-growing technology companies in Canada and the leading healthcare experience platform. Getting healthcare is often the easy part — finishing it is where things fall apart: people book the appointment and skip the follow-up, fill the prescription and stop tak",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167679-research-engineer-clinical-simulation-agent-evals",
+   "url": "https://jobicy.com/jobs/167679-research-engineer-clinical-simulation-agent-evals"
+  },
+  {
+   "id": "sy-0968a3f14703c03a1ffe",
+   "tags": [
+    "medical"
+   ],
+   "title": "Practice Partner (Registered Nurse) - Florence Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Florence Health Florence Health is a technology-driven healthcare company transforming primary care through value-based care. Florence partners with independent primary care practices to improve patient outcomes while reducing the total cost of care. In both 2024 and 2025, providers on the Flo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167680-practice-partner-registered-nurse",
+   "url": "https://jobicy.com/jobs/167680-practice-partner-registered-nurse"
+  },
+  {
+   "id": "sy-1e732d4511e55ac144c0",
+   "tags": [],
+   "title": "Sales Commissions Analyst - LaunchDarkly",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About the Job: LaunchDarkly is seeking a Commissions Analyst to help administer accurate, timely commission programs for the Revenue organization. The role will validate commission calculations, maintain commission and quota data in commissions tool, support accrual and payroll submissions, and resp",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167681-sales-commissions-analyst-2",
+   "url": "https://jobicy.com/jobs/167681-sales-commissions-analyst-2"
+  },
+  {
+   "id": "sy-abbcfb4fc18648b64505",
+   "tags": [
+    "construction"
+   ],
+   "title": "IT Operations Specialist - Nex",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Nex is on a mission to help families rediscover the joy of movement. Created by parents for parents, Nex combines technology and play to deliver fun, social, and interactive experiences powered by natural body motion, encouraging kids and adults to move more, play more, and have fun together. Nex Pl",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167682-it-operations-specialist",
+   "url": "https://jobicy.com/jobs/167682-it-operations-specialist"
+  },
+  {
+   "id": "sy-b0a3c93a34d707b69286",
+   "tags": [
+    "medical"
+   ],
+   "title": "Revenue Cycle Manager - Florence Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Job Description: Revenue Cycle Manager, Integrated Complex Care Associates About the role The Billing Manager is the first full-time hire for Integrated Complex Care Associates (ICC) and owns billing, provider enrollment, and billing compliance for the group. You will review and release every claim ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167683-revenue-cycle-manager",
+   "url": "https://jobicy.com/jobs/167683-revenue-cycle-manager"
+  },
+  {
+   "id": "sy-a2bb316eb7fce705c498",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Security Analyst - Governance, Risk, and Compliance - LaunchDarkly",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About the Job: LaunchDarkly's Governance, Risk, and Compliance team is hiring a Security Analyst III to facilitate the definition, implementation, and operation of security and privacy programs at LaunchDarkly. LaunchDarkly is critical infrastructure. Our security team keeps it safe for the global s",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167684-security-analyst-governance-risk-and-compliance",
+   "url": "https://jobicy.com/jobs/167684-security-analyst-governance-risk-and-compliance"
+  },
+  {
+   "id": "sy-ea30a355ea4b1c961fef",
+   "tags": [],
+   "title": "Sales Development Representative (SDR) Healthcare VBC - Florence Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Role: Sales Development Representative (SDR) | Healthcare VBC | Remote | Overview We’re looking for a motivated Sales Development Representative (SDR) to support our national sales efforts targeting small and medium-sized independent primary care practices interested in value-based care (VBC) contra",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167686-sales-development-representative-sdr-healthcare-vbc",
+   "url": "https://jobicy.com/jobs/167686-sales-development-representative-sdr-healthcare-vbc"
+  },
+  {
+   "id": "sy-d0bf0a5fee66145c5ac1",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Accounting Manager - LaunchDarkly",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About the Job: LaunchDarkly is building the runtime control layer for the AI era, helping engineering teams govern what ships in production and how software and AI agents behave after deployment. As Senior Accounting Manager, you’ll play a key role in strengthening the financial operations behind th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167687-senior-accounting-manager-5",
+   "url": "https://jobicy.com/jobs/167687-senior-accounting-manager-5"
+  },
+  {
+   "id": "sy-1ee0b30ee4e916c080f1",
+   "tags": [],
+   "title": "Sr Manager, FP&A, Game Development & Publishing - Nex",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Nex is on a mission to help families rediscover the joy of movement. Created by parents for parents, Nex combines technology and play to deliver fun, social, and interactive experiences powered by natural body motion, encouraging kids and adults to move more, play more, and have fun together. Nex Pl",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167688-sr-manager-fp-a-game-development-publishing",
+   "url": "https://jobicy.com/jobs/167688-sr-manager-fp-a-game-development-publishing"
+  },
+  {
+   "id": "sy-42f5abcd5427b764ea00",
+   "tags": [],
+   "title": "Praktikant im Investment Banking (m/w/d) - Attraktive Vergütung in Höhe von (brutto) €3.500,- pro Mo - FCF Fox Corporate Finance GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Was sind Deine Aufgaben Wir bieten ein einzigartiges Praktikum bei FCF als „fully integrated and active team member“. Du wirst Teil unseres dynamischen Teams von Investment Bankern mit einem außergewöhnlichen, familiären Arbeitsklima. Nach professioneller Einarbeitung in alle Corporate Finance Skill",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/fcf-fox-corporate-finance-gmbh/praktikant-im-investment-banking-attraktive-vergutung-in-hohe-von-brutto-eur3500-pro-mo-munich-345559",
+   "url": "https://www.arbeitnow.com/jobs/companies/fcf-fox-corporate-finance-gmbh/praktikant-im-investment-banking-attraktive-vergutung-in-hohe-von-brutto-eur3500-pro-mo-munich-345559"
+  },
+  {
+   "id": "sy-f3fc444d0442c17e20dd",
+   "tags": [],
+   "title": "IT-Consultant (m/w/d) - Leafworks GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "WER WIR SIND Wir sind ein junges, schnell wachsendes IT-Consulting-Unternehmen. Für unsere Kunden sind wir Problemlöser in den Bereichen Customer Service, CRM und BI. Dies erreichen wir mit viel Kreativität, Transparenz und Ehrgeiz, was uns bei Kunden von Start-ups bis hin zu Konzernen zu bewährten ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/leafworks-gmbh/it-consultant-berlin-414919",
+   "url": "https://www.arbeitnow.com/jobs/companies/leafworks-gmbh/it-consultant-berlin-414919"
+  },
+  {
+   "id": "sy-dce3d92b4b813a4d758e",
+   "tags": [
+    "it"
+   ],
+   "title": "Initiativbewerbung - Leafworks GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "WER WIR SIND Wir sind ein junges, schnell wachsendes IT-Consulting Unternehmen. Für unsere Kunden sind wir Problemlöser in den Bereichen Customer Service, CRM und BI. Dies erreichen wir mit viel Kreativität, Transparenz und Ehrgeiz, was uns bei Kunden von Start-ups bis hin zu Konzernen zu bewährten ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/leafworks-gmbh/initiativbewerbung-berlin-208856",
+   "url": "https://www.arbeitnow.com/jobs/companies/leafworks-gmbh/initiativbewerbung-berlin-208856"
+  },
+  {
+   "id": "sy-0782aa07173cc056a81f",
+   "tags": [],
+   "title": "Mitarbeiter technischer Support für CAD / CAM (m/w/d) - OPEN MIND Technologies AG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Join the #TEAMCAMFORCE! MIT LEIDENSCHAFT UND ERFAHRUNG KANN MAN ALLES ERREICHEN Wir sind weltweit einer der führenden Entwickler von leistungsstarken CAD/CAM-Lösungen – und das seit 30 Jahren! Unsere innovativen CAD/CAM-Technologien sorgen für deutlich mehr Performance beim Programmier­prozess und s",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/open-mind-technologies-ag/mitarbeiter-technischer-support-fur-cad-cam-wessling-77806",
+   "url": "https://www.arbeitnow.com/jobs/companies/open-mind-technologies-ag/mitarbeiter-technischer-support-fur-cad-cam-wessling-77806"
+  },
+  {
+   "id": "sy-bdd69e2b08d97ec221c2",
+   "tags": [
+    "machinery",
+    "it"
+   ],
+   "title": "Techniker Produktmanagement CAD / CAM (m/w/d) Innovationteam - OPEN MIND Technologies AG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Join the #TEAMCAMFORCE! MIT LEIDENSCHAFT UND ERFAHRUNG KANN MAN ALLES ERREICHEN Was haben ein Top-Mountainbike, ein künstliches Hüftgelenk und dein Smartphone gemeinsam? Wir entwickeln die Software, um diese High-End-Produkte herzustellen! Mit hyperMILL® steuern wir CNC-Maschinen und haben höchste A",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/open-mind-technologies-ag/techniker-produktmanagement-cad-cam-innovationteam-wessling-496971",
+   "url": "https://www.arbeitnow.com/jobs/companies/open-mind-technologies-ag/techniker-produktmanagement-cad-cam-innovationteam-wessling-496971"
+  },
+  {
+   "id": "sy-470cefa5ac7e0b171281",
+   "tags": [
+    "machinery",
+    "it"
+   ],
+   "title": "Engineer Productmanagement & Innovation (m/w/d) CAD / CAM - OPEN MIND Technologies AG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Join the #TEAMCAMFORCE! YOU CAN ACHIEVE ANYTHING WITH PASSION AND EXPERIENCE What do a top mountain bike, an artificial hip joint and your smartphone have in common? We develop the software to manufacture these high-end products! We use hyperMILL® to control CNC machines and have the highest standar",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/open-mind-technologies-ag/engineer-productmanagement-innovation-cad-cam-wessling-109734",
+   "url": "https://www.arbeitnow.com/jobs/companies/open-mind-technologies-ag/engineer-productmanagement-innovation-cad-cam-wessling-109734"
+  },
+  {
+   "id": "sy-0ddaf84e1aeef5864ed7",
+   "tags": [
+    "it"
+   ],
+   "title": "Initiativbewerbung - Join GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Was wir bieten Die Join GmbH bietet Dir anspruchsvolle und abwechslungsreiche Aufgaben in einem innovativen Unternehmen. Du arbeitest in einem aufgeschlossenen, agilen Team und in Zusammenarbeit mit international agierenden Partnern. Zu unseren Kunden zählen zahlreiche international renommierte Konz",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/join-gmbh/initiativbewerbung-magdeburg-188523",
+   "url": "https://www.arbeitnow.com/jobs/companies/join-gmbh/initiativbewerbung-magdeburg-188523"
+  },
+  {
+   "id": "sy-350b05d07cf1582d621f",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Werkstudent Healthcare Logistics (m/w/d) - audibene",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "audibene ist das am schnellsten wachsende Hörgeräte-Unternehmen aller Zeiten. Wir wissen, dass gutes Hören die Lebensqualität entscheidend erhöht. Mit unserem einzigartigen digitalen Geschäftsmodell haben wir die Art und Weise der Hörgeräte-Versorgung revolutioniert. Unser Ursprung und Hauptsitz lie",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/audibene/werkstudent-healthcare-logistics-berlin-132279",
+   "url": "https://www.arbeitnow.com/jobs/companies/audibene/werkstudent-healthcare-logistics-berlin-132279"
+  },
+  {
+   "id": "sy-b0f3e162955e78079ece",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior AI Solutions Entwickler:in - Mayflower GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Wer wir sind Die Mayflower GmbH ist ein mittelständischer Dienstleister für Individualsoftware mit Schwerpunkt “Generative AI”. Seit 1998 in Gründerhand, entwickeln wir Software und beraten Kunden aus allen Branchen. Wir setzen auf Cloud Native, modernisieren Software und unterstützen unsere Kunden ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/senior-ai-solutions-entwicklerin-wurzburg-75168",
+   "url": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/senior-ai-solutions-entwicklerin-wurzburg-75168"
+  },
+  {
+   "id": "sy-f5e84127f6a6fe592f36",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior AI Solutions Entwickler:in - Mayflower GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Wer wir sind Die Mayflower GmbH ist ein mittelständischer Dienstleister für Individualsoftware mit Schwerpunkt “Generative AI”. Seit 1998 in Gründerhand, entwickeln wir Software und beraten Kunden aus allen Branchen. Wir setzen auf Cloud Native, modernisieren Software und unterstützen unsere Kunden ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/senior-ai-solutions-entwicklerin-munich-214422",
+   "url": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/senior-ai-solutions-entwicklerin-munich-214422"
+  },
+  {
+   "id": "sy-ef80e65954efdcc14151",
+   "tags": [],
+   "title": "Client Success Manager - 100% Remote (m/w/d) - Digistore24",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Jobbeschreibung EINSTIEGSGEHALT: 40.000–55.000 € BRUTTO-JAHRESGEHALT (ABHÄNGIG VON BERUFSERFAHRUNG UND QUALIFIKATION) Du bist erfahren in der Kundenbetreuung und hast es drauf, langfristige Beziehungen aufzubauen? Du kannst dich in technische Probleme deiner Kunden reinfuchsen und es macht dich happ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-176729",
+   "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-176729"
+  },
+  {
+   "id": "sy-67081d057eace27a2b8b",
+   "tags": [],
+   "title": "Kein CallCenter Mitarbeiter*in (d/w/m) - orderbird GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Introduction Deine Liebe zur Gastronomie kann nur noch als Stockholm-Syndrom verstanden werden? Du suchst nach neuen Wegen, aber der gewohnt raue Umgangston weckt inzwischen ein Gefühl von Vertrautheit in Dir? Dein Fetisch dafür ist sogar so ausgeprägt, dass Du es kaum erwarten kannst, morgens pünkt",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/orderbird-gmbh/kein-callcenter-mitarbeiterin-berlin-148015",
+   "url": "https://www.arbeitnow.com/jobs/companies/orderbird-gmbh/kein-callcenter-mitarbeiterin-berlin-148015"
+  },
+  {
+   "id": "sy-eaa9235c6388b025d3f9",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Entwickler:in mit Schwerpunkt GenAI - Mayflower GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Wer wir sind Die Mayflower GmbH ist ein mittelständischer Dienstleister für Individualsoftware mit Schwerpunkt “Generative AI”. Seit 1998 in Gründerhand, entwickeln wir Software und beraten Kunden aus allen Branchen. Wir setzen auf Cloud Native, modernisieren Software und unterstützen unsere Kunden ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/software-entwicklerin-mit-schwerpunkt-genai-wurzburg-165094",
+   "url": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/software-entwicklerin-mit-schwerpunkt-genai-wurzburg-165094"
+  },
+  {
+   "id": "sy-ce86a7c1b753590c5eea",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Entwickler:in mit Schwerpunkt GenAI - Mayflower GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Wer wir sind Die Mayflower GmbH ist ein mittelständischer Dienstleister für Individualsoftware mit Schwerpunkt “Generative AI”. Seit 1998 in Gründerhand, entwickeln wir Software und beraten Kunden aus allen Branchen. Wir setzen auf Cloud Native, modernisieren Software und unterstützen unsere Kunden ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/software-entwicklerin-mit-schwerpunkt-genai-munich-347173",
+   "url": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/software-entwicklerin-mit-schwerpunkt-genai-munich-347173"
+  },
+  {
+   "id": "sy-dcdf3da509ce1ad8d5d8",
+   "tags": [],
+   "title": "(PR-)Praktikum - Berlin (m/w/d) - haebmau AG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Beschreibung Du interessierst dich für Medien und Trends und hast eine Affinität zu Lifestyle-Brands? Du möchtest die Kommunikationsbranche und ihre Trends kennenlernen und erste Erfahrung in PR, Influencer Marketing und Social Media sammeln? Es macht dir Spaß unter Leuten zu sein und auch hektische",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/haebmau-ag/pr-praktikum-berlin-99853",
+   "url": "https://www.arbeitnow.com/jobs/companies/haebmau-ag/pr-praktikum-berlin-99853"
+  },
+  {
+   "id": "sy-4918aec633892cfb0a5c",
+   "tags": [],
+   "title": "Senior/Staff Application Support Specialist (m/f/d) - Berlin - Solactive AG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Company Description Since its foundation in 2007, Solactive AG has evolved into one of the world’s most important and fastest-growing index providers. From our headquarters in Frankfurt, we power global investment products across ETFs, structured products, and mandates. Our reputation is built on in",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/solactive-ag/senior-staff-application-support-specialist-berlin-135852",
+   "url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/senior-staff-application-support-specialist-berlin-135852"
+  },
+  {
+   "id": "sy-7eca03576294bc80594b",
+   "tags": [],
+   "title": "(Junior) Implementation Specialist (m/w/d) - samedi GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Was machst du bei uns als... … Implementation Specialist ? Im Project Implementation Team werden Kundenprojekte eigenständig geplant und umgesetzt: von der Ressourcenplanung über die Konfiguration bis zur Schulung. Dabei geht es um die Leitung kleiner Projekte ebenso wie um die Mitwirkung in größere",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/junior-implementation-specialist-berlin-319225",
+   "url": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/junior-implementation-specialist-berlin-319225"
+  },
+  {
+   "id": "sy-24b8920ceff1c9c4fc39",
+   "tags": [
+    "construction",
+    "energy"
+   ],
+   "title": "Didn't find a suitable position? – Show Us What You’ve Got with an Unsolicited Application! - Amperecloud GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Job Description Are you ready to be part of an innovative team driving the clean energy transition? At Amperecloud, we are building the platform for automated production, trading and consumption across all forms and market players in renewable energy. As a Marketing Manager, your main objective will",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/didnt-find-a-suitable-position-show-us-what-youve-got-with-an-unsolicited-application-berlin-141301",
+   "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/didnt-find-a-suitable-position-show-us-what-youve-got-with-an-unsolicited-application-berlin-141301"
+  },
+  {
+   "id": "sy-a0b8aa0b4102a6ddfbbe",
+   "tags": [
+    "construction"
+   ],
+   "title": "Risk Manager/in (m/f/d) - AllUnity GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Location Frankfurt am Main About Us About AllUnity AllUnity is a regulated e-money institute building Europe’s digital payments infrastructure for instant cross-border payments, digital asset markets, and seamless liquidity flows. Established by DWS, Flow Traders, and Galaxy, AllUnity delivers fully",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/allunity-gmbh/risk-manager-in-frankfurt-am-main-258730",
+   "url": "https://www.arbeitnow.com/jobs/companies/allunity-gmbh/risk-manager-in-frankfurt-am-main-258730"
+  },
+  {
+   "id": "sy-0d96cfaef4bff7a0c000",
+   "tags": [
+    "construction"
+   ],
+   "title": "Unsolicited Application: Working Student - Flight Testing (m/f/d) - TYTAN Technologies GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "At TYTAN , we aim to set a global standard in autonomous air defense with AI-driven, cost-efficient systems that counter unmanned aerial threats at scale. We protect people. We protect critical infrastructure. We protect Europe’s sovereignty. Interested in a Working Student opportunity in Flight Tes",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/unsolicited-application-working-student-flight-testing-munich-74846",
+   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/unsolicited-application-working-student-flight-testing-munich-74846"
+  },
+  {
+   "id": "sy-faf5221211813a879219",
+   "tags": [],
+   "title": "Senior Avionics Engineer (m/f/d) - TYTAN Technologies GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything we do, and we're looking for people who",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-avionics-engineer-munich-358098",
+   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-avionics-engineer-munich-358098"
+  },
+  {
+   "id": "sy-2d791e0aabb0b45ff4a5",
+   "tags": [],
+   "title": "Senior Computer Vision Engineer (m/f/d) - TYTAN Technologies GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything we do, and we're looking for people who",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-computer-vision-engineer-munich-145403",
+   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-computer-vision-engineer-munich-145403"
+  },
+  {
+   "id": "sy-851d90a16ed30b21a7a7",
+   "tags": [],
+   "title": "Senior Procurement Specialist (m/f/d) - TYTAN Technologies GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything we do, and we're looking for people who",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-procurement-specialist-munich-453561",
+   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-procurement-specialist-munich-453561"
+  },
+  {
+   "id": "sy-9cace3ef9d9b0a90c10a",
+   "tags": [],
+   "title": "Senior GNC Engineer (m/f/d) - TYTAN Technologies GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything we do, and we're looking for people who",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-gnc-engineer-berlin-350792",
+   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-gnc-engineer-berlin-350792"
+  },
+  {
+   "id": "sy-9cfed4696d2f3b94848e",
+   "tags": [],
+   "title": "E-Commerce Developer – AI & Automation - Kijimea",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Über uns Kijimea – Aus der Forschung. Für Dein Leben. Seit unserer Gründung im Jahr 2011 verfolgen wir eine klare Vision: Wir möchten das Potenzial der Mikrobiota (Bakterien) in unserem Darm gezielt nutzen für ein längeres und gesünderes Leben - für alle Menschen. Ein erster großer Meilenstein auf d",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kijimea/e-commerce-developer-ai-automation-grafelfing-496128",
+   "url": "https://www.arbeitnow.com/jobs/companies/kijimea/e-commerce-developer-ai-automation-grafelfing-496128"
+  },
+  {
+   "id": "sy-060f0f8f726a37384149",
+   "tags": [
+    "packaging"
+   ],
+   "title": "Senior Process Development Engineer - 2D growth (f/m/d) - Black Semiconductor GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Your Role As a Senior Process Development Engineer – 2D growth, you will lead high-temperature thermal processing, tool qualification and graphene-synthesis baseline development for FabONE. You will drive the release and optimization of 2D-material growth processes, improve thermal-film properties, ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-process-development-engineer-2d-growth-aachen-200479",
+   "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-process-development-engineer-2d-growth-aachen-200479"
+  },
+  {
+   "id": "sy-05b5c959961b59197f6b",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Arabic speaking Project Manager, Production - LILT (Production)",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "RESPONSIBILITIES : Orchestrate complex workflows including translation, QA, DTP, multimedia, and linguistic sign-off for LILT’s largest enterprise customers. Engage directly with customers to clarify project requirements, ensure all assets are received, and provide accurate status updates and confir",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-arabic-speaking-project-manager-production-378481",
+   "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-arabic-speaking-project-manager-production-378481"
+  },
+  {
+   "id": "sy-48802cc2ca3407a8a495",
+   "tags": [],
+   "title": "(Senior) Account Executive (f/m/d) - Cosuno",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Wir suchen einen motivierten Account Executive für unser wachsendes Account Executive-Team. Dies ist eine einzigartige Gelegenheit, den Sales Cycle in einem dynamischen, stark wachsenden ConTech-Unternehmen eigenverantwortlich zu übernehmen. Du wirst maßgeblich dazu beitragen, unsere Marktreichweite",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-account-executive-berlin-423635",
+   "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-account-executive-berlin-423635"
+  },
+  {
+   "id": "sy-d5c246c99658daf07b37",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Senior Product Manager, Indoor Location (RTLS) - Geotab",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><h1 class=\"MuiGrid-root css-1j4zddb\"><span style=\"color: rgb(37, 71, 123);\">Who we are:</span></h1> <div class=\"MuiGrid-root css-17v2lcf\"><span style=\"color: rgb(102, 120, 140);\">Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/geotab/senior-product-manager-indoor-location-rtls-aachen-berlin-munich-139916",
+   "url": "https://www.arbeitnow.com/jobs/companies/geotab/senior-product-manager-indoor-location-rtls-aachen-berlin-munich-139916"
+  },
+  {
+   "id": "sy-bfbab184ff11802e44a3",
+   "tags": [
+    "machinery",
+    "it"
+   ],
+   "title": "Forward Deployed Robotics Application Engineer - intrinsicrobotics",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p><span style=\"font-weight: 400;\">Intrinsic is an AI robotics group at Google aiming to reimagine the potential of industrial robotics. Our team believes that advances in AI, perception and simulation will redefine what’s possible for industrial robotics in the near futur",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/intrinsicrobotics/forward-deployed-robotics-application-engineer-munich-231041",
+   "url": "https://www.arbeitnow.com/jobs/companies/intrinsicrobotics/forward-deployed-robotics-application-engineer-munich-231041"
+  },
   {
    "id": "sy-b5d803d31d6d3cb67438",
    "tags": [],
