@@ -1,7 +1,1077 @@
 {
- "generatedAt": "2026-12-06T06:02:26.893Z",
+ "generatedAt": "2026-12-06T07:13:00.359Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-b5d803d31d6d3cb67438",
+   "tags": [],
+   "title": "Talent Operations - ONE",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "About OnePay OnePay is the consumer fintech trusted by millions of Americans to make money better. Our financial system is broken. High fees, low rates, and too few ways to actually grow your money. Weâre fixing it. And weâre moving fast. Weâre an all-in-one financial services platform that br",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-talent-operations-one-1138601",
+   "url": "https://remoteok.com/remote-jobs/remote-talent-operations-one-1138601"
+  },
+  {
+   "id": "sy-f22a94b72c107d4d237b",
+   "tags": [],
+   "title": "Threat Intelligence Analyst, Asset Tracer - TRM Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602",
+   "url": "https://remoteok.com/remote-jobs/remote-threat-intelligence-analyst-asset-tracer-trm-labs-1138602"
+  },
+  {
+   "id": "sy-93457bbd97bcb51f9868",
+   "tags": [
+    "construction"
+   ],
+   "title": "Recruiter - India - Oscilar",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Shape the future of trust in the age of AI About Oscilar At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage fraud, credit, and compliance risk using the power of AI. We're bringing together exceptiona",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-recruiter-india-oscilar-1138603",
+   "url": "https://remoteok.com/remote-jobs/remote-recruiter-india-oscilar-1138603"
+  },
+  {
+   "id": "sy-c484135f771d78b8d880",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Lead, Customer Support - Thailand - Cloudbeds",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/159177-lead-customer-support-thailand",
+   "url": "https://jobicy.com/jobs/159177-lead-customer-support-thailand"
+  },
+  {
+   "id": "sy-c842035daf8cd32a7444",
+   "tags": [],
+   "title": "Czech AI Ads Reviewer - Welo Global",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Location: Czech Republic, Remote (Work from Home) Type: Freelance, Part-time, Flexible Hours Payment: $11 USD/hour About the Role: Are you a tech-savvy, internet-loving individual who’s fluent in Czech? Join our team as a Czech AI Ads Reviewer In this role, you’ll evaluate online ads to ensure they’",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/159211-czech-ai-ads-reviewer",
+   "url": "https://jobicy.com/jobs/159211-czech-ai-ads-reviewer"
+  },
+  {
+   "id": "sy-ed8870bbaa5bf6dbdcc6",
+   "tags": [
+    "construction"
+   ],
+   "title": "Dental Field Trainer - Chicago - Dandy",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach globall",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/159196-dental-field-trainer-chicago",
+   "url": "https://jobicy.com/jobs/159196-dental-field-trainer-chicago"
+  },
+  {
+   "id": "sy-6e3f943313cb0c4385a2",
+   "tags": [
+    "it"
+   ],
+   "title": "NetSuite Developer / Admin - EDB",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world.",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/159197-netsuite-developer-admin",
+   "url": "https://jobicy.com/jobs/159197-netsuite-developer-admin"
+  },
+  {
+   "id": "sy-10691feb548397b46442",
+   "tags": [],
+   "title": "Customer Onboarding Specialist - Housecall Pro",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Why Housecall Pro? Help us build solutions that build better lives. At Housecall Pro, we show up to work every day to make a difference for real people: the home service professionals that support America’s 100 million homes. We’re all about the Pro, and dedicate our days to helping them streamline ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/159198-customer-onboarding-specialist-2",
+   "url": "https://jobicy.com/jobs/159198-customer-onboarding-specialist-2"
+  },
+  {
+   "id": "sy-bfb6d7826af06ab14293",
+   "tags": [],
+   "title": "Senior Brand Designer - Customer.io",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Customer.io Over 9,000 companies — from scrappy startups to global brands — use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io powers automated communication that people actually want to receive. We help teams send smarter, more rel",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/159201-senior-brand-designer-2",
+   "url": "https://jobicy.com/jobs/159201-senior-brand-designer-2"
+  },
+  {
+   "id": "sy-22de7738c4e5578bf6a4",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Android Software Engineer - Brazil - Housecall Pro",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Why Housecall Pro? Help us build solutions that build better lives. At Housecall Pro, we show up to work every day to make a difference for real people: the home service professionals that support America’s 100 million homes. We’re all about the Pro, and dedicate our days to helping them streamline ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/159204-senior-android-software-engineer-brazil",
+   "url": "https://jobicy.com/jobs/159204-senior-android-software-engineer-brazil"
+  },
+  {
+   "id": "sy-0e873b0dd1d748470d16",
+   "tags": [
+    "it"
+   ],
+   "title": "Forward Deployed Engineer - Fin",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Fin, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/163496-forward-deployed-engineer-14",
+   "url": "https://jobicy.com/jobs/163496-forward-deployed-engineer-14"
+  },
+  {
+   "id": "sy-d5a2bf3f92ff8a2870aa",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Principal Data Platform Engineer - SC cleared - Aker Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the en",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167595-principal-data-platform-engineer-sc-cleared",
+   "url": "https://jobicy.com/jobs/167595-principal-data-platform-engineer-sc-cleared"
+  },
+  {
+   "id": "sy-209fae7e8c8f013db4ab",
+   "tags": [],
+   "title": "Regional Marketing & Growth Manager - OpenArt AI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Regional Marketing & Growth Manager Location: Tokyo or remote in Japan Capacity: Full-time TL;DR: Own OpenArt’s growth in Japan. Set the regional strategy, build our local presence, and execute across digital marketing, creators, community, partnerships, and events. About OpenArt We built OpenArt fo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167596-regional-marketing-growth-manager",
+   "url": "https://jobicy.com/jobs/167596-regional-marketing-growth-manager"
+  },
+  {
+   "id": "sy-5e672566468028ab478c",
+   "tags": [],
+   "title": "Senior Sales Development Representative - - Vendavo",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "We’re a growing team, and as we scale, so does our need to focus on expanding our sales development team. You’ll join a people-focused business that is putting AI at the center of how manufacturers and distributors price, quote and manage incentives, with a real opportunity to accelerate your career",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167598-senior-sales-development-representative-3",
+   "url": "https://jobicy.com/jobs/167598-senior-sales-development-representative-3"
+  },
+  {
+   "id": "sy-a3d925aaa0c87960a663",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Onboarding Project Manager - Cloudbeds",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167599-onboarding-project-manager-2",
+   "url": "https://jobicy.com/jobs/167599-onboarding-project-manager-2"
+  },
+  {
+   "id": "sy-2c50eef2a61d335304a3",
+   "tags": [],
+   "title": "EDI Product Owner (f/m/d) - ecosio",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX).",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167600-edi-product-owner-f-m-d",
+   "url": "https://jobicy.com/jobs/167600-edi-product-owner-f-m-d"
+  },
+  {
+   "id": "sy-d02b9d4aea75f0c826ef",
+   "tags": [],
+   "title": "Outbound Account Executive, Europe - Amplemarket",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and ch",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167602-outbound-account-executive-europe",
+   "url": "https://jobicy.com/jobs/167602-outbound-account-executive-europe"
+  },
+  {
+   "id": "sy-db21b0dd69a70e17eb9b",
+   "tags": [],
+   "title": "Partner Success Manager - Huntress",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167603-partner-success-manager-2",
+   "url": "https://jobicy.com/jobs/167603-partner-success-manager-2"
+  },
+  {
+   "id": "sy-30df4b618ccef84e72df",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Full-Stack Engineer - Zone &#038; Co",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Zone & Company Software Consulting LLC (“Zone”) is the ERP-native AI platform for financial operations, purpose-built for organizations running on Oracle NetSuite. We are redefining how finance teams operate by delivering an AI-powered system that automates, connects, and scales financial workflows ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167604-senior-full-stack-engineer-12",
+   "url": "https://jobicy.com/jobs/167604-senior-full-stack-engineer-12"
+  },
+  {
+   "id": "sy-8119130685763d1907e8",
+   "tags": [],
+   "title": "Senior Product Designer - Fluxon",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Who we are At Fluxon, we believe that how you build matters as much as what you build. We help businesses navigate their most important technology decisions with confidence, and take responsibility for seeing them through. Founded by ex-Googlers and startup veterans, we’re proud to partner with team",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167605-senior-product-designer-22",
+   "url": "https://jobicy.com/jobs/167605-senior-product-designer-22"
+  },
+  {
+   "id": "sy-988cafbce78e94c90366",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Strategic Sales Director, APAC - HighlightTA",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Zipline Zipline is a well-funded, rapidly growing SaaS company transforming how frontline teams work. We empower the world’s leading brands across retail, healthcare, logistics, and beyond to connect, align, and inspire their employees- from headquarters to the front lines. Our customers consi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167606-strategic-sales-director-apac",
+   "url": "https://jobicy.com/jobs/167606-strategic-sales-director-apac"
+  },
+  {
+   "id": "sy-a3e6494f56a178659c58",
+   "tags": [],
+   "title": "Performance Marketing Expert (London) - Trading 212",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Our mission is to enable everyone to build wealth We reinvent how trading and investing work by creating exceptional products people love. Fostering a culture of excellence and high velocity is the key to our success. Тoday, we serve over 5 million clients, with more than €30 billion in assets under",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167607-performance-marketing-expert-london",
+   "url": "https://jobicy.com/jobs/167607-performance-marketing-expert-london"
+  },
+  {
+   "id": "sy-3f6027151ad5e5c0e6c3",
+   "tags": [],
+   "title": "Regional Marketing & Growth Manager, LatAm - OpenArt AI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Regional Marketing & Growth Manager, LatAm Location: São Paulo or remote in Brazil, OR based in SF Bay Area with experience in the LatAm market Capacity: Full-time TL;DR: Own OpenArt’s growth in LatAm. Set the regional strategy, build our local presence, and execute across digital marketing, creator",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167608-regional-marketing-growth-manager-latam",
+   "url": "https://jobicy.com/jobs/167608-regional-marketing-growth-manager-latam"
+  },
+  {
+   "id": "sy-524e5d6917398cf27a29",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "SMB Onboarding Coach - Cloudbeds",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167609-smb-onboarding-coach",
+   "url": "https://jobicy.com/jobs/167609-smb-onboarding-coach"
+  },
+  {
+   "id": "sy-ba75ab430fa5f023c29f",
+   "tags": [],
+   "title": "Sales Development Representative - Amplemarket",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and ch",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167611-sales-development-representative-27",
+   "url": "https://jobicy.com/jobs/167611-sales-development-representative-27"
+  },
+  {
+   "id": "sy-35af0803741494287903",
+   "tags": [],
+   "title": "Senior QA Engineer (Manual) - Fluxon",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Who we are At Fluxon, we believe that how you build matters as much as what you build. We help businesses navigate their most important technology decisions with confidence, and take responsibility for seeing them through. Founded by ex-Googlers and startup veterans, we’re proud to partner with team",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167612-senior-qa-engineer-manual",
+   "url": "https://jobicy.com/jobs/167612-senior-qa-engineer-manual"
+  },
+  {
+   "id": "sy-f449d1a0972a925c82b9",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Backend Engineer - Trading 212",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Our mission is to enable everyone to build wealth We reinvent how trading and investing work by creating exceptional products people love. That takes high standards, high velocity and engineers who own what they ship. Today, we serve over 6 million clients, with more than €38 billion in assets under",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167613-senior-backend-engineer-19",
+   "url": "https://jobicy.com/jobs/167613-senior-backend-engineer-19"
+  },
+  {
+   "id": "sy-596643994d27c49b1298",
+   "tags": [
+    "construction"
+   ],
+   "title": "Customer Support Lead (Global) - OpenArt AI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About OpenArt OpenArt helps millions of creators turn ideas into images, videos, stories, and ads with AI. We’re a small, fast-moving team building for people who have a vision but not a studio. OpenArt is #12 on a16z’s Top 50 Consumer AI Apps by Monthly Revenue, one of five companies in the 2026 Di",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167614-customer-support-lead-global",
+   "url": "https://jobicy.com/jobs/167614-customer-support-lead-global"
+  },
+  {
+   "id": "sy-126e76dc6b2247476209",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "SMB Onboarding Coach - LATAM - Cloudbeds",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167615-smb-onboarding-coach-latam",
+   "url": "https://jobicy.com/jobs/167615-smb-onboarding-coach-latam"
+  },
+  {
+   "id": "sy-e4e9dde04f04f0375d0d",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Backend Software Engineer - Amplemarket",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and ch",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167617-senior-backend-software-engineer-2",
+   "url": "https://jobicy.com/jobs/167617-senior-backend-software-engineer-2"
+  },
+  {
+   "id": "sy-14cf196bf34b6f65f241",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Software Engineer - Fluxon",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Who we are At Fluxon, we believe that how you build matters as much as what you build. We help businesses navigate their most important technology decisions with confidence, and take responsibility for seeing them through. Founded by ex-Googlers and startup veterans, we’re proud to partner with team",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167618-senior-software-engineer-35",
+   "url": "https://jobicy.com/jobs/167618-senior-software-engineer-35"
+  },
+  {
+   "id": "sy-0323739ebe57b3244813",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Frontend Engineer - Trading 212",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Our mission is to enable everyone to build wealth We reinvent how trading and investing work by creating exceptional products people love. That takes high standards, high velocity and engineers who own what they ship. Today, we serve over 6 million clients, with more than €38 billion in assets under",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167619-senior-frontend-engineer-5",
+   "url": "https://jobicy.com/jobs/167619-senior-frontend-engineer-5"
+  },
+  {
+   "id": "sy-7893fdb447850a442201",
+   "tags": [],
+   "title": "Community Engagement Manager, Data Centres (Australia) - Anthropic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working tog",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167620-community-engagement-manager-data-centres-australia",
+   "url": "https://jobicy.com/jobs/167620-community-engagement-manager-data-centres-australia"
+  },
+  {
+   "id": "sy-848f6b43aec0b6f36bd8",
+   "tags": [],
+   "title": "Senior Customer Success Manager - Amplemarket",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and ch",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167621-senior-customer-success-manager-27",
+   "url": "https://jobicy.com/jobs/167621-senior-customer-success-manager-27"
+  },
+  {
+   "id": "sy-f85af8fe522de166ec9e",
+   "tags": [],
+   "title": "Senior Technical Project Manager - Fluxon",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Who we are At Fluxon, we believe that how you build matters as much as what you build. We help businesses navigate their most important technology decisions with confidence, and take responsibility for seeing them through. Founded by ex-Googlers and startup veterans, we’re proud to partner with team",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167622-senior-technical-project-manager-2",
+   "url": "https://jobicy.com/jobs/167622-senior-technical-project-manager-2"
+  },
+  {
+   "id": "sy-f954a9dbc94f61385565",
+   "tags": [],
+   "title": "Technical Recruiter - Trading 212",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Our mission is to enable everyone to build wealth We reinvent how trading and investing work by creating exceptional products people love. Fostering a culture of excellence and high velocity is the key to our success. Тoday, we serve over 6 million clients, with more than €38 billion in assets under",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167623-technical-recruiter-4",
+   "url": "https://jobicy.com/jobs/167623-technical-recruiter-4"
+  },
+  {
+   "id": "sy-d1a488b0142e1b6b0f42",
+   "tags": [
+    "packaging",
+    "construction"
+   ],
+   "title": "OTC Sales Development Representative - BTSE",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About BTSE: BTSE Group is a global leader in fintech and blockchain technology, anchored by three core business pillars: Exchange, Payments, and Infrastructure Development. Serving over 100 corporate clients worldwide, we provide white-label exchange and payment solutions. Our offerings encompass ev",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167624-otc-sales-development-representative",
+   "url": "https://jobicy.com/jobs/167624-otc-sales-development-representative"
+  },
+  {
+   "id": "sy-b5f12aeda9a0a9c11f88",
+   "tags": [
+    "it"
+   ],
+   "title": "Principal Engineer, Privacy - Anthropic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working tog",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167625-principal-engineer-privacy",
+   "url": "https://jobicy.com/jobs/167625-principal-engineer-privacy"
+  },
+  {
+   "id": "sy-bcf5471e804627e6835c",
+   "tags": [
+    "it"
+   ],
+   "title": "Tech Lead - Amplemarket",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and ch",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167626-tech-lead-4",
+   "url": "https://jobicy.com/jobs/167626-tech-lead-4"
+  },
+  {
+   "id": "sy-1586c35619e716f89562",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Software Engineer - Fluxon",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Who we are At Fluxon, we believe that how you build matters as much as what you build. We help businesses navigate their most important technology decisions with confidence, and take responsibility for seeing them through. Founded by ex-Googlers and startup veterans, we’re proud to partner with team",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167627-staff-software-engineer-21",
+   "url": "https://jobicy.com/jobs/167627-staff-software-engineer-21"
+  },
+  {
+   "id": "sy-8ddb8642bfc28a61aaa3",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Development Engineer II C++ (m/f/d) - Esri",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Overview We are looking for a passionate C++ developer that's eager to make a meaningful impact. You'll work in a highly collaborative environment where innovation and creativity are embraced. If you're excited about the potential of technology to transform industries and improve lives, we invite yo",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/esri/software-development-engineer-ii-c-stuttgart-359594",
+   "url": "https://www.arbeitnow.com/jobs/companies/esri/software-development-engineer-ii-c-stuttgart-359594"
+  },
+  {
+   "id": "sy-47929c35cfcd4a158012",
+   "tags": [
+    "it"
+   ],
+   "title": "Product Engineer II - 3D Reality Mapping (m/f/d) - Esri",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Overview Are you an investigative character — someone who truly wants to understand mechanics through data analysis? 3D reality capture and models unlock the power of the geospatial industry. Are you passionate about improving the user experience and translating customers’ needs into technical requi",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/esri/product-engineer-ii-3d-reality-mapping-stuttgart-24293",
+   "url": "https://www.arbeitnow.com/jobs/companies/esri/product-engineer-ii-3d-reality-mapping-stuttgart-24293"
+  },
+  {
+   "id": "sy-eaeca42114b9e139d14b",
+   "tags": [
+    "it"
+   ],
+   "title": "Site Reliability Engineer (m/f/d) - Solactive AG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Company Description Since its foundation in 2007, Solactive AG has evolved into one of the world’s most important and fastest-growing index providers. From our headquarters in Frankfurt, we power global investment products across ETFs, structured products, and mandates. Our reputation is built on in",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/solactive-ag/site-reliability-engineer-berlin-428734",
+   "url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/site-reliability-engineer-berlin-428734"
+  },
+  {
+   "id": "sy-651c910d3f8f4779be71",
+   "tags": [
+    "energy"
+   ],
+   "title": "Founder’s Associate Intern (m/w/d) - Amperecloud GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Job Description Want to shape the future of renewable energy? Bring your ideas. We build the operating system for renewables and simplify asset management with the Amperecloud Platform. The goal is a world where green energy drives growth. As a Founder Associate Intern (m/f/d) you work directly with",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/founders-associate-intern-berlin-254682",
+   "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/founders-associate-intern-berlin-254682"
+  },
+  {
+   "id": "sy-c612f131f8a4be477b31",
+   "tags": [],
+   "title": "Head of Data Platform (m/f/d) - Solactive AG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Company Description Since its creation in 2007 in the financial city of Frankfurt am Main, Solactive AG has grown to one of the key players in the indexing space. The German multi-asset index provider focusses on tailor-made indices, offering to its clients a faster service, with greater flexibility",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/solactive-ag/head-of-data-platform-frankfurt-am-main-143941",
+   "url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/head-of-data-platform-frankfurt-am-main-143941"
+  },
+  {
+   "id": "sy-c6ed4e42cfce59ae7d38",
+   "tags": [],
+   "title": "EVENT MANAGER (m/w/d) - Brain Products GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "IHRE AUFGABEN BEI UNS Internationale Events gestalten. Wissenschaft vernetzen. Markenpräsenz weltweit stärken. Sie steuern unsere internationalen Events von der Planung bis zur Umsetzung, koordinieren die Zusammenarbeit mit internen und externen Partnern und sorgen weltweit für einen reibungslosen P",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/brain-products-gmbh/event-manager-gilching-320145",
+   "url": "https://www.arbeitnow.com/jobs/companies/brain-products-gmbh/event-manager-gilching-320145"
+  },
+  {
+   "id": "sy-43ebebe344b34bb689ce",
+   "tags": [
+    "logistics"
+   ],
+   "title": "EVENT MANAGER (m/w/d) - Brain Products GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "YOUR RESPONSIBILITIES Organize international events. Connect the scientific community. Strengthen our global brand presence. You will manage our international events from planning to execution, coordinate with internal and external partners, and ensure the smooth delivery of projects worldwide. Plan",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/brain-products-gmbh/event-manager-gilching-189575",
+   "url": "https://www.arbeitnow.com/jobs/companies/brain-products-gmbh/event-manager-gilching-189575"
+  },
+  {
+   "id": "sy-6e0ccf8bd94b217a486a",
+   "tags": [
+    "medical"
+   ],
+   "title": "Werkstudent (m/w/d) Recruiting / Talent Acquisition - Bredehorst Clinical Medical Management",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Deine Aufgaben Aktive Unterstützung im gesamten Recruiting-Prozess – von der Stellenausschreibung bis zur Einstellung Erstellung und Veröffentlichung von Stellenanzeigen auf relevanten Jobplattformen und Social Media Sichtung und Vorauswahl eingehender Bewerbungen unter Berücksichtigung definierter ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bredehorst-clinical-medical-management/werkstudent-recruiting-talent-acquisition-dusseldorf-161475",
+   "url": "https://www.arbeitnow.com/jobs/companies/bredehorst-clinical-medical-management/werkstudent-recruiting-talent-acquisition-dusseldorf-161475"
+  },
+  {
+   "id": "sy-3bdbb56d9c91e450314c",
+   "tags": [],
+   "title": "Teamleitung ServiceNow Consulting (m/w/d) - Cross ALM",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Ihre Aufgaben Du möchtest nicht nur spannende ServiceNow-Projekte umsetzen, sondern auch ein Team aufbauen, Menschen entwickeln und die strategische Positionierung eines wachsenden Bereichs aktiv mitgestalten? Dann bist du bei uns genau richtig. Wir suchen eine engagierte Teamleitung ServiceNow Cons",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cross-alm/teamleitung-servicenow-consulting-berlin-195526",
+   "url": "https://www.arbeitnow.com/jobs/companies/cross-alm/teamleitung-servicenow-consulting-berlin-195526"
+  },
+  {
+   "id": "sy-d24a450a5a0da78f17cc",
+   "tags": [],
+   "title": "Forward Deployed Engineer (m/w/d) - Mayflower GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Wer wir sind Die Mayflower GmbH baut Individualsoftware mit Fokus auf Generative AI – seit 1998 inhabergeführt. Wir bringen komplette AI-Infrastrukturen in Produktion: Model-Serving, Agent-Gateways, Chat und Voice – direkt in der Umgebung des Kunden. Bei uns erwartet dich ein agiles Arbeitsumfeld mi",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/forward-deployed-engineer-munich-139933",
+   "url": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/forward-deployed-engineer-munich-139933"
+  },
+  {
+   "id": "sy-dfe982cee8a22aa4e9c2",
+   "tags": [],
+   "title": "Forward Deployed Engineer (m/w/d) - Mayflower GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Wer wir sind Die Mayflower GmbH baut Individualsoftware mit Fokus auf Generative AI – seit 1998 inhabergeführt. Wir bringen komplette AI-Infrastrukturen in Produktion: Model-Serving, Agent-Gateways, Chat und Voice – direkt in der Umgebung des Kunden. Bei uns erwartet dich ein agiles Arbeitsumfeld mi",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/forward-deployed-engineer-wurzburg-261416",
+   "url": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/forward-deployed-engineer-wurzburg-261416"
+  },
+  {
+   "id": "sy-caee2d5d924b27c9ac79",
+   "tags": [
+    "it"
+   ],
+   "title": "Mid/Senior Full-Stack-Developer (w/m/d) Deutsch Level C1 - Buchner & Partner GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Darum geht's: Wir brennen darauf, für unsere Kunden innovative Lösungen zu entwickeln! Du brennst für Technik? Und du haust mit deinem Fachwissen alle um? Neue Herausforderungen in einer spannenden Branche reizen Dich? Das ist Dein Arbeitsfeld: Entwicklung und Wartung unserer Backend-Services im sel",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/buchner-partner-gmbh/mid-senior-full-stack-developer-deutsch-level-c1-kiel-310394",
+   "url": "https://www.arbeitnow.com/jobs/companies/buchner-partner-gmbh/mid-senior-full-stack-developer-deutsch-level-c1-kiel-310394"
+  },
+  {
+   "id": "sy-53064ded7cffe57c6d9b",
+   "tags": [],
+   "title": "Lead Strategic Accounts & Partnerships (m/w/d) - Alteos GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Diese Aufgaben warten auf Dich In dieser Rolle erschließt du neue Wachstumspotenziale, indem du strategisch relevante Partnerschaften und Key Accounts identifizierst, gezielt ansprichst und erfolgreich für uns gewinnst. Gleichzeitig baust du belastbare Beziehungen zu Entscheider:innen auf C-Level au",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/alteos-gmbh/lead-strategic-accounts-partnerships-berlin-379696",
+   "url": "https://www.arbeitnow.com/jobs/companies/alteos-gmbh/lead-strategic-accounts-partnerships-berlin-379696"
+  },
+  {
+   "id": "sy-45271dd2cc3893f1be0f",
+   "tags": [],
+   "title": "Trade Marketing Manager:in - VF Nutrition GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Jobbeschreibung Hey! Wir sind vly – ein innovatives FoodTech-Startup aus Berlin, das die Lebensmittelindustrie revolutioniert. Unser Ziel: Gesunde, pflanzliche Milchalternativen, die nicht nur dir guttun sondern auch unserem Planeten. Nach jahrelanger Forschung haben wir Produkte entwickelt, die deu",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vf-nutrition-gmbh/trade-marketing-managerin-berlin-454824",
+   "url": "https://www.arbeitnow.com/jobs/companies/vf-nutrition-gmbh/trade-marketing-managerin-berlin-454824"
+  },
+  {
+   "id": "sy-4f6c8cf1d464c903bb51",
+   "tags": [],
+   "title": "Team Lead Client Services (Mensch) - Vertragskunden - Eventinc GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Worum gehts? Dein Team betreut unsere Vertragskunden, die ihre Tagungen, Seminare und Events mit Hilfe unserer SaaS Lösung buchen. Neben der Suche nach der perfekten Location bieten wir außerdem den Service des Teilnehmer-Management und der Rechnungsabwicklung an. Deine Rolle Als Team Lead Client Se",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/eventinc-gmbh/team-lead-client-services-mensch-vertragskunden-hamburg-448766",
+   "url": "https://www.arbeitnow.com/jobs/companies/eventinc-gmbh/team-lead-client-services-mensch-vertragskunden-hamburg-448766"
+  },
+  {
+   "id": "sy-a56ac943db6519dc8396",
+   "tags": [],
+   "title": "Vertriebsmitarbeiter Außendienst Bereich Kfz-Werkstatttechnik (m/w/d) - Göhler GmbH & Co. KG, Anlagentechnik",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Jobbeschreibung Sie sind gerne unterwegs, arbeiten nah am Kunden und verstehen es, nachhaltige Beziehungen aufzubauen? Mit Ihrem technischen Verständnis, Ihrer Beratungskompetenz und Ihrem Blick für die Bedürfnisse des Kunden suchen wir für unser Team genau Sie als Vertriebsmitarbeiter Außendienst B",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gohler-gmbh-co-kg-anlagentechnik/vertriebsmitarbeiter-aussendienst-bereich-kfz-werkstatttechnik-hosbach-410587",
+   "url": "https://www.arbeitnow.com/jobs/companies/gohler-gmbh-co-kg-anlagentechnik/vertriebsmitarbeiter-aussendienst-bereich-kfz-werkstatttechnik-hosbach-410587"
+  },
+  {
+   "id": "sy-fc397cdd4b7c71dbc731",
+   "tags": [
+    "medical"
+   ],
+   "title": "Werkstudent (m/w/d) Recruiting / Talent Acquisition - Bredehorst Clinical Medical Management",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Deine Aufgaben Aktive Unterstützung im gesamten Recruiting-Prozess – von der Stellenausschreibung bis zur Einstellung Erstellung und Veröffentlichung von Stellenanzeigen auf relevanten Jobplattformen und Social Media Sichtung und Vorauswahl eingehender Bewerbungen unter Berücksichtigung definierter ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bredehorst-clinical-medical-management/werkstudent-recruiting-talent-acquisition-dusseldorf-25517",
+   "url": "https://www.arbeitnow.com/jobs/companies/bredehorst-clinical-medical-management/werkstudent-recruiting-talent-acquisition-dusseldorf-25517"
+  },
+  {
+   "id": "sy-9f942c32d0fcc50346e6",
+   "tags": [
+    "it"
+   ],
+   "title": "Tech Lead Grower Experience (m/w/d) - Bridgemaker GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Über die Position Gestalte mit uns die digitale Infrastruktur des europäischen Gartenbaus Connected Growers entwickelt June - die Plattform, über die Erzeuger, B2B Käufer und Vermarkter effizient zusammenarbeiten. Wir ersetzen fragmentierte Prozesse durch moderne Software und schaffen eine gemeinsam",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bridgemaker-gmbh/tech-lead-grower-experience-berlin-471949",
+   "url": "https://www.arbeitnow.com/jobs/companies/bridgemaker-gmbh/tech-lead-grower-experience-berlin-471949"
+  },
+  {
+   "id": "sy-49d95f651367b4980f31",
+   "tags": [],
+   "title": "Senior AI Architect & Consultant (m/w/d) - Mayflower GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Wer wir sind Die Mayflower GmbH baut Individualsoftware mit Fokus auf Generative AI – seit 1998 inhabergeführt. Wir bringen komplette AI-Infrastrukturen in Produktion: Model-Serving, Agent-Gateways, Chat und Voice – direkt in der Umgebung des Kunden. Dich erwartet ein agiles Arbeitsumfeld mit echter",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/senior-ai-architect-consultant-munich-282169",
+   "url": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/senior-ai-architect-consultant-munich-282169"
+  },
+  {
+   "id": "sy-7740eaec93a2967a9ece",
+   "tags": [],
+   "title": "Senior AI Architect & Consultant (m/w/d) - Mayflower GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Wer wir sind Die Mayflower GmbH baut Individualsoftware mit Fokus auf Generative AI – seit 1998 inhabergeführt. Wir bringen komplette AI-Infrastrukturen in Produktion: Model-Serving, Agent-Gateways, Chat und Voice – direkt in der Umgebung des Kunden. Dich erwartet ein agiles Arbeitsumfeld mit echter",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/senior-ai-architect-consultant-wurzburg-257272",
+   "url": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/senior-ai-architect-consultant-wurzburg-257272"
+  },
+  {
+   "id": "sy-375a22ca6fa894c21846",
+   "tags": [
+    "it"
+   ],
+   "title": "Tech Lead Marketplace Experience (m/w/d) - Bridgemaker GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Über die Position Gestalte mit uns die digitale Infrastruktur des europäischen Gartenbaus Connected Growers entwickelt June - die Plattform, über die Erzeuger, B2B Käufer und Vermarkter effizient zusammenarbeiten. Wir ersetzen fragmentierte Prozesse durch moderne Software und schaffen eine gemeinsam",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bridgemaker-gmbh/tech-lead-marketplace-experience-berlin-450296",
+   "url": "https://www.arbeitnow.com/jobs/companies/bridgemaker-gmbh/tech-lead-marketplace-experience-berlin-450296"
+  },
+  {
+   "id": "sy-b021474575a62a5dbaa6",
+   "tags": [
+    "it"
+   ],
+   "title": "Product Engineer (m/w/d) - Buying Labs",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Unternehmensbeschreibung \"Buying Labs is the leading global partner for sourcing and distributing premium consumer goods!\" Wir suchen einen Product Engineer (m/w/d) zur Verstärkung unseres Tech-Teams bei Buying Labs - idealerweise am Standort Hamburg oder, wenn es fachlich und persönlich gut passt, ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/buying-labs/product-engineer-hamburg-65201",
+   "url": "https://www.arbeitnow.com/jobs/companies/buying-labs/product-engineer-hamburg-65201"
+  },
+  {
+   "id": "sy-08f4be606cbce8a15ba2",
+   "tags": [
+    "it"
+   ],
+   "title": "Product Engineer (m/f/d) - Buying Labs",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Our Company \"Buying Labs is the leading global partner for sourcing and distributing premium consumer goods!\" We're looking for a Product Engineer (m/f/d) to join our Tech team at Buying Labs ideally based in Hamburg or remotely for the right fit. In this role, you'll combine deep technical skill wi",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/buying-labs/product-engineer-hamburg-472453",
+   "url": "https://www.arbeitnow.com/jobs/companies/buying-labs/product-engineer-hamburg-472453"
+  },
+  {
+   "id": "sy-09321857735522f7577b",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Software Engineer (m/f/d) - Solactive AG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Company Description Since its creation in 2007 in the financial city of Frankfurt am Main, Solactive AG has grown to one of the key players in the indexing space. The German multi-asset index provider focusses on tailor-made indices, offering to its clients a faster service, with greater flexibility",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/solactive-ag/staff-software-engineer-berlin-98899",
+   "url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/staff-software-engineer-berlin-98899"
+  },
+  {
+   "id": "sy-4a6814309adc2985c955",
+   "tags": [],
+   "title": "Governance & ICT Risk Manager - Forteil GmbH - bonify",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About us Join bonify, Germany’s leading platform for credit scoring and financial management. We are on the mission to revolutionize the FinTech industry and make the credit score and financial data available and transparent for our users. We are looking for a Governance & ICT Risk Manager with stro",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/forteil-gmbh-bonify/governance-ict-risk-manager-berlin-213266",
+   "url": "https://www.arbeitnow.com/jobs/companies/forteil-gmbh-bonify/governance-ict-risk-manager-berlin-213266"
+  },
+  {
+   "id": "sy-92b4c411da245e2e8d81",
+   "tags": [],
+   "title": "Community Manager:in (Digital Content / Influencer / Creator) - VF Nutrition GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Jobbeschreibung Hey! Wir sind vly – ein innovatives FoodTech-Startup aus Berlin, das die Lebensmittelindustrie revolutioniert. Unser Ziel: Gesunde, pflanzliche Milchalternativen, die nicht nur dir guttun, sondern auch unserem Planeten. Nach jahrelanger Forschung haben wir Produkte entwickelt, die de",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vf-nutrition-gmbh/community-managerin-digital-content-influencer-creator-berlin-41881",
+   "url": "https://www.arbeitnow.com/jobs/companies/vf-nutrition-gmbh/community-managerin-digital-content-influencer-creator-berlin-41881"
+  },
+  {
+   "id": "sy-cbc566178ccbfc6490dc",
+   "tags": [],
+   "title": "Product Marketing & Brand Manager (Mensch) - Eventinc GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Worum gehts? Event Inc stellt sich als AI-First-Plattform für Events, Meetings und Hotels neu auf, und dafür braucht es eine klare Stimme. Als Product Marketing & Brand Manager gestaltest du mit, wie wir uns positionieren und wie unsere Marke bei Kunden, Partnern und Investoren wirkt. Du berichtest ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/eventinc-gmbh/product-marketing-brand-manager-mensch-hamburg-278401",
+   "url": "https://www.arbeitnow.com/jobs/companies/eventinc-gmbh/product-marketing-brand-manager-mensch-hamburg-278401"
+  },
+  {
+   "id": "sy-d0db8668dbc736d9a899",
+   "tags": [],
+   "title": "Data Analyst (Mensch) mit dem Schwerpunkt Go-to-Market & Insights - Eventinc GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Worum gehts? Bei Event Inc wollen wir Entscheidungen konsequent auf Basis von Daten treffen. Das gilt von der Go-to-Market-Strategie bis zur Conversion-Optimierung, in Marketing, Sales und Product. Mit dir bündeln wir die Analysekompetenz an einer Stelle und schaffen eine gemeinsame Datenbasis, auf ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/eventinc-gmbh/data-analyst-mensch-mit-dem-schwerpunkt-go-to-market-insights-hamburg-101347",
+   "url": "https://www.arbeitnow.com/jobs/companies/eventinc-gmbh/data-analyst-mensch-mit-dem-schwerpunkt-go-to-market-insights-hamburg-101347"
+  },
+  {
+   "id": "sy-8d5812dbe82312d108f9",
+   "tags": [],
+   "title": "Senior Performance Marketing Manager für Meta & Google Ads (m/w/d) - ADMKRS GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Deine Mission Kurz vorab: Diese Stelle richtet sich an Leute mit echter Erfahrung. Du steuerst seit mindestens drei Jahren eigenverantwortlich Werbebudgets auf Meta und Google und hast zuletzt mindestens 50.000 Euro im Monat selbst verantwortet. Wenn das auf dich zutrifft und du Lust auf Tempo und V",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/admkrs-gmbh/senior-performance-marketing-manager-fur-meta-google-ads-munich-256475",
+   "url": "https://www.arbeitnow.com/jobs/companies/admkrs-gmbh/senior-performance-marketing-manager-fur-meta-google-ads-munich-256475"
+  },
+  {
+   "id": "sy-cc230707bc426a97d142",
+   "tags": [],
+   "title": "HR Generalist (m/w/d) - Blickfeld GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Rolle Wir suchen einen HR Generalist (m/w/d) mit Sitz in München, der die Mitarbeitenden und Führungskräfte von Blickfeld und Senstar in ganz Europa betreut. Du berichtest an die Vice President Human Resources der Senstar Corporation, wirst Teil eines kollegialen, globalen HR-Teams und prägst die ge",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/blickfeld-gmbh/hr-generalist-munich-113902",
+   "url": "https://www.arbeitnow.com/jobs/companies/blickfeld-gmbh/hr-generalist-munich-113902"
+  },
+  {
+   "id": "sy-655d71478a073da1e237",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Software Engineer (d/f/m) - samedi GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "What do you actually do as a... … Senior Software Engineer ? You are responsible for writing high-quality code following solid engineering principles and best practices. By reviewing the code of engineers at various seniority levels, you ensure that only top-notch code makes it to production. You ac",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/senior-software-engineer-berlin-214911",
+   "url": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/senior-software-engineer-berlin-214911"
+  },
   {
    "id": "sy-87d170421e3bf6618b18",
    "tags": [],
