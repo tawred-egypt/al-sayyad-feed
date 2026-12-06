@@ -1,7 +1,366 @@
 {
- "generatedAt": "2026-12-06T11:51:19.929Z",
+ "generatedAt": "2026-12-06T12:58:32.719Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-506e2dfab4a86d758738",
+   "tags": [
+    "it"
+   ],
+   "title": "Site Reliability Engineer (AWS & GCP) - Miratech",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small p",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+   "url": "https://remoteok.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618"
+  },
+  {
+   "id": "sy-9c3fffcaa36418234623",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Back-End Java Engineer (CX domain) - Miratech",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small p",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619"
+  },
+  {
+   "id": "sy-0b06b9882213b109883d",
+   "tags": [],
+   "title": "Amazon PPC & Brand Manager - GNO Partners",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Senior Amazon Brand Manager (FullâTime, Remote) GNO Partners is hiring experienced Amazon Brand Managers to own endâtoâend growth for 7â and 8âfigure Amazon brands. About GNO Partners Founded by Gal and Ouriel - operators who built two 7âfigure Amazon brands from scratch and exited them ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-amazon-ppc-brand-manager-gno-partners-1138620",
+   "url": "https://remoteok.com/remote-jobs/remote-amazon-ppc-brand-manager-gno-partners-1138620"
+  },
+  {
+   "id": "sy-c3f3edfca43901589246",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff+ Software Engineer, Privacy - Anthropic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working tog",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167700-staff-software-engineer-privacy",
+   "url": "https://jobicy.com/jobs/167700-staff-software-engineer-privacy"
+  },
+  {
+   "id": "sy-5c00429298026e185796",
+   "tags": [],
+   "title": "Product Manager, Core - XBOW",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Product Manager, Core You'll own core capabilities XBOW customers rely on: how they configure security tests and set scope and how results and reports explain what XBOW did. As the product grows, you'll improve the defaults, validation and product concepts these capabilities depend on, and make sure",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167701-product-manager-core",
+   "url": "https://jobicy.com/jobs/167701-product-manager-core"
+  },
+  {
+   "id": "sy-dd845085e5074419de8d",
+   "tags": [
+    "it"
+   ],
+   "title": "Associate Forward Deployed Engineer (FDE) - Databricks",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "CSQ427R44 As an Associate Forward Deployed Engineer (FDE) at Databricks, you'll be in a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. You'll work directly with enterprise customers to build and productionize Data & AI solutions on the D",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167702-associate-forward-deployed-engineer-fde",
+   "url": "https://jobicy.com/jobs/167702-associate-forward-deployed-engineer-fde"
+  },
+  {
+   "id": "sy-01470c81b4d1337e45b1",
+   "tags": [],
+   "title": "Financial Crime Lead - Finary",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "What is Finary?Money is broken: most people’s wealth sits in products they did not choose, with fees they cannot see. We are putting a private banker in everyone’s pocket, with the same quality of advice for a €10K saver and a €10M client. Mounir launched Finary in 2021, and more than 1M people now ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167703-financial-crime-lead",
+   "url": "https://jobicy.com/jobs/167703-financial-crime-lead"
+  },
+  {
+   "id": "sy-5359d8ef9fbae19be3df",
+   "tags": [],
+   "title": "Customer Success Director - Univeris",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Location Requirement: Mexico City, Mexico This position is based in Mexico City and is intended for candidates currently residing in Mexico City or the surrounding metropolitan area. While the role is primarily home-based, the successful candidate must be locally based to support client meetings, in",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167704-customer-success-director-3",
+   "url": "https://jobicy.com/jobs/167704-customer-success-director-3"
+  },
+  {
+   "id": "sy-a225ac258af59433242e",
+   "tags": [],
+   "title": "Large Enterprise Sales Director, Spain - Semperis",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "At Semperis, our mission is to be a Force for Good. Starting with being a great place to work. We believe that when people feel valued, supported, and empowered, they do their best work. That’s why we focus on creating an employee experience rooted in purpose, growth, and balance. Semperis has been ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167705-large-enterprise-sales-director-spain-2",
+   "url": "https://jobicy.com/jobs/167705-large-enterprise-sales-director-spain-2"
+  },
+  {
+   "id": "sy-c05000e3a9902a807543",
+   "tags": [
+    "construction"
+   ],
+   "title": "Account Manager, Mexico - Palmstreet",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Palmstreet: Palmstreet is a community-obsessed live shopping platform connecting over 2 million passionate collectors and sellers. Started in 2020, we have grown into one of the largest live shopping platform in the US, featuring 1000+ daily live streams. Backed by leading Silicon Valley inves",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167706-account-manager-mexico-2",
+   "url": "https://jobicy.com/jobs/167706-account-manager-mexico-2"
+  },
+  {
+   "id": "sy-c72cb5b86ed89c65d972",
+   "tags": [],
+   "title": "Senior Production/Studio Designer (Part-Time) - Advertising - Truelogic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their dig",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167707-senior-production-studio-designer-part-time-advertising",
+   "url": "https://jobicy.com/jobs/167707-senior-production-studio-designer-part-time-advertising"
+  },
+  {
+   "id": "sy-0614964f4ae3850f8c9f",
+   "tags": [],
+   "title": "Legal Engineer, Mexico - Harvey",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generation",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167708-legal-engineer-mexico",
+   "url": "https://jobicy.com/jobs/167708-legal-engineer-mexico"
+  },
+  {
+   "id": "sy-2fbc562db01767b515a4",
+   "tags": [],
+   "title": "Senior AI & ML Engineer - AML Search Quality - SEON",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "SEON is the command center for fraud prevention and AML compliance, helping thousands of companies worldwide stop fraud, reduce risk and protect revenue. Powered by 900+ real-time, first-party data signals, SEON enriches customer profiles, flags suspicious behavior and streamlines compliance workflo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167709-senior-ai-ml-engineer-aml-search-quality",
+   "url": "https://jobicy.com/jobs/167709-senior-ai-ml-engineer-aml-search-quality"
+  },
+  {
+   "id": "sy-48c8d16a3dfe8ba55f71",
+   "tags": [
+    "packaging",
+    "textiles"
+   ],
+   "title": "3D Design & Implementation Specialist, CLO - CLO Virtual Fashion",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "CLO Virtual Fashion is the creator of CLO and Marvelous Designer, the top 3D garment design programs used in fashion, film, and game development. With over two decades of research and development in accurate garment simulation, CLO Virtual Fashion's mission is to empower users at every step of the g",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167710-3d-design-implementation-specialist-clo",
+   "url": "https://jobicy.com/jobs/167710-3d-design-implementation-specialist-clo"
+  },
+  {
+   "id": "sy-f02891e392221b796184",
+   "tags": [],
+   "title": "AR & Collections Associate - Mexico (Temporary role) - JumpCloud",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About JumpCloud® JumpCloud® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, secure",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167711-ar-collections-associate-mexico-temporary-role",
+   "url": "https://jobicy.com/jobs/167711-ar-collections-associate-mexico-temporary-role"
+  },
+  {
+   "id": "sy-d41f4856a99d35ca6aad",
+   "tags": [
+    "it"
+   ],
+   "title": "Forward Deployed Engineer - Databricks",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "CSQ128R152 About the Team The Forward Deployed Engineering (FDE) team is a highly specialized, customer-facing software engineering team at Databricks. We work with Databricks most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions. This team is the rig",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167713-forward-deployed-engineer-17",
+   "url": "https://jobicy.com/jobs/167713-forward-deployed-engineer-17"
+  },
+  {
+   "id": "sy-d700e2f1a2ecc6dea516",
+   "tags": [
+    "it"
+   ],
+   "title": "AI Product Engineer - Finary",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "What is Finary?Money is broken: most people’s wealth sits in products they did not choose, with fees they cannot see. We are putting a private banker in everyone’s pocket, with the same quality of advice for a €10K saver and a €10M client. Mounir launched Finary in 2021, and more than 1M people now ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167714-ai-product-engineer-2",
+   "url": "https://jobicy.com/jobs/167714-ai-product-engineer-2"
+  },
+  {
+   "id": "sy-5fdec13fee03c6f90aa4",
+   "tags": [],
+   "title": "Product Owner - Univeris",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Location Requirement: Mexico This position is based in Mexico and is intended for candidates currently residing in Mexico or the surrounding metropolitan area. Please note: This role requires professional fluency in both English and Spanish (written and spoken), as you will regularly collaborate wit",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167715-product-owner-5",
+   "url": "https://jobicy.com/jobs/167715-product-owner-5"
+  },
+  {
+   "id": "sy-33ceff0a5236cc5bf486",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Security Engineer - SEON",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "SEON is the command center for fraud prevention and AML compliance, helping thousands of companies worldwide stop fraud, reduce risk and protect revenue. Powered by 900+ real-time, first-party data signals, SEON enriches customer profiles, flags suspicious behavior and streamlines compliance workflo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167716-senior-security-engineer-7",
+   "url": "https://jobicy.com/jobs/167716-senior-security-engineer-7"
+  },
+  {
+   "id": "sy-b0b62ea5ed24d229380e",
+   "tags": [],
+   "title": "Channel Account Manager, MSP - Mexico - JumpCloud",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About JumpCloud® JumpCloud® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, secure",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167717-channel-account-manager-msp-mexico",
+   "url": "https://jobicy.com/jobs/167717-channel-account-manager-msp-mexico"
+  },
+  {
+   "id": "sy-50c69131e6e20364f1c8",
+   "tags": [
+    "it"
+   ],
+   "title": "AI/ML Engineer - Melotech",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Who we are Melotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide. Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167718-ai-ml-engineer",
+   "url": "https://jobicy.com/jobs/167718-ai-ml-engineer"
+  },
+  {
+   "id": "sy-f2674a85dc32b3acb9e6",
+   "tags": [],
+   "title": "Growth Manager - Melotech",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Who we are Melotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide. Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167724-growth-manager-2",
+   "url": "https://jobicy.com/jobs/167724-growth-manager-2"
+  },
+  {
+   "id": "sy-05bf3d05ddd53ed439ab",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Payment Partnerships Manager / Associate Director - BTSE",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "DGTL is a specialized service provider dedicated to delivering a full spectrum of front-office and back-office support solutions, each of which are tailored to the unique needs of global financial technology firms. DGTL is engaged by BTSE Group to offer several key positions, enabling the delivery o",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167725-payment-partnerships-manager-associate-director",
+   "url": "https://jobicy.com/jobs/167725-payment-partnerships-manager-associate-director"
+  },
+  {
+   "id": "sy-fec42be51d68c27e090b",
+   "tags": [],
+   "title": "Legal Engineer (Transactional or In-house) - Harvey",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generation",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167726-legal-engineer-transactional-or-in-house",
+   "url": "https://jobicy.com/jobs/167726-legal-engineer-transactional-or-in-house"
+  },
   {
    "id": "sy-bf9209e3d70b1767db51",
    "tags": [],
