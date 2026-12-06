@@ -1,7 +1,168 @@
 {
- "generatedAt": "2026-12-06T17:48:05.120Z",
+ "generatedAt": "2026-12-06T18:52:29.417Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-2ace6471cb45d8996e88",
+   "tags": [
+    "chemicals",
+    "construction",
+    "it"
+   ],
+   "title": "Customer Success Manager (Europe) - Valdera",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Valdera Every physical product you touch starts with raw materials & chemicals that someone has to find, qualify, and buy. The soap you wash your hands with, the laptop you’re looking at right now, and even the concrete sidewalk under your feet. That’s a $6T industry. Most of it still runs on ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167773-customer-success-manager-europe-2",
+   "url": "https://jobicy.com/jobs/167773-customer-success-manager-europe-2"
+  },
+  {
+   "id": "sy-5d18d43ae87796b4f254",
+   "tags": [
+    "it"
+   ],
+   "title": "Partner Executive - Rithum",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Rithum™ is the world’s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers, enabling them to accelerate growth, optimise operations across channels, scale ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167774-partner-executive",
+   "url": "https://jobicy.com/jobs/167774-partner-executive"
+  },
+  {
+   "id": "sy-d4ef075b3b4ba3b78862",
+   "tags": [
+    "construction"
+   ],
+   "title": "Financial Data Sales Associate, APAC - Databento",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "The financial industry is growing at a record pace, but our data providers are still stuck in the past — with cumbersome onboarding processes, complicated APIs, slow infrastructure, and expensive licensing costs. Databento is the market data platform for modern finance. The company provides real-tim",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167775-financial-data-sales-associate-apac",
+   "url": "https://jobicy.com/jobs/167775-financial-data-sales-associate-apac"
+  },
+  {
+   "id": "sy-51074b023ccbeee73546",
+   "tags": [],
+   "title": "Federal Government Sales Account Manager -Canberra - SolarWinds",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "At SolarWinds, we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help customers accelerate business transformation with simple, powerful, and secure solutions.",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167776-federal-government-sales-account-manager-canberra",
+   "url": "https://jobicy.com/jobs/167776-federal-government-sales-account-manager-canberra"
+  },
+  {
+   "id": "sy-369df80c20c50355888d",
+   "tags": [
+    "machinery",
+    "construction",
+    "it"
+   ],
+   "title": "Senior Backend Engineer - Teleport",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Teleport Don't wait for the future of infrastructure. Be part of it. Teleport is the AI Infrastructure Identity Company. We're solving one of the hardest problems in security: giving every human, machine, workload, and AI agent a cryptographically secured identity, improving engineering veloci",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167777-senior-backend-engineer-20",
+   "url": "https://jobicy.com/jobs/167777-senior-backend-engineer-20"
+  },
+  {
+   "id": "sy-8957ab88fef9b0590cb7",
+   "tags": [
+    "chemicals",
+    "construction",
+    "it"
+   ],
+   "title": "Senior Manager, Value Creation (Europe) - Valdera",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Valdera Every physical product you touch starts with raw materials & chemicals that someone has to find, qualify, and buy. The soap you wash your hands with, the laptop you’re looking at right now, and even the concrete sidewalk under your feet. That’s a $6T industry. Most of it still runs on ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167778-senior-manager-value-creation-europe",
+   "url": "https://jobicy.com/jobs/167778-senior-manager-value-creation-europe"
+  },
+  {
+   "id": "sy-123a4c2e959e2545865e",
+   "tags": [
+    "construction"
+   ],
+   "title": "Technical Support Engineer (L1/Frontline Support), APAC - Databento",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "The financial industry is growing at a record pace, but our data providers are still stuck in the past — with cumbersome onboarding processes, complicated APIs, slow infrastructure, and expensive licensing costs. Databento is the market data platform for modern finance. The company provides real-tim",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167779-technical-support-engineer-l1-frontline-support-apac",
+   "url": "https://jobicy.com/jobs/167779-technical-support-engineer-l1-frontline-support-apac"
+  },
+  {
+   "id": "sy-0c47609e713de5ffea6a",
+   "tags": [],
+   "title": "Senior Account Manager -Federal Government Sales Australia - SolarWinds",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "At SolarWinds, we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help customers accelerate business transformation with simple, powerful, and secure solutions.",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167780-senior-account-manager-federal-government-sales-australia",
+   "url": "https://jobicy.com/jobs/167780-senior-account-manager-federal-government-sales-australia"
+  },
+  {
+   "id": "sy-786c4da409a0c4fe72cf",
+   "tags": [
+    "machinery",
+    "construction"
+   ],
+   "title": "Site Reliability Engineer (Forward Deployed) - Teleport",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Teleport Don't wait for the future of infrastructure. Be part of it. Teleport is the AI Infrastructure Identity Company. We're solving one of the hardest problems in security: giving every human, machine, workload, and AI agent a cryptographically secured identity, improving engineering veloci",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167781-site-reliability-engineer-forward-deployed",
+   "url": "https://jobicy.com/jobs/167781-site-reliability-engineer-forward-deployed"
+  },
+  {
+   "id": "sy-08fd947a525bc9af7c21",
+   "tags": [],
+   "title": "Solutions Architect - SolarWinds",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "At SolarWinds, we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help customers accelerate business transformation with simple, powerful, and secure solutions.",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167782-solutions-architect-6",
+   "url": "https://jobicy.com/jobs/167782-solutions-architect-6"
+  },
   {
    "id": "sy-f5263656ad6ea8913328",
    "tags": [
