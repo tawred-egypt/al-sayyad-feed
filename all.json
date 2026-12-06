@@ -1,7 +1,590 @@
 {
- "generatedAt": "2026-12-06T10:55:01.561Z",
+ "generatedAt": "2026-12-06T11:51:19.929Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-bf9209e3d70b1767db51",
+   "tags": [],
+   "title": "Associate Distinguished Engineer - SAP Architect (S/4HANA Transformations) - Nagarro",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-05",
+   "deadline": "",
+   "summary": "Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts a",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616",
+   "url": "https://remoteok.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616"
+  },
+  {
+   "id": "sy-611d5a0af17aaaecd075",
+   "tags": [],
+   "title": "Legal Engineer - Harvey",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generation",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167719-legal-engineer-3",
+   "url": "https://jobicy.com/jobs/167719-legal-engineer-3"
+  },
+  {
+   "id": "sy-322bef9b4b9133201187",
+   "tags": [],
+   "title": "Chief of Staff, Office of the CTO - Mexico - JumpCloud",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About JumpCloud® JumpCloud® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, secure",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167720-chief-of-staff-office-of-the-cto-mexico",
+   "url": "https://jobicy.com/jobs/167720-chief-of-staff-office-of-the-cto-mexico"
+  },
+  {
+   "id": "sy-b2480787d374a897bd5d",
+   "tags": [],
+   "title": "Product Engineer - Melotech",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Who we are Melotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide. Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167721-product-engineer-4",
+   "url": "https://jobicy.com/jobs/167721-product-engineer-4"
+  },
+  {
+   "id": "sy-ff74f743eb63ed71f8e5",
+   "tags": [],
+   "title": "Mid-Market Customer Success Manager (LATAM - Spanish Speaking) - Harvey",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generation",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167722-mid-market-customer-success-manager-latam-spanish-speaking",
+   "url": "https://jobicy.com/jobs/167722-mid-market-customer-success-manager-latam-spanish-speaking"
+  },
+  {
+   "id": "sy-bd47427c86d8a3683326",
+   "tags": [],
+   "title": "Customer Support Engineer, Tier 1 (MacOS and MDM) - Mexico - JumpCloud",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About JumpCloud® JumpCloud® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, secure",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167723-customer-support-engineer-tier-1-macos-and-mdm-mexico",
+   "url": "https://jobicy.com/jobs/167723-customer-support-engineer-tier-1-macos-and-mdm-mexico"
+  },
+  {
+   "id": "sy-d5c1812eb335638c8628",
+   "tags": [],
+   "title": "Customer Support Engineer, Tier 1 (Windows) - Brazil - JumpCloud",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About JumpCloud® JumpCloud® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, secure",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167727-customer-support-engineer-tier-1-windows-brazil",
+   "url": "https://jobicy.com/jobs/167727-customer-support-engineer-tier-1-windows-brazil"
+  },
+  {
+   "id": "sy-5ce9d09504388aecd444",
+   "tags": [],
+   "title": "Founding Head of Brand - Melotech",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Who we are Melotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide. Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167728-founding-head-of-brand",
+   "url": "https://jobicy.com/jobs/167728-founding-head-of-brand"
+  },
+  {
+   "id": "sy-909c0b190ddad4b2d31a",
+   "tags": [
+    "it"
+   ],
+   "title": "Content Developer - CentralReach",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "CentralReach is a leading provider of autism and IDD care software for Applied Behavior Analysis (ABA), multidisciplinary therapy, and special education. Trusted by more than 200,000 users, we enable therapy providers, educators, and employers to scale the way they deliver ABA and related therapies ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167729-content-developer",
+   "url": "https://jobicy.com/jobs/167729-content-developer"
+  },
+  {
+   "id": "sy-920539b179a1d1d4d564",
+   "tags": [],
+   "title": "Senior Quality Assurance Engineer - Trading 212",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "OUR MISSION IS TO ENABLE EVERYONE TO BUILD WEALTH We reinvent how trading and investing work by creating exceptional products people love. Fostering a culture of excellence and high velocity is the key to our success. Today, we serve over 7 million clients, with more than €60 billion in assets under",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167730-senior-quality-assurance-engineer",
+   "url": "https://jobicy.com/jobs/167730-senior-quality-assurance-engineer"
+  },
+  {
+   "id": "sy-038a5e4e3679b24318d8",
+   "tags": [],
+   "title": "Applied Data Scientist - Cresta",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167732-applied-data-scientist",
+   "url": "https://jobicy.com/jobs/167732-applied-data-scientist"
+  },
+  {
+   "id": "sy-2b148ca709dadaa77c64",
+   "tags": [
+    "medical"
+   ],
+   "title": "Sales Director - Site Partnerships - Inato",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Who We Are Inato is a Tech for Good company striving to bring clinical research to each and every patient, regardless of who they are or where they live. To do this, we’ve built an AI-powered platform that changes how pharmaceutical companies and doctors around the world collaborate to bring medical",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167733-sales-director-site-partnerships",
+   "url": "https://jobicy.com/jobs/167733-sales-director-site-partnerships"
+  },
+  {
+   "id": "sy-0c0b6b889ebc412fb1ca",
+   "tags": [],
+   "title": "Senior Product Manager - Trading 212",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Our mission is to enable everyone to build wealth We reinvent how trading and investing work by creating exceptional products people love. Fostering a culture of excellence and high velocity is the key to our success. Тoday, we serve over 6 million clients, with more than €38 billion in assets under",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167734-senior-product-manager-22",
+   "url": "https://jobicy.com/jobs/167734-senior-product-manager-22"
+  },
+  {
+   "id": "sy-a39341ffbd38e9dfe6d2",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Enterprise Account Executive, Networks - Motive",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system. Combi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167735-enterprise-account-executive-networks",
+   "url": "https://jobicy.com/jobs/167735-enterprise-account-executive-networks"
+  },
+  {
+   "id": "sy-74fb50a8f4e3ff0e0986",
+   "tags": [
+    "it"
+   ],
+   "title": "Marketing Engineer (AI Agents) - Cresta",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167736-marketing-engineer-ai-agents",
+   "url": "https://jobicy.com/jobs/167736-marketing-engineer-ai-agents"
+  },
+  {
+   "id": "sy-0cbf052c4848971c663d",
+   "tags": [
+    "medical"
+   ],
+   "title": "Head of Demand Generation & ABM - Inato",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Who We Are Inato is a Tech for Good company striving to bring clinical research to each and every patient, regardless of who they are or where they live. To do this, we’ve built an AI-powered platform that changes how pharmaceutical companies and doctors around the world collaborate to bring medical",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167737-head-of-demand-generation-abm",
+   "url": "https://jobicy.com/jobs/167737-head-of-demand-generation-abm"
+  },
+  {
+   "id": "sy-c590ef9bd6ff4f223491",
+   "tags": [],
+   "title": "AML & Financial Crime Manager - Trading 212",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Our mission is to enable everyone to build wealth We reinvent how trading and investing work by creating exceptional products people love. Fostering a culture of excellence and high velocity is the key to our success. Тoday, we serve over 7 million clients, with more than €38 billion in assets under",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167738-aml-financial-crime-manager",
+   "url": "https://jobicy.com/jobs/167738-aml-financial-crime-manager"
+  },
+  {
+   "id": "sy-20a8a3a1569bf52e5bab",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Data Analyst II - Motive",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system. Combi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167731-data-analyst-ii",
+   "url": "https://jobicy.com/jobs/167731-data-analyst-ii"
+  },
+  {
+   "id": "sy-ae74c1150121fe856691",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Full Stack Engineer - Conversation Intelligence - Cresta",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167740-senior-full-stack-engineer-conversation-intelligence",
+   "url": "https://jobicy.com/jobs/167740-senior-full-stack-engineer-conversation-intelligence"
+  },
+  {
+   "id": "sy-ffabb779cbe38d829498",
+   "tags": [],
+   "title": "Director of Paid Media - Expressable",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Director of Paid Media Status: Full-Time Exempt | Direct Hire Base Salary starting at $175,000 Location: remote We're a fast-growing, fully remote organization on a mission to make a real difference — and we know our people make that possible. As we scale, we're adding a high-ownership, high-impact ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167743-director-of-paid-media",
+   "url": "https://jobicy.com/jobs/167743-director-of-paid-media"
+  },
+  {
+   "id": "sy-9cb521fc8a800698402f",
+   "tags": [],
+   "title": "Director, Patient Marketing - Mineralys Therapeutics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "“Mineralys Therapeutics is a clinical-stage biopharmaceutical company focused on developing medicines to target hypertension and related comorbidities such as chronic kidney disease (CKD), obstructive sleep apnea (OSA) and other diseases driven by dysregulated aldosterone. Its initial product candid",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167744-director-patient-marketing",
+   "url": "https://jobicy.com/jobs/167744-director-patient-marketing"
+  },
+  {
+   "id": "sy-ce406375a76e48eac6dc",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Infrastructure Engineer/SRE - Cresta",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167746-senior-infrastructure-engineer-sre",
+   "url": "https://jobicy.com/jobs/167746-senior-infrastructure-engineer-sre"
+  },
+  {
+   "id": "sy-a2f0af69662fa0a78ab4",
+   "tags": [],
+   "title": "Sales Development Representative - Virginia - Expressable",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Sales Development Representative - VirginiaStatus: Full-Time Exempt | Direct Hire Pay: $70,000-$85,000 annually (plus bonus/commissions) Location: Remote, based in Virginia, with regular territory travel We're a fast-growing, fully remote organization on a mission to make a real difference — and we ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167748-sales-development-representative-virginia",
+   "url": "https://jobicy.com/jobs/167748-sales-development-representative-virginia"
+  },
+  {
+   "id": "sy-a31175fcca40a5d5a94b",
+   "tags": [],
+   "title": "Regional Sales Director - Upstate NY - Mineralys Therapeutics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "“Mineralys Therapeutics is a clinical-stage biopharmaceutical company focused on developing medicines to target hypertension and related comorbidities such as chronic kidney disease (CKD), obstructive sleep apnea (OSA) and other diseases driven by dysregulated aldosterone. Its initial product candid",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167749-regional-sales-director-upstate-ny",
+   "url": "https://jobicy.com/jobs/167749-regional-sales-director-upstate-ny"
+  },
+  {
+   "id": "sy-025b2aaec856f7f9eda0",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Senior Machine Learning Engineer - Cresta",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167751-senior-machine-learning-engineer-4",
+   "url": "https://jobicy.com/jobs/167751-senior-machine-learning-engineer-4"
+  },
+  {
+   "id": "sy-9e95571fcc94558b2a48",
+   "tags": [
+    "medical"
+   ],
+   "title": "Speech-Language Pathologist (100% Remote) - Expressable",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "100% remote | W2 employment | $40 - $58/hour | Flexible Scheduling (It is required to hold a state license in any of our key markets (or be open to obtaining that license.) Welcome to Expressable! We’re an SLP-founded company on a mission to expand access to family-led online speech therapy. We beli",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167753-speech-language-pathologist-100-remote",
+   "url": "https://jobicy.com/jobs/167753-speech-language-pathologist-100-remote"
+  },
+  {
+   "id": "sy-df338d652fa948c5e4c3",
+   "tags": [
+    "medical"
+   ],
+   "title": "Senior Director, Analytical Sciences - Mineralys Therapeutics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "“Mineralys Therapeutics is a clinical-stage biopharmaceutical company focused on developing medicines to target hypertension and related comorbidities such as chronic kidney disease (CKD), obstructive sleep apnea (OSA) and other diseases driven by dysregulated aldosterone. Its initial product candid",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167754-senior-director-analytical-sciences",
+   "url": "https://jobicy.com/jobs/167754-senior-director-analytical-sciences"
+  },
+  {
+   "id": "sy-182295ecb164c77e7127",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Mobile Software Engineer - Android & iOS - Cresta",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167756-senior-mobile-software-engineer-android-ios",
+   "url": "https://jobicy.com/jobs/167756-senior-mobile-software-engineer-android-ios"
+  },
+  {
+   "id": "sy-480b2fe8a5c9aef5395c",
+   "tags": [],
+   "title": "Project Manager - Alimentiv",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167757-project-manager-9",
+   "url": "https://jobicy.com/jobs/167757-project-manager-9"
+  },
+  {
+   "id": "sy-29b3e82eb777814024c7",
+   "tags": [],
+   "title": "Territory Manager (Naracoorte, beef) - Halter",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167758-territory-manager-naracoorte-beef",
+   "url": "https://jobicy.com/jobs/167758-territory-manager-naracoorte-beef"
+  },
+  {
+   "id": "sy-23f80f1a7b67937fc108",
+   "tags": [
+    "it"
+   ],
+   "title": "Deal Desk Analyst - Appfire",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "At Appfire, we believe that great work happens when people get to choose how they work. After 20 years of creating software that empowers teams to break silos and collaborate seamlessly, we've learned that one size does not fit all. We’re a team of 700+ employees, working remotely across 28 countrie",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167759-deal-desk-analyst-7",
+   "url": "https://jobicy.com/jobs/167759-deal-desk-analyst-7"
+  },
+  {
+   "id": "sy-8e5cc407b4d7888dbae1",
+   "tags": [],
+   "title": "Account Manager (Western Victoria) - Halter",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167760-account-manager-western-victoria",
+   "url": "https://jobicy.com/jobs/167760-account-manager-western-victoria"
+  },
+  {
+   "id": "sy-ece07f832c4eed95bfa4",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Customer Success Manager with German - Appfire",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "At Appfire, we believe that great work happens when people get to choose how they work. After 20 years of creating software that empowers teams to break silos and collaborate seamlessly, we've learned that one size does not fit all. We’re a team of 700+ employees, working remotely across 28 countrie",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167761-senior-customer-success-manager-with-german",
+   "url": "https://jobicy.com/jobs/167761-senior-customer-success-manager-with-german"
+  },
+  {
+   "id": "sy-6e3db768078452b6d51a",
+   "tags": [],
+   "title": "Business Development Executive (Southland) - Halter",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167762-business-development-executive-southland",
+   "url": "https://jobicy.com/jobs/167762-business-development-executive-southland"
+  },
+  {
+   "id": "sy-6b3f4e1133ea0abb7c81",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Product Marketing Manager - Appfire",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "At Appfire, we believe that great work happens when people get to choose how they work. After 20 years of creating software that empowers teams to break silos and collaborate seamlessly, we've learned that one size does not fit all. We’re a team of 700+ employees, working remotely across 28 countrie",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167763-senior-product-marketing-manager-10",
+   "url": "https://jobicy.com/jobs/167763-senior-product-marketing-manager-10"
+  },
+  {
+   "id": "sy-9cac3a79680deff7ec9f",
+   "tags": [
+    "it"
+   ],
+   "title": "Forward Deployed Engineer - FieldAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About the Job As a Forward Deployed Engineer at Field AI, you’ll be at the forefront of bringing our autonomous systems to life in the real world, owning deployment, integration, and ongoing performance in the field. This role is equal parts engineering and problem-solving. You’ll work hands-on with",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167765-forward-deployed-engineer-18",
+   "url": "https://jobicy.com/jobs/167765-forward-deployed-engineer-18"
+  },
+  {
+   "id": "sy-7f534be545cf5dd8cebf",
+   "tags": [],
+   "title": "Acumatica Solutions Consultant - Pine Services Group",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "One of Pine’s portfolio companies, Stratus Consulting Group, specialises in implementing and supporting MYOB Acumatica and Microsoft Business Central for growing businesses across Australia. Their Acumatica practice is expanding, and they’re looking for a Solution Consultant to be the technical and ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167766-acumatica-solutions-consultant",
+   "url": "https://jobicy.com/jobs/167766-acumatica-solutions-consultant"
+  },
+  {
+   "id": "sy-dc8f39d9323747170d04",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "System Engineer (Compute Node) - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167767-system-engineer-compute-node-2",
+   "url": "https://jobicy.com/jobs/167767-system-engineer-compute-node-2"
+  },
+  {
+   "id": "sy-83c0fb959ba4a9d534c0",
+   "tags": [
+    "it"
+   ],
+   "title": "Freelance Technical Product Owner – Enterprise AI & AWS Cloud (m/w/d) | Remote - Time to hire",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-06",
+   "deadline": "",
+   "summary": "Projektumfeld Für ein Kundenprojekt innerhalb suchen wir einen erfahrenen Technical Product Owner zur strategischen und operativen Weiterentwicklung einer zentralen KI-Plattform. Im Mittelpunkt des Vorhabens steht die Bereitstellung einer unternehmensweiten Plattform, die Führungskräften, Fachabteil",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/time-to-hire/freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799",
+   "url": "https://www.arbeitnow.com/jobs/companies/time-to-hire/freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799"
+  },
   {
    "id": "sy-5fa19b23083a946f286a",
    "tags": [
