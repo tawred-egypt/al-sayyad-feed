@@ -1,7 +1,483 @@
 {
- "generatedAt": "2026-12-07T18:06:07.122Z",
+ "generatedAt": "2026-12-07T20:59:10.239Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-95c126eb4d3b76b4012c",
+   "tags": [],
+   "title": "Senior Sales Engineer - Forma.ai",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "About Forma.ai: Forma.ai is a Series B startup that's revolutionizing how sales compensation is designed, managed and optimized. We handle billions in annual managed commissions for market leaders like Edmentum, Stryker, and Autodesk. Our growth has been fuelled by our passion for fundamentally chan",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167953-senior-sales-engineer-12",
+   "url": "https://jobicy.com/jobs/167953-senior-sales-engineer-12"
+  },
+  {
+   "id": "sy-8a19433762272ffcb531",
+   "tags": [
+    "it"
+   ],
+   "title": "Enterprise Account Director, New Business (API/CPaaS)-Tech/Digital Native/Gaming - Vonage",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Join Vonage and help us innovate cloud communications for businesses worldwide! Vonage Communications APIs: As an emerging leader in the $10B+ communications API market, we empower global brands to connect better with their customers, employees, and partners through transformative communications exp",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167954-enterprise-account-director-new-business-api-cpaas-tech-digital-native-gaming",
+   "url": "https://jobicy.com/jobs/167954-enterprise-account-director-new-business-api-cpaas-tech-digital-native-gaming"
+  },
+  {
+   "id": "sy-8a0409e0ce74e70cfe0c",
+   "tags": [
+    "it"
+   ],
+   "title": "Intermediate Graphic Designer - Kaseya",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "About Kaseya Kaseya is the leading provider of AI-powered IT management and cybersecurity software, serving Managed Service Providers (MSPs) and internal IT organizations worldwide. Our comprehensive platform helps organizations efficiently manage, secure, and automate their IT environments, driving",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167955-intermediate-graphic-designer-2",
+   "url": "https://jobicy.com/jobs/167955-intermediate-graphic-designer-2"
+  },
+  {
+   "id": "sy-20bb3a3ccd7abc6c89f6",
+   "tags": [],
+   "title": "Revenue Operations Manager - Influ2",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Influ2 brings ABM to the contact level. With Influ2, you can act on contact-level intent, reach specific buyers with ads, orchestrate journeys across channels, and make the revenue impact clear. 200+ enterprises and mid-market companies worldwide, including industry leaders such as Snowflake, AppsFl",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167956-revenue-operations-manager-3",
+   "url": "https://jobicy.com/jobs/167956-revenue-operations-manager-3"
+  },
+  {
+   "id": "sy-77fd9f5fd45217a170ff",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Sales Development Representative - US (4 Day Week + Remote) - Laminar Projects",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Still get a buzz from a cold call? Good. So do we. Our SDRs call commercial, project and operations leaders at some of the UK's biggest construction firms. They're busy, they're blunt, and they've heard every software pitch going (some of them twice before lunch). Earn their two minutes, find a genu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167957-senior-sales-development-representative-us-4-day-week-remote",
+   "url": "https://jobicy.com/jobs/167957-senior-sales-development-representative-us-4-day-week-remote"
+  },
+  {
+   "id": "sy-20134772aee35024e04d",
+   "tags": [],
+   "title": "Director of Revenue Operations - Smartling",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Overview Smartling is an AI-native translation platform that's redefining how the world's biggest brands go global, ranked #3 on Fast Company's Most Innovative Companies list. We're growing rapidly at scale and are backed by Vitruvian Partners, a global technology-focused investment firm. While most",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167958-director-of-revenue-operations",
+   "url": "https://jobicy.com/jobs/167958-director-of-revenue-operations"
+  },
+  {
+   "id": "sy-4d0c05eda3cfdb31d8c9",
+   "tags": [
+    "construction"
+   ],
+   "title": "Strategic Account Executive (Chicago/MidWest) - Deepgram",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational voice AI on Deepgram ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167959-strategic-account-executive-chicago-midwest",
+   "url": "https://jobicy.com/jobs/167959-strategic-account-executive-chicago-midwest"
+  },
+  {
+   "id": "sy-1e48ef4f3a7963329366",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Cloud Database Administrator - Quest Analytics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "For more than 20 years, Quest Analytics has been healthcare’s trusted enterprise-level provider network management solution, helping payers, regulators, and health systems create compliant and compelling provider networks that improve access to quality healthcare for more than 300 million Americans.",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167960-cloud-database-administrator",
+   "url": "https://jobicy.com/jobs/167960-cloud-database-administrator"
+  },
+  {
+   "id": "sy-c82a6e1be5ca2ef48620",
+   "tags": [
+    "construction"
+   ],
+   "title": "Field Flex Agent - 1099 Independent Contractor - Mainstay Labs Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "About Mainstay Mainstay is the leading market intelligence platform purpose built for buying, managing, and selling homes in the single family rental industry. As an AI native company, we turn complex data into clarity that helps the industry move forward with confidence. Founded within Opendoor, Ma",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167961-field-flex-agent-1099-independent-contractor",
+   "url": "https://jobicy.com/jobs/167961-field-flex-agent-1099-independent-contractor"
+  },
+  {
+   "id": "sy-a78cfb44abe1815e99c2",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Associate General Counsel, Commercial - Kaseya",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "About Kaseya Kaseya is the leading provider of AI-powered IT management and cybersecurity software, serving Managed Service Providers (MSPs) and internal IT organizations worldwide. Our comprehensive platform helps organizations efficiently manage, secure, and automate their IT environments, driving",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167962-senior-associate-general-counsel-commercial",
+   "url": "https://jobicy.com/jobs/167962-senior-associate-general-counsel-commercial"
+  },
+  {
+   "id": "sy-e9993608fc67483ddb90",
+   "tags": [],
+   "title": "Werkstudent Content Creation (m/w/d) - YZ Media",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Wir richten unsere Marke Studentenstoff - bekannt aus Instagram - strategisch neu aus. Hierzu suchen wir Content Creator, welche langfristig mit uns zusammenarbeiten wollen und im Bestfall langfristig Management-Positionen übernehmen. Aufgaben Als Content Creator hast du die folgenden Aufgaben: Konz",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/yz-media/werkstudent-content-creation-frankfurt-am-main-358580",
+   "url": "https://www.arbeitnow.com/jobs/companies/yz-media/werkstudent-content-creation-frankfurt-am-main-358580"
+  },
+  {
+   "id": "sy-ace579d2fbc42e2aa7c9",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Teamleitung Kundenservice & Auftragsabwicklung (m/w/d) – E-Commerce-Fulfillment - D2C Logistics GmbH & Co. KG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Moin! Wir sind der nördlichste Logistikstandort der PVS Gruppe und möchten uns kurz vorstellen. Die PVS Europe Gruppe ist eines der marktführenden und inhabergeführten Fulfillment-Unternehmen mit verschiedenen Standorten in Deutschland sowie in Italien und den Beneluxländern . Am Standort in Ueterse",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/d2c-logistics-gmbh-co-kg/teamleitung-kundenservice-auftragsabwicklung-e-commerce-fulfillment-uetersen-338410",
+   "url": "https://www.arbeitnow.com/jobs/companies/d2c-logistics-gmbh-co-kg/teamleitung-kundenservice-auftragsabwicklung-e-commerce-fulfillment-uetersen-338410"
+  },
+  {
+   "id": "sy-5cb9f0c593f183709970",
+   "tags": [],
+   "title": "Wirtschaftsinformatiker/in (m/w/d) - MONE Consulting GmbH (Pflegekraft.de)",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Wir suchen zum nächstmöglichen Zeitpunkt eine/n Wirtschaftsinformatiker/in - Vollzeit (m/w/d) für den Bereich Business-Development in Bielefeld. Was macht Pflegekraft.de genau? Zu unseren Kunden gehören Unternehmen mit 50 bis 2.000 Mitarbeitern, wie z. B. Pflegeheime und Pflegedienste. Wir unterstüt",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mone-consulting-gmbh-pflegekraftde/wirtschaftsinformatiker-in-bielefeld-32024",
+   "url": "https://www.arbeitnow.com/jobs/companies/mone-consulting-gmbh-pflegekraftde/wirtschaftsinformatiker-in-bielefeld-32024"
+  },
+  {
+   "id": "sy-53c03af6997f8a01075c",
+   "tags": [],
+   "title": "Data Scientist & ML Engineer - Predictive Analytics & Agentic AI - Intersnack IT KG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "We Want You to Grow With Us Data tells stories, and this role is responsible for turning those stories into decisions. As our Data Scientist & ML Engineer, you will develop the predictive, prescriptive, and optimisation models that give Intersnack the analytical foresight to act confidently across p",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/data-scientist-ml-engineer-predictive-analytics-agentic-ai-dusseldorf-211117",
+   "url": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/data-scientist-ml-engineer-predictive-analytics-agentic-ai-dusseldorf-211117"
+  },
+  {
+   "id": "sy-8eb6444e153bf0f5bd6d",
+   "tags": [
+    "agriculture"
+   ],
+   "title": "Data Engineer - AI Pipelines & DataOps - Intersnack IT KG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "We Want You to Grow With Us High-quality, reliable data is the foundation on which every AI use case is built, and this role is responsible for making that foundation unshakeable. As our Data Engineer for AI Pipelines & DataOps, you will design and deliver the ingestion pipelines, streaming architec",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/data-engineer-ai-pipelines-dataops-dusseldorf-56174",
+   "url": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/data-engineer-ai-pipelines-dataops-dusseldorf-56174"
+  },
+  {
+   "id": "sy-a9ac77dc2ecd91948952",
+   "tags": [
+    "construction"
+   ],
+   "title": "AI Engineer - Analytics & End-User Insights - Intersnack IT KG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "We Want You to Grow With Us Intersnack is building a next-generation AI and data foundation and this role is at the heart of making that foundation meaningful for the people who rely on it every day. As our AI Engineer for Analytics & End-User Insights, you will bridge the gap between enterprise dat",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/ai-engineer-analytics-end-user-insights-dusseldorf-484424",
+   "url": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/ai-engineer-analytics-end-user-insights-dusseldorf-484424"
+  },
+  {
+   "id": "sy-0c5fb6182fd54904b6a8",
+   "tags": [],
+   "title": "Werkstudentin (m/w/d) im Sekretariat / Office Management - Gusti Leder GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Gestalte die Zukunft der Lederindustrie mit uns bei Gusti Leder🌍✨ Tauche ein in die Welt von Gusti Leder, wo jede Tasche eine Geschichte erzählt und jedes Produkt mehr als nur ein Accessoire ist – es ist ein Statement für transparente Produktion und Stil. Bei Gusti Leder GmbH , einem Unternehmen, d",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/werkstudentin-im-sekretariat-office-management-rostock-278907",
+   "url": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/werkstudentin-im-sekretariat-office-management-rostock-278907"
+  },
+  {
+   "id": "sy-cdbb42b8ff5a407c9b12",
+   "tags": [],
+   "title": "Content Creator (m/w/d) - Mini Job / Werkstudent - Gusti Leder GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Du liebst Social Media, kreative Videos und möchtest Deine Ideen in echten Content verwandeln? Dann werde Teil von #TeamGusti. 🎬 Du hast Spaß daran, Reels zu drehen, Trends auszuprobieren und Geschichten durch Bilder und Videos zu erzählen? Dann suchen wir Dich! Als Content Creator (m/w/d) bei Gust",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/content-creator-mini-job-werkstudent-rostock-226869",
+   "url": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/content-creator-mini-job-werkstudent-rostock-226869"
+  },
+  {
+   "id": "sy-df3d5857f046793c5b18",
+   "tags": [],
+   "title": "Verkäuferin (m/w/d) - Werkstudent - Gusti Leder GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Willkommen bei Gusti Leder Stores GmbH 🌿 Wir sind ein wachsendes Unternehmen mit einer klaren Mission: hochwertige, verantwortungsvoll produzierte Ledertaschen und -accessoires in die Welt zu bringen. Transparenz, Qualität und echte Handwerksliebe stehen bei uns im Mittelpunkt. Für unseren Store in",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/verkauferin-werkstudent-passau-146198",
+   "url": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/verkauferin-werkstudent-passau-146198"
+  },
+  {
+   "id": "sy-2d764d13dcb1d25b4d3a",
+   "tags": [],
+   "title": "Chief E-Commerce Officer (m/w/d) - Gusti Leder GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Gestalte die Zukunft der Lederindustrie mit uns bei Gusti Leder 💻🌍✨ Tauche ein in die Welt von Gusti Leder, wo jede Tasche eine Geschichte erzählt und jedes Produkt mehr als nur ein Accessoire ist – es ist ein Statement für transparente Produktion und Stil. Bei Gusti Leder GmbH , einem Unternehmen",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/chief-e-commerce-officer-rostock-200219",
+   "url": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/chief-e-commerce-officer-rostock-200219"
+  },
+  {
+   "id": "sy-25917fe3d4214a1e0f3a",
+   "tags": [
+    "machinery",
+    "construction",
+    "logistics"
+   ],
+   "title": "(Senior) Real Estate & Construction Project Manager Germany (m/f/d) - Quantum-Systems GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "As a (Senior) Real Estate & Construction Project Manager Germany, you will take ownership of real estate, construction, and fit-out projects across our German locations. As part of our Site & Facility Team within Operations, you will translate the requirements of our growing Engineering, Production,",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-real-estate-construction-project-manager-germany-gilching-333261",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-real-estate-construction-project-manager-germany-gilching-333261"
+  },
+  {
+   "id": "sy-49f63e31cdadb0738ea9",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior System Integration Engineer (m/f/d) - Quantum-Systems GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "About the role: We are seeking a skilled Senior Systems Integration Engineer to lead the process of identifying, characterizing and solving interdisciplinary issues that we receive back from the field. This pivotal role requires a hands-on engineer who can bridge the gap between software, electronic",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-system-integration-engineer-gilching-442107",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-system-integration-engineer-gilching-442107"
+  },
+  {
+   "id": "sy-0818507cbe0b73a094b9",
+   "tags": [
+    "it"
+   ],
+   "title": "Linux Software Engineer (m/f/d) - Quantum-Systems GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "As Linux Software Engineer , you will be a key part of our System Architecture team to develop and maintain the Linux-based systems powering our unmanned aerial vehicles at Quantum-Systems. Together with our World-Class-Team, currently 3 team members, you will take an empowering role: pushing the bo",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/linux-software-engineer-gilching-461773",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/linux-software-engineer-gilching-461773"
+  },
+  {
+   "id": "sy-d4a6207bd52c20224608",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Werkstudent – Auftragsabwicklung, Export & Stammdatenmanagement (m/w/d) - Quantum-Systems GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Als Werkstudent – Auftragsabwicklung, Export & Stammdatenmanagement (m/w/d) unterstützt du unser Supply Chain- und Export Operations-Team bei der täglichen Auftragsabwicklung, der exportrelevanten Klassifizierung unserer Produkte sowie der Pflege und Verbesserung von Stammdaten. Du arbeitest eng mit",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/werkstudent-auftragsabwicklung-export-stammdatenmanagement-gilching-415385",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/werkstudent-auftragsabwicklung-export-stammdatenmanagement-gilching-415385"
+  },
+  {
+   "id": "sy-f215cef96644778299fa",
+   "tags": [
+    "logistics",
+    "energy",
+    "it"
+   ],
+   "title": "Senior Prototyping Engineer (f/m/d) – Aircraft Engine - Quantum-Systems GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "As a Senior Prototyping Engineer – Hybrid Power & Fuel System Integration, you will become an integral part of our Prototyping team, supporting the development of our Reliant platform – a next-generation long-range eVTOL unmanned aerial system designed for demanding ISR and logistics missions. Relia",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-prototyping-engineer-aircraft-engine-gilching-407034",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-prototyping-engineer-aircraft-engine-gilching-407034"
+  },
+  {
+   "id": "sy-0dc56119a5967d8189c0",
+   "tags": [],
+   "title": "Sales Operations & Analytics Manager (m/w/d) - everdrop GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "DAS IST DER JOB everdrop entwickelt sich von einer Digital-Native-Marke zu einer festen Größe im stationären Handel und gestaltet so die Zukunft der Reinigungsmittelbranche aktiv mit. Als Sales Operations & Analytics Manager (m/w/d) verantwortest Du das operative Rückgrat unseres B2B-Vertriebs: Du s",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/everdrop-gmbh/sales-operations-analytics-manager-munchen-241118",
+   "url": "https://www.arbeitnow.com/jobs/companies/everdrop-gmbh/sales-operations-analytics-manager-munchen-241118"
+  },
+  {
+   "id": "sy-c13abfc34298c08d9d38",
+   "tags": [
+    "packaging",
+    "it"
+   ],
+   "title": "Software Developer - Android (m/f/d) - Anydesk",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><div class=\"container\"> <div class=\"row\"> <div class=\"col-12\"> <h4>About Us</h4> <br>AnyDesk was founded under the belief that software technology and global connectivity can be a means to improve the way society functions. Today, AnyDesk builds a platform technology to re",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/anydesk/software-developer-android-stuttgart-baden-wurttemberg-100293",
+   "url": "https://www.arbeitnow.com/jobs/companies/anydesk/software-developer-android-stuttgart-baden-wurttemberg-100293"
+  },
+  {
+   "id": "sy-bdf4637c9ef8bbfcecac",
+   "tags": [
+    "it"
+   ],
+   "title": "DSP Engineer - Werkstudent - Axon",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><h4><strong>Join Axon and be a Force for Good.</strong></h4> <p>At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better toge",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/axon/dsp-engineer-werkstudent-kassel-hesse-175888",
+   "url": "https://www.arbeitnow.com/jobs/companies/axon/dsp-engineer-werkstudent-kassel-hesse-175888"
+  },
+  {
+   "id": "sy-fbd764e5b156743722d4",
+   "tags": [],
+   "title": "Lead AI Transformation (m/f/d) – Berlin | momox SE Careers - momox",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "How do we make sure AI at momox doesn't stay a handful of scattered pilot projects, but actually delivers measurable results? That's exactly what you'll shape: as AI Transformation Lead, you'll drive momox's company-wide AI transformation, from strategy through to hands-on adoption in teams and ulti",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/momox/lead-ai-transformation-berlin-momox-se-careers-188232",
+   "url": "https://www.arbeitnow.com/jobs/companies/momox/lead-ai-transformation-berlin-momox-se-careers-188232"
+  },
+  {
+   "id": "sy-d60604b3fd47c576e4fc",
+   "tags": [],
+   "title": "Personalreferent (w/m/d) – Operatives Personalmanagement - INKLUSIVA Leipzig e. V.",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "INKLUSIVA Leipzig ist eine innovative Non-Profit-Organisation mit Sitz in Leipzig. Wir begleiten Menschen mit Beeinträchtigungen oder Traumahintergrund sowie deren Familien und setzen uns für eine inklusive und selbstbestimmte Lebensgestaltung ein. Dabei verbinden wir professionelle Dienstleistungen",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/inklusiva-leipzig-e-v/personalreferent-operatives-personalmanagement-leipzig-396535",
+   "url": "https://www.arbeitnow.com/jobs/companies/inklusiva-leipzig-e-v/personalreferent-operatives-personalmanagement-leipzig-396535"
+  },
+  {
+   "id": "sy-1b71f56f5d137c9f3d73",
+   "tags": [],
+   "title": "Personaldisponent Vertrieb & Rekrutierung (m/w/d) - Unique Engineering",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Du hast Freude am Vertrieb, ein gutes Gespür für Menschen und möchtest beruflich etwas bewegen? Dann werde Teil unseres Teams in Hanau! Als Personaldisponent Vertrieb & Rekrutierung (m/w/d) verbindest du die Gewinnung neuer Kunden mit der Rekrutierung passender Mitarbeitender und gestaltest so aktiv",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/unique-engineering/personaldisponent-vertrieb-rekrutierung-landsberg-459237",
+   "url": "https://www.arbeitnow.com/jobs/companies/unique-engineering/personaldisponent-vertrieb-rekrutierung-landsberg-459237"
+  },
   {
    "id": "sy-0b48f7ae73f75e90b602",
    "tags": [
@@ -29798,472 +30274,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/buena/werkstudent-finance-berlin-187786",
    "url": "https://www.arbeitnow.com/jobs/companies/buena/werkstudent-finance-berlin-187786"
-  },
-  {
-   "id": "sy-ab63d53c56aa2b4af8a0",
-   "tags": [],
-   "title": "Head of Group Accounting (m/w/d) - Buena",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "Über Buena Buena digitalisiert die Hausverwaltung in Deutschland. Wir übernehmen traditionelle Hausverwaltungen und transformieren sie in moderne, technologiegetriebene Unternehmen, mit dem Ziel, Immobilienverwaltung einfach und transparent zu machen. Deine Rolle Du baust unser Rechnungswesen von Gr",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/buena/head-of-group-accounting-berlin-362046",
-   "url": "https://www.arbeitnow.com/jobs/companies/buena/head-of-group-accounting-berlin-362046"
-  },
-  {
-   "id": "sy-f7326cf4e046fcfcc680",
-   "tags": [
-    "construction",
-    "logistics",
-    "it"
-   ],
-   "title": "Building Regulations and Permitting Specialist - Proxima Fusion GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "WHO WE ARE Proxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are devel",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/building-regulations-and-permitting-specialist-munich-443393",
-   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/building-regulations-and-permitting-specialist-munich-443393"
-  },
-  {
-   "id": "sy-04826c7c49bb73aea218",
-   "tags": [
-    "machinery",
-    "construction",
-    "logistics",
-    "energy"
-   ],
-   "title": "Junior Logistics Specialist - Andercore",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "About Andercore Andercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end, on our own account, at the speed of compute - and we are becoming the supplier of record for the entire industry. Industrial procurement ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/andercore/junior-logistics-specialist-berlin-481514",
-   "url": "https://www.arbeitnow.com/jobs/companies/andercore/junior-logistics-specialist-berlin-481514"
-  },
-  {
-   "id": "sy-cab34bea53e5545f4398",
-   "tags": [
-    "machinery",
-    "construction",
-    "energy"
-   ],
-   "title": "Senior Account Executive - DACH - Andercore",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "About Andercore Andercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end, on our own account, at the speed of compute - and we are becoming the supplier of record for the entire industry. Industrial procurement ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/andercore/senior-account-executive-dach-berlin-464980",
-   "url": "https://www.arbeitnow.com/jobs/companies/andercore/senior-account-executive-dach-berlin-464980"
-  },
-  {
-   "id": "sy-1edc0c5c215b33cb7ce0",
-   "tags": [
-    "machinery",
-    "construction"
-   ],
-   "title": "Regional Sales Director, DACH - Keyfactorinc",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p><strong>About Keyfactor&nbsp;</strong></p> <p><span data-teams=\"true\">Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world's largest enterprises and government agen",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/keyfactorinc/regional-sales-director-dach-358568",
-   "url": "https://www.arbeitnow.com/jobs/companies/keyfactorinc/regional-sales-director-dach-358568"
-  },
-  {
-   "id": "sy-2b63686720fd1558353a",
-   "tags": [
-    "it"
-   ],
-   "title": "Account Solutions Architect - Greenfield - DACH - Coreweaveu",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><div> <div> <div class=\"gmail_quote\"> <div> <div><span id=\"m_-m_-gmail-docs-internal-guid-131e4fb0-7fff-b4e9-ff50-e8cf32449b1b\">CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enab",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/coreweaveu/account-solutions-architect-greenfield-dach-103428",
-   "url": "https://www.arbeitnow.com/jobs/companies/coreweaveu/account-solutions-architect-greenfield-dach-103428"
-  },
-  {
-   "id": "sy-1ec96968d6012e88847f",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior DevOps Engineer - Ledgy",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p>At Ledgy, we’re on a mission to make Europe a powerhouse of entrepreneurship by building a modern, tech-driven equity management and financial reporting platform for private and public companies. In 2026, we aim to be the leading provider for European IPOs and reporting",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ledgy/senior-devops-engineer-110020",
-   "url": "https://www.arbeitnow.com/jobs/companies/ledgy/senior-devops-engineer-110020"
-  },
-  {
-   "id": "sy-c46d738458bd96f343be",
-   "tags": [],
-   "title": "Data selection and quality evaluation for biological foundation models - Inceptive",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "<p>At Inceptive, you will help pioneer the next generation of AI-designed drugs, with the potential to positively impact billions of people, as part of a collaborative, antedisciplinary team.</p> <p>We advance the state of the art in molecular design by training large-scale foundation models that en",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/inceptive/data-selection-and-quality-evaluation-for-biological-foundation-models-berlin-ca-or-zurich-switzerland-227696",
-   "url": "https://www.arbeitnow.com/jobs/companies/inceptive/data-selection-and-quality-evaluation-for-biological-foundation-models-berlin-ca-or-zurich-switzerland-227696"
-  },
-  {
-   "id": "sy-30ba535d93b7e6a5cb4a",
-   "tags": [],
-   "title": "Fachkraft für Arbeitssicherheit / Sicherheitsingenieur*in München - HSE Health and Safety Experts GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "Auf der Suche nach einer neuen Herausforderung? Wir suchen Safety Heroes in Voll- oder Teilzeit! Als Fachkraft für Arbeitssicherheit / Sicherheitsingenieur*in bist du Ansprechpartner*in für unsere Kund*innen in Sachen Arbeitssicherheit. Wenn für dich eine freundliche und kompetente Beratung oberste ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hse-health-and-safety-experts-gmbh/fachkraft-fur-arbeitssicherheit-sicherheitsingenieurin-munchen-berlin-367952",
-   "url": "https://www.arbeitnow.com/jobs/companies/hse-health-and-safety-experts-gmbh/fachkraft-fur-arbeitssicherheit-sicherheitsingenieurin-munchen-berlin-367952"
-  },
-  {
-   "id": "sy-67deca9ca66342f86ec6",
-   "tags": [],
-   "title": "Fachkraft für Arbeitssicherheit / Sicherheitsingenieur*in Stuttgart - HSE Health and Safety Experts GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "Auf der Suche nach einer neuen Herausforderung? Wir suchen Safety Heroes in Voll- oder Teilzeit! Als Fachkraft für Arbeitssicherheit / Sicherheitsingenieur*in bist du Ansprechpartner*in für unsere Kund*innen in Sachen Arbeitssicherheit. Wenn für dich eine freundliche und kompetente Beratung oberste ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hse-health-and-safety-experts-gmbh/fachkraft-fur-arbeitssicherheit-sicherheitsingenieurin-stuttgart-berlin-89661",
-   "url": "https://www.arbeitnow.com/jobs/companies/hse-health-and-safety-experts-gmbh/fachkraft-fur-arbeitssicherheit-sicherheitsingenieurin-stuttgart-berlin-89661"
-  },
-  {
-   "id": "sy-31e9ca363d712a5fcf56",
-   "tags": [],
-   "title": "Performance Marketing Manager (m/w/d) – Prop Trading & E-Commerce | Remote - Yunicorn",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "Du hast schon sechsstellige Budgets verantwortet und weißt genau, welche Kampagne Geld verdient und welche nur verbrennt? Du hast Funnels gebaut, die verkaufen und kennst Prop Trading nicht nur vom Hörensagen? Dann suchen wir dich. Für eine unserer Brands im Prop-Trading-Bereich innerhalb der Yunico",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/yunicorn/performance-marketing-manager-prop-trading-e-commerce-remote-hamburg-396419",
-   "url": "https://www.arbeitnow.com/jobs/companies/yunicorn/performance-marketing-manager-prop-trading-e-commerce-remote-hamburg-396419"
-  },
-  {
-   "id": "sy-d57087e9039908acda0a",
-   "tags": [
-    "it"
-   ],
-   "title": "IT Administrator – Endpoint Management (m/w/d) - Netpoint GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "Arbeitsort: Mönchengladbach Typ: Vollzeit Abteilung: Operations Netpoint – IT-Infrastruktur, die wirklich trägt! Seit 1993 bauen wir für mittelständische Unternehmen und internationale Konzerne IT-Umgebungen, auf die sich deren Mitarbeitende täglich verlassen können. Bei uns bedeutet Endpoint Manage",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/netpoint-gmbh/it-administrator-endpoint-management-monchengladbach-255080",
-   "url": "https://www.arbeitnow.com/jobs/companies/netpoint-gmbh/it-administrator-endpoint-management-monchengladbach-255080"
-  },
-  {
-   "id": "sy-b1e52858f62028ae0b78",
-   "tags": [],
-   "title": "Junior Talent Acquisition Manager (m/w/d) - dsb Deutsche Sanierungsberatung GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "Du willst nicht nur Lebensläufe sichten? Du willst Recruiting wirklich gestalten? Dann werde Teil unseres Teams. Wir bauen gerade unsere Recruiting-Funktion auf und suchen jemanden, der Lust hat, Prozesse zu prägen, Kandidat:innen zu begeistern und eng mit den Fachbereichen zusammenzuarbeiten – nich",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dsb-deutsche-sanierungsberatung-gmbh/junior-talent-acquisition-manager-berlin-91120",
-   "url": "https://www.arbeitnow.com/jobs/companies/dsb-deutsche-sanierungsberatung-gmbh/junior-talent-acquisition-manager-berlin-91120"
-  },
-  {
-   "id": "sy-07e1dc92220dfe922cf6",
-   "tags": [
-    "machinery"
-   ],
-   "title": "CA18775 - Planned & Reactive Maintenance Contract of Mechanical Plant & Services for Activate Learning Oxfordshire Sites",
-   "entity": "Activate Learning",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-03",
-   "deadline": "2027-01-08",
-   "summary": "Activate Learning - Two-stage Competitive Flexible Procedure tender for Planned & Reactive Maintenance of Mechanical Plant & Services across Activate Learning's Oxfordshire sites (City of Oxford, The Leys, and Banbury Colleges). To access this competition: Registered: Login to https://suppliers.mult",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/9430ff9e-35d7-4332-8139-a1d2c63bca7d",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/9430ff9e-35d7-4332-8139-a1d2c63bca7d"
-  },
-  {
-   "id": "sy-ea7348bff144854d2658",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Maintenance multi technique pour l’exploitation des différents sites de l’Établissement public du Musée national Picasso-Paris",
-   "entity": "MUSEE NATIONAL PICASSO PARIS",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-25",
-   "deadline": "2026-12-14",
-   "summary": "MUSEE NATIONAL PICASSO PARIS - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103126",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103126"
-  },
-  {
-   "id": "sy-93c4b00b3a45c7ad96d2",
-   "tags": [],
-   "title": "Extension de l'usine de traitement d'eau potable de La Saussaye - Sours (28)",
-   "entity": "Chartres Métropole (28)",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-25",
-   "deadline": "2027-01-15",
-   "summary": "Chartres Métropole (28) - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103277",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103277"
-  },
-  {
-   "id": "sy-63c8e02dd652aeb36b6e",
-   "tags": [],
-   "title": "Prestation de services d'assurances - Ville et CCAS de Pont de l'Arche",
-   "entity": "Mairie de Pont de l&#039;Arche",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-25",
-   "deadline": "2026-12-11",
-   "summary": "Mairie de Pont de l&#039;Arche - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103260",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103260"
-  },
-  {
-   "id": "sy-4571ec9f2c011e67c41a",
-   "tags": [],
-   "title": "PRESTATIONS D'HÔTELLERIE POUR LES BESOINS DE L'OPÉRA DE LILLE",
-   "entity": "OPERA DE LILLE",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-24",
-   "deadline": "2026-12-11",
-   "summary": "OPERA DE LILLE - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102901",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102901"
-  },
-  {
-   "id": "sy-89ccfea9d5454155abe1",
-   "tags": [
-    "metals"
-   ],
-   "title": "Conception, fabrication, fourniture, livraison et montage de chalets en bois destinés notamment à l'organisation du marché de Noël de la Ville de Caen - Relance",
-   "entity": "Ville de Caen",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-24",
-   "deadline": "2026-12-10",
-   "summary": "Ville de Caen - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102830",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102830"
-  },
-  {
-   "id": "sy-0e5e960bcb0d93328c2e",
-   "tags": [],
-   "title": "RN57-Boulevards-Beure -TRAVAUX-TOARCES - Travaux d'aménagement de la section Amitié-Planoise du contournement de Besançon",
-   "entity": "DREAL Bourgogne-Franche-Comté",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-24",
-   "deadline": "2027-01-22",
-   "summary": "DREAL Bourgogne-Franche-Comté - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102932",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102932"
-  },
-  {
-   "id": "sy-56b02348adaa66969879",
-   "tags": [],
-   "title": "Accès Internet Agence DROM",
-   "entity": "DGA TECH de France Travail",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-24",
-   "deadline": "2026-12-07",
-   "summary": "DGA TECH de France Travail - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102888",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102888"
-  },
-  {
-   "id": "sy-1c56f04b35835ba38eda",
-   "tags": [],
-   "title": "CONCESSION DE SERVICE RELATIVE A L'AMENAGEMENT, LA GESTION ET L'EXPLOITATION D'UNE CRECHE COLLECTIVE DE LA VILLE D'EAUBONNE - CRECHE RABELAIS",
-   "entity": "Commune d'Eaubonne",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-24",
-   "deadline": "2026-12-21",
-   "summary": "Commune d'Eaubonne - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102997",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102997"
-  },
-  {
-   "id": "sy-c1d60dc772c3cd3f04b1",
-   "tags": [],
-   "title": "Contrat de concession du service public d'assainissement collectif de la commune de Simandres",
-   "entity": "Commune de Simandres",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2026-12-09",
-   "summary": "Commune de Simandres - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103608",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103608"
-  },
-  {
-   "id": "sy-4f2e1846b560834e4cf2",
-   "tags": [],
-   "title": "Renouvellement de 3 vitrines pour le musée départemental breton",
-   "entity": "Département du Finistère",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2026-12-18",
-   "summary": "Département du Finistère - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103219",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103219"
-  },
-  {
-   "id": "sy-72bdf889f212b557dbd4",
-   "tags": [
-    "logistics"
-   ],
-   "title": "TRANSPORT ET TRAITEMENT DECHETS ISSUS DES DECHETTERIES ET VEGETERIES DU SMETOM-GEEODE",
-   "entity": "SMETOM-GEEODE",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2026-12-07",
-   "summary": "SMETOM-GEEODE - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102698",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102698"
-  },
-  {
-   "id": "sy-adcfa1571e7fad0bd07a",
-   "tags": [],
-   "title": "Fourniture de viande fraiche de bœuf dont deux lignes issues de filière protégeant l'eau",
-   "entity": "GA Bartholdi Ets scolaires - Alsace",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2027-01-11",
-   "summary": "GA Bartholdi Ets scolaires - Alsace - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102531",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102531"
-  },
-  {
-   "id": "sy-7ba0393441507c449453",
-   "tags": [
-    "construction"
-   ],
-   "title": "Construction de la station d'épuration filtres plantés de roseaux d'une capacité de 195 Eh - Commune de St Julien l'Ars _ Bois de Gond",
-   "entity": "Eaux de Vienne - Siveer",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2026-12-17",
-   "summary": "Eaux de Vienne - Siveer - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103415",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103415"
-  },
-  {
-   "id": "sy-74d6c147ae1ee2be1046",
-   "tags": [],
-   "title": "Extension de l'agence de BRL Exploitation à Mauguio",
-   "entity": "BRL - DAP",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2027-01-04",
-   "summary": "BRL - DAP - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103607",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103607"
-  },
-  {
-   "id": "sy-57c979f8cf724f56f906",
-   "tags": [],
-   "title": "Concession de service relative au financement, à la mise à disposition, l'installation, l'entretien et l'exploitation de mobiliers urbains ainsi que la fourniture de services associés",
-   "entity": "VILLE DE LAVAL",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2026-12-23",
-   "summary": "VILLE DE LAVAL - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102569",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102569"
-  },
-  {
-   "id": "sy-39b8f6a596765a5307b8",
-   "tags": [],
-   "title": "Acquisition d'une chargeuse sur pneus",
-   "entity": "Sivat",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2026-12-16",
-   "summary": "Sivat - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103335",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103335"
-  },
-  {
-   "id": "sy-bbe91951d9d5d9b8243a",
-   "tags": [],
-   "title": "Prestations d'entretien du Centre Technique Municipal-.",
-   "entity": "Communauté d'agglomération Grand Saint-Dizier Der et Vallées",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-23",
-   "deadline": "2026-12-07",
-   "summary": "Communauté d'agglomération Grand Saint-Dizier Der et Vallées - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-102579",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-102579"
   }
  ]
 }
