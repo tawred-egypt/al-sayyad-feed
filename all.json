@@ -1,7 +1,600 @@
 {
- "generatedAt": "2026-12-08T21:58:42.824Z",
+ "generatedAt": "2026-12-08T23:01:09.522Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-df848d7791b17498ee63",
+   "tags": [],
+   "title": "Founder's Associate - alago",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Intro Die Bauindustrie verliert jährlich 1,6 Billionen USD durch Ineffizienzen. Einer der Hauptgründe: Dieselben Fehler wiederholen sich immer wieder , weil entscheidende Informationen noch immer in Papierdokumenten und unstrukturierten Dateien verborgen sind. Genau hier setzt alago an. Wir sind ein",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/alago/founders-associate-munich-310249",
+   "url": "https://www.arbeitnow.com/jobs/companies/alago/founders-associate-munich-310249"
+  },
+  {
+   "id": "sy-0d1e5e054d3fe9ad373b",
+   "tags": [],
+   "title": "Founding Customer Experience Engineer (m/w/d) - alago",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Intro Die Bauindustrie verliert jährlich 1,6 Billionen USD durch Ineffizienzen. Einer der Hauptgründe: Dieselben Fehler wiederholen sich immer wieder , weil entscheidende Informationen noch immer in Papierdokumenten und unstrukturierten Dateien verborgen sind. Genau hier setzt alago an. Wir sind ein",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/alago/founding-customer-experience-engineer-munich-60084",
+   "url": "https://www.arbeitnow.com/jobs/companies/alago/founding-customer-experience-engineer-munich-60084"
+  },
+  {
+   "id": "sy-0622d00fa03c6062eaa0",
+   "tags": [],
+   "title": "Quantum Sensing Engineer (NV Centers) (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll take technical ownership of the sensing core of our widefield Quantum Diamond Microscope, around one central question: how do we get more performance out of the NV sensing system? You work across the full sensing chain, from the diamond sensor and laser excitation through microwave s",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/quantum-sensing-engineer-nv-centers-munich-466027",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/quantum-sensing-engineer-nv-centers-munich-466027"
+  },
+  {
+   "id": "sy-ac6e7f1dcd2efd6afab0",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "Senior Supply Chain Manager (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll build the supply chain behind the next stage of QD’s growth. As we move from highly complex prototype systems to repeatable production and global customer deployments, you take end-to-end ownership of the supply chain for our hardware systems, connecting Engineering, Production, Proc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/senior-supply-chain-manager-munich-11430",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/senior-supply-chain-manager-munich-11430"
+  },
+  {
+   "id": "sy-b12a53b2ea68f2dd0864",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Lab Technician (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll keep the systems in our Pre-Development labs running. You work hands-on with lasers, optics, RF electronics, precision mechanics and the diamond quantum sensors at the heart of our widefield Quantum Diamond Microscope, and you own day-to-day lab operations: preparing and aligning set",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/lab-technician-munich-68358",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/lab-technician-munich-68358"
+  },
+  {
+   "id": "sy-17b0583e27c2632b8ced",
+   "tags": [
+    "it"
+   ],
+   "title": "Research Software Engineering Intern (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll bring our measurement software together. A measurement protocol is the recipe our Quantum Diamond Microscope follows for one measurement: how laser, microwaves and camera are sequenced and timed, and how raw camera frames become a magnetic field image of a chip. Several backends for ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/research-software-engineering-intern-munich-342103",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/research-software-engineering-intern-munich-342103"
+  },
+  {
+   "id": "sy-1bcf0c11738b9d21c0f7",
+   "tags": [
+    "machinery",
+    "agriculture"
+   ],
+   "title": "Electromagnetic Simulation Intern (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll simulate how our Quantum Diamond Microscope sees real chip structures, from advanced 2.5D and 3D packages to dedicated test samples. As part of the Data Science & Machine Learning team in Pre-Development, you predict what the QDm should measure, compare it with real data and feed wha",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/electromagnetic-simulation-intern-munich-110872",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/electromagnetic-simulation-intern-munich-110872"
+  },
+  {
+   "id": "sy-0c062bba3fe89a331000",
+   "tags": [],
+   "title": "Product Manager (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll own the what and the why of our quantum sensing measurement systems. You turn customer and market needs into clear, solution-neutral product requirements that engineering can build specifications from, and you own the roadmap for the QDm product line, starting with QDm.1. You sit bet",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/product-manager-munich-443961",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/product-manager-munich-443961"
+  },
+  {
+   "id": "sy-e4954f805a9c18031082",
+   "tags": [
+    "machinery",
+    "it"
+   ],
+   "title": "Product Development Intern (Optics and System Integration) (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll get hands-on with the optical, optomechanical, and cooling systems at the core of our Quantum Diamond Microscope. As part of our Product Development team, you help assemble, align and test the hardware that turns quantum physics into a tool the semiconductor industry relies on. Who w",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/product-development-intern-optics-and-system-integration-munich-415943",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/product-development-intern-optics-and-system-integration-munich-415943"
+  },
+  {
+   "id": "sy-34af97c6401ed94bd260",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Data Scientist (Measurement & Signal Processing) (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll own one question for our Data Science & Machine Learning team: can we trust this current map, and if not, where in the chain did it go wrong? Every measurement, in our lab or at a customer, gets a verdict and a reason. You build the checks that produce it, keep the catalogue of known",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/data-scientist-measurement-signal-processing-munich-358820",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/data-scientist-measurement-signal-processing-munich-358820"
+  },
+  {
+   "id": "sy-cf03475b6d56c6b51252",
+   "tags": [],
+   "title": "(Senior) Electromagnetic Simulation Engineer (Magnetics & RF) (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll drive the electromagnetic development of our systems across magnetic and RF domains, plus related simulations such as thermal effects. You combine simulation, lab validation and engineering feedback to improve product performance from prototype to deployment, working with cross-funct",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/senior-electromagnetic-simulation-engineer-magnetics-rf-munich-107515",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/senior-electromagnetic-simulation-engineer-magnetics-rf-munich-107515"
+  },
+  {
+   "id": "sy-09bfea880b6fe1af4f2c",
+   "tags": [],
+   "title": "Marketing & Branding Intern (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll own marketing and branding at QD. As part of the CEO Office, you shape how semiconductor manufacturers, failure analysis labs, partners and future colleagues experience QD: at trade shows, at events, online and in every piece of material we hand out. You drive our branding, prepare t",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/marketing-branding-intern-munich-350968",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/marketing-branding-intern-munich-350968"
+  },
+  {
+   "id": "sy-c5e825e5d8deb1bb3c75",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Finance Working Student (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll keep our books clean, our invoices and expenses on track and our records audit-ready. As part of the CEO Office, you own your finance processes end to end and run them independently, from invoice intake to payment and the handover to our tax advisors. As we scale from a fast-growing ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/finance-working-student-munich-162965",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/finance-working-student-munich-162965"
+  },
+  {
+   "id": "sy-da38df08dec481258bdd",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Process Optimization Intern (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll help build the operational foundation QD needs as we move from startup to industrial company with the start of production. As part of the CEO Office, you map our processes in Odoo, from purchase request to bookkeeping, streamline workflows that have grown organically, and automate ma",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/process-optimization-intern-munich-48941",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/process-optimization-intern-munich-48941"
+  },
+  {
+   "id": "sy-f53cf6dd795b7f25f903",
+   "tags": [
+    "it"
+   ],
+   "title": "Finanzbuchhalter (w/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Die Rolle Du führst eigenständig die laufende Buchhaltung in unserem ERP-System (Odoo), bereitest die monatliche Lohnbuchhaltung vor und bearbeitest die Reisekosten- und Spesenabrechnungen unserer Mitarbeitenden. Ein Schwerpunkt liegt darauf, die Buchhaltungsprozesse Schritt für Schritt vom Steuerbe",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/finanzbuchhalter-munich-330241",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/finanzbuchhalter-munich-330241"
+  },
+  {
+   "id": "sy-b7b17a5115ef6272bcde",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Global Service Specialist - Semiconductor Equipment (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll be the technical escalation point for our quantum sensing systems at customers worldwide. Based at our Munich HQ, you’re part of a rapid-deployment team that resolves complex, escalated issues across our installed base in Europe, the US and Asia, stepping in where regional service te",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/global-service-specialist-semiconductor-equipment-munich-288697",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/global-service-specialist-semiconductor-equipment-munich-288697"
+  },
+  {
+   "id": "sy-4a9082e17103faafc600",
+   "tags": [
+    "it"
+   ],
+   "title": "RF Engineering Intern (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll support our RF team in developing and testing the microwave hardware behind our Quantum Diamond Microscope. You work across the whole chain: you simulate RF components, help design PCBs and mechanical modules, and characterize and debug the hardware in our lab. This is a hands-on int",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/rf-engineering-intern-munich-272984",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/rf-engineering-intern-munich-272984"
+  },
+  {
+   "id": "sy-dddf1ea221ee660c9c8e",
+   "tags": [
+    "machinery",
+    "construction"
+   ],
+   "title": "Finance Lead (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "The role You’ll build the Finance function that carries QD into its next phase of growth. As our Finance Lead, you own our financial operations end to end: accounting, reporting, controlling and treasury, public funding, and the financial infrastructure behind our global equipment deliveries. You re",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/finance-lead-munich-124270",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/finance-lead-munich-124270"
+  },
+  {
+   "id": "sy-925334e150bc1671619d",
+   "tags": [],
+   "title": "AI Engineer intern (x/f/m) - Berlin - Doctolib",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Join a team of passionate and committed people working to improve healthcare. At Doctolib, our tech teams build products and features that improve the daily lives of healthcare professionals and patients. We work in feature teams within an agile environment, in close collaboration with Product, Desi",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/doctolib/ai-engineer-intern-berlin-67081",
+   "url": "https://www.arbeitnow.com/jobs/companies/doctolib/ai-engineer-intern-berlin-67081"
+  },
+  {
+   "id": "sy-fca142098ff719fe9dd9",
+   "tags": [],
+   "title": "Senior Manager Training Enablement & Knowledge Management (x/f/m) - Doctolib",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Werde Teil unserer Mission, werde Teil von Doctolib! Wir suchen dich als Senior Manager Training Enablement & Knowledge Management als Unterstützung für das Operations Team in Berlin. Wertvolles Wissen existiert heute für unsere vielfältigen Produkte und Prozesse – relevant für unterschiedliche Cust",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/doctolib/senior-manager-training-enablement-knowledge-management-berlin-432600",
+   "url": "https://www.arbeitnow.com/jobs/companies/doctolib/senior-manager-training-enablement-knowledge-management-berlin-432600"
+  },
+  {
+   "id": "sy-870772ddcf3d38e27d93",
+   "tags": [],
+   "title": "Data Engineering Manager, Finance - Getyourguide",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Change the way the world travels Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it’s all powered by our commitment to make every single journey extraordinary - including yours. Read",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/getyourguide/data-engineering-manager-finance-berlin-217640",
+   "url": "https://www.arbeitnow.com/jobs/companies/getyourguide/data-engineering-manager-finance-berlin-217640"
+  },
+  {
+   "id": "sy-0ae1f83a486534b139ec",
+   "tags": [],
+   "title": "Senior Performance & Growth Manager (1-year fixed term) - Getyourguide",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Change the way the world travels Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it’s all powered by our commitment to make every single journey extraordinary - including yours. Read",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/getyourguide/senior-performance-growth-manager-1-year-fixed-term-berlin-137353",
+   "url": "https://www.arbeitnow.com/jobs/companies/getyourguide/senior-performance-growth-manager-1-year-fixed-term-berlin-137353"
+  },
+  {
+   "id": "sy-6d22acfeb339fab833d7",
+   "tags": [],
+   "title": "Escalations Specialist - Getyourguide",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Change the way the world travels Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it’s all powered by our commitment to make every single journey extraordinary - including yours. Read",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/getyourguide/escalations-specialist-berlin-181135",
+   "url": "https://www.arbeitnow.com/jobs/companies/getyourguide/escalations-specialist-berlin-181135"
+  },
+  {
+   "id": "sy-455872db8def568cf0fd",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Client Partner - Zauber Technology GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Client Partner Location: Flexible; preferred Hong Kong, Singapore, Berlin, Hamburg, London, Copenhagen, New York, Chicago or Atlanta, i.e. close to our customers in Europe, Asia or the Americas, with regular travel to customer sites. About Zauber After co-founding and scaling Forto, our CEO Erik Mut",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zauber-technology-gmbh/client-partner-berlin-366615",
+   "url": "https://www.arbeitnow.com/jobs/companies/zauber-technology-gmbh/client-partner-berlin-366615"
+  },
+  {
+   "id": "sy-d5c2d226db63df23859d",
+   "tags": [
+    "it"
+   ],
+   "title": "Forward Deployed Engineer - Germany - Onebrief",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Consequential Work. Dedicated People. About Onebrief Onebrief builds collaboration and AI-powered workflow software for military planning and operational coordination. Military planning is complex by nature, requiring teams to coordinate information, people, and decisions across systems and location",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/onebrief/forward-deployed-engineer-germany-wiesbaden-464151",
+   "url": "https://www.arbeitnow.com/jobs/companies/onebrief/forward-deployed-engineer-germany-wiesbaden-464151"
+  },
+  {
+   "id": "sy-cef5bce87e4313f791b0",
+   "tags": [
+    "it"
+   ],
+   "title": "Renewals Specialist - UiPath",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Life at UiPath The people at UiPath believe in the transformative power of automation to change how the world works. We’re committed to creating category-leading enterprise software that unleashes that power. To make that happen, we need people who are curious, self-propelled, generous, and genuine.",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/uipath/remote-renewals-specialist-488649",
+   "url": "https://www.arbeitnow.com/jobs/companies/uipath/remote-renewals-specialist-488649"
+  },
+  {
+   "id": "sy-adcc2f82137d2f3c824e",
+   "tags": [
+    "it"
+   ],
+   "title": "Manager, Enterprise Account Management - UiPath",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Life at UiPath The people at UiPath believe in the transformative power of automation to change how the world works. We’re committed to creating category-leading enterprise software that unleashes that power. To make that happen, we need people who are curious, self-propelled, generous, and genuine.",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/uipath/remote-manager-enterprise-account-management-80715",
+   "url": "https://www.arbeitnow.com/jobs/companies/uipath/remote-manager-enterprise-account-management-80715"
+  },
+  {
+   "id": "sy-54d8461d764783ee88fa",
+   "tags": [],
+   "title": "Praktikant Brand Management (m/w/d) - Flix",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "FlixTrain ist Deutschlands größter privater Fernverkehrsanbieter auf der Schiene und wächst gerade schneller als je zuvor. In den nächsten zwei Jahren verdoppeln wir unsere Flotte, ab 2028 kommen 65 neue Hochgeschwindigkeitszüge dazu. Mit so einem Wachstum muss auch die Marke mitziehen - Und du hast",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/flix/praktikant-brand-management-berlin-446159",
+   "url": "https://www.arbeitnow.com/jobs/companies/flix/praktikant-brand-management-berlin-446159"
+  },
+  {
+   "id": "sy-0ae425fa01c18f08b78f",
+   "tags": [
+    "it"
+   ],
+   "title": "Technical Program Manager - Software - Tensordyne",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Location: Munich, Hybrid: candidate living in a 25 mile radius of Munich About Tensordyne Artificial intelligence (AI) is transforming our world. It can perform cognitive functions that previously only humans could do, such as perceiving interactions across different modalities and environments - wi",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tensordyne/technical-program-manager-software-munich-174375",
+   "url": "https://www.arbeitnow.com/jobs/companies/tensordyne/technical-program-manager-software-munich-174375"
+  },
+  {
+   "id": "sy-db79b88c882dec4a348e",
+   "tags": [
+    "construction"
+   ],
+   "title": "(Senior) Android Developer (x,f,m) - dkbcodefactory",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p><strong>We</strong><strong>lcome to DKB Code Factory….&nbsp;</strong></p> <p><span style=\"color: rgb(185, 106, 217);\"><strong>{ { … </strong><strong>a_place_to_stay_yourself:</strong></span></p> <p><img style=\"max-width: 100%;\" src=\"https://i.imgur.com/CFPUYqd.png\" alt=\"\" width=\"700\"></p> <p><spa",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-android-developer-xfm-berlin-208373",
+   "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-android-developer-xfm-berlin-208373"
+  },
+  {
+   "id": "sy-9d9048c1dbbd20d2ec2f",
+   "tags": [],
+   "title": "Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish - ecosio",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<div> <h2 class=\"title\">Company Description</h2> </div> <div class=\"wysiwyg\"> <p>ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading globa",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-pre-sales-technical-edi-solutions-engineer-with-german-or-spanish-332476",
+   "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-pre-sales-technical-edi-solutions-engineer-with-german-or-spanish-332476"
+  },
+  {
+   "id": "sy-9231d822c21cc66f4533",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Solutions Architect, AI Subject Matter Expert - gitlab",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-staff-solutions-architect-ai-subject-matter-expert-359667",
+   "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-staff-solutions-architect-ai-subject-matter-expert-359667"
+  },
+  {
+   "id": "sy-540f043f4e789670b81e",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Director - Business Development - rocketlab",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p><strong>ABOUT ROCKET LAB</strong></p> <p>Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity’s reach to the Moon, Mars, and beyond. We move fast, build real hardware f",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/rocketlab/director-business-development-munich-449405",
+   "url": "https://www.arbeitnow.com/jobs/companies/rocketlab/director-business-development-munich-449405"
+  },
+  {
+   "id": "sy-688a2248c7bf7eeb6a34",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Product Manager (m/f/d) Mobile Humanoid, Humanoid Robot & Physical AI - Agilerobotsse",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p><span data-teams=\"true\">As Product Manager (m/f/d) in our department Industrial Automation &amp; Robotic Applications, you are the link between the market and our internal teams. You will collect customer and market feedback, translate it into product parameters and product forms, and align engin",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/product-manager-mobile-humanoid-humanoid-robot-physical-ai-munich-bavaria-497189",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/product-manager-mobile-humanoid-humanoid-robot-physical-ai-munich-bavaria-497189"
+  },
+  {
+   "id": "sy-0c1efc1cedd19beab0bb",
+   "tags": [],
+   "title": "Product Manager - Robotics Solutions (m/f/d) - Agilerobotsse",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p></p> <h4>Responsibilities</h4> <ul> <li>Own product definition for our mobile robotics programs: translate customer needs into specifications, features, and acceptance criteria</li> <li>Manage the specification process end to end: requirement intake, feasibility alignment with engineering, spec c",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/product-manager-robotics-solutions-munich-bavaria-321605",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/product-manager-robotics-solutions-munich-bavaria-321605"
+  },
+  {
+   "id": "sy-b97aa8152aa915fa0ed2",
+   "tags": [],
+   "title": "Senior Accountant (all genders) - Agilerobotsse",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p><strong><span data-contrast=\"auto\">About the Role</span></strong><span data-ccp-props=\"{}\"> :</span></p> <p><span data-contrast=\"auto\">We are currently seeking a dedicated </span><strong><span data-contrast=\"auto\">Senior Accountant AR (m/f/d)</span></strong><span data-contrast=\"auto\"> to support ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-accountant-all-genders-munich-bavaria-291114",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-accountant-all-genders-munich-bavaria-291114"
+  },
+  {
+   "id": "sy-db00b59dd6ec90a9a900",
+   "tags": [],
+   "title": "Senior Business Partner Finance (m/f/d) - Agilerobotsse",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<div> <h4>About the role</h4> <div>We are currently looking for a Senior Finance BP to join our team. The ideal candidate should possess a strong analytical mindset and be able to work collaboratively with our finance team to support our business operations.</div> </div> <div> <h4>Your Responsibilit",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-business-partner-finance-munich-bavaria-160461",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-business-partner-finance-munich-bavaria-160461"
+  },
+  {
+   "id": "sy-6b591e4c3da9f2ccea6f",
+   "tags": [],
+   "title": "Senior Content Specialist (m/f/d) Product & Technology - Agilerobotsse",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p>As&nbsp;<strong>Senior Content Specialist (m/f/d)</strong>, you will turn our robots, AI and data capabilities into content that people want to read, watch and share — across our own, earned and partner channels.</p> <p>For us, content is more than text: it is posts, statements, images, video and",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-content-specialist-product-technology-munich-bavaria-117447",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-content-specialist-product-technology-munich-bavaria-117447"
+  },
+  {
+   "id": "sy-17abd2e3c9b2a2228ff4",
+   "tags": [],
+   "title": "Senior Performance Marketing Manager (Paid Social) - airup",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<h1><img style=\"display: block; margin-left: auto; margin-right: auto; max-width: 100%;\" src=\"https://images.ctfassets.net/x1178tp27tgt/6FYzb4UkpAZNEa3cXOQNzi/8f856d055369d58cc433b92d4c8813ec/sales-and-marketing.png?fm=webp&amp;q=85\" alt=\"image-sales-and-marketing\" width=\"800\"></h1> <h2>&nbsp;</h2> ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/airup/remote-senior-performance-marketing-manager-paid-social-281931",
+   "url": "https://www.arbeitnow.com/jobs/companies/airup/remote-senior-performance-marketing-manager-paid-social-281931"
+  },
   {
    "id": "sy-178f94c93dcbf4ce8ae7",
    "tags": [],
@@ -29696,604 +30289,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nebius/data-center-recruiter-berlin-498789",
    "url": "https://www.arbeitnow.com/jobs/companies/nebius/data-center-recruiter-berlin-498789"
-  },
-  {
-   "id": "sy-fd5c2d1b8f200adb9a15",
-   "tags": [],
-   "title": "Director Finance, Accounting & Tax (m/w/d) - CUSTOM CAREERS FACTORY GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Internationale Konzernfunktion · Direkte Berichtslinie an den CFO Du führst die Finanzfunktion eines internationalen Konzerns und gestaltest mit, wie er Investitionen finanziert , Liquidität sichert und Kapital einsetzt. Wir suchen exklusiv für eine international aufgestellte Unternehmensgruppe eine",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/custom-careers-factory-gmbh/director-finance-accounting-tax-munich-466539",
-   "url": "https://www.arbeitnow.com/jobs/companies/custom-careers-factory-gmbh/director-finance-accounting-tax-munich-466539"
-  },
-  {
-   "id": "sy-13472af69c3fc0589325",
-   "tags": [],
-   "title": "Business Developer B2B & Sales Ops (Freelance) - AFFINITY",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Chez Affinity, nous sommes convaincus que le recrutement n'est pas une fonction support mais un moteur de croissance. Notre travail commence donc par comprendre où l’entreprise veut aller et ce dont ses équipes ont besoin pour y parvenir. Nos consultants RPO travaillent aux côtés des équipes RH et d",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/affinity/business-developer-b2b-sales-ops-freelance-berlin-39537",
-   "url": "https://www.arbeitnow.com/jobs/companies/affinity/business-developer-b2b-sales-ops-freelance-berlin-39537"
-  },
-  {
-   "id": "sy-69db4c547fb1bf34cedf",
-   "tags": [],
-   "title": "Marketing/Marketing (m/w/d) - KanzleiWerk GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Marketing/Cutter (m/w/d) auf Mini-Job Du begleitest uns bei Drehs vor Ort, schneidest aus Rohmaterial klare, kurze Formate für Social Media und hilfst dabei, unsere Marke Kanzleiwerk modern und wiedererkennbar aufzubauen. Du arbeitest eng mit Jonas und unserem Marketing zusammen, bekommst viel kreat",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kanzleiwerk-gmbh/marketing-marketing-quedlinburg-328744",
-   "url": "https://www.arbeitnow.com/jobs/companies/kanzleiwerk-gmbh/marketing-marketing-quedlinburg-328744"
-  },
-  {
-   "id": "sy-d461709aca4db7e571e8",
-   "tags": [],
-   "title": "Industriekaufmann/-frau (m/w/d) - KanzleiWerk GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Wir stellen ein Industriekaufmann/-frau – Vollzeit (m/w/d) Du sorgst dafür, dass unsere internen Abläufe sauber laufen: Daten pflegen, Kunden anrufen, Organisation, Erstellung von Schulungsunterlagen, Verwaltung von Kundendaten. Anstellung Vollzeit Beginn Ab sofort Vertrag Unbefristet Standort Vor O",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kanzleiwerk-gmbh/industriekaufmann-frau-quedlinburg-384985",
-   "url": "https://www.arbeitnow.com/jobs/companies/kanzleiwerk-gmbh/industriekaufmann-frau-quedlinburg-384985"
-  },
-  {
-   "id": "sy-c6838db9db4d0856add4",
-   "tags": [],
-   "title": "IT-Berater/IT-Consultant für DATEV-Digitalisierung (m/w/d) - KanzleiWerk GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "IT-Berater/IT-Consultant für DATEV-Digitalisierung (m/w/d) in Vollzeit Bei uns begleitest du Steuerkanzleien auf ihrem Weg in die digitale Zukunft: Du analysierst Prozesse, richtest smarte Tools ein und sorgst dafür, dass aus „haben wir schon immer so gemacht“ effiziente, digitale Workflows werden. ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kanzleiwerk-gmbh/it-berater-it-consultant-fur-datev-digitalisierung-berlin-422393",
-   "url": "https://www.arbeitnow.com/jobs/companies/kanzleiwerk-gmbh/it-berater-it-consultant-fur-datev-digitalisierung-berlin-422393"
-  },
-  {
-   "id": "sy-5aff11a439ed3e8c9a08",
-   "tags": [
-    "construction"
-   ],
-   "title": "Bilingual Sales Development Representative - Latin America (Remote Contractor) - Metro Vein Centers",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Metro Vein Centers is a rapidly growing healthcare practice specializing in state-of-the-art vein treatments. Our board-certified physicians and expert staff are on a mission to improve people’s quality of life by relieving the painful, yet highly treatable symptoms of vein disease—such as varicose ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167453-bilingual-sales-development-representative-latin-america-remote-contractor",
-   "url": "https://jobicy.com/jobs/167453-bilingual-sales-development-representative-latin-america-remote-contractor"
-  },
-  {
-   "id": "sy-0784c98182d9c6399555",
-   "tags": [],
-   "title": "Partner Marketing Manager, Mobile Growth (FTC) - GreenLight Workforce Solutions Inc",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Location: Singapore preferred; location flexible Team: Growth Partner Marketing Employment type: Fixed-term contract, 12 months (TBC) About the role We are looking for a highly analytical Partner Marketing Manager to accelerate ChatGPT adoption and engagement through our global partnerships with lea",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167455-partner-marketing-manager-mobile-growth-ftc",
-   "url": "https://jobicy.com/jobs/167455-partner-marketing-manager-mobile-growth-ftc"
-  },
-  {
-   "id": "sy-a9dbc550ebd7f49be04b",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Security Lead (Remote - Italy) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167456-security-lead-remote-italy-2",
-   "url": "https://jobicy.com/jobs/167456-security-lead-remote-italy-2"
-  },
-  {
-   "id": "sy-7cf4be0dede0388f09c0",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Front End Engineer - Thrill Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About the company At Thrill Labs, we're not just building a gaming company; we're creating a global sensation. We are the innovative force behind Thrill.com, a groundbreaking crypto gaming venture set to launch soon! Our mission? To build the world’s most epic gaming brand and craft magical experien",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167457-senior-front-end-engineer",
-   "url": "https://jobicy.com/jobs/167457-senior-front-end-engineer"
-  },
-  {
-   "id": "sy-ce2a22ffa65e6cec9091",
-   "tags": [],
-   "title": "Business Development Manager - Sportsbook, LATAM - Genius Sports",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "By bringing together next-gen technology and the finest live data available, Genius Sports is enabling a new era of sports for fans worldwide, delivering experiences that are more immersive, interactive and personalized than ever before. Learn more at geniussports.com The Role - Business Development",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167458-business-development-manager-sportsbook-latam",
-   "url": "https://jobicy.com/jobs/167458-business-development-manager-sportsbook-latam"
-  },
-  {
-   "id": "sy-96d9adb05a521746f5ec",
-   "tags": [
-    "metals"
-   ],
-   "title": "Development Underwriter - Amwins Global Risks",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Amwins Global Risks At Amwins Global Risks, we succeed together. We’re not ‘just another London broker’ placing risks and signing contracts. We’re forging relationships that are built to last. With over 700 employees around the world and a global footprint across more than 150 countries, we’ve cemen",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167459-development-underwriter",
-   "url": "https://jobicy.com/jobs/167459-development-underwriter"
-  },
-  {
-   "id": "sy-9e8744a901f92b3c56ed",
-   "tags": [],
-   "title": "R&D Engineer - Ultralytics",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About Ultralytics: At Ultralytics, we commit to relentless innovation in the AI space and seek team members who resonate with our ambition to produce the world's best YOLO AI models. If you're obsessed with AI, eager to make an impact on the world, and thrive in dynamic, high-intensity environments,",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167460-r-d-engineer",
-   "url": "https://jobicy.com/jobs/167460-r-d-engineer"
-  },
-  {
-   "id": "sy-9fe5c3101f438a458a92",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Security Lead (Remote - Austria) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167462-security-lead-remote-austria",
-   "url": "https://jobicy.com/jobs/167462-security-lead-remote-austria"
-  },
-  {
-   "id": "sy-df7badfd12faa948811b",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Back End Engineer - Sportsbook - Thrill Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About the company At Thrill Labs, we're not just building a gaming company; we're creating a global sensation. We are the innovative force behind Thrill.com, a groundbreaking crypto gaming venture set to launch soon! Our mission? To build the world’s most epic gaming brand and craft magical experien",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167463-senior-back-end-engineer-sportsbook",
-   "url": "https://jobicy.com/jobs/167463-senior-back-end-engineer-sportsbook"
-  },
-  {
-   "id": "sy-7e10c47f0bd4aa5d82a8",
-   "tags": [],
-   "title": "Head of Business Development – Sportsbook, LATAM - Genius Sports",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "By bringing together next-gen technology and the finest live data available, Genius Sports is enabling a new era of sports for fans worldwide, delivering experiences that are more immersive, interactive and personalized than ever before. Learn more at geniussports.com The Role - Head of Business Dev",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167464-head-of-business-development-sportsbook-latam",
-   "url": "https://jobicy.com/jobs/167464-head-of-business-development-sportsbook-latam"
-  },
-  {
-   "id": "sy-c39841240a62c774d9d9",
-   "tags": [],
-   "title": "Talent Acquisition Partner (In-House Recruiter) · 3-Month Freelance Contract · Remote-First - Kyra",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Ins",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167465-talent-acquisition-partner-in-house-recruiter-3-month-freelance-contract-remote-first",
-   "url": "https://jobicy.com/jobs/167465-talent-acquisition-partner-in-house-recruiter-3-month-freelance-contract-remote-first"
-  },
-  {
-   "id": "sy-ac35931a69ea66056674",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Back End Engineer - Thrill Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About the company At Thrill Labs, we're not just building a gaming company; we're creating a global sensation. We are the innovative force behind Thrill.com, a groundbreaking crypto gaming venture set to launch soon! Our mission? To build the world’s most epic gaming brand and craft magical experien",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167467-senior-back-end-engineer-3",
-   "url": "https://jobicy.com/jobs/167467-senior-back-end-engineer-3"
-  },
-  {
-   "id": "sy-7d9f915a575ce1b14ed5",
-   "tags": [
-    "packaging",
-    "construction"
-   ],
-   "title": "[Web3] Junior Operations Support Associate (Mandarin-speaking) - BTSE",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About BTSE: BTSE Group is a global leader in fintech and blockchain technology, anchored by three core business pillars: Exchange, Payments, and Infrastructure Development. Serving over 100 corporate clients worldwide, we provide white-label exchange and payment solutions. Our offerings encompass ev",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167468-web3-junior-operations-support-associate-mandarin-speaking",
-   "url": "https://jobicy.com/jobs/167468-web3-junior-operations-support-associate-mandarin-speaking"
-  },
-  {
-   "id": "sy-52594574a6939d750f24",
-   "tags": [],
-   "title": "Freelance Campaign Manager, Beauty (UK/ Europe) - Kyra",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Ins",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167469-freelance-campaign-manager-beauty-uk-europe",
-   "url": "https://jobicy.com/jobs/167469-freelance-campaign-manager-beauty-uk-europe"
-  },
-  {
-   "id": "sy-ae586d9d7c506ba9f337",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Security Lead (Remote - Slovakia) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167470-security-lead-remote-slovakia-2",
-   "url": "https://jobicy.com/jobs/167470-security-lead-remote-slovakia-2"
-  },
-  {
-   "id": "sy-ddd5f7dc9c62967fd7be",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Engineering Manager - Thrill Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About the company At Thrill Labs, we're not just building a gaming company; we're creating a global sensation. We are the innovative force behind Thrill.com, a groundbreaking crypto gaming venture set to launch soon! Our mission? To build the world’s most epic gaming brand and craft magical experien",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167471-engineering-manager-20",
-   "url": "https://jobicy.com/jobs/167471-engineering-manager-20"
-  },
-  {
-   "id": "sy-f6617af6fb14bcc528d2",
-   "tags": [],
-   "title": "Freelance Campaign Manager, Tech, AI (UK / Europe) - Kyra",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Ins",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167472-freelance-campaign-manager-tech-ai-uk-europe",
-   "url": "https://jobicy.com/jobs/167472-freelance-campaign-manager-tech-ai-uk-europe"
-  },
-  {
-   "id": "sy-4bbd4b190228057ba57b",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Security Lead (Remote - Romania) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167473-security-lead-remote-romania-2",
-   "url": "https://jobicy.com/jobs/167473-security-lead-remote-romania-2"
-  },
-  {
-   "id": "sy-f8052d4ebf14153d4602",
-   "tags": [],
-   "title": "Talent Acquisition Partner · Remote-First Scale-up · Permanent - Kyra",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Ins",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167474-talent-acquisition-partner-remote-first-scale-up-permanent",
-   "url": "https://jobicy.com/jobs/167474-talent-acquisition-partner-remote-first-scale-up-permanent"
-  },
-  {
-   "id": "sy-06d8a1ac79a063978fe8",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Security Lead (Remote - Greece) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167475-security-lead-remote-greece-2",
-   "url": "https://jobicy.com/jobs/167475-security-lead-remote-greece-2"
-  },
-  {
-   "id": "sy-a1c03071a7a674d04236",
-   "tags": [
-    "packaging",
-    "construction"
-   ],
-   "title": "Listing Business Development Manager - BTSE",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About BTSE: BTSE Group is a global leader in fintech and blockchain technology, anchored by three core business pillars: Exchange, Payments, and Infrastructure Development. Serving over 100 corporate clients worldwide, we provide white-label exchange and payment solutions. Our offerings encompass ev",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167476-listing-business-development-manager",
-   "url": "https://jobicy.com/jobs/167476-listing-business-development-manager"
-  },
-  {
-   "id": "sy-efe0165d502c1c5ce5ab",
-   "tags": [],
-   "title": "Freelance Campaign Manager H&M Fashion & Retail (Brazil) - Kyra",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Ins",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167477-freelance-campaign-manager-h-m-fashion-retail-brazil",
-   "url": "https://jobicy.com/jobs/167477-freelance-campaign-manager-h-m-fashion-retail-brazil"
-  },
-  {
-   "id": "sy-4322c364ae0ed218979e",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Security Lead (Remote - Lithuania) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167478-security-lead-remote-lithuania-2",
-   "url": "https://jobicy.com/jobs/167478-security-lead-remote-lithuania-2"
-  },
-  {
-   "id": "sy-0437707b494c7cff081c",
-   "tags": [
-    "construction"
-   ],
-   "title": "Marketing Partnership Manager - BTSE",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About BTSE: BTSE Group is a leading global fintech and blockchain company that is committed to building innovative technology and infrastructure. BTSE empowers businesses and corporate clients with the advanced tools they need to excel in a rapidly evolving and competitive market. BTSE has pioneered",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167479-marketing-partnership-manager",
-   "url": "https://jobicy.com/jobs/167479-marketing-partnership-manager"
-  },
-  {
-   "id": "sy-4679243e4d73e39d394d",
-   "tags": [],
-   "title": "Freelance Senior Campaign Manager Fintech (UK/Europe) - Kyra",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Ins",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167480-freelance-senior-campaign-manager-fintech-uk-europe",
-   "url": "https://jobicy.com/jobs/167480-freelance-senior-campaign-manager-fintech-uk-europe"
-  },
-  {
-   "id": "sy-44bd3cf4f1353bafe7bf",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Security Lead (Remote - Poland) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167481-security-lead-remote-poland",
-   "url": "https://jobicy.com/jobs/167481-security-lead-remote-poland"
-  },
-  {
-   "id": "sy-715f2c43dc7a223da6d8",
-   "tags": [
-    "packaging",
-    "construction"
-   ],
-   "title": "OTC Institutional Sales - BTSE",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About BTSE: BTSE Group is a global leader in fintech and blockchain technology, anchored by three core business pillars: Exchange, Payments, and Infrastructure Development. Serving over 100 corporate clients worldwide, we provide white-label exchange and payment solutions. Our offerings encompass ev",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167482-otc-institutional-sales",
-   "url": "https://jobicy.com/jobs/167482-otc-institutional-sales"
-  },
-  {
-   "id": "sy-052677212506bf325d3b",
-   "tags": [],
-   "title": "Freelance Senior Campaign Manager, Luxury Jewellery (UK) - Kyra",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Ins",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167483-freelance-senior-campaign-manager-luxury-jewellery-uk",
-   "url": "https://jobicy.com/jobs/167483-freelance-senior-campaign-manager-luxury-jewellery-uk"
-  },
-  {
-   "id": "sy-c46c221cad95945d1e01",
-   "tags": [
-    "it"
-   ],
-   "title": "Systems & AI Engineer (m/w/d) - Volcura GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Wir entwickeln neue Tools in Tagen, nicht in Monaten. Und was fertig ist, wird sofort eingesetzt. Du hast schon Agenten, MCP-Server oder Automatisierungen gebaut, einfach weil es dich interessiert? Dein Lebenslauf passt nicht ins Raster großer Konzerne, oder große Konzerne passen nicht zu dir? Dann ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/volcura-gmbh/systems-ai-engineer-oberhaching-495679",
-   "url": "https://www.arbeitnow.com/jobs/companies/volcura-gmbh/systems-ai-engineer-oberhaching-495679"
-  },
-  {
-   "id": "sy-452550f5ab8316f936a0",
-   "tags": [],
-   "title": "Werkstudent (m/w/d) KI-Entwicklung mit Übernahmeperspektive - Volcura GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Du studierst, baust nebenbei schon mit KI und willst echte Werkzeuge bauen statt Tickets abzuarbeiten? Wir entwickeln neue Tools in Tagen, nicht in Monaten. Komm zu uns und bleib nach dem Studium, wenn es passt. Was du machst Plug-ins, Skills und Agenten für Claude, die Kolleginnen und Kollegen in B",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/volcura-gmbh/werkstudent-ki-entwicklung-mit-ubernahmeperspektive-oberhaching-326065",
-   "url": "https://www.arbeitnow.com/jobs/companies/volcura-gmbh/werkstudent-ki-entwicklung-mit-ubernahmeperspektive-oberhaching-326065"
-  },
-  {
-   "id": "sy-acd495bcf15faedfd81b",
-   "tags": [],
-   "title": "Founding Customer Success Manager (m/w/d), Retention & Growth - MAIA",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Über MAIA MAIA ist die sichere KI-Plattform für Unternehmen. Teams finden damit Antworten in ihrem eigenen Unternehmenswissen, automatisieren wiederkehrende Aufgaben und verbinden die Tools, in denen ihre Arbeit liegt. Alle Modelle laufen in der EU. Eine KI-Plattform macht erst dann einen Unterschie",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/maia/founding-customer-success-manager-retention-growth-berlin-190287",
-   "url": "https://www.arbeitnow.com/jobs/companies/maia/founding-customer-success-manager-retention-growth-berlin-190287"
-  },
-  {
-   "id": "sy-1443fd52c41a2baa90a3",
-   "tags": [],
-   "title": "Kundenberater Private Banking (m/w/d) - MY Humancapital GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Im Auftrag unseres Partnerunternehmens in München suchen wir Sie zum nächstmöglichen Zeitpunkt als „Kundenberater Private Banking (m/w/d)“. Aufgaben Als Kundenberater Private Banking (m/w/d) unterstützen Sie Senior-Berater bei der ganzheitlichen Betreuung und Beratung anspruchsvoller Privatkunden so",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/kundenberater-private-banking-munich-85882",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/kundenberater-private-banking-munich-85882"
-  },
-  {
-   "id": "sy-d44b8d3fe4a13fbb0c16",
-   "tags": [],
-   "title": "Konstrukteur Maschinenbau (m/w/d) - MY Humancapital GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Im Auftrag unseres Partnerunternehmens in München suchen wir Sie zum nächstmöglichen Zeitpunkt als „Konstrukteur Maschinenbau (m/w/d)“. Aufgaben Als Konstrukteur Maschinenbau (m/w/d) entwickeln und konstruieren Sie elektromechanische Komponenten für Fahrzeuge unter Berücksichtigung technischer Anfor",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/konstrukteur-maschinenbau-munich-497283",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/konstrukteur-maschinenbau-munich-497283"
-  },
-  {
-   "id": "sy-13943c1e5638ae179d4f",
-   "tags": [
-    "medical"
-   ],
-   "title": "Pflichtpraktikum Medical Writing & Content Marketing – Ästhetische Medizin (m/w/d) - GETHR",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "The future of health needs better storytelling. Du möchtest nicht einfach nur Texte schreiben, sondern medizinisches Wissen vermitteln, komplexe wissenschaftliche Themen verständlich machen und mit deinen Inhalten etwas bewegen? Du interessierst dich für ästhetische Medizin, Medical Aesthetics, Haut",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gethr/medical-research-content-marketing-praktikum-berlin-24049",
-   "url": "https://www.arbeitnow.com/jobs/companies/gethr/medical-research-content-marketing-praktikum-berlin-24049"
   }
  ]
 }
