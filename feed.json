@@ -1,7 +1,33 @@
 {
- "generatedAt": "2026-12-08T00:02:25.167Z",
+ "generatedAt": "2026-12-08T01:16:23.120Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-1a4499356bc8752f42ca",
+   "title": "Senior Integration Engineer - ÅURA",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and im",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-integration-engineer-oura-1138684"
+  },
+  {
+   "id": "sy-958e473563dc8d1f09eb",
+   "title": "Staff Integration Engineer - ÅURA",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and im",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+   "url": "https://remoteok.com/remote-jobs/remote-staff-integration-engineer-oura-1138685"
+  },
   {
    "id": "sy-5c70d87f34152e9c8625",
    "title": "Fourniture d'une chargeuse pelleteuse",
@@ -25975,32 +26001,6 @@
    "sourceName": "RemoteOK",
    "sourceUrl": "https://remoteok.com/remote-jobs/remote-engagement-manager-emea-clickhouse-1138471",
    "url": "https://remoteok.com/remote-jobs/remote-engagement-manager-emea-clickhouse-1138471"
-  },
-  {
-   "id": "sy-1d552069b27deb65da53",
-   "title": "Manager, Enterprise Sales - Germany - Zip",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-02",
-   "deadline": "",
-   "summary": "About Zip Zip is the AI platform for enterprise procurement â built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The worldâs mo",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-manager-enterprise-sales-germany-zip-1138472",
-   "url": "https://remoteok.com/remote-jobs/remote-manager-enterprise-sales-germany-zip-1138472"
-  },
-  {
-   "id": "sy-65f86ed0334437a3e876",
-   "title": "Enterprise Account Executive - Japan - ElevenLabs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-02",
-   "deadline": "",
-   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-japan-elevenlabs-1138473",
-   "url": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-japan-elevenlabs-1138473"
   }
  ]
 }
