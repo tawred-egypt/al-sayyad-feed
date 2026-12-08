@@ -1,7 +1,547 @@
 {
- "generatedAt": "2026-12-08T19:01:55.319Z",
+ "generatedAt": "2026-12-08T20:08:35.296Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-9456dfcca56163255c41",
+   "tags": [
+    "it"
+   ],
+   "title": "Full Stack Java Engineer - Miratech",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small p",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+   "url": "https://remoteok.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728"
+  },
+  {
+   "id": "sy-f406f956481c6220cd6a",
+   "tags": [],
+   "title": "Sales and Marketing Manager - Valsoft Corporation",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Sales and Marketing Manager Reports To: President Direct Reports: None (individual contributor) Key Partners: President, Product, Integrations, Customer Support Location: Remote Employment Type: Full-time Travel: Regular. Travel to close deals and to three to four industry events a year, such as RFD",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-sales-and-marketing-manager-valsoft-corporation-1138729",
+   "url": "https://remoteok.com/remote-jobs/remote-sales-and-marketing-manager-valsoft-corporation-1138729"
+  },
+  {
+   "id": "sy-71121bfcee2941d3d736",
+   "tags": [
+    "it"
+   ],
+   "title": "Sales Development Representative - ECP",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers b",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-sales-development-representative-ecp-1138730",
+   "url": "https://remoteok.com/remote-jobs/remote-sales-development-representative-ecp-1138730"
+  },
+  {
+   "id": "sy-60670608bde84ceeb32a",
+   "tags": [
+    "it"
+   ],
+   "title": "(Senior) Software Engineer - Backend - Forteil GmbH - bonify",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "About us Join bonify, Germany’s leading platform for credit scoring and financial management. We are on a mission to revolutionize the FinTech industry and make the credit score and financial data available and transparent for our users. We are looking for Backend Software Engineers (Mid-Level and S",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/forteil-gmbh-bonify/senior-software-engineer-backend-berlin-79124",
+   "url": "https://www.arbeitnow.com/jobs/companies/forteil-gmbh-bonify/senior-software-engineer-backend-berlin-79124"
+  },
+  {
+   "id": "sy-d5cf7abc97246c1fb5bd",
+   "tags": [],
+   "title": "Creative Strategist (m/w/d) - BodyFokus GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Du findest Hooks und Angles, die bei Cold Traffic verkaufen – und baust die fertige Ad selbst? Du misst Ideen daran, was konvertiert, nicht daran, wie schön sie aussehen? Dann lies weiter. Wir bei BodyFokus sind der Longevity-Lebensbegleiter für Mensch und Hund. Über unsere Marken BodyFokus, BeautyF",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bodyfokus-gmbh/creative-strategist-cologne-144949",
+   "url": "https://www.arbeitnow.com/jobs/companies/bodyfokus-gmbh/creative-strategist-cologne-144949"
+  },
+  {
+   "id": "sy-30e55efb0447d89d840d",
+   "tags": [],
+   "title": "Expansions & Growth Manager (m/w/d) - HiddenTable App",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "HiddenTable · Hamburg / München / Berlin / Frankfurt · Start: sofort · Vollzeit/Teilzeit Du verstehst Plattform-Ökonomien, weißt, wie man skalierbare Prozesse aufbaut, und willst HiddenTable zum nächsten Level führen? Dann treibe als Growth Manager unseren Ausbau strategisch voran. Das ist HiddenTab",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hiddentable-app/expansions-growth-manager-berlin-185763",
+   "url": "https://www.arbeitnow.com/jobs/companies/hiddentable-app/expansions-growth-manager-berlin-185763"
+  },
+  {
+   "id": "sy-4477f0096a674c2e93c9",
+   "tags": [],
+   "title": "Kaufmännischer Mitarbeiter (m/w/d) - International Customer Service - JobAtlas",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Du suchst einen langfristigen Job in der Auftragsabwicklung? Dann bist Du hier richtig! Für einen internationalen Hersteller aus der Textilindustrie suchen wir Dich für die deutsche Niederlassung in Lüneburg . Hier bearbeitet das Customer-Service-Team die Aufträge für hochwertige Stoffe für Yachten,",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/jobatlas/kaufmannischer-mitarbeiter-international-customer-service-luneburg-498044",
+   "url": "https://www.arbeitnow.com/jobs/companies/jobatlas/kaufmannischer-mitarbeiter-international-customer-service-luneburg-498044"
+  },
+  {
+   "id": "sy-bd42cfa8ec2f902ceaec",
+   "tags": [],
+   "title": "Sales Manager, Mid-Market Account Management - Monday.com",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Are you ready to take your sales leadership to the next level at a fast-scaling, culture-first company that customers genuinely love? At monday.com , we’re on a mission to empower teams to achieve their best. As we expand across the DACH region, we’re looking for a Sales Manager for our Commercial &",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mondaycom/sales-manager-mid-market-account-management-munich-123471",
+   "url": "https://www.arbeitnow.com/jobs/companies/mondaycom/sales-manager-mid-market-account-management-munich-123471"
+  },
+  {
+   "id": "sy-c6d1e1a27ac9edb74b97",
+   "tags": [],
+   "title": "Account Executive, Mid-Market - Monday.com",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Win the Logos That Define monday.com in the DACH Region Ready to make your mark in an extraordinary company? Help us shape the region from our fast-growing Munich office, backed by a NASDAQ-listed company. monday.com has passed $1B in ARR and serves more than 250,000 customers worldwide. In DACH, ma",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mondaycom/account-executive-mid-market-munich-357092",
+   "url": "https://www.arbeitnow.com/jobs/companies/mondaycom/account-executive-mid-market-munich-357092"
+  },
+  {
+   "id": "sy-6e39b2355b8b6d065740",
+   "tags": [],
+   "title": "Head of Product – ATB (Above the Box) (all genders) - Tonies",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "tonies is the world’s leading interactive audio platform for children, with over 12 million Tonieboxes and 173 million Tonies sold globally. Our intuitive, screen-free system empowers children to learn and play independently in a safe and engaging way. With a presence in over 100 countries and a div",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tonies/head-of-product-atb-above-the-box-all-genders-dusseldorf-448388",
+   "url": "https://www.arbeitnow.com/jobs/companies/tonies/head-of-product-atb-above-the-box-all-genders-dusseldorf-448388"
+  },
+  {
+   "id": "sy-5ff26deff824458b8df4",
+   "tags": [],
+   "title": "Manager Digital Trust & Security (all genders) - Tonies",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "tonies is the world’s leading interactive audio platform for children, with over 12 million Tonieboxes and 173 million Tonies sold globally. Our intuitive, screen-free system empowers children to learn and play independently in a safe and engaging way. With a presence in over 100 countries and a div",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tonies/manager-digital-trust-security-all-genders-berlin-335195",
+   "url": "https://www.arbeitnow.com/jobs/companies/tonies/manager-digital-trust-security-all-genders-berlin-335195"
+  },
+  {
+   "id": "sy-e80c5aa182fc9d1b81e7",
+   "tags": [],
+   "title": "FP&A Manager DACH (all genders) - Tonies",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "tonies is the world’s leading interactive audio platform for children, with over 12 million Tonieboxes and 173 million Tonies sold globally. Our intuitive, screen-free system empowers children to learn and play independently in a safe and engaging way. With a presence in over 100 countries and a div",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tonies/fpa-manager-dach-all-genders-dusseldorf-373753",
+   "url": "https://www.arbeitnow.com/jobs/companies/tonies/fpa-manager-dach-all-genders-dusseldorf-373753"
+  },
+  {
+   "id": "sy-900c03618c78366c43e0",
+   "tags": [],
+   "title": "Senior AEO & SEO Content Manager – French: vendezvotrevoiture.fr (f/m/x) - Auto1Group",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p></p> <p>We’re looking for a<strong> Senior AEO &amp; SEO Content Manager (f/m/x)</strong> to bring our expertise to life through useful, accurate content that performs in both search results and AI-generated answers. You’ll turn briefs, research and conversations with in-house experts into engagi",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-aeo-seo-content-manager-french-vendezvotrevoiturefr-236182",
+   "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-aeo-seo-content-manager-french-vendezvotrevoiturefr-236182"
+  },
+  {
+   "id": "sy-031fd84e4a8caa2844e2",
+   "tags": [],
+   "title": "Senior AEO & SEO Content Manager – German: wirkaufendeinauto.de (f/m/x) - Auto1Group",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p>We’re looking for a<strong> Senior AEO &amp; SEO Content Manager (f/m/x)</strong> to bring our expertise to life through useful, accurate content that performs in both search results and AI-generated answers. You’ll turn briefs, research and conversations with in-house experts into engaging guide",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-aeo-seo-content-manager-german-wirkaufendeinautode-132233",
+   "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-aeo-seo-content-manager-german-wirkaufendeinautode-132233"
+  },
+  {
+   "id": "sy-133a0c0bc9f3bed7efac",
+   "tags": [],
+   "title": "Senior AEO & SEO Content Manager – Italian: noicompriamoauto.it (f/m/x) - Auto1Group",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p></p> <p>We’re looking for a<strong> Senior AEO &amp; SEO Content Manager (f/m/x)</strong> to bring our expertise to life through useful, accurate content that performs in both search results and AI-generated answers. You’ll turn briefs, research and conversations with in-house experts into engagi",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-aeo-seo-content-manager-italian-noicompriamoautoit-463737",
+   "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-aeo-seo-content-manager-italian-noicompriamoautoit-463737"
+  },
+  {
+   "id": "sy-ec0b71609a34044672c4",
+   "tags": [],
+   "title": "Senior Inventory Manager - Passive Inventory (f/m/x) - Auto1Group",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p>We are looking for a Senior Inventory Manager to join our Autohero Team.&nbsp;The team steers projects, manages processes, and supports with insightful analysis on the inventory for all European Autohero markets.</p> <p><strong>What we offer</strong></p> <p></p> <ul> <li>We offer hybrid options, ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-inventory-manager-passive-inventory-484244",
+   "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-inventory-manager-passive-inventory-484244"
+  },
+  {
+   "id": "sy-8bf9e8eb754b75c33127",
+   "tags": [
+    "packaging"
+   ],
+   "title": "Senior Consultant Finance Microsoft Dynamics 365 (m/w/d) - bundesweit - Hsogroupbv",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<section id=\"Rolleneinführung\" class=\"section\" data-anchorname=\"Rolleneinführung\"> <div class=\"container mx-auto\"> <div class=\"max-w-[var(--max-w-content)] mx-auto\"> <div class=\"rte\"> <div class=\"x_elementToProof\"> <div class=\"x_elementToProof\" data-ogsc=\"rgb(0, 0, 0)\"><strong data-ogsc=\"\" data-olk-",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hsogroupbv/senior-consultant-finance-microsoft-dynamics-365-bundesweit-334156",
+   "url": "https://www.arbeitnow.com/jobs/companies/hsogroupbv/senior-consultant-finance-microsoft-dynamics-365-bundesweit-334156"
+  },
+  {
+   "id": "sy-e4e0d1af1bd6fabdfba3",
+   "tags": [],
+   "title": "Senior Finance Consultant – Microsoft Dynamics 365 & AI (m/w/d) - Hsogroupbv",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p><strong><span data-contrast=\"auto\">Finance verstehen. Prozesse neu denken. KI sinnvoll einsetzen.</span></strong><span data-ccp-props=\"{\"134233117\":false,\"134233118\":false,\"201341983\":0,\"335551550\":0,\"335551620\":0,\"335559738\":210,\"335559739\":210,\"335559740\":300}\">&nbsp;</span></p> <p><span data-c",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hsogroupbv/senior-finance-consultant-microsoft-dynamics-365-ai-449273",
+   "url": "https://www.arbeitnow.com/jobs/companies/hsogroupbv/senior-finance-consultant-microsoft-dynamics-365-ai-449273"
+  },
+  {
+   "id": "sy-fbc666e4278fef7e41d8",
+   "tags": [
+    "packaging"
+   ],
+   "title": "(Senior) Project Manager (m/w/d) mit Schwerpunkt Microsoft Dynamics 365 / Multiworkload & AI Innovation – bundesweit - Hsogroupbv",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<section id=\"Rolleneinführung\" class=\"section\" data-anchorname=\"Rolleneinführung\"> <div class=\"container mx-auto\"> <div class=\"max-w-[var(--max-w-content)] mx-auto\"> <div class=\"rte\"> <div class=\"x_elementToProof\"> <div class=\"x_elementToProof\" data-ogsc=\"rgb(0, 0, 0)\"><strong data-ogsc=\"\" data-olk-",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hsogroupbv/senior-project-manager-mit-schwerpunkt-microsoft-dynamics-365-multiworkload-ai-innovation-bundesweit-413827",
+   "url": "https://www.arbeitnow.com/jobs/companies/hsogroupbv/senior-project-manager-mit-schwerpunkt-microsoft-dynamics-365-multiworkload-ai-innovation-bundesweit-413827"
+  },
+  {
+   "id": "sy-467ad80cc341d19250d8",
+   "tags": [
+    "packaging"
+   ],
+   "title": "Solution Architect Manufacturing Microsoft Dynamics 365 (m/w/d) - bundesweit - Hsogroupbv",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<section id=\"Rolleneinführung\" class=\"section\" data-anchorname=\"Rolleneinführung\"> <div class=\"container mx-auto\"> <div class=\"max-w-[var(--max-w-content)] mx-auto\"> <div class=\"rte\"> <div class=\"x_elementToProof\"> <div class=\"x_elementToProof\" data-ogsc=\"rgb(0, 0, 0)\"><strong data-ogsc=\"\" data-olk-",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hsogroupbv/solution-architect-manufacturing-microsoft-dynamics-365-bundesweit-287286",
+   "url": "https://www.arbeitnow.com/jobs/companies/hsogroupbv/solution-architect-manufacturing-microsoft-dynamics-365-bundesweit-287286"
+  },
+  {
+   "id": "sy-dfe5e2b5ac42fbe49a67",
+   "tags": [
+    "packaging"
+   ],
+   "title": "Solution Architect Professional Services Microsoft Dynamics 365 (m/w/d) - bundesweit - Hsogroupbv",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<section id=\"Rolleneinführung\" class=\"section\" data-anchorname=\"Rolleneinführung\"> <div class=\"container mx-auto\"> <div class=\"max-w-[var(--max-w-content)] mx-auto\"> <div class=\"rte\"> <div class=\"x_elementToProof\"> <div class=\"x_elementToProof\" data-ogsc=\"rgb(0, 0, 0)\"><strong data-ogsc=\"\" data-olk-",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hsogroupbv/solution-architect-professional-services-microsoft-dynamics-365-bundesweit-463274",
+   "url": "https://www.arbeitnow.com/jobs/companies/hsogroupbv/solution-architect-professional-services-microsoft-dynamics-365-bundesweit-463274"
+  },
+  {
+   "id": "sy-93d05d2083cada47ba8c",
+   "tags": [],
+   "title": "Regional Sales Director (m/w/d) – Vertriebsleitung Region West - caronsale",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p>Du willst kein Gebiet verwalten. Du willst ein Team bauen, das auch ohne dich verkauft. Als Regional Sales Director führst du acht Leute im Außendienst zwischen NRW und Hessen, mit KI-basierter Lead-Priorisierung, eigenem Forecast und Key-Account-Verhandlungen, die du selbst zum Abschluss bringst",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/caronsale/regional-sales-director-vertriebsleitung-region-west-frankfurt-am-main-358964",
+   "url": "https://www.arbeitnow.com/jobs/companies/caronsale/regional-sales-director-vertriebsleitung-region-west-frankfurt-am-main-358964"
+  },
+  {
+   "id": "sy-77e2e6cc9929c4c05890",
+   "tags": [],
+   "title": "Regional Sales Director (m/w/d) – Vertriebsleitung Region West - caronsale",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p>Du willst kein Gebiet verwalten. Du willst ein Team bauen, das auch ohne dich verkauft. Als Regional Sales Director führst du acht Leute im Außendienst zwischen NRW und Hessen, mit KI-basierter Lead-Priorisierung, eigenem Forecast und Key-Account-Verhandlungen, die du selbst zum Abschluss bringst",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/caronsale/regional-sales-director-vertriebsleitung-region-west-koln-33945",
+   "url": "https://www.arbeitnow.com/jobs/companies/caronsale/regional-sales-director-vertriebsleitung-region-west-koln-33945"
+  },
+  {
+   "id": "sy-5ee2c24be97657abbfd7",
+   "tags": [
+    "it"
+   ],
+   "title": "Sales Manager Automotive Software - Alpha Online (m/w/d) - caronsale",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p>Die meisten Software-Vertriebsjobs verkaufen dir ein Produkt, das erst erklärt werden muss. Dieses nutzen Autohäuser jeden Tag: vom ersten Fahrzeugcheck bis zum Verkauf. Du sprichst mit Gebrauchtwagenleitern und Geschäftsführern und gewinnst sie für den AlphaController.</p> <p><strong>Standort:</",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-koln-210305",
+   "url": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-koln-210305"
+  },
+  {
+   "id": "sy-26b0d9fd25262131ba4a",
+   "tags": [
+    "it"
+   ],
+   "title": "Sales Manager Automotive Software - Alpha Online (m/w/d) - caronsale",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p>Die meisten Software-Vertriebsjobs verkaufen dir ein Produkt, das erst erklärt werden muss. Dieses nutzen Autohäuser jeden Tag: vom ersten Fahrzeugcheck bis zum Verkauf. Du sprichst mit Gebrauchtwagenleitern und Geschäftsführern und gewinnst sie für den AlphaController.</p> <p><strong>Standort:</",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-frankfurt-am-main-483192",
+   "url": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-frankfurt-am-main-483192"
+  },
+  {
+   "id": "sy-29f98404c03f1b33c03d",
+   "tags": [
+    "it"
+   ],
+   "title": "Sales Manager Automotive Software - Alpha Online (m/w/d) - caronsale",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p>Die meisten Software-Vertriebsjobs verkaufen dir ein Produkt, das erst erklärt werden muss. Dieses nutzen Autohäuser jeden Tag: vom ersten Fahrzeugcheck bis zum Verkauf. Du sprichst mit Gebrauchtwagenleitern und Geschäftsführern und gewinnst sie für den AlphaController.</p> <p><strong>Standort:</",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-munich-316591",
+   "url": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-munich-316591"
+  },
+  {
+   "id": "sy-d942d19496e77d65a77a",
+   "tags": [
+    "it"
+   ],
+   "title": "Sales Manager Automotive Software - Alpha Online (m/w/d) - caronsale",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p>Die meisten Software-Vertriebsjobs verkaufen dir ein Produkt, das erst erklärt werden muss. Dieses nutzen Autohäuser jeden Tag: vom ersten Fahrzeugcheck bis zum Verkauf. Du sprichst mit Gebrauchtwagenleitern und Geschäftsführern und gewinnst sie für den AlphaController.</p> <p><strong>Standort:</",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-stuttgart-496070",
+   "url": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-manager-automotive-software-alpha-online-stuttgart-496070"
+  },
+  {
+   "id": "sy-5b1d6e9deaed7b13e6b1",
+   "tags": [],
+   "title": "Senior Security Engineer – Governance, Risk & Compliance (m/f/d) - caronsale",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p>You don't want to write policies nobody reads, and you don't want a SOC shift. You want to threat-model a new service with the engineers who build it and prove our controls work with evidence you pulled yourself. A Staff Security Engineer builds the controls; you define, assess and evidence them.",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/caronsale/senior-security-engineer-governance-risk-compliance-berlin-497789",
+   "url": "https://www.arbeitnow.com/jobs/companies/caronsale/senior-security-engineer-governance-risk-compliance-berlin-497789"
+  },
+  {
+   "id": "sy-fc1825a6de5f1532559b",
+   "tags": [],
+   "title": "Principal Engineer, Analog Mixed-Signal Design | 1703 - Sitimecorporation",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p><strong>About SiTime</strong></p> <p>SiTime is the Precision Timing company.</p> <p>Timing is the heartbeat of all electronics, ensuring performance, resilience and scalability. For decades, quartz devices, non-silicon technology, have kept systems in sync, but they struggle in harsher, more dema",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sitimecorporation/principal-engineer-analog-mixed-signal-design-1703-munich-bavaria-42808",
+   "url": "https://www.arbeitnow.com/jobs/companies/sitimecorporation/principal-engineer-analog-mixed-signal-design-1703-munich-bavaria-42808"
+  },
+  {
+   "id": "sy-16c804a04207e2655afd",
+   "tags": [],
+   "title": "Principal Engineer, MEMS Development | 1800 - Sitimecorporation",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p><strong>About SiTime</strong></p> <p>SiTime is the Precision Timing company.</p> <p>Timing is the heartbeat of all electronics, ensuring performance, resilience and scalability. For decades, quartz devices, non-silicon technology, have kept systems in sync, but they struggle in harsher, more dema",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sitimecorporation/principal-engineer-mems-development-1800-munich-bavaria-458529",
+   "url": "https://www.arbeitnow.com/jobs/companies/sitimecorporation/principal-engineer-mems-development-1800-munich-bavaria-458529"
+  },
+  {
+   "id": "sy-1f37d18695ea69b9811d",
+   "tags": [],
+   "title": "Sr. Principal Engineer, MEMS Development | 1801 - Sitimecorporation",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<p><strong>About SiTime</strong></p> <p>SiTime is the Precision Timing company.</p> <p>Timing is the heartbeat of all electronics, ensuring performance, resilience and scalability. For decades, quartz devices, non-silicon technology, have kept systems in sync, but they struggle in harsher, more dema",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sitimecorporation/sr-principal-engineer-mems-development-1801-munich-bavaria-114964",
+   "url": "https://www.arbeitnow.com/jobs/companies/sitimecorporation/sr-principal-engineer-mems-development-1801-munich-bavaria-114964"
+  },
+  {
+   "id": "sy-eea30f0c2335e267b019",
+   "tags": [],
+   "title": "Senior Digital Transformation & Process Optimisation Consultant - Public Sector - celonis",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operat",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/celonis/senior-digital-transformation-process-optimisation-consultant-public-sector-munich-486114",
+   "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-digital-transformation-process-optimisation-consultant-public-sector-munich-486114"
+  },
+  {
+   "id": "sy-f6b164bd221dca757c7d",
+   "tags": [],
+   "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector - celonis",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operat",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/celonis/senior-management-technology-consultant-ai-focus-public-sector-munich-1255",
+   "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-management-technology-consultant-ai-focus-public-sector-munich-1255"
+  },
+  {
+   "id": "sy-99f768c8e0ee8a332a58",
+   "tags": [],
+   "title": "Senior PreSales and Solution Consultant - Public Sector - celonis",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operat",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/celonis/senior-presales-and-solution-consultant-public-sector-munich-237897",
+   "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-presales-and-solution-consultant-public-sector-munich-237897"
+  },
+  {
+   "id": "sy-855350502692692dde13",
+   "tags": [],
+   "title": "Senior Process Intelligence & AI Transformation Consultant - Public Sector - celonis",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operat",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/celonis/senior-process-intelligence-ai-transformation-consultant-public-sector-munich-417596",
+   "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-process-intelligence-ai-transformation-consultant-public-sector-munich-417596"
+  },
+  {
+   "id": "sy-d2dc6b3d75a16ed63e72",
+   "tags": [],
+   "title": "Senior Value Engineer - Public Sector - celonis",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operat",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/celonis/senior-value-engineer-public-sector-munich-292053",
+   "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-value-engineer-public-sector-munich-292053"
+  },
+  {
+   "id": "sy-5de411cc5d3fecda1e24",
+   "tags": [],
+   "title": "Technical Recruiter (12 month FTC) - intercom",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p><a href=\"https://fin.ai/\">Fin</a>, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.</p> <p>Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/intercom/technical-recruiter-12-month-ftc-berlin-48773",
+   "url": "https://www.arbeitnow.com/jobs/companies/intercom/technical-recruiter-12-month-ftc-berlin-48773"
+  },
   {
    "id": "sy-4eb1b4d4591970bca2cc",
    "tags": [
@@ -29748,576 +30288,6 @@
    "sourceName": "AusTender - مناقصات أستراليا",
    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/843fe94e-6394-487e-8b07-6b0bb65ec5c1",
    "url": "https://www.tenders.gov.au/Atm/Show/843fe94e-6394-487e-8b07-6b0bb65ec5c1"
-  },
-  {
-   "id": "sy-f8291bf4694aaa15e433",
-   "tags": [
-    "food",
-    "agriculture"
-   ],
-   "title": "DFAT-1105: Philippines - Harnessing Agricultural Resilience, Value Chains, and Enterprise for Sustainable Transformation (HARVEST)",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "<p>The Australian Department of Foreign Affairs and Trade will establish a new flagship climate investment in the Philippines. The “Harnessing Agricultural Resilience, Value Chains, and Enterprise for Sustainable Transformation” (HARVEST) investment will focus on climate-resilient agriculture and fo",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/125962da-35e7-4c49-b280-e4c597e6a398",
-   "url": "https://www.tenders.gov.au/Atm/Show/125962da-35e7-4c49-b280-e4c597e6a398"
-  },
-  {
-   "id": "sy-dd202acf03b76520d17a",
-   "tags": [],
-   "title": "ATM_2026_3922: Near Surface Disposal and Geological Disposal Engineering Feasability",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "<p>Develop understanding of Near Surface Disposal and Geological Disposal Disposal Options&nbsp;</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/11a9ab24-5aa3-484b-b48f-a76b24e0b1d5",
-   "url": "https://www.tenders.gov.au/Atm/Show/11a9ab24-5aa3-484b-b48f-a76b24e0b1d5"
-  },
-  {
-   "id": "sy-1f33d2bd5a2ce2201cf4",
-   "tags": [],
-   "title": "ATM_2026_3932: International models for siting processes and radioactive waste / decommissioning liabilities management",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "<p>International models for siting processes</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/19938a44-6975-4bc4-a633-b1701bc5ce3f",
-   "url": "https://www.tenders.gov.au/Atm/Show/19938a44-6975-4bc4-a633-b1701bc5ce3f"
-  },
-  {
-   "id": "sy-aa9058b76332d77b537c",
-   "tags": [],
-   "title": "Health/PH26/18502_N: Hearing Services Provider Portal Approach to Market",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "<p>Hearing Services Provider Portal&nbsp;</p> <p>This Notice of Intent is to advise that the Department of Health, Disability and Ageing (the Department) intends to conduct an industry briefing to support an upcoming Request for Proposal (RFP) &nbsp;for the Hearing Services Provider Portal (HSPP).</",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/586e2631-7c84-4e36-afb4-2dd40c8230f5",
-   "url": "https://www.tenders.gov.au/Atm/Show/586e2631-7c84-4e36-afb4-2dd40c8230f5"
-  },
-  {
-   "id": "sy-5e1bc8c4b1a86adcbdd1",
-   "tags": [
-    "food",
-    "logistics"
-   ],
-   "title": "Technical Project Manager, Commercial Integrations - QIMA",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "Company Description At QIMA, we are on a mission to help our clients make products consumers can trust. We have developed compliance solutions for testing, inspection and certification (TIC) that enable supply chain agility, sustainability and product innovation. Our services are used by 30,000 busi",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-technical-project-manager-commercial-integrations-qima-1138526",
-   "url": "https://remoteok.com/remote-jobs/remote-technical-project-manager-commercial-integrations-qima-1138526"
-  },
-  {
-   "id": "sy-5231e54fcdeff9c5eee3",
-   "tags": [
-    "energy"
-   ],
-   "title": "Senior Civil/Structural Forensic Engineer - J.S. Held LLC",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-03",
-   "deadline": "",
-   "summary": "Company Description Are you looking to join an organization that is growing and dynamic? What about a high-energy, collaborative environment that rewards hard work? J.S. Held is a global consulting firm that combines technical, scientific, financial, and strategic expertise to advise clients seeking",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-civil-structural-forensic-engineer-j-s-held-llc-1138527",
-   "url": "https://remoteok.com/remote-jobs/remote-senior-civil-structural-forensic-engineer-j-s-held-llc-1138527"
-  },
-  {
-   "id": "sy-7aca993c8224bbe8117f",
-   "tags": [
-    "machinery",
-    "it"
-   ],
-   "title": "Financial Controller - Industrial Services Industry - Teamshares",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About My Financial Partner My Financial Partner (MFP) is a subsidiary of Teamshares Inc., a national company helping American small businesses become employee-owned. Teamshares brings the resources of big business to small business, starting with stock ownership. MFP supports the companies in the Te",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167441-financial-controller-industrial-services-industry",
-   "url": "https://jobicy.com/jobs/167441-financial-controller-industrial-services-industry"
-  },
-  {
-   "id": "sy-40a366cd4edbfb0c83c3",
-   "tags": [],
-   "title": "Channel Account Manager - NorCal / Northwest - Doppel",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "The Role At Doppel, partnerships are a critical growth engine. We believe the best channel relationships are built on trust, transparency, and mutual success - not just transactions. Our partners are an extension of our sales team, and when they win, we win. We’re looking for a Channel Account Manag",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167442-channel-account-manager-norcal-northwest",
-   "url": "https://jobicy.com/jobs/167442-channel-account-manager-norcal-northwest"
-  },
-  {
-   "id": "sy-356fbd35cfe4d160489e",
-   "tags": [
-    "construction"
-   ],
-   "title": "Vertical Communications Contractor: Consumer Verticals (FTC) - GreenLight Workforce Solutions Inc",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About the RoleWe’re looking for a strong communications contractor to support OpenAI’s vertical communications work across health, education, and personal finance. These are deeply personal, high-impact areas where trust, clarity, and responsible storytelling are especially important. This person wi",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167443-vertical-communications-contractor-consumer-verticals-ftc",
-   "url": "https://jobicy.com/jobs/167443-vertical-communications-contractor-consumer-verticals-ftc"
-  },
-  {
-   "id": "sy-6142d7bcae4c7a84895e",
-   "tags": [
-    "construction"
-   ],
-   "title": "Global Key Accounts Director - Airalo",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people acro",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167445-global-key-accounts-director",
-   "url": "https://jobicy.com/jobs/167445-global-key-accounts-director"
-  },
-  {
-   "id": "sy-1664923495113d52bb33",
-   "tags": [
-    "medical"
-   ],
-   "title": "Speech-Language Pathologist - Expressable",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "100% remote | W2 employment | $40 - $54/hour | Flexible Scheduling (It is required to hold a state license in VA) Welcome to Expressable! We’re an SLP-founded company on a mission to expand access to family-led online speech therapy. We believe in empowering caregivers to be active participants in t",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167446-speech-language-pathologist",
-   "url": "https://jobicy.com/jobs/167446-speech-language-pathologist"
-  },
-  {
-   "id": "sy-3370c1c9d82706028f5a",
-   "tags": [],
-   "title": "VP of Operations - Teamshares",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "VP of Operations About Teamshares Teamshares (Nasdaq: TMS) is a technology-enabled acquirer of small and midsize businesses. We buy companies with $0.5 million to $5 million in EBITDA, integrate them with our platform, and help employees become owners. Founded in 2019, we operate 90+ subsidiaries wi",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167447-vp-of-operations-2",
-   "url": "https://jobicy.com/jobs/167447-vp-of-operations-2"
-  },
-  {
-   "id": "sy-ed67a3bf03cd0edd9388",
-   "tags": [
-    "construction"
-   ],
-   "title": "Head of Legal & Compliance - GreenLight Workforce Solutions Inc",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Who we are GreenLight.ai provides global, enterprise-grade workforce infrastructure for enterprise contingent workforce programs and talent platforms. We combine Employer of Record (EOR), Agent of Record (AOR), freelancer management (FMS), and intelligent worker classification with technology that c",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167449-head-of-legal-compliance",
-   "url": "https://jobicy.com/jobs/167449-head-of-legal-compliance"
-  },
-  {
-   "id": "sy-eb45318589e5649249e9",
-   "tags": [],
-   "title": "Director, Credit Risk, HELOC - Upgrade",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Upgrade helps customers move in the right direction with affordable and responsible financial products. Since 2017, we’ve helped over 7.5 million customers access over $42 billion in consumer credit. With a relentless focus on improving our customers' financial well-being, we build products that put",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167450-director-credit-risk-heloc",
-   "url": "https://jobicy.com/jobs/167450-director-credit-risk-heloc"
-  },
-  {
-   "id": "sy-32817ec38aad207382ad",
-   "tags": [],
-   "title": "Sales Development Representative - San Antonio / Austin TX - Expressable",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Sales Development Representative - San Antonio / Austin TXStatus: Full-Time Exempt | Direct Hire Pay: $70,000-$85,000 annually (plus bonus/commissions) Location: Remote, based in Austin or San Antonio, TX (required), with regular territory travel We're a fast-growing, fully remote organization on a ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167451-sales-development-representative-san-antonio-austin-tx",
-   "url": "https://jobicy.com/jobs/167451-sales-development-representative-san-antonio-austin-tx"
-  },
-  {
-   "id": "sy-52d2389352bc1623921e",
-   "tags": [
-    "construction"
-   ],
-   "title": "Enterprise Account Executive - Chicago - Doppel",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "The Role At Doppel, we believe enterprise sales should feel different: transparent, consultative, and focused on solving real customer problems, not forcing a deal. We’re building a sales culture where enterprise customers feel respected and understood, and where long-term trust matters more than sh",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167452-enterprise-account-executive-chicago-4",
-   "url": "https://jobicy.com/jobs/167452-enterprise-account-executive-chicago-4"
-  },
-  {
-   "id": "sy-031d6cc0cac1ab49b788",
-   "tags": [
-    "it"
-   ],
-   "title": "SAP EWM Techno-Functional Lead (all genders) - Accenture",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Du denkst SAP EWM ganzheitlich, fachlich wie technisch? Dann gestalte als Solution Architect anspruchsvolle SAP-EWM-Lösungen in einem internationalen Projektumfeld. Deine Mission Als SAP EWM Techno-Functional Lead übernimmst du in unseren Projekten die Rolle des Solution Architects und verantwortest",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/accenture/sap-ewm-techno-functional-lead-all-genders-munich-212556",
-   "url": "https://www.arbeitnow.com/jobs/companies/accenture/sap-ewm-techno-functional-lead-all-genders-munich-212556"
-  },
-  {
-   "id": "sy-81ed22683b382e1a89a6",
-   "tags": [
-    "it"
-   ],
-   "title": "IT-Support / Helpdesk – 1st Level Support (m/w/d) - GECKO mbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Wir bieten Dir eine abwechslungsreiche Tätigkeit in einem erfolgreichen und vielseitigen Technologie-Unternehmen im Software-, IT- und Cloud-Umfeld. Teamarbeit und Enthusiasmus sind die Basis unserer Unternehmenskultur. Bei uns genießt Du eine familiäre Arbeitsatmosphäre, kurze Entscheidungswege, mo",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gecko-mbh/it-support-helpdesk-1st-level-support-stralsund-212412",
-   "url": "https://www.arbeitnow.com/jobs/companies/gecko-mbh/it-support-helpdesk-1st-level-support-stralsund-212412"
-  },
-  {
-   "id": "sy-6d0896b567f60bf48c80",
-   "tags": [],
-   "title": "Online Marketing – Praktikum (m/w/d) - STARTPLATZ AI Academy",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Einleitung Bock auf KI und Marketing? Die STARTPLATZ AI Academy macht KI praktisch nutzbar: Wir bilden Privatpersonen und Unternehmen in Köln mit praxisnahen Trainings, Workshops und Coachings im Umgang mit KI-Tools fort. Als Praktikant:in im Online-Marketing unterstützt du unser Team bei ganz unter",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/startplatz-ai-academy/online-marketing-praktikum-cologne-204476",
-   "url": "https://www.arbeitnow.com/jobs/companies/startplatz-ai-academy/online-marketing-praktikum-cologne-204476"
-  },
-  {
-   "id": "sy-c49e43c28a270d14160c",
-   "tags": [
-    "it"
-   ],
-   "title": "Karriereschritt für (Bilanz)Buchhalter | Senior Accountant (m/w/d): Digitalisierung der Finanzprozesse - ANGEHEUERT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Finance trifft Digitalisierung. Du möchtest deine Finance Expertise einsetzen, um digitale Prozesse voranzutreiben & moderne ERP Systeme aktiv mitzugestalten? Dann bist du hier richtig. Unser Kunde ist ein global etabliertes Familienunternehmen mit rund 1.200 Mitarbeitenden an über 20 Standorten wel",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/karriereschritt-fur-bilanzbuchhalter-senior-accountant-digitalisierung-der-finanzprozesse-bielefeld-23602",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/karriereschritt-fur-bilanzbuchhalter-senior-accountant-digitalisierung-der-finanzprozesse-bielefeld-23602"
-  },
-  {
-   "id": "sy-571d82688f18f110a0be",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Accountant (m/w/d) D365 Digitalisation Expert - ANGEHEUERT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Finance trifft Digitalisierung. Du möchtest deine Finance Expertise einsetzen, um digitale Prozesse voranzutreiben & moderne ERP Systeme aktiv mitzugestalten? Dann bist du hier richtig. Unser Kunde ist ein global etabliertes Familienunternehmen mit rund 1.200 Mitarbeitenden an über 20 Standorten wel",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-accountant-d365-digitalisation-expert-hildesheim-434853",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-accountant-d365-digitalisation-expert-hildesheim-434853"
-  },
-  {
-   "id": "sy-eb0015cde25c9d777b51",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Key Account Manager SaaS (m/w/d) - ANGEHEUERT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Du willst eine Schlüsselrolle mit echtem Impact ? Dann werde zum Wachstumsgestalter für strategische Kunden. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Standorten im",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-key-account-manager-saas-munchen-496734",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-key-account-manager-saas-munchen-496734"
-  },
-  {
-   "id": "sy-7eec2998c6a64090c390",
-   "tags": [
-    "it"
-   ],
-   "title": "🔥 SaaS Senior Sales Executive (m|w|d) Marktaufbau - ANGEHEUERT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Sta",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/saas-senior-sales-executive-mwd-marktaufbau-berlin-399239",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/saas-senior-sales-executive-mwd-marktaufbau-berlin-399239"
-  },
-  {
-   "id": "sy-79260567662b83b03149",
-   "tags": [
-    "it"
-   ],
-   "title": "🔥Senior Sales Executive (m|w|d) Software as a Service - ANGEHEUERT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Sta",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-sales-executive-mwd-software-as-a-service-458913",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-sales-executive-mwd-software-as-a-service-458913"
-  },
-  {
-   "id": "sy-5ba389ba965f6044c124",
-   "tags": [
-    "it"
-   ],
-   "title": "🔥 SaaS Senior Sales Executive | Firmenwagen, uncapped Bonus, Impact (m|w|d) - ANGEHEUERT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Sta",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/saas-senior-sales-executive-firmenwagen-uncapped-bonus-impact-mwd-deutschlandweit-371282",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/saas-senior-sales-executive-firmenwagen-uncapped-bonus-impact-mwd-deutschlandweit-371282"
-  },
-  {
-   "id": "sy-c1c9eef19e3e1037307b",
-   "tags": [
-    "it"
-   ],
-   "title": "📈 Senior Sales Executive (m|w|d) 100 % Remote DE ⚡ SaaS, IoT & PropTech - ANGEHEUERT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Sta",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-executive-mwd-100-remote-de-saas-iot-proptech-leipzig-165485",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-executive-mwd-100-remote-de-saas-iot-proptech-leipzig-165485"
-  },
-  {
-   "id": "sy-13f05d1d00c704c01529",
-   "tags": [
-    "it"
-   ],
-   "title": "📈 Senior Sales Executive (m|w|d) 100 % Remote DE ⚡ SaaS, IoT & PropTech - ANGEHEUERT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Sta",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-executive-mwd-100-remote-de-saas-iot-proptech-hamburg-84612",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-executive-mwd-100-remote-de-saas-iot-proptech-hamburg-84612"
-  },
-  {
-   "id": "sy-97e717eb73b1ea728f4f",
-   "tags": [
-    "it"
-   ],
-   "title": "🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT | 100 % Remote Deutschland - ANGEHEUERT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist das digitale Parksystem an über 500 Sta",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-dusseldorf-48376",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-dusseldorf-48376"
-  },
-  {
-   "id": "sy-7f2e2ed4512d11d8577a",
-   "tags": [
-    "medical"
-   ],
-   "title": "Werkstudent (m/w/d) Arbeitssicherheit, Umweltmanagement & Digitalisierung - KD Pharma Group",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Du willst im Studium nicht nur Theorie, sondern Digitalisierung, Datenmanagement und Umwelt- und Arbeitsschutz in der Praxis erleben? Dann unterstütze unser EHS-Team beim Aufbau und der Digitalisierung unseres EHS-Managementsystems mit SafetyAmp bei einem internationalen Nischen-Weltmarktführer im S",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kd-pharma-group/werkstudent-arbeitssicherheit-umweltmanagement-digitalisierung-bexbach-74302",
-   "url": "https://www.arbeitnow.com/jobs/companies/kd-pharma-group/werkstudent-arbeitssicherheit-umweltmanagement-digitalisierung-bexbach-74302"
-  },
-  {
-   "id": "sy-347f87f0c700b5eb7a88",
-   "tags": [],
-   "title": "Assistent/in der Hoteldirektion – Management & Hotelkoordination (m/w/d) - Parkhotel Engelsburg",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Das Parkhotel Engelsburg in Recklinghausen Das Parkhotel Engelsburg ist als 4-Sterne-Superior Hotel klassifiziert und befindet sich in einem über 300 Jahre alten Herrenhaus. 65 unterschiedliche, teils frisch renovierte Zimmer, darunter eine dreistöckige Turmsuite, stehen sowohl Geschäftsreisenden al",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/parkhotel-engelsburg/assistent-in-der-hoteldirektion-management-hotelkoordination-recklinghausen-459722",
-   "url": "https://www.arbeitnow.com/jobs/companies/parkhotel-engelsburg/assistent-in-der-hoteldirektion-management-hotelkoordination-recklinghausen-459722"
-  },
-  {
-   "id": "sy-9ddbe04a4a0039183e2f",
-   "tags": [],
-   "title": "Personalsachbearbeiter (m/w/d) für Mitarbeiterbetreuung & Recruiting - Argus Interception GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Du willst die eine Ansprechperson sein, bei der Kolleginnen und Kollegen mit jeder Personalfrage richtig sind? Bei uns übernimmst Du mit Deiner Erfahrung die Personalsachbearbeitung in einem jungen Hightech-Unternehmen: vom ersten Bewerbungsgespräch bis zum Zeugnis. Deine Aufgaben Betreuung: Du bean",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/argus-interception-gmbh/personalsachbearbeiter-fur-mitarbeiterbetreuung-recruiting-rotenburg-179528",
-   "url": "https://www.arbeitnow.com/jobs/companies/argus-interception-gmbh/personalsachbearbeiter-fur-mitarbeiterbetreuung-recruiting-rotenburg-179528"
-  },
-  {
-   "id": "sy-50c39f052ee19bc7767d",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Odoo ERP Functional Consultant (m/w/d) - cube48 AG",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "cube48 AG · Warburg-Scherfede · Vollzeit · ab sofort Position Für unser Beratungsteam suchen wir einen Senior Odoo ERP Functional Consultant, der Odoo-Projekte fachlich verantwortet. Der Schwerpunkt liegt auf der Konfiguration von Odoo im Standard. Du bist fachlicher Ansprechpartner für Kunden und K",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cube48-ag/senior-odoo-erp-functional-consultant-berlin-25721",
-   "url": "https://www.arbeitnow.com/jobs/companies/cube48-ag/senior-odoo-erp-functional-consultant-berlin-25721"
-  },
-  {
-   "id": "sy-2a0ef3111de2366d1f44",
-   "tags": [],
-   "title": "Social Media Manager (m/w/d) - Metallbau Senge GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Meister&Macher · [Göttingen/Moringen] · Ab sofort · Flexible Arbeitszeiten neben dem Studium Beim Dreh erzählt dir ein Monteur, warum ausgerechnet das unscheinbarste Teil der ganzen Konstruktion die meiste Arbeit gemacht hat. Du fragst nach, lässt es dir zeigen und merkst: Das ist die Geschichte für",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/metallbau-senge-gmbh/social-media-manager-gottingen-415889",
-   "url": "https://www.arbeitnow.com/jobs/companies/metallbau-senge-gmbh/social-media-manager-gottingen-415889"
-  },
-  {
-   "id": "sy-ccafcd1c4f91dfeebd18",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Content Marketing Manager (m/w/d) – LinkedIn & Video – 100 % Remote - neoBIM GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Über neoBIM neoBIM entwickelt KI-Software für die Bau- und Immobilienbranche. Unser Konfigurator macht aus einem Grundstück Gebäudevarianten mit Wirtschaftlichkeitsrechnung, unser zweites Produkt liest Gemeinderatsprotokolle und findet Bauvorhaben, bevor sie ausgeschrieben werden. Unsere Kunden sind",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/senior-content-marketing-manager-linkedin-video-100-remote-karlsruhe-232318",
-   "url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/senior-content-marketing-manager-linkedin-video-100-remote-karlsruhe-232318"
-  },
-  {
-   "id": "sy-efb45dafccf9cdac5b0e",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior DevOps Engineer - Catapult Sports",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "SENIOR DEVOPS ENGINEER Catapult is building the future of sports performance technology, with a mission to Unleash the Potential of every athlete and team on earth. We don't just work in the sporting industry; we are actively changing it. Since 2006, our solutions have been leading the way in sports",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/catapult-sports/senior-devops-engineer-cologne-413675",
-   "url": "https://www.arbeitnow.com/jobs/companies/catapult-sports/senior-devops-engineer-cologne-413675"
-  },
-  {
-   "id": "sy-be341bfd9c9c709ac5c7",
-   "tags": [],
-   "title": "Content Creator French Market (m/f/d) - Pflegia",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "About Pflegia Pflegia is Germany's leading job platform for nurses and healthcare professionals, on a mission to make job applications in healthcare as easy, transparent and fair as possible. Backed by Ardian, one of the world's leading private investment firms, we are scaling our AI-powered recruit",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pflegia/content-creator-french-market-berlin-359551",
-   "url": "https://www.arbeitnow.com/jobs/companies/pflegia/content-creator-french-market-berlin-359551"
-  },
-  {
-   "id": "sy-f90edc0c26fbb2ac5bf8",
-   "tags": [],
-   "title": "Fachinformatiker (m/w/d) – Stabstelle KI & Prozesse - Holz-Richter GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Über Holz-Richter Die Holz-Richter GmbH ist ein traditionelles Familienunternehmen mit modernen Ansprüchen und dynamischem Wachstum. Was 1959 als kleiner Großhandelsbetrieb begann, entwickelte sich bis heute zu einer der größten und namhaftesten Holzhandlungen in Deutschland auf einer Gesamtbetriebs",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/holz-richter-gmbh/fachinformatiker-stabstelle-ki-prozesse-lindlar-390650",
-   "url": "https://www.arbeitnow.com/jobs/companies/holz-richter-gmbh/fachinformatiker-stabstelle-ki-prozesse-lindlar-390650"
   }
  ]
 }
