@@ -1,7 +1,219 @@
 {
- "generatedAt": "2026-12-08T01:16:23.120Z",
+ "generatedAt": "2026-12-08T02:58:55.664Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-fdcf2a09f524e50b8d7e",
+   "tags": [
+    "construction"
+   ],
+   "title": "Specialist, Customer Experience - Zocdoc",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Our Mission You call. You wait. You call again. In every other part of your life, you book in seconds. In healthcare, youâre blocked.Â Â Weâre here to give power to the patient.Â For nearly 20 years, weâve built the leading healthcare marketplace - helping tens of millions of people find and b",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687",
+   "url": "https://remoteok.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687"
+  },
+  {
+   "id": "sy-652a1b7a3715618fcd16",
+   "tags": [
+    "it"
+   ],
+   "title": "Professional Services Technical Architect, EMEA - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-professional-services-technical-architect-emea-gitlab-1138689",
+   "url": "https://remoteok.com/remote-jobs/remote-professional-services-technical-architect-emea-gitlab-1138689"
+  },
+  {
+   "id": "sy-2ad4922c9773a350d65d",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Software Engineer - Databases SRE | Sweden | Remote - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-07",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690"
+  },
+  {
+   "id": "sy-4dffc64570495d904f95",
+   "tags": [],
+   "title": "Mediengestalter/Grafikdesigner (m/w/d) - Bäcker Görtz GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "„Suchen Sie eine neue Herausforderung im Bereich Mediengestaltung? Werden Sie Teil unseres Teams bei Bäcker Görtz als Mediengestalter-Digital/Printmedien (m/w/d) und bringen Sie Ihre umfangreiche Erfahrung in die Erstellung und Optimierung von Werbemitteln, die Pflege unserer Online-Präsenz und die ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/backer-gortz-gmbh/mediengestalter-grafikdesigner-ludwigshafen-152964",
+   "url": "https://www.arbeitnow.com/jobs/companies/backer-gortz-gmbh/mediengestalter-grafikdesigner-ludwigshafen-152964"
+  },
+  {
+   "id": "sy-56d02008c6117f690347",
+   "tags": [],
+   "title": "Produktmanager Unilux (m/w/d) - Hamelin",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Die Groupe Hamelin ist ein modern geführtes, internationales Familienunternehmen und Marktführer in der Herstellung von Schul- und Bürobedarf. Unsere Produkte unterstützen Millionen Schulkinder, Studenten und Berufstätige weltweit beim Lernen, Studieren und Arbeiten. Wir glauben an die hohe Bedeutun",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hamelin/produktmanager-unilux-hannover-442727",
+   "url": "https://www.arbeitnow.com/jobs/companies/hamelin/produktmanager-unilux-hannover-442727"
+  },
+  {
+   "id": "sy-61cb6ad7db6ac676d528",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Closed Procedure: Senior Account Director - Strategic Account in Maritime Logistics for SITA - Sound People BV",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Senior Account Director - Strategic Account in Maritime Logistics for SITA Executive summary: A senior international key account role for a professional who excels in relationship management, stakeholder engagement, and strategic account development. In this position, you will be responsible for ret",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sound-people-bv/closed-procedure-senior-account-director-strategic-account-in-maritime-logistics-for-sita-hamburg-87891",
+   "url": "https://www.arbeitnow.com/jobs/companies/sound-people-bv/closed-procedure-senior-account-director-strategic-account-in-maritime-logistics-for-sita-hamburg-87891"
+  },
+  {
+   "id": "sy-926c6644fd3baaee3be5",
+   "tags": [],
+   "title": "Fullstack Developer – E-Commerce & Shopify (m/w/d) - ABRIO GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Frankfurt am Main | Hybrid: 2–3 Tage Büro/Woche | Vollzeit | Deutsch C1/C2 erforderlich Du hast Erfahrung im Frontend Development und willst moderne E-Commerce-Lösungen entwickeln, die wirklich genutzt werden? Bei ABRIO baust und optimierst du performante Shopify-Frontends für anspruchsvolle D2C-, B",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/abrio-gmbh/fullstack-developer-e-commerce-shopify-frankfurt-438686",
+   "url": "https://www.arbeitnow.com/jobs/companies/abrio-gmbh/fullstack-developer-e-commerce-shopify-frankfurt-438686"
+  },
+  {
+   "id": "sy-5aad407953f88153ad99",
+   "tags": [
+    "it"
+   ],
+   "title": "Founding Product Manager - TechBiz Global GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "At TechBiz Global, we are providing recruitment service to our TOP clients from our portfolio. We are currently seeking a Founding Product Manager to join one of our clients ' team. If you're looking for an exciting opportunity to grow in a innovative environment, this could be the perfect fit for y",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/founding-product-manager-berlin-257982",
+   "url": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/founding-product-manager-berlin-257982"
+  },
+  {
+   "id": "sy-02ca9856cc3e593b76c7",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Full Stack Developer (m/w/d) - TechBiz Global GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "At TechBiz Global, we’re more than just a recruitment and software development company — we’re aGerman based global partner dedicated to your business success. With a diverse, distributed team, we specialize in IT recruitment, outstaffing, outsourcing, software development, and consulting services f",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/senior-full-stack-developer-berlin-131402",
+   "url": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/senior-full-stack-developer-berlin-131402"
+  },
+  {
+   "id": "sy-ff7148a9e958ac9c73ce",
+   "tags": [],
+   "title": "Wirtschaftsinformatiker Werkstudent (m/w/d) - 20 Stunden/ Woche - Sammer Malereibetrieb GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Du möchtest nicht „irgendwo im Büro aushelfen“, sondern wirklich sehen, wie ein Unternehmen im Hintergrund digital funktioniert? Wir suchen einen Werkstudenten (m/w/d) im Bereich Wirtschaftsinformatik / Digitalisierung / Prozessmanagement (ca. 20 Stunden pro Woche) , der gemeinsam mit der Geschäftsf",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sammer-malereibetrieb-gmbh/wirtschaftsinformatiker-werkstudent-20-stunden-woche-munchen-160459",
+   "url": "https://www.arbeitnow.com/jobs/companies/sammer-malereibetrieb-gmbh/wirtschaftsinformatiker-werkstudent-20-stunden-woche-munchen-160459"
+  },
+  {
+   "id": "sy-07f26ef2eb5fa8dd1af4",
+   "tags": [],
+   "title": "Teamleiter Spritzguss / Kunststofftechnik (m/w/d) - PolyTALENT GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "PolyTALENT besetzt für ein wachstumsstarkes Unternehmen in Hamburg eine Schlüsselposition in der Produktion. Gesucht wird eine erfahrene Führungspersönlichkeit, die den Kunststoffspritzguss operativ steuert, Teams entwickelt und Prozesse entlang von Qualität, Termintreue und Effizienz weiter verbess",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/polytalent-gmbh/teamleiter-spritzguss-kunststofftechnik-bergedorf-66699",
+   "url": "https://www.arbeitnow.com/jobs/companies/polytalent-gmbh/teamleiter-spritzguss-kunststofftechnik-bergedorf-66699"
+  },
+  {
+   "id": "sy-fbbc0105bd27a2943cb5",
+   "tags": [
+    "metals"
+   ],
+   "title": "Process Integration Engineer - Graphene Template & Growth Module (f/m/d) - Black Semiconductor GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Build what doesn't exist yet. At Black Semiconductor, we are pioneering a new generation of semiconductor technology, combining graphene-based photonics with high-speed optical chip interconnects. As our process integration engineer – Graphene Template and Growth Module, you will play a key role in ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/process-integration-engineer-graphene-template-growth-module-aachen-451408",
+   "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/process-integration-engineer-graphene-template-growth-module-aachen-451408"
+  },
+  {
+   "id": "sy-e3d7d65e96055e053fd6",
+   "tags": [],
+   "title": "Solutions Consultant (German-speaking) - Profound",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Profound is the fastest-growing AI marketing platform, used by 20% of the Fortune 500 including Comcast, Estée Lauder, and Walmart, and innovators like Ramp, MongoDB, and Figma. It is where marketing teams do the work: research, briefs, content, campaigns, reporting, all in one place, alongside agen",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/profound/solutions-consultant-german-speaking-germany-47856",
+   "url": "https://www.arbeitnow.com/jobs/companies/profound/solutions-consultant-german-speaking-germany-47856"
+  },
+  {
+   "id": "sy-05ad22199aa9a4e3c349",
+   "tags": [
+    "packaging"
+   ],
+   "title": "Account Executive, Enterprise - conga",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p><strong><span data-olk-copy-source=\"MessageBody\">A career that’s the whole package!</span></strong></p> <p>At Conga, we’ve built a community where our colleagues can thrive. Here you’ll find opportunities to innovate and support growth through individual and team develo",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/conga/account-executive-enterprise-388721",
+   "url": "https://www.arbeitnow.com/jobs/companies/conga/account-executive-enterprise-388721"
+  },
   {
    "id": "sy-1a4499356bc8752f42ca",
    "tags": [],
@@ -30051,218 +30263,6 @@
    "sourceName": "AusTender - مناقصات أستراليا",
    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/ef811313-fa8a-4ed6-9348-85caa7bec14d",
    "url": "https://www.tenders.gov.au/Atm/Show/ef811313-fa8a-4ed6-9348-85caa7bec14d"
-  },
-  {
-   "id": "sy-edba7065b2f697cfb012",
-   "tags": [],
-   "title": "ATM_2026_3308: Approach to Market in Relation to a Transmission Electron Microscope",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-01",
-   "deadline": "",
-   "summary": "<p>Transmission Electron Microscope</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/b1046b3e-0903-4e43-a0fa-5b2b56f723f8",
-   "url": "https://www.tenders.gov.au/Atm/Show/b1046b3e-0903-4e43-a0fa-5b2b56f723f8"
-  },
-  {
-   "id": "sy-fed2969de7e05979fe16",
-   "tags": [],
-   "title": "10033947/1: Norfolk Island Health & Residential Aged Care Service Advisory Committee",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-02",
-   "deadline": "",
-   "summary": "<p>Procure the services of 5 people with clinical and/or corporate experience and expertise to serve as members of an advisory committee.</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/dd0b1639-ecc8-4fa5-ac48-74f0ca3ca304",
-   "url": "https://www.tenders.gov.au/Atm/Show/dd0b1639-ecc8-4fa5-ac48-74f0ca3ca304"
-  },
-  {
-   "id": "sy-81249d71d06ed19312bf",
-   "tags": [],
-   "title": "ATM_2026_7576: Australian Guidelines for Water Recycling - Update",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-01",
-   "deadline": "",
-   "summary": "<p>DCCEEW is seeking a service provider to develop a roadmap outlining a staged approach for updating the suite of AGWR guidance documents and deliver priority work within available funding.</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/a2b7e874-6515-4c9f-94a9-329ff4f85c33",
-   "url": "https://www.tenders.gov.au/Atm/Show/a2b7e874-6515-4c9f-94a9-329ff4f85c33"
-  },
-  {
-   "id": "sy-713f5d8041dc0afa2b9b",
-   "tags": [],
-   "title": "10033947/2: Norfolk Island Health & Residential Aged Care Service Advisory Committee",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-02",
-   "deadline": "",
-   "summary": "<p>Procure the services of a one person to serve as a community representative on an advisory committee.</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/28b69621-0288-46c5-a7d6-a7b7f40690fa",
-   "url": "https://www.tenders.gov.au/Atm/Show/28b69621-0288-46c5-a7d6-a7b7f40690fa"
-  },
-  {
-   "id": "sy-07ee03bed04efdcbed2d",
-   "tags": [
-    "logistics"
-   ],
-   "title": "SRC006636: Customised General Products",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-11-20",
-   "deadline": "",
-   "summary": "<p>The Australian Electoral Commission (AEC) is seeking to engage a supplier to provide a range of customised general goods and associated services in support of the AEC’s delivery of Electoral Events.</p> <p>The products will include a range of customised rulers, badge holders, magnifiers, binders,",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/9d5d7b34-74e5-463b-a0e4-1c7c75b7c9fa",
-   "url": "https://www.tenders.gov.au/Atm/Show/9d5d7b34-74e5-463b-a0e4-1c7c75b7c9fa"
-  },
-  {
-   "id": "sy-aa0419ab4a2ebffc1239",
-   "tags": [
-    "plastics",
-    "packaging",
-    "logistics"
-   ],
-   "title": "SRC006638: Customised Plastic Bags",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-11-26",
-   "deadline": "",
-   "summary": "<p>The Australian Electoral Commission (AEC) is seeking to engage a supplier to provide a range of customised plastic bags and associated services in support of the AEC’s delivery of Electoral Events.</p> <p>The AEC requires suppliers capable of producing, storing and supplying customised plastic ba",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/1904dc8f-61b0-405d-8f15-bc43cc898132",
-   "url": "https://www.tenders.gov.au/Atm/Show/1904dc8f-61b0-405d-8f15-bc43cc898132"
-  },
-  {
-   "id": "sy-0678b03c83ba03d9d8d0",
-   "tags": [],
-   "title": "RFT 08-2026: Provision of Psychological Services",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-11-17",
-   "deadline": "",
-   "summary": "<p><a></a><span><span>Provision of Psychological Services</span></span></p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/03516075-49c2-4fd4-9e75-b0960ba66397",
-   "url": "https://www.tenders.gov.au/Atm/Show/03516075-49c2-4fd4-9e75-b0960ba66397"
-  },
-  {
-   "id": "sy-15c09e3500c66328f5cc",
-   "tags": [],
-   "title": "PROC-9177520: GRDC Mid-career Research Fellow Call (2026-27)",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-11-06",
-   "deadline": "",
-   "summary": "<p>PROC-9177520 - GRDC Mid-career Research Fellow Call (2026-27)</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/fddef490-cd94-4434-a136-059c589fe18f",
-   "url": "https://www.tenders.gov.au/Atm/Show/fddef490-cd94-4434-a136-059c589fe18f"
-  },
-  {
-   "id": "sy-0881de0cac89356e0109",
-   "tags": [],
-   "title": "PROC-9177518: GRDC Early-career Research Fellow Call (2026-27)",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-11-06",
-   "deadline": "",
-   "summary": "<p>PROC-9177518 - GRDC Early-career Research Fellow Call (2026-27).&nbsp;</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/78559f14-c45a-4bb4-a2ed-0966b4e20189",
-   "url": "https://www.tenders.gov.au/Atm/Show/78559f14-c45a-4bb4-a2ed-0966b4e20189"
-  },
-  {
-   "id": "sy-46072ae3cb43c91c910f",
-   "tags": [
-    "food"
-   ],
-   "title": "26CPU208: 2028 Comcare National Conference venue hire and catering",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-11-18",
-   "deadline": "",
-   "summary": "<p>Venue services for Comcare’s biennial national conference, including conference facilities, catering, and support services in a major Australian city.</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/4221de83-b3bf-4c00-bd8a-9aeb9324ec71",
-   "url": "https://www.tenders.gov.au/Atm/Show/4221de83-b3bf-4c00-bd8a-9aeb9324ec71"
-  },
-  {
-   "id": "sy-eb024759ab502a4f0ba9",
-   "tags": [
-    "construction"
-   ],
-   "title": "Antarctic ATM26/3310: ATM 26/3310 BMCS Backplanes",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-02",
-   "deadline": "",
-   "summary": "<p>Provision of Building Control Management System (BMCS) Backplanes to the Australian Antarctic Division</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/a0e0acdd-43d0-46f1-970a-4e23c474d87a",
-   "url": "https://www.tenders.gov.au/Atm/Show/a0e0acdd-43d0-46f1-970a-4e23c474d87a"
-  },
-  {
-   "id": "sy-635f476317e8dc25174b",
-   "tags": [
-    "construction",
-    "energy",
-    "it"
-   ],
-   "title": "A26/29: Central Basin Lighting Project Construction",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-01",
-   "deadline": "",
-   "summary": "<p>The Central Basin Lighting Project has been established to improve the lighting for the pedestrian paths around the Central Basin of Lake Burley Griffin.&nbsp;</p> <p>The project involves installation of new lighting and electrical infrastructure, including associated civil works, and replacement",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/cf8fb39c-b9b9-4369-a312-36ac6af0e0bc",
-   "url": "https://www.tenders.gov.au/Atm/Show/cf8fb39c-b9b9-4369-a312-36ac6af0e0bc"
-  },
-  {
-   "id": "sy-160d3c6bb14c07271905",
-   "tags": [
-    "construction"
-   ],
-   "title": "DHAPROC26_863: Civil and Landscape Works – Muirhead North Stages 1B, 1C and 2, Lee Point, NT",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-11-06",
-   "deadline": "",
-   "summary": "<p>Defence Housing Australia (DHA) invites tenders from suitability qualified civil contractors to this Request for Tender (RFT) for the provision of civil construction in the Northern Territory to be carried out in accordance with these Conditions of Tender for Muirhead North Stages 1B, 1C and 2 Le",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/d764311d-d58f-4c29-b464-ed1ab8e43e60",
-   "url": "https://www.tenders.gov.au/Atm/Show/d764311d-d58f-4c29-b464-ed1ab8e43e60"
-  },
-  {
-   "id": "sy-bff9aca42f5def5ace80",
-   "tags": [],
-   "title": "Engagement Manager - EMEA - ClickHouse",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-02",
-   "deadline": "",
-   "summary": "ClickHouse is the open-source, real-time analytical database behind a lot of today's AI. More than 5,000 companies build on ClickHouse, including Anthropic, OpenAI, Tesla and Meta. As an Engagement Manager on our team, you run the operational side of our consulting projects. You make sure the right ",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-engagement-manager-emea-clickhouse-1138471",
-   "url": "https://remoteok.com/remote-jobs/remote-engagement-manager-emea-clickhouse-1138471"
   }
  ]
 }
