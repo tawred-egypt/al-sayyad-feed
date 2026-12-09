@@ -1,7 +1,267 @@
 {
- "generatedAt": "2026-12-08T23:01:09.522Z",
+ "generatedAt": "2026-12-09T00:02:27.735Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-66dba462391542365309",
+   "title": "Maintenance préventive, corrective et curative des systèmes de désenfumage appartenant à la ville d'Aubervilliers et au Centre communal d'action sociale",
+   "entity": "Ville d&#039;Aubervilliers",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-30",
+   "deadline": "2026-12-09",
+   "summary": "Ville d&#039;Aubervilliers - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105185",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105185"
+  },
+  {
+   "id": "sy-4a0b1a1d1c7c7055c9c3",
+   "title": "ACCORD-CADRE RELATIF AUX PRESTATIONS DE TIERCE MAINTENANCE APPLICATIVE DU PORTAIL PREVAIR",
+   "entity": "INERIS",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-30",
+   "deadline": "2027-01-19",
+   "summary": "INERIS - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105289",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105289"
+  },
+  {
+   "id": "sy-f4793505009c4c324e03",
+   "title": "Le marché concerne la souscription et la gestion d'un contrat d'assurance couvrant les risques statutaires",
+   "entity": "CDC Périgord Limousin",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-30",
+   "deadline": "2026-12-09",
+   "summary": "CDC Périgord Limousin - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105126",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105126"
+  },
+  {
+   "id": "sy-ca8da9a75e930c6cf591",
+   "title": "ACCORD-CADRE FOURNITURE ET LIVRAISON D'ARTICLES DE PAPETERIE SCOLAIRE ET DE TRAVAUX MANUELS",
+   "entity": "Mairie de Niort",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-30",
+   "deadline": "2026-12-09",
+   "summary": "Mairie de Niort - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105341",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105341"
+  },
+  {
+   "id": "sy-91c9c6afa3eef45c894d",
+   "title": "Prestation de collecte et transport des déchets ménagers sur le territoire de Tours Métropole Val de Loire",
+   "entity": "Tours métropole Val de Loire",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-30",
+   "deadline": "2026-12-11",
+   "summary": "Tours métropole Val de Loire - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105195",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105195"
+  },
+  {
+   "id": "sy-7bc77b4d6ed80a7a2e06",
+   "title": "Traitement de l'oxydation de la charpente et déshumidification du Court Central de la Baumette",
+   "entity": "Ville d'Angers (49)",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-30",
+   "deadline": "2026-12-18",
+   "summary": "Ville d'Angers (49) - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105775",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105775"
+  },
+  {
+   "id": "sy-e6f35f8de72b9a12b54a",
+   "title": "PRESTATIONS DE MAINTENANCE ET D’HEBERGEMENT RELATIVES AUX APPLICATIONS SITE INTERNET AMF ET AMF PROTECT EPARGNE DATE LIMITE DE REMISE DES OFFRES : 21 DECEMBRE",
+   "entity": "AMF..",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-30",
+   "deadline": "2026-12-21",
+   "summary": "AMF.. - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105287",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105287"
+  },
+  {
+   "id": "sy-485b263cdd2c4f7d34b4",
+   "title": "MAINTENANCE ET TRAVAUX DE REPARATIONS DE LA PLATEFORME ELEVATRICE DU GRAND COMMUN",
+   "entity": "ETBT du Château de Versailles",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-30",
+   "deadline": "2026-12-14",
+   "summary": "ETBT du Château de Versailles - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104993",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104993"
+  },
+  {
+   "id": "sy-30f6613ff7c367c98277",
+   "title": "2026-47EP MAINTENANCE ET ENTRETIEN DES INSTALLATIONS DE DESENFUMAGE NATUREL ET DES PORTES COUPE-FEU-.",
+   "entity": "Ville d'Epernay",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-30",
+   "deadline": "2026-12-10",
+   "summary": "Ville d'Epernay - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105177",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105177"
+  },
+  {
+   "id": "sy-8a0fc80ade92ed438f3a",
+   "title": "Travaux de désamiantage et de démolition de bâtiments légers de loisirs Département de la Somme (80)",
+   "entity": "CELRL 17",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-29",
+   "deadline": "2026-12-11",
+   "summary": "CELRL 17 - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105506",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105506"
+  },
+  {
+   "id": "sy-de2561cfa6ce9710e87c",
+   "title": "Accompagnement et prestations de dépistage stupéfiants et alcool",
+   "entity": "RRT 66",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-29",
+   "deadline": "2026-12-14",
+   "summary": "RRT 66 - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105418",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105418"
+  },
+  {
+   "id": "sy-800ae449144b9ee38cbb",
+   "title": "Travaux d’aménagement des casiers CB14 et CB15 sur l’Installation de Stockage de Déchets Non Dangereux (ISDND) de Tallud-Sainte-Gemme",
+   "entity": "Trivalis (85)",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-29",
+   "deadline": "2026-12-11",
+   "summary": "Trivalis (85) - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105464",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105464"
+  },
+  {
+   "id": "sy-c1f5b63e356461cf09f1",
+   "title": "2026-45CA DIAGNOSTIC ET SCHEMA DIRECTEUR DES SYSTEMES D’ASSAINISSEMENT D’AVIZE ET DE CRAMANT-CUIS-.",
+   "entity": "Communauté d'Agglomération Epernay Coteaux et Plaine de Champagne",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-29",
+   "deadline": "2026-12-11",
+   "summary": "Communauté d'Agglomération Epernay Coteaux et Plaine de Champagne - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104648",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104648"
+  },
+  {
+   "id": "sy-1158e4e3164831350260",
+   "title": "Mission d'assistance à la maîtrise d'ouvrage pour l'exploitation des tunnels de la DIR Centre-Est",
+   "entity": "DIR Centre-Est - SREI de Chambéry",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-10-29",
+   "deadline": "2026-12-10",
+   "summary": "DIR Centre-Est - SREI de Chambéry - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104577",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104577"
+  },
+  {
+   "id": "sy-f2b841b609d46ba83efd",
+   "title": "Partner Account Executive SMB North America Region India - JumpCloud",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "All roles at JumpCloudÂ® are Remote unless otherwise specified in the Job Description. About JumpCloudÂ® JumpCloudÂ® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, sec",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-partner-account-executive-smb-north-america-region-india-jumpcloud-1138733",
+   "url": "https://remoteok.com/remote-jobs/remote-partner-account-executive-smb-north-america-region-india-jumpcloud-1138733"
+  },
+  {
+   "id": "sy-45c43cfa0824ecb17642",
+   "title": "Technical Support Expert 2 - Twilio",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Who we areÂ At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first wo",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
+   "url": "https://remoteok.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732"
+  },
+  {
+   "id": "sy-9b6b6586dbc6cf95b0d8",
+   "title": "Assistant Store Manager/in (m/w/d) - Nhas City Chicken (1993)",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Du möchtest nicht einfach einen Store leiten, sondern aktiv eine Marke mitgestalten? Als Store Manager/in bei Nhas City Chicken führst du dein Team, organisierst den täglichen Betrieb und sorgst dafür, dass unsere Gäste jeden Tag das bestmögliche Erlebnis haben. Werde Teil eines wachsenden Unternehm",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nhas-city-chicken-1993/assistant-store-manager-in-cologne-114235",
+   "url": "https://www.arbeitnow.com/jobs/companies/nhas-city-chicken-1993/assistant-store-manager-in-cologne-114235"
+  },
+  {
+   "id": "sy-bf27a963da91033b49d4",
+   "title": "Customer Support Specialist (w/m/d) - Kizuna Personalberatung GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Für unseren Kunden, ein innovatives Unternehmen im Raum Stuttgart, suchen wir im Rahmen der Personalvermittlung eine engagierte Persönlichkeit als Customer Support Specialist mit Englischkenntnissen (w/m/d). Ihre Aufgaben Sie sind die zentrale Anlaufstelle für eingehende Kundenanliegen über verschie",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kizuna-personalberatung-gmbh/customer-support-specialist-stuttgart-139685",
+   "url": "https://www.arbeitnow.com/jobs/companies/kizuna-personalberatung-gmbh/customer-support-specialist-stuttgart-139685"
+  },
+  {
+   "id": "sy-dfdd212e1b3c6278d3b2",
+   "title": "Senior Product Manager (gn) @ Growth-Stage PropTech-Fintech Venture, Berlin (hybrid) - atlantic.vc",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "This is an Atlantic portfolio company. https://www.getmomo.de About the Venture Getmomo is a Berlin fintech building AI-centric banking infrastructure for property management. Our platform covers deposit, rent and condominium accounts, virtual accounts across multiple partner banks, an open connecti",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/atlanticvc/senior-product-manager-gn-at-growth-stage-proptech-fintech-venture-berlin-hybrid-269962",
+   "url": "https://www.arbeitnow.com/jobs/companies/atlanticvc/senior-product-manager-gn-at-growth-stage-proptech-fintech-venture-berlin-hybrid-269962"
+  },
+  {
+   "id": "sy-7415da7bfe3fdd38f837",
+   "title": "Social Media Manager (m/w/d) / Content Creation / Video in Teilzeit (ca. 15h pro Woche) - Kollektiv K GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-08",
+   "deadline": "",
+   "summary": "Du hast Lust die Zukunft der Beauty & Health Branche mitzugestalten und in einem modernen Start-up das YLUMI Team Content Creation / Video (m/w/d) maßgeblich zu unterstützen? Dann bist Du bei uns genau richtig! YLUMI steht für moderne, hochwertige und geprüfte Nahrungsergänzungsmittel mit einzigarti",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kollektiv-k-gmbh/social-media-manager-content-creation-video-in-teilzeit-ca-15h-pro-woche-berlin-296806",
+   "url": "https://www.arbeitnow.com/jobs/companies/kollektiv-k-gmbh/social-media-manager-content-creation-video-in-teilzeit-ca-15h-pro-woche-berlin-296806"
+  },
   {
    "id": "sy-df848d7791b17498ee63",
    "title": "Founder's Associate - alago",
@@ -6659,32 +6919,6 @@
    "url": "https://remoteok.com/remote-jobs/remote-staff-integration-engineer-oura-1138685"
   },
   {
-   "id": "sy-5c70d87f34152e9c8625",
-   "title": "Fourniture d'une chargeuse pelleteuse",
-   "entity": "Dracénie Provence Verdon Agglomération",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-29",
-   "deadline": "2026-12-08",
-   "summary": "Dracénie Provence Verdon Agglomération - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105161",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105161"
-  },
-  {
-   "id": "sy-fbfdf1cf42f3f2601aa6",
-   "title": "Fourniture de pièces détachées, d’accessoires, d’outillages spécifiques, et fournitures connexes, estampillés constructeurs SCANIA et MERCEDES-BENZ",
-   "entity": "PRÉFECTURE DE POLICE",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-29",
-   "deadline": "2026-12-08",
-   "summary": "PRÉFECTURE DE POLICE - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104654",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104654"
-  },
-  {
    "id": "sy-b3b998b85b2edefe9bae",
    "title": "RECRUTEMENT AGENCE DE RELATIONS PRESSE POUR L'ÉLABORATION ET LA MISE EN OEUVRE D'UNE STRATÉGIE DE RELATIONS PRESSE ET DE PARTENARIATS MÉDIAS POUR L'ÉDITION 2028 DU FESTIVAL NORMANDIE IMPRESSIONNISTE",
    "entity": "GIP Normandie Impressionniste",
@@ -6841,19 +7075,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105457"
   },
   {
-   "id": "sy-10d8f57fff9c947c5355",
-   "title": "Gros Travaux 2025-2027 - Réfection du préau et du passage couvert au collège L'Oiseau Blanc à Criquetot L'Esneval",
-   "entity": "Département de la Seine-Maritime - Dce1",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-29",
-   "deadline": "2026-12-08",
-   "summary": "Département de la Seine-Maritime - Dce1 - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105416",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105416"
-  },
-  {
    "id": "sy-19199ee329816f8aa5a6",
    "title": "PRESTATIONS DE TRANSPORT, MANUTENTION ET LOGISTIQUE D’OBJETS PATRIMONIAUX, FRAGILES OU PRÉCIEUX POUR LES SERVICES MUNICIPAUX",
    "entity": "Ville de Marseille",
@@ -6865,19 +7086,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104901",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104901"
-  },
-  {
-   "id": "sy-aad8d7c986b16a374996",
-   "title": "ACCORDS-CADRES DE MAINTENANCE ET ENTRETIEN DU PARC COMPLET DES GROUPES ELECTROGENES SUR LES LACS-RESERVOIRS AUBE, MARNE, SEINE ET YONNE",
-   "entity": "EPTB Seine Grands Lacs",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-29",
-   "deadline": "2026-12-08",
-   "summary": "EPTB Seine Grands Lacs - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104799",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104799"
   },
   {
    "id": "sy-7bab1ec11891dfe5bcfd",
@@ -6904,19 +7112,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105552",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105552"
-  },
-  {
-   "id": "sy-7227493963164f8ab21b",
-   "title": "Travaux d'entretien d'ouvrages en maçonnerie et de réfection d'étanchéité des aqueducs de la Vanne, de la Voulzie, et du Loing",
-   "entity": "Eau De Paris",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-29",
-   "deadline": "2026-12-08",
-   "summary": "Eau De Paris - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105582",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105582"
   },
   {
    "id": "sy-c3221580b5774c6e0c0b",
@@ -13666,19 +13861,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104442"
   },
   {
-   "id": "sy-34547ee6abb993bd0015",
-   "title": "Prestations de services d’assurance pour la commune d’Aulnoye-Aymeries – Dommages aux biens, Responsabilité civile et Flotte automobile",
-   "entity": "Commune d&#039;Aulnoye-Aymeries",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-28",
-   "deadline": "2026-12-08",
-   "summary": "Commune d&#039;Aulnoye-Aymeries - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104425",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104425"
-  },
-  {
    "id": "sy-2f7ee8fe285dfb8edfed",
    "title": "Marché de service d'assurance",
    "entity": "SGCD92",
@@ -13716,19 +13898,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104908",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104908"
-  },
-  {
-   "id": "sy-05dd2ad2350374259235",
-   "title": "Convention d’autorisation d’occupation temporaire du domaine public pour l’exploitation de l’espace restauration de la piscine Altitude 500 à Grasse",
-   "entity": "Communauté d'Agglomération du Pays de Grasse (06)",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-28",
-   "deadline": "2026-12-08",
-   "summary": "Communauté d'Agglomération du Pays de Grasse (06) - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104478",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104478"
   },
   {
    "id": "sy-8ea8085659760fb2dac3",
@@ -19139,19 +19308,6 @@
    "url": "https://remoteok.com/remote-jobs/remote-account-executive-china-everpure-1138593"
   },
   {
-   "id": "sy-3fd14436547a39098a89",
-   "title": "Travaux de réhabilitation des entrepôts A7/A8 situés sur le port de Limay-Porcheville",
-   "entity": "Grand port fluvio maritime de l'axe Seine - Direction territoriale de Paris",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-28",
-   "deadline": "2026-12-08",
-   "summary": "Grand port fluvio maritime de l'axe Seine - Direction territoriale de Paris - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105085",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105085"
-  },
-  {
    "id": "sy-32c1464f030d264cdce8",
    "title": "Consultant Engagement Manager - Talkspace",
    "entity": "",
@@ -19347,19 +19503,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104191"
   },
   {
-   "id": "sy-dc5abf4ff560ce765068",
-   "title": "2026-032 - Prestation E-Mailing et hébergement des diffusions presse",
-   "entity": "Ile de France Mobilités",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-28",
-   "deadline": "2026-12-08",
-   "summary": "Ile de France Mobilités - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104187",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104187"
-  },
-  {
    "id": "sy-953fe4faa3ef807b0e4a",
    "title": "Travaux de construction du captage d'eau « Les Plâtres 3 » et renouvellement du réseau d'adduction au hameau Le Sapey",
    "entity": "Grenoble Alpes Metropole Eau",
@@ -19384,19 +19527,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104297",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104297"
-  },
-  {
-   "id": "sy-a43ae6ee938275ca3704",
-   "title": "Maintenance multi technique des installations techniques du site Bourdon et des locaux du Laboratoire de l’espace public de la Ville de Paris.",
-   "entity": "Ville de Paris-DFA-SDA",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-28",
-   "deadline": "2026-12-08",
-   "summary": "Ville de Paris-DFA-SDA - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104087",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104087"
   },
   {
    "id": "sy-e0b1b9909ecbad37672d",
@@ -25041,19 +25171,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104666"
   },
   {
-   "id": "sy-8dfe5fe5e41b69fdb1ea",
-   "title": "Installation d’un système de gestion technique du bâtiment et mise en conformité au décret BACS",
-   "entity": "AP-HP Hôpitaux Universitaires de Paris Seine Saint Denis",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-27",
-   "deadline": "2026-12-08",
-   "summary": "AP-HP Hôpitaux Universitaires de Paris Seine Saint Denis - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104525",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104525"
-  },
-  {
    "id": "sy-9a7a7f4caa33b4b1c3d0",
    "title": "Organisation voyages scolaires 2027",
    "entity": "LYCEE INTERNATIONAL DE L'EST PARISIEN",
@@ -25234,19 +25351,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103872",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103872"
-  },
-  {
-   "id": "sy-759ff4fff88df2c9c585",
-   "title": "Fourniture, installation et location avec option d’achat d’un parking modulaire préfabriqué",
-   "entity": "AP-HP Hôpitaux Universitaires de Paris Seine Saint Denis",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-26",
-   "deadline": "2026-12-08",
-   "summary": "AP-HP Hôpitaux Universitaires de Paris Seine Saint Denis - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103868",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103868"
   },
   {
    "id": "sy-78f1e16d64ac960edac4",
@@ -25897,110 +26001,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/applike-group/hr-partner-hamburg-292699",
    "url": "https://www.arbeitnow.com/jobs/companies/applike-group/hr-partner-hamburg-292699"
-  },
-  {
-   "id": "sy-f4a3af7d9490b9e3ce1c",
-   "title": "(Senior) Project Lead / Operations Manager (m/f/d) | German Required - Yoummday",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Your Mission To set up and further develop a customer service project for one of our clients, we are looking for a (Senior) Project Lead / Operations Manager (m/f/d) to join our headquarters in Munich or our offices in Berlin or Halle in a hybrid model as soon as possible. In this position, you buil",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-project-lead-operations-manager-german-required-munich-17608",
-   "url": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-project-lead-operations-manager-german-required-munich-17608"
-  },
-  {
-   "id": "sy-735fe73c3112cd7ef870",
-   "title": "Lead Talent Experience (m/f/d) - Yoummday",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Your Mission Thousands of freelance CX agents – our “Talents” – power yoummday every single day. Now we are looking for the person who makes them feel part of something bigger: you, as our Lead Talent Experience (m/f/d) at our headquarter in Munich . This is not a role where you inherit a polished p",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/yoummday/lead-talent-experience-munich-361393",
-   "url": "https://www.arbeitnow.com/jobs/companies/yoummday/lead-talent-experience-munich-361393"
-  },
-  {
-   "id": "sy-79f026b0828de23995fb",
-   "title": "Team Lead (all genders) Field Sales - Hamburg - Salonkee",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "WAS DICH ERWARTET Echter Impact: We power your passion – mit jedem Abschluss schenkst du Salons mehr Zeit für das, was sie lieben. Dienstwagen: Inklusive Tankkarte. 30 Tage Urlaub: Volle Power im Job, echte Pausen zum Auftanken. Betriebliche Altersvorsorge: Wir investieren in deine Zukunft. Dein Weg",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/salonkee/team-lead-all-genders-field-sales-hamburg-83075",
-   "url": "https://www.arbeitnow.com/jobs/companies/salonkee/team-lead-all-genders-field-sales-hamburg-83075"
-  },
-  {
-   "id": "sy-4c35affe169f56b833db",
-   "title": "(Senior) Manager (m/w/d) – Power Market Advisory - Baringa",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><h3><span style=\"color: rgb(0, 53, 142); font-family: helvetica, arial, sans-serif;\">About Baringa&nbsp;</span></h3> <p>Baringa is a global consulting firm that partners with leaders to drive change and create value. With deep industry expertise, and enabled by advanced te",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/baringa/senior-manager-power-market-advisory-dusseldorf-280549",
-   "url": "https://www.arbeitnow.com/jobs/companies/baringa/senior-manager-power-market-advisory-dusseldorf-280549"
-  },
-  {
-   "id": "sy-41eb7e9115cb3eb45d0c",
-   "title": "Engineering Manager, Business Technology (m/f/d) - autoscout24",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "<div> <p><strong>A career driven by you.</strong> Join AutoScout24 Group and experience life in the fast lane. We’re not just leading the market; we’re creating it. For a career that doesn’t stand still, where you can put your ideas in the driving seat and change the way the world moves, join our gl",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/autoscout24/engineering-manager-business-technology-466637",
-   "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/engineering-manager-business-technology-466637"
-  },
-  {
-   "id": "sy-cfea0b08edf48ba5a8bf",
-   "title": "Senior Salesforce Developer (m/f/d) - autoscout24",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "<p><strong><span data-contrast=\"none\">A career driven by you. </span></strong><span data-contrast=\"none\">Join AutoScout24 Group and experience life in the fast lane. We’re not just leading the market; we’re creating it. We’re constantly innovating, evolving, and transforming things for our customers",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-salesforce-developer-416396",
-   "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-salesforce-developer-416396"
-  },
-  {
-   "id": "sy-e53699981f43fd9b1d4d",
-   "title": "Senior Software Engineer (m/f/d) - autoscout24",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "<p><strong><span data-contrast=\"auto\">A career driven by you. </span></strong><span data-contrast=\"auto\">Join AutoScout24 Group and experience life in the fast lane. We’re not just leading the market; we’re creating it. We’re constantly innovating, evolving and transforming things for our customers.",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-407699",
-   "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-407699"
-  },
-  {
-   "id": "sy-5b7b4d64301b0c0c9b59",
-   "title": "Data Center Recruiter - Nebius",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p> <p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, wi",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nebius/data-center-recruiter-berlin-498789",
-   "url": "https://www.arbeitnow.com/jobs/companies/nebius/data-center-recruiter-berlin-498789"
   }
  ]
 }
