@@ -1,7 +1,625 @@
 {
- "generatedAt": "2026-12-10T04:50:57.384Z",
+ "generatedAt": "2026-12-10T06:49:47.676Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-95e6fe9e3ff0b5a43d6b",
+   "tags": [
+    "it"
+   ],
+   "title": "Core Systems Automation Engineer - Intermedia",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-09",
+   "deadline": "",
+   "summary": "About the Job ALL CANDIDATES MUST BE LOCATED IN GEORGIA Are you looking for a company where your voice is heard? Where you can make a real impact while working with smart, motivated people on meaningful technology? Â Then Intermedia is the place for you. Intermedia is a leading provider of cloud com",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
+   "url": "https://remoteok.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803"
+  },
+  {
+   "id": "sy-4a77a74a64bd781b3690",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Accountant - Valsoft Corporation",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-09",
+   "deadline": "",
+   "summary": "Weâre a growing software organization with businesses across Canada and the United States, delivering innovative SaaS solutions and services that help our customers run and grow their operations. As we continue to grow, including through acquisitions, weâre building a strong, centralized finance",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-accountant-valsoft-corporation-1138804",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-accountant-valsoft-corporation-1138804"
+  },
+  {
+   "id": "sy-2f7e1a0c780e472feef0",
+   "tags": [
+    "it"
+   ],
+   "title": "Payroll Compliance Coordinator - Valsoft Corporation",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-09",
+   "deadline": "",
+   "summary": "Valsoft is looking for a Payroll Compliance Coordinator to join our Finance team. This is a remote position open to candidates in the United States or Canada. ABOUT VALSOFT CORP.: Established in Canada in 2015, Valsoft has grown to a global portfolio of 118+ companies, acquiringÂ and developingÂ ver",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-payroll-compliance-coordinator-valsoft-corporation-1138805",
+   "url": "https://remoteok.com/remote-jobs/remote-payroll-compliance-coordinator-valsoft-corporation-1138805"
+  },
+  {
+   "id": "sy-c194606a808d1dfb7d82",
+   "tags": [
+    "machinery",
+    "construction"
+   ],
+   "title": "Data Scientist II (Soccer) - Teamworks",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "We're hiring a Data Scientist II on our Soccer team to develop the statistical and machine learning models our partner clubs use for player recruitment. I'm Jacob Mortensen, Senior Manager, Data Science at Teamworks. Our team primarily focuses on building models using both player tracking data and e",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160270-data-scientist-ii-soccer",
+   "url": "https://jobicy.com/jobs/160270-data-scientist-ii-soccer"
+  },
+  {
+   "id": "sy-5c2cfbf864aba205c737",
+   "tags": [],
+   "title": "Manager, Sales Development - Payoneer",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "About Payoneer Founded in 2005, Payoneer is the global financial platform that removes friction from doing business across borders, with a mission to connect the world’s underserved businesses to a rising global economy. We’re a community with over 2,500 colleagues all over the world, working to ser",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160274-manager-sales-development-2",
+   "url": "https://jobicy.com/jobs/160274-manager-sales-development-2"
+  },
+  {
+   "id": "sy-b245b6bba9aa68237fb9",
+   "tags": [],
+   "title": "Senior 3D Animator - HyperHug",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island, an immersive multiplayer survival shooter for mobile platforms, and we’re a",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160275-senior-3d-animator",
+   "url": "https://jobicy.com/jobs/160275-senior-3d-animator"
+  },
+  {
+   "id": "sy-56ac0a6a8e8908a838fb",
+   "tags": [
+    "construction"
+   ],
+   "title": "Product Manager II (Soccer) - Teamworks",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "We're hiring a Product Manager to own and scale Player ID, Teamworks' soccer talent identification product. Player ID builds on technology proven with elite clubs and helps teams turn complex player data into better scouting, recruitment, and squad-building decisions. I'm Paul Gagnon, Manager, Produ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160277-product-manager-ii-soccer",
+   "url": "https://jobicy.com/jobs/160277-product-manager-ii-soccer"
+  },
+  {
+   "id": "sy-e4ba1a67e4ac7c146f27",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Unity Developer - HyperHug",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island, an immersive multiplayer survival shooter for mobile platforms, and we’re a",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160280-senior-unity-developer",
+   "url": "https://jobicy.com/jobs/160280-senior-unity-developer"
+  },
+  {
+   "id": "sy-a133e98ec44324ef95d7",
+   "tags": [],
+   "title": "3D Artist (weapon skins) - HyperHug",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island, an immersive multiplayer survival shooter for mobile platforms, and we’re a",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160283-3d-artist-weapon-skins",
+   "url": "https://jobicy.com/jobs/160283-3d-artist-weapon-skins"
+  },
+  {
+   "id": "sy-aa6a511bca3e1fbdf9d2",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Integration Coordinator - Redox",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Redox is on a mission to accelerate healthcare’s transformation with useful data. Redox Engine, a flexible interoperability platform, connects and powers real-time healthcare data exchange. With just one connection, data can be orchestrated across a growing network of 12,000+ systems and organizatio",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160295-senior-integration-coordinator",
+   "url": "https://jobicy.com/jobs/160295-senior-integration-coordinator"
+  },
+  {
+   "id": "sy-979431b881e461115158",
+   "tags": [],
+   "title": "Product Manager – Discovery & Process Optimization - Quest Analytics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Turn Complex Healthcare Problems Into Products That Work At Quest Analytics, we build technology that helps health plans navigate some of the most complex challenges in healthcare. We're looking for a Product Manager – Compliance & Operational Efficiency who can take complicated problems, create cla",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160299-product-manager-discovery-process-optimization",
+   "url": "https://jobicy.com/jobs/160299-product-manager-discovery-process-optimization"
+  },
+  {
+   "id": "sy-953dde2b0a27391a43ef",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Staff Security Engineer, Security Incident Response - 1Password",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive di",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160301-staff-security-engineer-security-incident-response",
+   "url": "https://jobicy.com/jobs/160301-staff-security-engineer-security-incident-response"
+  },
+  {
+   "id": "sy-fef75e475136b721f435",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior AI Developer - ClickUp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as par",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160308-senior-ai-developer",
+   "url": "https://jobicy.com/jobs/160308-senior-ai-developer"
+  },
+  {
+   "id": "sy-fd9d4d4d19d7278ad094",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Commercial Counsel - Redox",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Redox is on a mission to accelerate healthcare’s transformation with useful data. Redox Engine, a flexible interoperability platform, connects and powers real-time healthcare data exchange. With just one connection, data can be orchestrated across a growing network of 12,000+ systems and organizatio",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160286-senior-commercial-counsel-4",
+   "url": "https://jobicy.com/jobs/160286-senior-commercial-counsel-4"
+  },
+  {
+   "id": "sy-e89d3fae083740b6e7ba",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Security Engineer, Infrastructure Security - ClickUp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as par",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160313-senior-security-engineer-infrastructure-security",
+   "url": "https://jobicy.com/jobs/160313-senior-security-engineer-infrastructure-security"
+  },
+  {
+   "id": "sy-b4d26a6442198818e0d1",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Communications Manager - 1Password",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive di",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160314-senior-communications-manager",
+   "url": "https://jobicy.com/jobs/160314-senior-communications-manager"
+  },
+  {
+   "id": "sy-a7a1c928f99c71299b7d",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Sales Engineer - Enterprise (West) - 1Password",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive di",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160309-senior-sales-engineer-enterprise-west-2",
+   "url": "https://jobicy.com/jobs/160309-senior-sales-engineer-enterprise-west-2"
+  },
+  {
+   "id": "sy-ea4770e76dc24c687b06",
+   "tags": [],
+   "title": "Functional Consultant - Enable",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Managing pricing and rebates shouldn’t be a hassle. Enable’s intelligent platform is built for the speed of today’s market, eliminating disconnects between pricing strategy and rebate execution. We help companies to increase profitability and simplify the complex with accurate, AI-powered insights, ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160670-functional-consultant",
+   "url": "https://jobicy.com/jobs/160670-functional-consultant"
+  },
+  {
+   "id": "sy-9e109446123a70e4de2e",
+   "tags": [],
+   "title": "Business Development Lead - Media Buyers (m/f/d) - Kayzen",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Business Development Lead - Media Buyers (m/f/d) Berlin (onsite), EMEA Remote, US East Coast________________________ HelloI am Tim, CEO and Co-Founder at Kayzen, and I am now looking for a Business Development Lead - Media Buyers to join our team In this role, you will be owning our Go-To-Market for",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160671-business-development-lead-media-buyers-m-f-d",
+   "url": "https://jobicy.com/jobs/160671-business-development-lead-media-buyers-m-f-d"
+  },
+  {
+   "id": "sy-3af2addcf30048a6d2b0",
+   "tags": [
+    "construction"
+   ],
+   "title": "Field Sales Representative - Rotterdam - Lightspeed Commerce",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Lightspeed is driven by building the restaurant platform that helps restaurants adapt, take control, and get back to what they do best: building the businesses they love. As a Field Account Executive, you will be part of a team that is transforming the way restaurants operate. Using a consultative a",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160672-field-sales-representative-rotterdam",
+   "url": "https://jobicy.com/jobs/160672-field-sales-representative-rotterdam"
+  },
+  {
+   "id": "sy-0b9fb8c98c8e7e192828",
+   "tags": [],
+   "title": "Mid-Market Account Executive - CoderPad",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "We are looking for a Mid-Market Account Executive to join our sales team in Ireland. What does a Mid-Market Account Executive at CoderPad do? CoderPad AE’s engage key talent acquisition and engineering stakeholders as a part of our mission to empower technical teams to hire with confidence and bette",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160676-mid-market-account-executive-9",
+   "url": "https://jobicy.com/jobs/160676-mid-market-account-executive-9"
+  },
+  {
+   "id": "sy-f4397e33d24f3b9f8d7a",
+   "tags": [
+    "construction"
+   ],
+   "title": "GTM Partnerships Lead - Notabene",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "About Notabene Notabene is building infrastructure that’s transforming how money moves in the digital economy. We’re evolving beyond our compliance foundations to enable the next generation of digital financial services between regulated institutions with unprecedented efficiency. With nearly 50 emp",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160683-gtm-partnerships-lead",
+   "url": "https://jobicy.com/jobs/160683-gtm-partnerships-lead"
+  },
+  {
+   "id": "sy-eae7238706ec9335ef1f",
+   "tags": [],
+   "title": "Demand Generation Manager (m/f/d) - Kayzen",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Remote EMEA • Business • Kayzen Hello! I am Sebastian, Marketing Lead at Kayzen, and I am looking for a Demand Generation Manager to join our team. But wait, you have not heard of Kayzen before? Kayzen is the Apps DSP: an AI-native platform built on its own bidding engine, for buying app&hellip;",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160685-demand-generation-manager-m-f-d",
+   "url": "https://jobicy.com/jobs/160685-demand-generation-manager-m-f-d"
+  },
+  {
+   "id": "sy-63246eba663e0e17d820",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "R&D Global Director - FreeBalance",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "As a Development Manager, you will lead our global Java software development organization, providing overall leadership, direction, and accountability across multiple engineering teams. You will manage the design, development, modernization, and timely delivery of high-quality enterprise software so",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160688-rd-global-director",
+   "url": "https://jobicy.com/jobs/160688-rd-global-director"
+  },
+  {
+   "id": "sy-64705d353969abd0710f",
+   "tags": [
+    "it"
+   ],
+   "title": "Sales Development Representative (EMEA) - Panopto",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Company Overview: At Panopto, we are the most customer-centric learning technology company in the world. As the leader in visual and audio-based learning, we empower organizations to share knowledge effortlessly in a capture and post-capture world. We don’t just build software; we obsess over our us",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160690-sales-development-representative-emea-2",
+   "url": "https://jobicy.com/jobs/160690-sales-development-representative-emea-2"
+  },
+  {
+   "id": "sy-e6a43d3297f3a7fe41dc",
+   "tags": [
+    "it"
+   ],
+   "title": "Technical Manager - Platform Services Mobile Foundations - Wellhub",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquarte",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160691-technical-manager-platform-services-mobile-foundations",
+   "url": "https://jobicy.com/jobs/160691-technical-manager-platform-services-mobile-foundations"
+  },
+  {
+   "id": "sy-0ba0c05506ca511c7194",
+   "tags": [],
+   "title": "Growth Analyst (m/f/d) - Kayzen",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Remote from EMEA or LATAMRemote from India ________________________ HelloI am Willian, Trading and Analytics Lead at Kayzen, and I am now looking for a Growth Analyst to join our team About Kayzen Kayzen is the Apps DSP: an AI-native platform built on its own bidding engine, for buying app inventory",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160694-growth-analyst-m-f-d",
+   "url": "https://jobicy.com/jobs/160694-growth-analyst-m-f-d"
+  },
+  {
+   "id": "sy-2133819f5e620604a64c",
+   "tags": [
+    "construction"
+   ],
+   "title": "Field Sales Account Executive - Lightspeed Commerce",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Lightspeed is driven by building the restaurant platform that helps restaurants adapt, take control, and get back to what they do best: building the businesses they love. As a Field Account Executive, you will be part of a team that is transforming the way restaurants operate. Using a consultative a",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160695-field-sales-account-executive",
+   "url": "https://jobicy.com/jobs/160695-field-sales-account-executive"
+  },
+  {
+   "id": "sy-9e1bae620942b560f704",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Backend Software Engineer - Notabene",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "About Notabene Notabene is on a mission to make crypto a part of the everyday economy. Leading crypto organizations use our tools to reduce transaction risk and make crypto transfers safe. Working across three continents in eight countries, the Notabene team serves our fantastic community of 100+ cu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160701-staff-backend-software-engineer",
+   "url": "https://jobicy.com/jobs/160701-staff-backend-software-engineer"
+  },
+  {
+   "id": "sy-f3f1c1072252482f03fe",
+   "tags": [],
+   "title": "Product Success Manager I (Performance, APAC) - Teamworks",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "I'm Jack Halley, Senior Manager of Product Success at Teamworks. Our Product Success team partners with elite sporting organisations across the APAC region — Australia, New Zealand, Japan, India and beyond — on our performance products: AMS, Strength & Conditioning, and Nutrition. We're looking for ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160704-product-success-manager-i-performance-apac",
+   "url": "https://jobicy.com/jobs/160704-product-success-manager-i-performance-apac"
+  },
+  {
+   "id": "sy-424eb1afdc1202429360",
+   "tags": [
+    "it"
+   ],
+   "title": "Director, Regional Sales - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160706-director-regional-sales",
+   "url": "https://jobicy.com/jobs/160706-director-regional-sales"
+  },
+  {
+   "id": "sy-bf556aa05b43cfbcb806",
+   "tags": [
+    "construction",
+    "logistics",
+    "energy"
+   ],
+   "title": "Singapore Shipping Manager - Pacific Environment",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Pacific Environment works to protect communities and wildlife of the Pacific Rim. We support community leaders to fight climate change, protect the oceans, build just societies, and move away from fossil fuels toward a green economy. Pacific Environment campaigns to eliminate fossil fuel use from th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160708-singapore-shipping-manager",
+   "url": "https://jobicy.com/jobs/160708-singapore-shipping-manager"
+  },
+  {
+   "id": "sy-22c9180653ace8ce8702",
+   "tags": [],
+   "title": "Customer Experience Specialist - Clipboard",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "About Clipboard Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces that need amazing workers. This enables hundreds of thousands of people to achieve financial stability for themselves and ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160710-customer-experience-specialist-8",
+   "url": "https://jobicy.com/jobs/160710-customer-experience-specialist-8"
+  },
+  {
+   "id": "sy-2f89d1d641d35de2569e",
+   "tags": [
+    "it"
+   ],
+   "title": "Strategic Account Executive - Singapore - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160712-strategic-account-executive-singapore-2",
+   "url": "https://jobicy.com/jobs/160712-strategic-account-executive-singapore-2"
+  },
+  {
+   "id": "sy-ff943c8e00d1c89422a1",
+   "tags": [],
+   "title": "Onboarding Documents Associate - Clipboard",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "About Clipboard Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces that need amazing workers. This enables hundreds of thousands of people to achieve financial stability for themselves and ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/160713-onboarding-documents-associate",
+   "url": "https://jobicy.com/jobs/160713-onboarding-documents-associate"
+  },
+  {
+   "id": "sy-bdcc3476552b89642eda",
+   "tags": [],
+   "title": "Hydrus - Session Director - English (British) - V2 - Welo Global",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "About the Project Project Hydrus is a scripted and conversational audio data collection project. The recordings produced help build natural, everyday-sounding synthesized voices for conversational AI products — voices that sound like real people talking, not scripted performances. As Session Directo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/159682-hydrus-session-director-english-british-v2",
+   "url": "https://jobicy.com/jobs/159682-hydrus-session-director-english-british-v2"
+  },
+  {
+   "id": "sy-bc1e397b2429b01b8953",
+   "tags": [],
+   "title": "Sales Lead - Mid-Market - East - Elevenlabs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/159759-sales-lead-mid-market-east",
+   "url": "https://jobicy.com/jobs/159759-sales-lead-mid-market-east"
+  },
+  {
+   "id": "sy-9cb87c64f4ac395bc677",
+   "tags": [
+    "construction"
+   ],
+   "title": "Staff Product Manager, Marketing Automation - CANADA - Luxury Presence",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 90,000 real estate professionals, including over 30% of the WSJ Real Trends top 100 agen",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/159849-staff-product-manager-marketing-automation-canada",
+   "url": "https://jobicy.com/jobs/159849-staff-product-manager-marketing-automation-canada"
+  },
+  {
+   "id": "sy-5d4b6acec560127b85f5",
+   "tags": [],
+   "title": "Enterprise Customer Success Manager - CoderPad",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "CoderPad's mission is to surface a person's skills in order to form badass teams that create impactful companies. We’re looking for an Enterprise Customer Success Manager to support our enterprise net-new motion and protect existing customer revenue, working in a pod with one Enterprise Strategic Ac",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/159495-enterprise-customer-success-manager-12",
+   "url": "https://jobicy.com/jobs/159495-enterprise-customer-success-manager-12"
+  },
+  {
+   "id": "sy-5582cae426d5faf8ca53",
+   "tags": [],
+   "title": "Korean Metadata Specialist in Japan - Welo Global",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Welocalize is currently seeking a Korean Metadata Specialist for a full-time position in Japan. You will be working remotely as a vendor for a leading consumer technology company, contributing to the finished products released in target markets across the globe. You will evaluate the quality of both",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/159536-korean-metadata-specialist-in-japan",
+   "url": "https://jobicy.com/jobs/159536-korean-metadata-specialist-in-japan"
+  },
   {
    "id": "sy-587e3e878d31b61e91ab",
    "tags": [
@@ -29654,604 +30272,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/trm-labs/customer-success-manager-public-sector-emea-72157",
    "url": "https://www.arbeitnow.com/jobs/companies/trm-labs/customer-success-manager-public-sector-emea-72157"
-  },
-  {
-   "id": "sy-281cae9798828838792e",
-   "tags": [],
-   "title": "Customer Success Manager, Public Sector EMEA (French Speaking) - TRM Labs",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-06",
-   "deadline": "",
-   "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/trm-labs/customer-success-manager-public-sector-emea-french-speaking-55125",
-   "url": "https://www.arbeitnow.com/jobs/companies/trm-labs/customer-success-manager-public-sector-emea-french-speaking-55125"
-  },
-  {
-   "id": "sy-86d1a9fcecaf83c80f70",
-   "tags": [],
-   "title": "GTM/ sales intern - Hipeople Official",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-06",
-   "deadline": "",
-   "summary": "HiPeople is the AI Hiring Platform that takes care of screening, interviews, assessments, and references. So recruiting teams can focus on what matters most. People. We work with some of the world's leading brands, including the NFL, Zapier, Celonis, and DAZN. and are backed by leading investors and",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hipeople-official/gtm-sales-intern-berlin-131156",
-   "url": "https://www.arbeitnow.com/jobs/companies/hipeople-official/gtm-sales-intern-berlin-131156"
-  },
-  {
-   "id": "sy-9c23dafdac3302ec0bf7",
-   "tags": [],
-   "title": "Mobiler Ausbilder für Wärmepumpen (w/m/d) - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-06",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/mobiler-ausbilder-fur-warmepumpen-berlin-159964",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/mobiler-ausbilder-fur-warmepumpen-berlin-159964"
-  },
-  {
-   "id": "sy-3e3d099ce196bc42ca1b",
-   "tags": [],
-   "title": "Partner Sales Manager (w/m/d) - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-06",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/partner-sales-manager-berlin-440877",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/partner-sales-manager-berlin-440877"
-  },
-  {
-   "id": "sy-2398d0d07061e28a3ca5",
-   "tags": [],
-   "title": "Montagevorbereitungsterminler:in für Wärmepumpen (w/m/d) - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-06",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/remote-montagevorbereitungsterminlerin-fur-warmepumpen-418453",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/remote-montagevorbereitungsterminlerin-fur-warmepumpen-418453"
-  },
-  {
-   "id": "sy-9836550e1d1b4dc00ec7",
-   "tags": [],
-   "title": "Baubarkeitsanalyst:in (w/m/d) - 100% Home Office - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-06",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/remote-baubarkeitsanalystin-100-home-office-382001",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/remote-baubarkeitsanalystin-100-home-office-382001"
-  },
-  {
-   "id": "sy-6c852199fa06c20787b9",
-   "tags": [],
-   "title": "(Junior) Business Operations Manager:in – Contracts (w/m/d) - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-06",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/junior-business-operations-managerin-contracts-berlin-227057",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/junior-business-operations-managerin-contracts-berlin-227057"
-  },
-  {
-   "id": "sy-516f3e5a2e2202df6eab",
-   "tags": [],
-   "title": "Accompagnement à la stratégie d'attractivité économique du territoire de GrandSoissons Agglomération (02)",
-   "entity": "GrandSoissons Agglomération Les Terrasses du Mail 11, avenue François Mitterrand 02880 CUFFIES",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-28",
-   "deadline": "2026-12-10",
-   "summary": "GrandSoissons Agglomération Les Terrasses du Mail 11, avenue François Mitterrand 02880 CUFFIES - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104341",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104341"
-  },
-  {
-   "id": "sy-100f705513fd44556111",
-   "tags": [],
-   "title": "Service d’impression, de livraison et d’expédition de publications savantes",
-   "entity": "ACADEMIE INSCRIPTIONS BELLES-LETTRES",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-28",
-   "deadline": "2027-01-07",
-   "summary": "ACADEMIE INSCRIPTIONS BELLES-LETTRES - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104191",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104191"
-  },
-  {
-   "id": "sy-953fe4faa3ef807b0e4a",
-   "tags": [
-    "construction"
-   ],
-   "title": "Travaux de construction du captage d'eau « Les Plâtres 3 » et renouvellement du réseau d'adduction au hameau Le Sapey",
-   "entity": "Grenoble Alpes Metropole Eau",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-28",
-   "deadline": "2026-12-10",
-   "summary": "Grenoble Alpes Metropole Eau - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104822",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104822"
-  },
-  {
-   "id": "sy-8c298a59e47ab67df75d",
-   "tags": [],
-   "title": "ENTRETIEN DES PLAGES ET DU LITTORAL",
-   "entity": "Mairie de Roquebrune sur Argens",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-28",
-   "deadline": "2027-01-05",
-   "summary": "Mairie de Roquebrune sur Argens - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104297",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104297"
-  },
-  {
-   "id": "sy-e0b1b9909ecbad37672d",
-   "tags": [],
-   "title": "Accord-cadre de travaux sur les réseaux d'alimentation en eau potable",
-   "entity": "Communauté de communes de l'Ernée",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-28",
-   "deadline": "2026-12-18",
-   "summary": "Communauté de communes de l'Ernée - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105082",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105082"
-  },
-  {
-   "id": "sy-0af96bf819223f9e4be6",
-   "tags": [],
-   "title": "Solution de collecte des déchets",
-   "entity": "Union des Groupements d'Achats Publics",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-28",
-   "deadline": "2026-12-22",
-   "summary": "Union des Groupements d'Achats Publics - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104489",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104489"
-  },
-  {
-   "id": "sy-dfb191f51448ade6afef",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Fourniture, déploiement, hébergement et maintenance d'une solution de messagerie de santé sécurisée pour Bordeaux Métropole et prestations associées",
-   "entity": "Bordeaux Métropole",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-27",
-   "deadline": "2026-12-11",
-   "summary": "Bordeaux Métropole - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103941",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103941"
-  },
-  {
-   "id": "sy-d1d8cccba06d6121886c",
-   "tags": [
-    "agriculture"
-   ],
-   "title": "Acquisition de licences Microsoft pour les postes de travail et les serveurs physiques et virtualisés, ainsi que les prestations de service associées pour le réseau des chambres d'agriculture",
-   "entity": "CHAMBRES D'AGRICULTURE FRANCE",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-27",
-   "deadline": "2026-12-14",
-   "summary": "CHAMBRES D'AGRICULTURE FRANCE - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-103869",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103869"
-  },
-  {
-   "id": "sy-18d43aa6188ad0a40e78",
-   "tags": [],
-   "title": "Marché global de performance, pour l’installation d’ombrières photovoltaïques et d’un nouveau poste de livraison électrique, sur le site de Châtellerault du CHU de Poitiers.",
-   "entity": "CHU DE POITIERS",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-27",
-   "deadline": "2026-12-10",
-   "summary": "CHU DE POITIERS - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104292",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104292"
-  },
-  {
-   "id": "sy-8c57410a49de23e0dfe6",
-   "tags": [
-    "medical"
-   ],
-   "title": "Collaborative Physician Mississippi - Advantmed",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "About Advantmed Advantmed is a leading provider of risk adjustment, quality improvement, and value-based solutions to health plans and providers. We drive market leading performance with integrated technology, service, and program solutions that optimize the risk and quality performance of our partn",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582",
-   "url": "https://remoteok.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582"
-  },
-  {
-   "id": "sy-4b2bae6b9027b9e99a42",
-   "tags": [],
-   "title": "Senior Recruiter, Revenue & Growth - Included Health",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "Weâre looking for a strategic, consultative Senior Recruiter to partner internally with Included Health leaders across Growth and other revenue-facing functions. This is not a high-volume, traditional sales recruiting desk. The portfolio is varied and often specialized, spanning consultant and str",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-recruiter-revenue-growth-included-health-1138581",
-   "url": "https://remoteok.com/remote-jobs/remote-senior-recruiter-revenue-growth-included-health-1138581"
-  },
-  {
-   "id": "sy-779b4c123f99b16fac78",
-   "tags": [],
-   "title": "Internal Events Manager - BPM",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "BPM â where caring and community is in our companyÂ DNA; we Â are always striving to be our best selves; andÂ weâre compelled to ask the questions that lead to innovation.Â â¯ Working with BPM means using your experiences, broadening your skills, and reaching your full potential in work and lif",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-internal-events-manager-bpm-1138583",
-   "url": "https://remoteok.com/remote-jobs/remote-internal-events-manager-bpm-1138583"
-  },
-  {
-   "id": "sy-dfbffe9d592bb14c774d",
-   "tags": [],
-   "title": "Head of Global Campaigns - Asana",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "We're hiring a Head of Global Campaigns to own Asana's global pipeline engine. You'll set the strategy for and run full-funnel demand programs across enterprise and commercial segments, turning Asana's agentic platform positioning into campaigns that generate real pipeline and accelerate revenue. Yo",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584",
-   "url": "https://remoteok.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584"
-  },
-  {
-   "id": "sy-fdbc0f41ee9852cf76a2",
-   "tags": [],
-   "title": "Senior Account Executive App Dev, APAC - Reddit",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximate",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-account-executive-app-dev-apac-reddit-1138585",
-   "url": "https://remoteok.com/remote-jobs/remote-senior-account-executive-app-dev-apac-reddit-1138585"
-  },
-  {
-   "id": "sy-d6cd55fb3fcd46d16c35",
-   "tags": [
-    "it"
-   ],
-   "title": "E-Commerce Manager / Systemadministrator / ERP-Administrator - IDIMEX",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "Das Unternehmen und Ihr Umfeld IDIMEX ist ein etabliertes, stabiles und stetig wachsendes Familienunternehmen im internationalen E-Commerce für Möbel und Einrichtung, das 1989 von der Familie Bukenberger gegründet wurde. Mit rund 70 Mitarbeitern an Standorten in Deutschland, Frankreich und der Schwe",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/idimex/e-commerce-manager-systemadministrator-erp-administrator-ohlsbach-14355",
-   "url": "https://www.arbeitnow.com/jobs/companies/idimex/e-commerce-manager-systemadministrator-erp-administrator-ohlsbach-14355"
-  },
-  {
-   "id": "sy-bb14cca4a313bf6b375c",
-   "tags": [
-    "packaging",
-    "logistics"
-   ],
-   "title": "Data Analyst - Logistics - All Your BI",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "Maybe you call yourself a Data Specialist, a BI Consultant, a \"why-does-this-number-not-match-their-Excel\" specialist… or maybe you just call yourself Sam. Whatever you call yourself: we're bringing a whole group of container terminals onto one data platform, and you will help us do that in the best",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/all-your-bi/data-analyst-logistics-berlin-150656",
-   "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/data-analyst-logistics-berlin-150656"
-  },
-  {
-   "id": "sy-aade4074ec8d01336f32",
-   "tags": [],
-   "title": "Senior Product Marketing Manager (d/f/m) - Taxfix",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "Our story: Every year millions of people are either filing their taxes in fear or giving up on their tax refund altogether. We're working on fixing that. Our intuitive app enables anyone, regardless of education or background, to file their taxes with newfound confidence. Spread across Germany, Spai",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/taxfix/senior-product-marketing-manager-berlin-3083",
-   "url": "https://www.arbeitnow.com/jobs/companies/taxfix/senior-product-marketing-manager-berlin-3083"
-  },
-  {
-   "id": "sy-7cb7cb4ad619d2f1d6bb",
-   "tags": [],
-   "title": "Steuerexperte / Steuerfachangestellte / Steuerfachwirt (d/w/m) - Taxfix",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "Über uns und unsere Mission: Jahr für Jahr verzichten Millionen von Menschen auf die ihnen zustehende Steuerrückerstattung – viele davon aus Angst vor der Steuererklärung. Taxfix ändert das. Wir möchten es allen ermöglichen, das Thema Steuern und Finanzen in die eigenen Hände zu nehmen. Mit unserer ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/taxfix/steuerexperte-steuerfachangestellte-steuerfachwirt-berlin-486239",
-   "url": "https://www.arbeitnow.com/jobs/companies/taxfix/steuerexperte-steuerfachangestellte-steuerfachwirt-berlin-486239"
-  },
-  {
-   "id": "sy-da44140f4c5936f61105",
-   "tags": [],
-   "title": "Junior Steuerfachangestellte/Steuerberatungs-Assistenz (d/w/m) - Taxfix",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "Über uns und unsere Mission: Jahr für Jahr verzichten Millionen von Menschen auf die ihnen zustehende Steuerrückerstattung – viele davon aus Angst vor der Steuererklärung. Taxfix ändert das. Wir möchten es allen ermöglichen, das Thema Steuern und Finanzen in die eigenen Hände zu nehmen. Mit unserer ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/taxfix/junior-steuerfachangestellte-steuerberatungs-assistenz-berlin-64967",
-   "url": "https://www.arbeitnow.com/jobs/companies/taxfix/junior-steuerfachangestellte-steuerberatungs-assistenz-berlin-64967"
-  },
-  {
-   "id": "sy-33b806a3418da35584f1",
-   "tags": [
-    "construction",
-    "energy"
-   ],
-   "title": "Senior Account Manager- Kraken Flexibility (German Speaking) - Kraken",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable generation, building a more intelligent g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kraken/senior-account-manager-kraken-flexibility-german-speaking-berlin-482696",
-   "url": "https://www.arbeitnow.com/jobs/companies/kraken/senior-account-manager-kraken-flexibility-german-speaking-berlin-482696"
-  },
-  {
-   "id": "sy-f677218f1e2762a475fa",
-   "tags": [
-    "it"
-   ],
-   "title": "Forward Deployed Engineering Manager - Auterion",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "<p>As the Forward Deployed Engineering Manager, you will lead the team that puts Auterion's robotic systems to work with customers in the field. We build complete systems: vehicles, sensors, onboard compute, radio links, autonomy software, and ground control. Your job is to understand how all of it ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineering-manager-munich-59594",
-   "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineering-manager-munich-59594"
-  },
-  {
-   "id": "sy-785c77eda94a26a0be09",
-   "tags": [],
-   "title": "Senior Technical Recruiter (6-month FTC) - Talentful",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "Talentful is shaping the future of how high-growth companies build world-class teams. We partner with some of the fastest-scaling technology businesses to turn talent into a durable competitive advantage and help them win in the market by attracting, engaging, and retaining the top talent who accele",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167576-senior-technical-recruiter-6-month-ftc",
-   "url": "https://jobicy.com/jobs/167576-senior-technical-recruiter-6-month-ftc"
-  },
-  {
-   "id": "sy-3b245b8fb729a6ab6164",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior ICT Technician - Nabu Casa",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "About Nabu Casa Nabu Casa is the organisation behind Home Assistant, the world's largest free and open-source smart home platform used by over two million households. Nabu Casa was established in 2018 by the founders and core contributors of Home Assistant, with the intent of making the project sust",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167578-senior-ict-technician",
-   "url": "https://jobicy.com/jobs/167578-senior-ict-technician"
-  },
-  {
-   "id": "sy-0fa921e586ea28497eda",
-   "tags": [],
-   "title": "Product Marketing Manager - GraphAware Solutions - Neo4j",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "About Neo4j: Neo4j is the graph intelligence platform that transforms data into knowledge to power the next generation of intelligent applications and AI systems. It includes enterprise-ready knowledge graphs for accurate, explainable, and governed AI; the most comprehensive, trusted, and easy-to-de",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167579-product-marketing-manager-graphaware-solutions",
-   "url": "https://jobicy.com/jobs/167579-product-marketing-manager-graphaware-solutions"
-  },
-  {
-   "id": "sy-f29fa04ccee8d1ac3152",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Technical Support Engineer - Tenable",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167580-technical-support-engineer-11",
-   "url": "https://jobicy.com/jobs/167580-technical-support-engineer-11"
-  },
-  {
-   "id": "sy-14ee33c58a1cf8e8caf0",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Backend Software Engineer (Build Ecosystem team) - Nebius",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167582-senior-backend-software-engineer-build-ecosystem-team",
-   "url": "https://jobicy.com/jobs/167582-senior-backend-software-engineer-build-ecosystem-team"
-  },
-  {
-   "id": "sy-8fbca193eb1ea8d5ed2b",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Rust Developer - Workato",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "About Workato Workato is the leading Control and Execution Platform for Enterprise AI – the neutral platform enterprises trust to put AI to work across their business. Workato unifies data, applications, and processes into a single platform so AI can reliably orchestrate business processes in produc",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167581-senior-rust-developer-2",
-   "url": "https://jobicy.com/jobs/167581-senior-rust-developer-2"
-  },
-  {
-   "id": "sy-58689ce48238a799847a",
-   "tags": [],
-   "title": "Senior GTM Recruiter (6-month FTC) - Talentful",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "Talentful is shaping the future of how high-growth companies build world-class teams. We partner with some of the fastest-scaling technology businesses to turn talent into a durable competitive advantage and help them win in the market by attracting, engaging, and retaining the top talent who accele",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167584-senior-gtm-recruiter-6-month-ftc",
-   "url": "https://jobicy.com/jobs/167584-senior-gtm-recruiter-6-month-ftc"
-  },
-  {
-   "id": "sy-df3e326898a99b733485",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Software Engineer in Hardware Infrastructure Observability - Nebius",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167586-software-engineer-in-hardware-infrastructure-observability-2",
-   "url": "https://jobicy.com/jobs/167586-software-engineer-in-hardware-infrastructure-observability-2"
-  },
-  {
-   "id": "sy-e24a1528a1dad73846eb",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Staff Applied AI Researcher (Agentic Search) - Nebius",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167589-staff-applied-ai-researcher-agentic-search-2",
-   "url": "https://jobicy.com/jobs/167589-staff-applied-ai-researcher-agentic-search-2"
-  },
-  {
-   "id": "sy-3c3124b686434d28ee39",
-   "tags": [
-    "it"
-   ],
-   "title": "Information Security Engineer - Zscaler",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167590-information-security-engineer-3",
-   "url": "https://jobicy.com/jobs/167590-information-security-engineer-3"
-  },
-  {
-   "id": "sy-aa0fd4316bc1543a260a",
-   "tags": [
-    "machinery",
-    "logistics"
-   ],
-   "title": "Senior Business Development Specialist - Exotec",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "About Exotec We design elegant, plug-and-play, and reliable end-to-end warehouse robotics solutions. As a leading Original Equipment Manufacturer (OEM) and Integrator, we support some of the world’s most iconic brands in their transition to automation. We’re proud to design technology that doesn’t j",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/exotec/senior-business-development-specialist-munich-279122",
-   "url": "https://www.arbeitnow.com/jobs/companies/exotec/senior-business-development-specialist-munich-279122"
-  },
-  {
-   "id": "sy-1b23bf11123f4085152f",
-   "tags": [],
-   "title": "Team Lead Technical Implementation International (all genders) - Wemolo",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "Als Team Lead Technical Implementation International (all genders) führst du unsere Technical Implementation Teams in der Schweiz, Italien und Polen und bist die Brücke zwischen unserem Headquarter in München und den Ländern. Dein Team setzt unsere Parkflächen für alle Produkte um. Du schaffst dafür",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/wemolo/team-lead-technical-implementation-international-all-genders-munchen-297893",
-   "url": "https://www.arbeitnow.com/jobs/companies/wemolo/team-lead-technical-implementation-international-all-genders-munchen-297893"
   }
  ]
 }
