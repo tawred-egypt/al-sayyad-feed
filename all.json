@@ -1,7 +1,624 @@
 {
- "generatedAt": "2026-12-11T11:36:26.624Z",
+ "generatedAt": "2026-12-11T13:38:04.412Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-44d3c942ca5f002629a6",
+   "tags": [],
+   "title": "DSP1 1450 - Duckett and Green Gate Common Tree Works",
+   "entity": "London Borough of Haringey",
+   "country": "المملكة المتحدة",
+   "type": "tender",
+   "published": "2026-12-11",
+   "deadline": "2027-01-14",
+   "summary": "London Borough of Haringey - DSP1 1450 - Duckett and Green Gate Common Tree Works\\r Additional information: https://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
+   "sourceName": "UK Contracts Finder",
+   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/a97fbdef-00f4-4115-92c9-254d73c86b31",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/a97fbdef-00f4-4115-92c9-254d73c86b31"
+  },
+  {
+   "id": "sy-85cb3b1866b5d61c2bdd",
+   "tags": [],
+   "title": "DSP1 1459 - PiCUS Tests Haringey Council",
+   "entity": "London Borough of Haringey",
+   "country": "المملكة المتحدة",
+   "type": "tender",
+   "published": "2026-12-11",
+   "deadline": "2027-01-03",
+   "summary": "London Borough of Haringey - DSP1 1459 - PiCUS Tests Haringey Council Additional information: https://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
+   "sourceName": "UK Contracts Finder",
+   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/c7a6ae69-598b-490e-9a47-d5cf023c26ab",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/c7a6ae69-598b-490e-9a47-d5cf023c26ab"
+  },
+  {
+   "id": "sy-1dd4fbb6dbe59c135a85",
+   "tags": [
+    "medical"
+   ],
+   "title": "Manager Study Start Up and Regulatory Affairs - Ergomed",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "Company Description Medicine moves forward here. So willÂ you.Â ErgomedÂ is a specialist clinical research organization focused on rareÂ diseaseÂ and select oncology indications. We focus on the most complexÂ trials,Â the studies where experience, judgement, and rigorous operational accountability m",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-manager-study-start-up-and-regulatory-affairs-ergomed-1138849",
+   "url": "https://remoteok.com/remote-jobs/remote-manager-study-start-up-and-regulatory-affairs-ergomed-1138849"
+  },
+  {
+   "id": "sy-58997b3b7e23f10548b6",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Enterprise Account Executive, UK - Chaos",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-10",
+   "deadline": "",
+   "summary": "**This position is based in the UK with remote working options. Applicants must hold a valid work/residence permit for the respective location.** Chaos is a leading global software company that provides world-class visualization and design solutions, empowering creative minds to bring ideas to life.",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-enterprise-account-executive-uk-chaos-1138850",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-enterprise-account-executive-uk-chaos-1138850"
+  },
+  {
+   "id": "sy-26adacc10c5ce989e0f5",
+   "tags": [
+    "it"
+   ],
+   "title": "VP of Engineering - Dispatch",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Role overview: Lead Dispatch's engineering organization and own its technical direction, execution, and growth as we scale an enterprise platform. Define how Dispatch builds as an AI-native engineering org, where agents write, review, and test our code, engineers direct and verify that work, and a s",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168429-vp-of-engineering-3",
+   "url": "https://jobicy.com/jobs/168429-vp-of-engineering-3"
+  },
+  {
+   "id": "sy-e00139c74e058c665bda",
+   "tags": [
+    "construction"
+   ],
+   "title": "Account Manager, Growth Accounts - Branch",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "About us: Branch is on a mission to empower workers with financial freedom. We do this by helping companies accelerate payments and providing working Americans with accessible, free financial services. We’re committed to building and delivering more inclusive, transparent, and frictionless financial",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168430-account-manager-growth-accounts",
+   "url": "https://jobicy.com/jobs/168430-account-manager-growth-accounts"
+  },
+  {
+   "id": "sy-4e77d8d4f493f0238e2c",
+   "tags": [
+    "energy"
+   ],
+   "title": "Account Executive - NavVis",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "THE OPPORTUNITY How would you like to spark curiosity in potential customers and leverage your expertise in sales to fuel our growth? In this role, you will have the opportunity to take ownership of the Wyoming, Utah, Colorado, Arizona and New Mexico regions for NavVis USA, and actively develop new ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168469-account-executive-48",
+   "url": "https://jobicy.com/jobs/168469-account-executive-48"
+  },
+  {
+   "id": "sy-b34c14eb2a7217168968",
+   "tags": [],
+   "title": "Director, Product Design - E-commerce - Babylist",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "What the Role Is Babylist is entering a new era of growth, with the goal of owning commerce in the baby and parenting space so families shop with us for baby, for their household, and for themselves. eCommerce is central to that growth, and getting there means a total transformation of our shopping ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168470-director-product-design-e-commerce",
+   "url": "https://jobicy.com/jobs/168470-director-product-design-e-commerce"
+  },
+  {
+   "id": "sy-823b92c9c703364173da",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Staff Research Scientist — Quantum Algorithms & Fault-Tolerant Applications - Q-CTRL",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "About the team The Quantum Computing Research team is dedicated to developing innovative methods to get the best possible performance from contemporary and next generation quantum computers. We push toward quantum advantage by developing cutting-edge applications, employing AI, control theory, and p",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168471-senior-staff-research-scientist-quantum-algorithms-fault-tolerant-applications",
+   "url": "https://jobicy.com/jobs/168471-senior-staff-research-scientist-quantum-algorithms-fault-tolerant-applications"
+  },
+  {
+   "id": "sy-1b6fdd58fc00c9594780",
+   "tags": [
+    "food"
+   ],
+   "title": "Account Manager, E-Commerce - Chomps",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Who We Are Chomps is America’s fastest-growing meat snack brand, redefining convenient snacking with a commitment to real ingredients and bold, satisfying flavors. Crafted from 100% grass-fed, grass-finished beef and venison, along with antibiotic-free turkey and chicken, each Chomps meat stick deli",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168472-account-manager-e-commerce",
+   "url": "https://jobicy.com/jobs/168472-account-manager-e-commerce"
+  },
+  {
+   "id": "sy-6f3d361bcea4afaca0c7",
+   "tags": [],
+   "title": "Business Development Specialist - Nordics (F/M/D) - NavVis",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "THE OPPORTUNITY Do you have what it takes to think outside the box and tailor appropriate outreach strategies based on prospects' needs? In this highly valued role, you will have access to our marketing and sales leaders, with the opportunity to develop critical and creative sales skills from our th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168474-business-development-specialist-nordics-f-m-d",
+   "url": "https://jobicy.com/jobs/168474-business-development-specialist-nordics-f-m-d"
+  },
+  {
+   "id": "sy-49cd7cf9fba32010894d",
+   "tags": [
+    "food"
+   ],
+   "title": "Learner, Accounts Payable - Chomps",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Who We Are Chomps is America’s fastest-growing meat snack brand, redefining convenient snacking with a commitment to real ingredients and bold, satisfying flavors. Crafted from 100% grass-fed, grass-finished beef and venison, along with antibiotic-free turkey and chicken, each Chomps meat stick deli",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168476-learner-accounts-payable",
+   "url": "https://jobicy.com/jobs/168476-learner-accounts-payable"
+  },
+  {
+   "id": "sy-e51c9664f59f69d470dc",
+   "tags": [
+    "food"
+   ],
+   "title": "Learner, People Operations - Chomps",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Who We Are Chomps is America’s fastest-growing meat snack brand, redefining convenient snacking with a commitment to real ingredients and bold, satisfying flavors. Crafted from 100% grass-fed, grass-finished beef and venison, along with antibiotic-free turkey and chicken, each Chomps meat stick deli",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168479-learner-people-operations",
+   "url": "https://jobicy.com/jobs/168479-learner-people-operations"
+  },
+  {
+   "id": "sy-b6c799023ffa32b9e8d3",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Staff Engineer, Site Reliability - Babylist",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "How We Build Babylist is in the middle of a fundamental shift in how software gets made, and we are not tiptoeing into it. We are rebuilding our engineering culture around a simple belief: AI changes everything. How teams are structured, how decisions get made, how fast ideas become working software",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168481-staff-engineer-site-reliability",
+   "url": "https://jobicy.com/jobs/168481-staff-engineer-site-reliability"
+  },
+  {
+   "id": "sy-9ed76fe78e205fa6645b",
+   "tags": [
+    "food"
+   ],
+   "title": "Learner, Talent Acquisition - Chomps",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Who We Are Chomps is America’s fastest-growing meat snack brand, redefining convenient snacking with a commitment to real ingredients and bold, satisfying flavors. Crafted from 100% grass-fed, grass-finished beef and venison, along with antibiotic-free turkey and chicken, each Chomps meat stick deli",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168482-learner-talent-acquisition",
+   "url": "https://jobicy.com/jobs/168482-learner-talent-acquisition"
+  },
+  {
+   "id": "sy-a552b448d6c5ace18e5d",
+   "tags": [
+    "machinery",
+    "construction",
+    "agriculture"
+   ],
+   "title": "Staff Machine Learning Engineer - Babylist",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "What The Role Is We're hiring a Staff MLE for the Discovery team to own recommendations and personalization across Babylist's consumer experience — the homepage feed, product recs, search, and the ML-powered systems that make registry building feel effortless. Babylist was built on editorial recomme",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168483-staff-machine-learning-engineer-4",
+   "url": "https://jobicy.com/jobs/168483-staff-machine-learning-engineer-4"
+  },
+  {
+   "id": "sy-f548d8e3b974f5faf056",
+   "tags": [],
+   "title": "Store Manager (m/w/d) Essen | Satisfyer & GESKE Beauty Tech - Satisfyer",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Make Essen more satisfying. Du liebst den Kontakt mit Menschen, hast Spaß am Verkauf und möchtest für zwei außergewöhnliche internationale Marken arbeiten? Dann werde Teil unseres Teams von Satisfyer & GESKE – German Beauty Tech in Essen! Warum du gerne bei uns arbeiten wirst Top-Lage: Arbeite in ei",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/satisfyer/store-manager-essen-satisfyer-geske-beauty-tech-216071",
+   "url": "https://www.arbeitnow.com/jobs/companies/satisfyer/store-manager-essen-satisfyer-geske-beauty-tech-216071"
+  },
+  {
+   "id": "sy-986fca515cdbddb85592",
+   "tags": [
+    "it"
+   ],
+   "title": "IT-Administrator (m/w/d) - Knowtion GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Über Knowtion Als 2011 gegründetes Spin-off des Karlsruher Instituts für Technologie entwickeln wir maßgeschneiderte Softwarelösungen für verschiedenste Branchen – von fehlertoleranten Embedded-Systemen bis hin zu Anwendungen im Verteidigungs- und Luftfahrtbereich. Deine Aufgaben Du übernimmst die A",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/knowtion-gmbh/it-administrator-karlsruhe-44657",
+   "url": "https://www.arbeitnow.com/jobs/companies/knowtion-gmbh/it-administrator-karlsruhe-44657"
+  },
+  {
+   "id": "sy-7f3946fc7839f3596f94",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Business Development Manager (m/w/d) Software Engineering Services - Windhoff Group",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Sich. Gemeinsam. Entwickeln. Seit 30 Jahren sind wir als Dienstleister neben dem Bereich Data & AI auch in der Welt des Embedded Software Engineerings zuhause. In der Business Unit Software Engineering Services, kurz SES, entwickeln, verbinden und qualifizieren wir Produkte bis zur belastbaren Freig",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/windhoff-group/senior-business-development-manager-software-engineering-services-berlin-13889",
+   "url": "https://www.arbeitnow.com/jobs/companies/windhoff-group/senior-business-development-manager-software-engineering-services-berlin-13889"
+  },
+  {
+   "id": "sy-ab480ac6e9a2efbaf746",
+   "tags": [],
+   "title": "Store Manager (m/w/d) Hamburg | Satisfyer & GESKE Beauty Tech - Satisfyer",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Make Hamburg more satisfying. Du liebst den Kontakt mit Menschen, hast Spaß am Verkauf und möchtest für zwei außergewöhnliche internationale Marken arbeiten? Dann werde Teil unseres Teams von Satisfyer & GESKE – German Beauty Tech in Hamburg! Warum du gerne bei uns arbeiten wirst Top-Lage: Arbeite i",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/satisfyer/store-manager-hamburg-satisfyer-geske-beauty-tech-90511",
+   "url": "https://www.arbeitnow.com/jobs/companies/satisfyer/store-manager-hamburg-satisfyer-geske-beauty-tech-90511"
+  },
+  {
+   "id": "sy-f3b97d6f310f06f1190a",
+   "tags": [],
+   "title": "Store Manager (m/w/d) Möchengladbach| Satisfyer & GESKE Beauty Tech - Satisfyer",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Make Mönchengladbach more satisfying. Du liebst den Kontakt mit Menschen, hast Spaß am Verkauf und möchtest für zwei außergewöhnliche internationale Marken arbeiten? Dann werde Teil unseres Teams von Satisfyer & GESKE – German Beauty Tech in Mönchengladbach! Warum du gerne bei uns arbeiten wirst Top",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/satisfyer/store-manager-mochengladbach-satisfyer-geske-beauty-tech-monchengladbach-356727",
+   "url": "https://www.arbeitnow.com/jobs/companies/satisfyer/store-manager-mochengladbach-satisfyer-geske-beauty-tech-monchengladbach-356727"
+  },
+  {
+   "id": "sy-33a82f7d6573ffcf7ddc",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior SAP Consultant - Germany - Yopeso Romania SRL",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Yopeso has been developing a diverse range of software products, from large-scale applications to smaller solutions, for 20 years. With a growing team of over 300 employees across five locations, we are dedicated to fostering a culture of growth, transparency, and professionalism. At Yopeso, we valu",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/yopeso-romania-srl/senior-sap-consultant-germany-berlin-292783",
+   "url": "https://www.arbeitnow.com/jobs/companies/yopeso-romania-srl/senior-sap-consultant-germany-berlin-292783"
+  },
+  {
+   "id": "sy-07b9b5b908b2f99e820f",
+   "tags": [
+    "medical"
+   ],
+   "title": "Manager / Principal SAP MDM (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-principal-sap-mdm-heidelberg-457917",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-principal-sap-mdm-heidelberg-457917"
+  },
+  {
+   "id": "sy-958bc2d29cdeb279fac9",
+   "tags": [],
+   "title": "Konstrukteur Sondermaschinenbau (m/w/d) - advanced engineering GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Kennziffer: AE-KM-4031 Persönlich ♦ Partnerschaftlich ♦ Professionell ...so kümmern wir uns um IHREN nächsten Karriereschritt! Ihre Aufgaben: Sie bearbeiten und koordinieren eigenständig Konstruktionsaufgaben im Rahmen vorgegebener Konzepte Sie entwickeln Bauteile, Baugruppen und Maschinen nach inte",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/konstrukteur-sondermaschinenbau-munich-334981",
+   "url": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/konstrukteur-sondermaschinenbau-munich-334981"
+  },
+  {
+   "id": "sy-f3e8c64fb351bb8021d2",
+   "tags": [],
+   "title": "Personalberater SAP & IT (m/w/d) - advanced engineering GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Kennziffer: AE-DA-278 Persönlich ♦ Partnerschaftlich ♦ Professionell ...so kümmern wir uns um IHREN nächsten Karriereschritt! Ihre Aufgaben: Sie betreuen und bauen das SAP- und IT-Geschäft bei unseren bestehenden Kunden aus Sie gewinnen neue Kunden im Raum München und Oberbayern und führen Kundenbes",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/personalberater-sap-it-worthsee-386312",
+   "url": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/personalberater-sap-it-worthsee-386312"
+  },
+  {
+   "id": "sy-d6eb9b00b92f8ba98098",
+   "tags": [],
+   "title": "Recruitment Consultant SAP & IT (m/w/d) - advanced engineering GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Kennziffer: AE-DA-277 Persönlich ♦ Partnerschaftlich ♦ Professionell ...so kümmern wir uns um IHREN nächsten Karriereschritt! Ihre Aufgaben: Sie betreuen und bauen das SAP- und IT-Geschäft bei unseren bestehenden Kunden aus Sie gewinnen neue Kunden im Raum München und Oberbayern und führen Kundenbes",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/recruitment-consultant-sap-it-worthsee-425251",
+   "url": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/recruitment-consultant-sap-it-worthsee-425251"
+  },
+  {
+   "id": "sy-b7c3e69e0a5e893e0d51",
+   "tags": [],
+   "title": "Junior Performance Marketing Manager (m/w/d) - Whow Games GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Come for the job. Stay for the WHOW. Wir sind Whow Games – und DU kannst es werden! Wir, das sind mehr als 50 Menschen aus den verschiedensten Nationen: leidenschaftliche Gamer, erfahrene Spieleentwickler und Marketing-Profis, die gemeinsam unterhaltsame Spiele planen, entwickeln, veröffentlichen un",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/whow-games-gmbh/junior-performance-marketing-manager-hamburg-264816",
+   "url": "https://www.arbeitnow.com/jobs/companies/whow-games-gmbh/junior-performance-marketing-manager-hamburg-264816"
+  },
+  {
+   "id": "sy-e5be0561afd9684a8320",
+   "tags": [],
+   "title": "Qualitätsmanager/in (m/w/d) im Customer Service mit 100% Home-Office - hey contact heroes GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Arbeitsort: innerhalb der EU (100 % remote möglich) Du brennst für Qualität im Kundenservice und hast ein gutes Auge fürs Detail? Dann suchen wir genau dich! Als Qualitätsmanager (m/w/d) bei den hey contact heroes stellst du sicher, dass unsere Servicequalität auf höchstem Niveau bleibt. Du analysie",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/qualitatsmanager-in-im-customer-service-mit-100-home-office-hamburg-411374",
+   "url": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/qualitatsmanager-in-im-customer-service-mit-100-home-office-hamburg-411374"
+  },
+  {
+   "id": "sy-89ce32aa2f8d2f7f2239",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Software Entwickler (m/w/d) für automatisierte Testsysteme - jember GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Über jember GmbH jember GmbH ist ein spezialisiertes Technologieunternehmen, das Professionalität und Know-how mit einer modernen Unternehmenskultur verbindet und gemeinsam an Spitzentechnologien in der Automobil- und Luft- und Raumfahrtbranche arbeitet. Wir möchten gemeinsam erreichen, wofür wir st",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/jember-gmbh/senior-software-entwickler-fur-automatisierte-testsysteme-ulm-241742",
+   "url": "https://www.arbeitnow.com/jobs/companies/jember-gmbh/senior-software-entwickler-fur-automatisierte-testsysteme-ulm-241742"
+  },
+  {
+   "id": "sy-4784bf8ee80765c73f70",
+   "tags": [],
+   "title": "(Junior) Consultant (m/w/d) Automotive Transformation & Architektursteuerung - ANGEHEUERT GmbH Personalberatung",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Du möchtest die Transformation der Automobilindustrie aktiv mitgestalten und Technologie mit strategischer Beratung verbinden? 🚗 Unser Kunde ist eine führende Boutique Beratung für Strategie und Management mit Fokus auf Automotive, Digitalisierung und Mobilität. Dabei begleitet das Unternehmen namh",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/junior-consultant-automotive-transformation-architektursteuerung-cologne-23035",
+   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/junior-consultant-automotive-transformation-architektursteuerung-cologne-23035"
+  },
+  {
+   "id": "sy-534e9e5b01e975618d43",
+   "tags": [],
+   "title": "(Associate) Manager (m/w/d) Automotive Transformation & R&D - ANGEHEUERT GmbH Personalberatung",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Du möchtest komplexe Transformationsprogramme in der Automobilindustrie vorantreiben und Verantwortung für Projekte, Kunden und Teams übernehmen? 🚗 Unser Kunde ist eine führende Boutique Beratung für Strategie und Management mit Fokus auf Automotive, Mobilität und Digitalisierung. Für ein umfangrei",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/associate-manager-automotive-transformation-rd-cologne-196130",
+   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/associate-manager-automotive-transformation-rd-cologne-196130"
+  },
+  {
+   "id": "sy-eed89d46834f43f3ec1e",
+   "tags": [],
+   "title": "Head of Finance (m/w/d) - PAUL Tech AG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Die PAUL Tech AG ist Technologieführer der Immobilienwirtschaft mit der Mission , Bestandsgebäude klimaneutral zu machen. Unsere Lösung PAUL Net Zero kombiniert KI, IoT-Geräte und Wärmepumpen zu einem intelligenten Gesamtsystem für CO₂-neutrale Wärme – ganz ohne Sanierungsaufwand oder Investitionsri",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/paul-tech-ag/head-of-finance-mannheim-35990",
+   "url": "https://www.arbeitnow.com/jobs/companies/paul-tech-ag/head-of-finance-mannheim-35990"
+  },
+  {
+   "id": "sy-3e8211de01a12da10a6d",
+   "tags": [],
+   "title": "Werkstudent*in im Bereich Financial Due Diligence - bettervest GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "bettervest ist eine Crowdinvesting-Plattform und wurde 2012 ins Leben gerufen, um Energieeffizienz-Projekte aus Bürgerhand zu finanzieren. Der Grund: Energieeffizienz spart Geld, schont Ressourcen und senkt CO2-Emissionen. Davon sollen nicht nur Großkonzerne, sondern auch Privatpersonen profitieren.",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bettervest-gmbh/werkstudentin-im-bereich-financial-due-diligence-frankfurt-am-main-66519",
+   "url": "https://www.arbeitnow.com/jobs/companies/bettervest-gmbh/werkstudentin-im-bereich-financial-due-diligence-frankfurt-am-main-66519"
+  },
+  {
+   "id": "sy-4f600831822e0165af0d",
+   "tags": [],
+   "title": "IT-Projektmanager (m/w/d) - NT Neue Technologie AG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Die NT Neue Technologie AG ist seit mehr als 25 Jahren als solides und innovatives IT-Unternehmen aktiv. Die besondere Expertise der NT.AG liegt in der Digitalisierung von Geschäftsprozessen und der Neugestaltung von Wertschöpfungsketten durch digitale Transformation. Dein zukünftiges Einsatzgebiet ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nt-neue-technologie-ag/it-projektmanager-erfurt-303824",
+   "url": "https://www.arbeitnow.com/jobs/companies/nt-neue-technologie-ag/it-projektmanager-erfurt-303824"
+  },
+  {
+   "id": "sy-5b36e931f7725397c60d",
+   "tags": [],
+   "title": "Werkstudent*in im Bereich Client Acquisition - bettervest GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "bettervest ist eine Crowdinvesting-Plattform und wurde 2012 ins Leben gerufen, um Energieeffizienz-Projekte aus Bürgerhand zu finanzieren. Der Grund: Energieeffizienz spart Geld, schont Ressourcen und senkt CO2-Emissionen. Davon sollen nicht nur Großkonzerne, sondern auch Privatpersonen profitieren.",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bettervest-gmbh/werkstudentin-im-bereich-client-acquisition-frankfurt-am-main-247978",
+   "url": "https://www.arbeitnow.com/jobs/companies/bettervest-gmbh/werkstudentin-im-bereich-client-acquisition-frankfurt-am-main-247978"
+  },
+  {
+   "id": "sy-ce337f10551ddb000bb7",
+   "tags": [],
+   "title": "Projektleitung (w/m/d) für investive Baumaßnahmen - Main-Taunus-Kreis",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Das Hochbau- und Liegenschaftsamt des Main-Taunus-Kreises sucht zur Verstärkung eine Projektleitung (w/m/d) für investive Baumaßnahmen mit 90% der regulären Arbeitszeit - vorerst sachgrundbefristet für 1 Jahr als Krankheitsvertretung Ihre Hauptaufgaben Sie steuern und koordinieren anspruchsvolle Bau",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/main-taunus-kreis/projektleitung-fur-investive-baumassnahmen-hofheim-40702",
+   "url": "https://www.arbeitnow.com/jobs/companies/main-taunus-kreis/projektleitung-fur-investive-baumassnahmen-hofheim-40702"
+  },
+  {
+   "id": "sy-9843036b5724facb24d8",
+   "tags": [
+    "it"
+   ],
+   "title": "Bausoftware-Consultant & Trainer (m/w/d) - promosie GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Du möchtest Bausoftware nicht nur erklären, sondern sie so einführen, dass sie im Projektalltag funktioniert? Bei promosie begleitest du Bau- und Infrastrukturteams beim Einsatz von RIB iTWO und RIB 4.0: von der Anforderung bis zum Training der Anwender. Deine Aufgaben Du analysierst Prozesse in Kos",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/promosie-gmbh/bausoftware-consultant-trainer-kassel-109991",
+   "url": "https://www.arbeitnow.com/jobs/companies/promosie-gmbh/bausoftware-consultant-trainer-kassel-109991"
+  },
+  {
+   "id": "sy-f3cd42989f81bc3e6bb1",
+   "tags": [
+    "it"
+   ],
+   "title": "Werkstudent KI & Automation (m/w/d) - LEHMANN HUEBER Immobilien",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Du willst deine Kenntnisse in KI und Automationen in einem Unternehmen im Wandel einbringen und unter Beweis stellen? Du hast bereits erste Kenntnisse in KI und Automationen und möchtest jetzt Abläufe in einem Maklerbüro effizienter machen? Bei LEHMANN HUEBER Immobilien bekommst du die Perspektive, ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lehmann-hueber-immobilien/werkstudent-ki-automation-munich-340279",
+   "url": "https://www.arbeitnow.com/jobs/companies/lehmann-hueber-immobilien/werkstudent-ki-automation-munich-340279"
+  },
+  {
+   "id": "sy-2e8daf8f77cf0c86b139",
+   "tags": [],
+   "title": "Affiliate Influencer Marketing Manager*in - HEY HOLY GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Affiliate Influencer Marketing Manager*in (m/w/d) Unsere Mission bei HEY HOLY: Die Gesundheit von Hunden durch Ernährung auf ein neues Level heben. Statt One-Size-Fits-All setzen wir auf rassenspezifisches, funktionales Futter – entwickelt mit Tierärzt*innen und mit dem Ziel, jedem Hund ein langes, ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hey-holy-gmbh/affiliate-influencer-marketing-managerin-frankfurt-am-main-279747",
+   "url": "https://www.arbeitnow.com/jobs/companies/hey-holy-gmbh/affiliate-influencer-marketing-managerin-frankfurt-am-main-279747"
+  },
+  {
+   "id": "sy-f506bccb4396327e7480",
+   "tags": [],
+   "title": "Business Controller (m/w/d) - PCI EXPERTS",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Unser Mandant ist ein international tätiges Industrieunternehmen aus dem produzierenden Umfeld in der Region Buchen (Odenwald). In dieser unbefristeten Vollzeitposition wirken Sie an zentralen Controllingprozessen mit und gestalten die Digitalisierung sowie die Weiterentwicklung des Reportings aktiv",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pci-experts/business-controller-buchen-321968",
+   "url": "https://www.arbeitnow.com/jobs/companies/pci-experts/business-controller-buchen-321968"
+  },
+  {
+   "id": "sy-b551573f2626ceb3a1ac",
+   "tags": [
+    "it"
+   ],
+   "title": "Head of Cloud Operations (m/w/d) - Thüns Recruiting Services",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Für einen etablierten deutschen Cloud- und IT-Infrastrukturanbieter suchen wir eine erfahrene Führungspersönlichkeit, die den stabilen und zuverlässigen Betrieb moderner Cloud-Plattformen verantwortet. Du übernimmst die Führung eines technischen Teams, optimierst Betriebsprozesse und stellst die Ver",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/thuns-recruiting-services/head-of-cloud-operations-cologne-337068",
+   "url": "https://www.arbeitnow.com/jobs/companies/thuns-recruiting-services/head-of-cloud-operations-cologne-337068"
+  },
   {
    "id": "sy-69f9d4be9aafa3beb0f0",
    "tags": [],
@@ -29666,626 +30283,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/riverstate-premium-recruiting/elektroniker-technischer-vertriebsmitarbeiter-oldenburg-211573",
    "url": "https://www.arbeitnow.com/jobs/companies/riverstate-premium-recruiting/elektroniker-technischer-vertriebsmitarbeiter-oldenburg-211573"
-  },
-  {
-   "id": "sy-0b898faa514711ab25b2",
-   "tags": [
-    "logistics",
-    "it"
-   ],
-   "title": "Werkstudent (m/w/d) Technische Dokumentation (BU1) - Live Reply GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Für unseren Standort Düsseldorf und Frankfurt (gerne auch Hybrid) suchen wir Verstärkung --> Let´s go Live Live Reply ist der Spezialist der Reply-Gruppe für Beratung, Planung, Deployment und Managed Services im Netzwerkbereich (mehrschichtige Transport- und Kommunikationslösungen für Mobilfunk und ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/live-reply-gmbh/werkstudent-technische-dokumentation-bu1-dusseldorf-295210",
-   "url": "https://www.arbeitnow.com/jobs/companies/live-reply-gmbh/werkstudent-technische-dokumentation-bu1-dusseldorf-295210"
-  },
-  {
-   "id": "sy-f3cde49c55f2a7aef2ac",
-   "tags": [
-    "construction",
-    "office"
-   ],
-   "title": "CA18695 - Birmingham Metropolitan College Tender for Cleaning Services Contract",
-   "entity": "ADB (UK) LIMITED",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-07",
-   "deadline": "2026-12-17",
-   "summary": "ADB (UK) LIMITED - Birmingham Metropolitan College (BMET) is a College offering a wide range of courses for people of all ages across seven campuses in Birmingham. They are seeking a contractor to provide cleaning services at 4 of their sites. Cleaning of a regular and routine nature is required, to",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/aa61d8bf-a6bc-4578-9c47-722945774723",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/aa61d8bf-a6bc-4578-9c47-722945774723"
-  },
-  {
-   "id": "sy-082788861bb68f978ad5",
-   "tags": [],
-   "title": "DSP1 1461 Park Tree Works",
-   "entity": "London Borough of Haringey",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-07",
-   "deadline": "2026-12-14",
-   "summary": "London Borough of Haringey - DSP1 1461 Park Tree Works Additional information: https://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/0fce9cb2-00a3-41f3-ba75-cedf6181b119",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/0fce9cb2-00a3-41f3-ba75-cedf6181b119"
-  },
-  {
-   "id": "sy-bb5854f6a9ae8d0983a8",
-   "tags": [],
-   "title": "DSP1 1452 Highway Tree Works",
-   "entity": "London Borough of Haringey",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-07",
-   "deadline": "2026-12-14",
-   "summary": "London Borough of Haringey - DSP1 1452 Highway Tree Works Additional information: https://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/82f701b7-7e3d-4b57-81e6-77e712097225",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/82f701b7-7e3d-4b57-81e6-77e712097225"
-  },
-  {
-   "id": "sy-60e8b0972f254f0c13fd",
-   "tags": [],
-   "title": "Billing Specialist - Meltzer Hellrung LLC",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-06",
-   "deadline": "",
-   "summary": "About Meltzer Hellrung We strive to be the ânew generation immigration solutionsâ provider with an innovative spirit to disrupt and constantly improve the immigration process for companies, employees and their families. Founded in 2014, Meltzer Hellrung leverages technology, a service-oriented m",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
-   "url": "https://remoteok.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667"
-  },
-  {
-   "id": "sy-76faca5eeec2385de825",
-   "tags": [],
-   "title": "Associate Attorney - Meltzer Hellrung LLC",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-06",
-   "deadline": "",
-   "summary": "Associate Attorney About Meltzer Hellrung We strive to be the ânew generation immigration solutionsâ provider with an innovative spirit to disrupt and constantly improve the immigration process for companies, employees and their families. Founded in 2014, Meltzer Hellrung leverages technology, a",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-associate-attorney-meltzer-hellrung-llc-1138668",
-   "url": "https://remoteok.com/remote-jobs/remote-associate-attorney-meltzer-hellrung-llc-1138668"
-  },
-  {
-   "id": "sy-4bd9a9d8f04e05755472",
-   "tags": [
-    "construction"
-   ],
-   "title": "Platform Engineer, Edge & Networking - Supabase",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking a platform engineer to ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking",
-   "url": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking"
-  },
-  {
-   "id": "sy-88c00d706870cf35b3ba",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Staff Data Scientist - hims &#038; hers",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/159367-staff-data-scientist-2",
-   "url": "https://jobicy.com/jobs/159367-staff-data-scientist-2"
-  },
-  {
-   "id": "sy-45081cb25cadde265cf6",
-   "tags": [],
-   "title": "AWS Partner Marketing Manager - Supabase",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the role This rol",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/159377-aws-partner-marketing-manager",
-   "url": "https://jobicy.com/jobs/159377-aws-partner-marketing-manager"
-  },
-  {
-   "id": "sy-bf8e17750aa94d8241eb",
-   "tags": [],
-   "title": "Territory Manager (Missouri River South) - Halter",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/159378-territory-manager-missouri-river-south",
-   "url": "https://jobicy.com/jobs/159378-territory-manager-missouri-river-south"
-  },
-  {
-   "id": "sy-664e8b72ad47a427c1dd",
-   "tags": [
-    "construction"
-   ],
-   "title": "OrioleDB Deployment Engineer - Supabase",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We’re lo",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/159380-orioledb-deployment-engineer",
-   "url": "https://jobicy.com/jobs/159380-orioledb-deployment-engineer"
-  },
-  {
-   "id": "sy-42ffad94b3a9c88cd226",
-   "tags": [
-    "it"
-   ],
-   "title": "IT Support / Technische Kundenbetreuung - Projektron GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Die Projektron GmbH entwickelt und vertreibt die webbasierte Projektmanagement-Software BCS. Für die Unterstützung unserer europaweit über 820 Kunden sowie die kontinuierliche Weiterentwicklung unserer Software sorgen mehr als 130 Mitarbeiter an fünf Standorten in Deutschland. Ab sofort suchen wir f",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/it-support-technische-kundenbetreuung-berlin-178221",
-   "url": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/it-support-technische-kundenbetreuung-berlin-178221"
-  },
-  {
-   "id": "sy-330cb2cd80b06eddd35b",
-   "tags": [
-    "it"
-   ],
-   "title": "IT Support - Projektron GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Die Projektron GmbH entwickelt und vertreibt die webbasierte Projektmanagement-Software BCS. Für die Unterstützung unserer europaweit über 820 Kunden sowie die kontinuierliche Weiterentwicklung unserer Software sorgen mehr als 130 Mitarbeiter an fünf Standorten in Deutschland. Ab sofort suchen wir f",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/it-support-berlin-479977",
-   "url": "https://www.arbeitnow.com/jobs/companies/projektron-gmbh/it-support-berlin-479977"
-  },
-  {
-   "id": "sy-da00f116ce7a45b0b40b",
-   "tags": [],
-   "title": "Marketing Project Lead (m/w/d) - Effecticore Marketing GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Project Management meets Hands-on Marketing & AI 📍 München, Maxvorstadt | Hybrid | Vollzeit (40 Std./Woche) 💰 50.000–60.000 € brutto/Jahr , abhängig von Erfahrung und Qualifikation Ein neues Kundenprojekt kommt rein. Unterschiedliche Anforderungen, neue Herausforderungen, viele Möglichkeiten. Währ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/effecticore-marketing-gmbh/marketing-project-lead-munich-7234",
-   "url": "https://www.arbeitnow.com/jobs/companies/effecticore-marketing-gmbh/marketing-project-lead-munich-7234"
-  },
-  {
-   "id": "sy-715e229c77313ae4ad83",
-   "tags": [],
-   "title": "Junior Projektmanager (m/w/d) Content Automatisierung - Little Dot Studios Deutschland",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Little Dot Studios Deutschland ist ein mehrfach ausgezeichnetes Multi-Plattform-Produktionsunternehmen, Social-Media-Agentur und digitales Mediennetzwerk. Als Social Media Agentur bieten wir ein umfassendes Leistungsportfolio und zählen zu den weltweit führenden YouTube-Spezialisten für zahlreiche P",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/little-dot-studios-deutschland/junior-projektmanager-content-automatisierung-munich-442447",
-   "url": "https://www.arbeitnow.com/jobs/companies/little-dot-studios-deutschland/junior-projektmanager-content-automatisierung-munich-442447"
-  },
-  {
-   "id": "sy-14c0e0bf2cee30a8c613",
-   "tags": [],
-   "title": "Finance Manager (m/w/d) - G&N Gruppe",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Warum G&N? Mehrere Gesellschaften, weiteres Wachstum und immer neue Anforderungen an unsere Unternehmenssteuerung: In der G&N Gruppe ist Finance weit mehr als Reporting und Zahlenaufbereitung. Wir möchten verstehen, wie sich unsere Unternehmen entwickeln, wo Chancen und Risiken liegen und an welchen",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gn-gruppe/finance-manager-langenfeld-11372",
-   "url": "https://www.arbeitnow.com/jobs/companies/gn-gruppe/finance-manager-langenfeld-11372"
-  },
-  {
-   "id": "sy-c62b15b1094fee8306f6",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "Full-Stack Software Engineer (React, TypeScript, Python/Django) - Mindpeak",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Company Overview Mindpeak is a Hamburg-based AI company dedicated to democratizing cancer diagnostics. Our software supports pathologists in detecting cancer faster and more accurately by applying state-of-the-art deep learning to medical images. Our AI solution is the first to be implemented in cli",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mindpeak/full-stack-software-engineer-react-typescript-python-django-hamburg-138107",
-   "url": "https://www.arbeitnow.com/jobs/companies/mindpeak/full-stack-software-engineer-react-typescript-python-django-hamburg-138107"
-  },
-  {
-   "id": "sy-7ebe20ff691d49085e85",
-   "tags": [
-    "construction",
-    "energy",
-    "it"
-   ],
-   "title": "Electrical / Electronics Technician - Proxima Fusion GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "WHO WE ARE Proxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are devel",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/electrical-electronics-technician-munich-388287",
-   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/electrical-electronics-technician-munich-388287"
-  },
-  {
-   "id": "sy-97c6e0ac74fdf44d612c",
-   "tags": [
-    "construction"
-   ],
-   "title": "[Munich] Investment & Strategy Associate - Dedale Intelligence",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "❗NOTE: This is an new Opportunity — We're Building Our Munich Team 🌍 As Dedale expands to Germany, we are actively looking for exceptional talent to join us at the ground floor of this exciting new chapter. This position remains open year-round — we are not hiring to fill a quota, but to find the r",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dedale-intelligence/munich-investment-strategy-associate-159638",
-   "url": "https://www.arbeitnow.com/jobs/companies/dedale-intelligence/munich-investment-strategy-associate-159638"
-  },
-  {
-   "id": "sy-81e3957400696016c66c",
-   "tags": [
-    "it"
-   ],
-   "title": "FinOps Data Analyst & Consultant (m/w/d) - Cortex Reply",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Behind every optimisation decision is data. As a FinOps Data Analyst & Consultant at Cortex Reply, you'll transform millions of billing line items into forecasts, dashboards, and insights that executives can act on - across cloud, AI, SaaS, and on-prem environments. This is an analytical consulting ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cortex-reply/finops-data-analyst-consultant-munich-498282",
-   "url": "https://www.arbeitnow.com/jobs/companies/cortex-reply/finops-data-analyst-consultant-munich-498282"
-  },
-  {
-   "id": "sy-f945392bbc113330f964",
-   "tags": [
-    "machinery",
-    "logistics"
-   ],
-   "title": "Teamleiter Technical Support & Project (m/w/d) - CURRENTA GRUPPE",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Lern uns kennen Die Chemion Logistik GmbH ist ein Logistikdienstleister, der auf die Bedürfnisse der Chemie und chemienahen Geschäftszweige spezialisiert ist. Wir beschäftigen an den drei CHEMPARK-Standorten (Leverkusen, Dormagen und Krefeld-Uerdingen) insgesamt ca. 900 Mitarbeiter*innen in den Bere",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/currenta-gruppe/teamleiter-technical-support-project-leverkusen-125425",
-   "url": "https://www.arbeitnow.com/jobs/companies/currenta-gruppe/teamleiter-technical-support-project-leverkusen-125425"
-  },
-  {
-   "id": "sy-fe254263bfb2dd640ddf",
-   "tags": [
-    "construction"
-   ],
-   "title": "Product Engineer (gn) - Ingestro",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Take ownership of end-to-end feature development across our new Data Platform - from frontend (React/TypeScript) to backend (Go) Play a key role in building our platform from 0→1 , owning features from idea to production Build and ship user-facing features that enable non-technical users to configur",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ingestro/product-engineer-gn-berlin-250668",
-   "url": "https://www.arbeitnow.com/jobs/companies/ingestro/product-engineer-gn-berlin-250668"
-  },
-  {
-   "id": "sy-c8a5135e0456bb691f4a",
-   "tags": [],
-   "title": "Senior Regional Services Partner - EMEA Central - Elastic",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p>Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/elastic/senior-regional-services-partner-emea-central-223893",
-   "url": "https://www.arbeitnow.com/jobs/companies/elastic/senior-regional-services-partner-emea-central-223893"
-  },
-  {
-   "id": "sy-9c8975500618f65ad830",
-   "tags": [],
-   "title": "Technical Customer Success Manager (m/w/d) - PartSpace GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Werde Teil von PartSpace und gestalte mit uns die Zukunft der Bauteilbeschaffung! PartSpace ist ein wachstumsstarkes, innovatives Tech-Unternehmen mit einer klaren Mission: Mit Künstlicher Intelligenz und echten Engineering-Daten definiert PartSpace den technischen Einkauf der Zukunft neu. Unsere cl",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/partspace-gmbh/technical-customer-success-manager-deggendorf-350469",
-   "url": "https://www.arbeitnow.com/jobs/companies/partspace-gmbh/technical-customer-success-manager-deggendorf-350469"
-  },
-  {
-   "id": "sy-714f51580b6ec446fc3a",
-   "tags": [],
-   "title": "Junior Marketing & Social Media Spezialist (m/w/d) - BIT Informationssysteme GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Mitarbeitender Marketing mit Schwerpunkt Social Media | Wendelsheim / Hybrid Über uns Unser Team in Wendelsheim (Rheinland-Pfalz) sucht Verstärkung im Marketing! Wir verbinden innovative Technologien mit digitalem Know-how und sind mit drei Marken in unterschiedlichen Branchen tätig: Drohne112: Prof",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bit-informationssysteme-gmbh/junior-marketing-social-media-spezialist-wendelsheim-468586",
-   "url": "https://www.arbeitnow.com/jobs/companies/bit-informationssysteme-gmbh/junior-marketing-social-media-spezialist-wendelsheim-468586"
-  },
-  {
-   "id": "sy-148b49f41fd64ad62888",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Fullstack-Entwickler (m/w/d) – PHP/Symfony & React - - Girona Softwareentwicklung GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Der Plan steht, jetzt fehlst du: Bring unsere Software von Legacy-PHP auf Symfony und React. Auf einen Blick Stack: PHP 8.1 (Legacy) → Symfony · jQuery/Vanilla-JS → React · MySQL/MariaDB, SingleStore · Git, CI/CD Gehalt: 52.000–62.000 € brutto/Jahr, für außergewöhnliche Profile auch mehr · unbefrist",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/girona-softwareentwicklung-gmbh/senior-fullstack-entwickler-php-symfony-react-berlin-463703",
-   "url": "https://www.arbeitnow.com/jobs/companies/girona-softwareentwicklung-gmbh/senior-fullstack-entwickler-php-symfony-react-berlin-463703"
-  },
-  {
-   "id": "sy-614beec04abfa4426f7b",
-   "tags": [],
-   "title": "Chief of Staff & Operations @ AI Legal Tech (m/f/d) - Polara",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "About us We’re a team of serial entrepreneurs who have built and scaled companies before, and we’re starting again. Our next venture tackles a problem every founder knows: protecting your brand is slow, expensive and confusing. We combine smart technology with real trademark expertise to make it sim",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/polara/chief-of-staff-operations-at-ai-legal-tech-berlin-465931",
-   "url": "https://www.arbeitnow.com/jobs/companies/polara/chief-of-staff-operations-at-ai-legal-tech-berlin-465931"
-  },
-  {
-   "id": "sy-155efaf4b71ed7ad34dc",
-   "tags": [],
-   "title": "Talent Acquisition Manager (m/w/d) - SEVEST",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Über Uns SEVEST ist eine in München ansässige Beteiligungsgesellschaft, die sich mit einem aktiven Beteiligungsstil als Partner der Wahl für „Hidden Champions“ des deutschsprachigen Mittelstandes etabliert. Unser SEVEST Team besteht aus sehr erfahrenen Beteiligungsmanagern mit langer Erfahrung im in",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sevest/talent-acquisition-manager-munich-101669",
-   "url": "https://www.arbeitnow.com/jobs/companies/sevest/talent-acquisition-manager-munich-101669"
-  },
-  {
-   "id": "sy-74594e25a27478c21691",
-   "tags": [],
-   "title": "Senior Platform Engineer (m/w/d) - Recare Deutschland GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "As one of the leading German HealthTech companies, we are reshaping discharge management – technology-driven, patient-centered, and free from bureaucracy. In addition to our market-leading SaaS platform, we develop AI solutions that radically simplify processes in hospitals and for aftercare provide",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/senior-platform-engineer-berlin-62320",
-   "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/senior-platform-engineer-berlin-62320"
-  },
-  {
-   "id": "sy-8c0c82e4c7150772b6b8",
-   "tags": [],
-   "title": "Teamleiter (m/w/d) im Finanzvertrieb (German Speaking) - XpertsOne",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Du bist eine Führungspersönlichkeit, die Verlässlichkeit, klare Strukturen und Teamgeist lebt? Übernimm Verantwortung, optimiere Prozesse und führe dein Team zu Höchstleistungen. Begeistere unsere Kunden mit ehrlicher Beratung und nachhaltigen Konzepten und wachse mit uns in einem Umfeld mit klaren ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/xpertsone/teamleiter-im-finanzvertrieb-german-speaking-celle-207067",
-   "url": "https://www.arbeitnow.com/jobs/companies/xpertsone/teamleiter-im-finanzvertrieb-german-speaking-celle-207067"
-  },
-  {
-   "id": "sy-1637ae7b2b4924b87f68",
-   "tags": [
-    "it"
-   ],
-   "title": "Projekt-Manager (m/w/d) – Softwareentwicklung & Digitalisierung - h3ko Betriebsgesellschaft mbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Wir, die h3ko Betriebsgesellschaft mbH, suchen zum nächstmöglichen Zeitpunkt einen Project Manager (m/w/d) für die eigenverantwortliche Betreuung und Steuerung unserer Software- und Digitalisierungsprojekte. Der Schwerpunkt unserer Projekte liegt in der Entwicklung digitaler Lösungen, vor allem im G",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/h3ko-betriebsgesellschaft-mbh/projekt-manager-softwareentwicklung-digitalisierung-berlin-95785",
-   "url": "https://www.arbeitnow.com/jobs/companies/h3ko-betriebsgesellschaft-mbh/projekt-manager-softwareentwicklung-digitalisierung-berlin-95785"
-  },
-  {
-   "id": "sy-021fad6d0184501fb8a4",
-   "tags": [],
-   "title": "Werkstudent (m/w/d) Controlling & Planung (für Partner- und Portfoliounternehmen) - PAPA OSCAR Ventures",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Über PAPA OSCAR Ventures Als Beteiligungsgesellschaft (VC/Accelerator) im Bereich D2C für Consumer Goods & Lifestyle-Brands bieten wir bei PAPA OSCAR Ventures an zwei Standorten unseren rund 25 Portfoliounternehmen nicht nur finanzielle Unterstützung, sondern fungieren darüber hinaus als aktiver Par",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/papa-oscar-ventures/werkstudent-controlling-planung-fur-partner-und-portfoliounternehmen-frankfurt-am-main-327830",
-   "url": "https://www.arbeitnow.com/jobs/companies/papa-oscar-ventures/werkstudent-controlling-planung-fur-partner-und-portfoliounternehmen-frankfurt-am-main-327830"
-  },
-  {
-   "id": "sy-5bd266be27e70974b9fd",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Fullstack-Softwareentwickler (m/w/d) - TecFox GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Über uns: Du möchtest moderne Softwarelösungen entwickeln und dabei sowohl im Backend als auch im Frontend mitwirken? Du hast Freude an skalierbaren Systemarchitekturen, modernen Technologien und der Zusammenarbeit in agilen Teams? Dann bist du bei TecFox genau richtig! Wir, die TecFox GmbH, sind ei",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tecfox-gmbh/senior-fullstack-softwareentwickler-berlin-346309",
-   "url": "https://www.arbeitnow.com/jobs/companies/tecfox-gmbh/senior-fullstack-softwareentwickler-berlin-346309"
-  },
-  {
-   "id": "sy-6200fa68f3a9ef0c501d",
-   "tags": [
-    "food"
-   ],
-   "title": "Senior Performance Manager SEA (m/w/d) - yfood Labs GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "DEINE MISSION Lust, Ernährung neu zu denken? Bei yfood machen wir seit 2017 gutes Essen alltagstauglich – ausgewogen, praktisch und richtig lecker. Mit unseren Produkten haben wir eine eigene Kategorie geformt: Smart Food. In ganz Europa unterwegs, rasant wachsend und immer auf der Suche nach neuen ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/yfood-labs-gmbh/senior-performance-manager-sea-munich-264688",
-   "url": "https://www.arbeitnow.com/jobs/companies/yfood-labs-gmbh/senior-performance-manager-sea-munich-264688"
-  },
-  {
-   "id": "sy-4df5de828e2cb8101523",
-   "tags": [
-    "food"
-   ],
-   "title": "(Senior) E-Commerce Content & Merchandising Manager (m/w/d) - yfood Labs GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "DEINE MISSION Lust, Ernährung neu zu denken? Bei yfood machen wir seit 2017 gutes Essen alltagstauglich – ausgewogen, praktisch und richtig lecker. Mit unseren Produkten haben wir eine eigene Kategorie geformt: Smart Food. In ganz Europa unterwegs, rasant wachsend und immer auf der Suche nach neuen ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/yfood-labs-gmbh/senior-e-commerce-content-merchandising-manager-munich-413359",
-   "url": "https://www.arbeitnow.com/jobs/companies/yfood-labs-gmbh/senior-e-commerce-content-merchandising-manager-munich-413359"
-  },
-  {
-   "id": "sy-b349d9192cee096e5eb9",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Frontend-Softwareentwickler (m/w/d) - TecFox GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Über uns: Begeisterst Du Dich für moderne Webanwendungen, gut strukturierte Software und leistungsfähige Single-Page-Applikationen? Dann ist TecFox vielleicht genau der richtige nächste Schritt in Deiner Karriere. Wir, die TecFox GmbH, sind ein zukunftsorientiertes IT-Dienstleistungsunternehmen, ver",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tecfox-gmbh/senior-frontend-softwareentwickler-berlin-65089",
-   "url": "https://www.arbeitnow.com/jobs/companies/tecfox-gmbh/senior-frontend-softwareentwickler-berlin-65089"
-  },
-  {
-   "id": "sy-b7576dc338336bd0a100",
-   "tags": [],
-   "title": "Werkstudent Social Media (m/w/d) - ZweiDigital GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Paid Ads, die wirken. Ein Team, das zusammenhält. Bei ZweiDigital in Frankfurt dreht sich seit 2018 alles um Performance-Kampagnen auf Meta, Google, TikTok, LinkedIn und Pinterest. Wir sind die gefragteste unabhängige Performance-Marketing-Agentur im DACH-Raum und wachsen weiter. Dafür suchen wir Me",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zweidigital-gmbh/werkstudent-social-media-frankfurt-am-main-435534",
-   "url": "https://www.arbeitnow.com/jobs/companies/zweidigital-gmbh/werkstudent-social-media-frankfurt-am-main-435534"
-  },
-  {
-   "id": "sy-6b4d39354fc969f02b45",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Fullstack Softwareentwickler (m/w/d) - Web Backend und Frontend - Nantis GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Die Nantis GmbH ist ein dynamisches und innovatives Technologieunternehmen im Herzen von Stuttgart. Wir sind die Experten für die Entwicklung von der Idee bis zum fertigen Produkt in den Bereichen Industrieelektronik, Consumer-Elektronik und Elektromobilität. Unser kleines, schlagkräftiges Team arbe",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nantis-gmbh/senior-fullstack-softwareentwickler-web-backend-und-frontend-stuttgart-66563",
-   "url": "https://www.arbeitnow.com/jobs/companies/nantis-gmbh/senior-fullstack-softwareentwickler-web-backend-und-frontend-stuttgart-66563"
-  },
-  {
-   "id": "sy-ebcf9ff3cee0a4c7f8a0",
-   "tags": [],
-   "title": "Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d) - Tipico",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern und das Wetterlebnis für alle Kunden zu verbessern, gehen wir jede Herausforderung wie ein Meisterschaftsspiel an. In unseren Shops sorgen ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tipico/stellvertretende-filialleitung-gerne-quereinsteiger-berlin-207726",
-   "url": "https://www.arbeitnow.com/jobs/companies/tipico/stellvertretende-filialleitung-gerne-quereinsteiger-berlin-207726"
-  },
-  {
-   "id": "sy-cbb6c9d78203386fc505",
-   "tags": [],
-   "title": "Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d) - Tipico",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern und das Wetterlebnis für alle Kunden zu verbessern, gehen wir jede Herausforderung wie ein Meisterschaftsspiel an. In unseren Shops sorgen ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tipico/stellvertretende-filialleitung-gerne-quereinsteiger-halle-saale-224396",
-   "url": "https://www.arbeitnow.com/jobs/companies/tipico/stellvertretende-filialleitung-gerne-quereinsteiger-halle-saale-224396"
-  },
-  {
-   "id": "sy-c60dc4fa7d55a170e207",
-   "tags": [],
-   "title": "Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d) - Tipico",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Wir sind Tipico, der führende Sportwettenanbieter in Deutschland und eines der dynamischsten Tech-Unternehmen der Branche. Mit dem Ziel, die Arena zu begeistern und das Wetterlebnis für alle Kunden zu verbessern, gehen wir jede Herausforderung wie ein Meisterschaftsspiel an. In unseren Shops sorgen ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tipico/stellvertretende-filialleitung-gerne-quereinsteiger-osnabruck-333309",
-   "url": "https://www.arbeitnow.com/jobs/companies/tipico/stellvertretende-filialleitung-gerne-quereinsteiger-osnabruck-333309"
   }
  ]
 }
