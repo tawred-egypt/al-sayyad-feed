@@ -1,7 +1,309 @@
 {
- "generatedAt": "2026-12-12T18:03:14.348Z",
+ "generatedAt": "2026-12-12T19:11:34.026Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-768d29f5000cae3e5bc8",
+   "tags": [
+    "construction",
+    "logistics"
+   ],
+   "title": "Revenue Operations Analyst - QAD, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Company Description QAD is building a world-class SaaS company, and we are growing. We are looking for talented individuals who want to join us on our mission to help solve relevant real-world problems in manufacturing and the supply chain.Â Â We are a virtual first company and your primary work exp",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-revenue-operations-analyst-qad-inc-1138879",
+   "url": "https://remoteok.com/remote-jobs/remote-revenue-operations-analyst-qad-inc-1138879"
+  },
+  {
+   "id": "sy-d4835f8ebeb59ad5b626",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Software Engineer (Backend, C#/.NET) - Climavision",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Senior Software Engineer (Backend, C#/.NET) Remote | United States About Climavision At Climavision, weâre rebuilding climate technology from the ground up and changing the way we see weather. We merge the power of a proprietary, high-resolution weather radar network with advanced weather predicti",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880"
+  },
+  {
+   "id": "sy-370e6f74147e4bea0bae",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Engineer - Contact Center Call Routing Engineer - BETSOL",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Company Description Engineering the AI-powered enterprise. With AI and cloud-native solutions, BETSOL accelerates cloud transformation for enterprises across 17+ countries. BETSOL holds several engineering patents, and is recognized with industry awards. BETSOL maintains a net promoter score that is",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
+   "url": "https://remoteok.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881"
+  },
+  {
+   "id": "sy-0ed91cfeb411a6d7cc6e",
+   "tags": [],
+   "title": "Online-Testbenutzer (m/w/d) - Studien für Apps, Websites & digitale Produkte - Nebenjob - Testbenutzer.online",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "Wie gut funktionieren neue Apps? Sind Websites verständlich aufgebaut? Und wie kommen neue Produkte bei Nutzern wirklich an? Genau solche Fragen untersuchen Unternehmen gemeinsam mit der Plattform TestingTime . Dafür werden regelmäßig Menschen gesucht, die neue digitale Angebote testen und ihre Eind",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/testbenutzeronline/online-testbenutzer-studien-fur-apps-websites-digitale-produkte-nebenjob-berlin-23750",
+   "url": "https://www.arbeitnow.com/jobs/companies/testbenutzeronline/online-testbenutzer-studien-fur-apps-websites-digitale-produkte-nebenjob-berlin-23750"
+  },
+  {
+   "id": "sy-966e76cade195d4bda37",
+   "tags": [],
+   "title": "Private Equity „Intern to Analyst“-Programm (m/w/d) - Einstiegsperspektive im PE - CAPCELLENCE Management GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "Standort: Start Hamburg · anschließend bei einem Portfoliounternehmen im DACH-Raum Unser unternehmerisches „Intern to Analyst“-Programm bietet einen Einstieg ins Private Equity über die operative Seite, aufgebaut in drei Phasen mit dem klaren Ziel einer Festanstellung. Wir suchen unternehmerische Ch",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/capcellence-management-gmbh/private-equity-intern-to-analyst-programm-einstiegsperspektive-im-pe-hamburg-49818",
+   "url": "https://www.arbeitnow.com/jobs/companies/capcellence-management-gmbh/private-equity-intern-to-analyst-programm-einstiegsperspektive-im-pe-hamburg-49818"
+  },
+  {
+   "id": "sy-e5fb6bccb4ad4da99bee",
+   "tags": [],
+   "title": "Private Equity Intern Q1 2027 - CAPCELLENCE Management GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "Du bist auf der Suche nach einer herausfordernden Chance in der Beteiligungsbranche sowie persönlicher und fachlicher Weiterentwicklung? Wir investieren mehrheitlich in wachsende Unternehmen in 'Old Economy'-Branchen, die wir verstehen und in denen wir echten Mehrwert schaffen. Durch eine enge Betre",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/capcellence-management-gmbh/private-equity-intern-q1-2027-hamburg-21014",
+   "url": "https://www.arbeitnow.com/jobs/companies/capcellence-management-gmbh/private-equity-intern-q1-2027-hamburg-21014"
+  },
+  {
+   "id": "sy-5707c7e26fa9c936f96a",
+   "tags": [
+    "it"
+   ],
+   "title": "Sales Manager Cybersecurity (m/w/d) - Nomios",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "Die Nomios Germany GmbH befindet sich in einer spannenden Aufbauphase. Als Unternehmen der internationalen Nomios Group gestalten wir zukunftssichere Cybersecurity- und Netzwerklösungen aus einer Hand – von der strategischen Beratung und dem Setup über die Implementierung bis hin zum nachhaltigen Be",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nomios/sales-manager-cybersecurity-frankfurt-am-main-397383",
+   "url": "https://www.arbeitnow.com/jobs/companies/nomios/sales-manager-cybersecurity-frankfurt-am-main-397383"
+  },
+  {
+   "id": "sy-43144faf0af81b81f322",
+   "tags": [],
+   "title": "Technical Product Manager - AI Neobank - Bjak",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bjak/technical-product-manager-ai-neobank-germany-298100",
+   "url": "https://www.arbeitnow.com/jobs/companies/bjak/technical-product-manager-ai-neobank-germany-298100"
+  },
+  {
+   "id": "sy-8125f0d50e9f9fa21e32",
+   "tags": [],
+   "title": "Technical Product Lead - AI Neobank - Bjak",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bjak/technical-product-lead-ai-neobank-germany-144498",
+   "url": "https://www.arbeitnow.com/jobs/companies/bjak/technical-product-lead-ai-neobank-germany-144498"
+  },
+  {
+   "id": "sy-75514e1fa00322f510ac",
+   "tags": [],
+   "title": "(Ludwigshafen) Weiterbildungsassistent Allgemeinmedizin / Innere Medizin: Einstieg Januar 2027 - PraxisEins",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "IHR START BEI PRAXISEINS Sie suchen eine strukturierte Weiterbildung mit persönlichem Mentoring, tiefgehenden Patientenbeziehungen und der ganzen Breite der Allgemeinmedizin zu geregelten Arbeitszeiten? Bei PraxisEins ist das möglich. Bei uns absolvieren Sie Ihre Weiterbildung zum Facharzt für Allge",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/praxiseins/ludwigshafen-weiterbildungsassistent-allgemeinmedizin-innere-medizin-einstieg-januar-2027-ludwigshafen-am-rhein-459472",
+   "url": "https://www.arbeitnow.com/jobs/companies/praxiseins/ludwigshafen-weiterbildungsassistent-allgemeinmedizin-innere-medizin-einstieg-januar-2027-ludwigshafen-am-rhein-459472"
+  },
+  {
+   "id": "sy-b00a730785ebe18a15cc",
+   "tags": [],
+   "title": "Special Projects, Operations (m/f/d) - Buena",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "Über Buena Buena (backed by GV) macht alles rund um Immobilien so einfach und transparent wie den Kauf eines ETFs - vom Suchen über das Kaufen bis zum Finanzieren. Dafür übernehmen wir Hausverwaltungen in ganz Deutschland und verwandeln sie in Technologieunternehmen. In den vergangenen drei Jahren s",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/buena/special-projects-operations-berlin-492807",
+   "url": "https://www.arbeitnow.com/jobs/companies/buena/special-projects-operations-berlin-492807"
+  },
+  {
+   "id": "sy-272249955fb664b3203f",
+   "tags": [],
+   "title": "Advocacy Program Lead - Kairos Project",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "Build and lead Kairos’s new advocacy work, starting in California. Depending on experience, we consider candidates for the Generalist (Advocacy), Advocacy Program Lead, or Head of Advocacy version of this role. Note: This role description is a first draft. Scope, salary, and responsibilities may evo",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kairos-project/remote-advocacy-program-lead-248984",
+   "url": "https://www.arbeitnow.com/jobs/companies/kairos-project/remote-advocacy-program-lead-248984"
+  },
+  {
+   "id": "sy-5a96ab71eb66bd030d55",
+   "tags": [
+    "machinery",
+    "construction",
+    "it"
+   ],
+   "title": "Forward Deployed Engineer – Physical AI (m/f/d) - RobCo",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "About the Role at RobCo RobCo is building the category of Autonomous Industrial Robotics and we're doing it fast. We believe that automating the ordinary frees humans to do the extraordinary, and we're building the end-to-end robotics infrastructure to make that possible - hardware, software, and AI",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/robco/forward-deployed-engineer-physical-ai-munich-440299",
+   "url": "https://www.arbeitnow.com/jobs/companies/robco/forward-deployed-engineer-physical-ai-munich-440299"
+  },
+  {
+   "id": "sy-65bdb34d404993a382d7",
+   "tags": [
+    "machinery",
+    "construction",
+    "it"
+   ],
+   "title": "(Senior) Talent Acquisition Partner (m/f/d) - RobCo",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "About the Role at RobCo RobCo is building the category of Autonomous Industrial Robotics and we're doing it fast. We believe that automating the ordinary frees humans to do the extraordinary, and we're building the end-to-end robotics infrastructure to make that possible - hardware, software, and AI",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/robco/senior-talent-acquisition-partner-munich-287852",
+   "url": "https://www.arbeitnow.com/jobs/companies/robco/senior-talent-acquisition-partner-munich-287852"
+  },
+  {
+   "id": "sy-0772839cf638d5c9f6a7",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Principal R&D Engineer, Tritium-Breeding Blanket - Proxima Fusion GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "WHO WE ARE Proxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are devel",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/principal-rd-engineer-tritium-breeding-blanket-munich-432346",
+   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/principal-rd-engineer-tritium-breeding-blanket-munich-432346"
+  },
+  {
+   "id": "sy-00fa713a2d8ebb1afa5c",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Security Engineer - Proxima Fusion GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "WHO WE ARE Proxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are devel",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/security-engineer-munich-222351",
+   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/security-engineer-munich-222351"
+  },
+  {
+   "id": "sy-4d18d0d34251e3dd3445",
+   "tags": [
+    "machinery",
+    "construction",
+    "logistics",
+    "energy"
+   ],
+   "title": "Logistics Specialist - Andercore",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "About Andercore Andercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end, on our own account, at the speed of compute - and we are becoming the supplier of record for the entire industry. Industrial procurement ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/andercore/logistics-specialist-berlin-223218",
+   "url": "https://www.arbeitnow.com/jobs/companies/andercore/logistics-specialist-berlin-223218"
+  },
+  {
+   "id": "sy-2b12bbd39f191cd404c9",
+   "tags": [
+    "machinery",
+    "construction",
+    "energy"
+   ],
+   "title": "Customer Success Manager, DACH - Andercore",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "About Andercore Andercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end, on our own account, at the speed of compute - and we are becoming the supplier of record for the entire industry. Industrial procurement ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/andercore/customer-success-manager-dach-berlin-47769",
+   "url": "https://www.arbeitnow.com/jobs/companies/andercore/customer-success-manager-dach-berlin-47769"
+  },
+  {
+   "id": "sy-ded9a1748df700c96eef",
+   "tags": [
+    "machinery",
+    "construction",
+    "energy"
+   ],
+   "title": "Staff Engineer - Andercore",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "About Andercore Andercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end, on our own account, at the speed of compute - and we are becoming the supplier of record for the entire industry. Industrial procurement ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/andercore/staff-engineer-berlin-499191",
+   "url": "https://www.arbeitnow.com/jobs/companies/andercore/staff-engineer-berlin-499191"
+  },
   {
    "id": "sy-c8a4b836235dba5aa02b",
    "tags": [
@@ -29961,290 +30263,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/168011-incident-escalation-lead-enterprise-customers-2",
    "url": "https://jobicy.com/jobs/168011-incident-escalation-lead-enterprise-customers-2"
-  },
-  {
-   "id": "sy-ad65e44acad71eabe592",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Manager, Global Events - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168013-senior-manager-global-events",
-   "url": "https://jobicy.com/jobs/168013-senior-manager-global-events"
-  },
-  {
-   "id": "sy-57303d465aee52c9f1e8",
-   "tags": [
-    "it"
-   ],
-   "title": "AI Compiler Engineer - EnCharge AI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "EnCharge AI is a leader in advanced AI hardware and software systems for edge-to-cloud computing. EnCharge’s robust and scalable next-generation in-memory computing technology provides orders-of-magnitude higher compute efficiency and density compared to today’s best-in-class solutions. The high-per",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168017-ai-compiler-engineer",
-   "url": "https://jobicy.com/jobs/168017-ai-compiler-engineer"
-  },
-  {
-   "id": "sy-7961a3ce876ad0a731a4",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Projektcontroller (m/w/d) - P&P Group",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Über die P&P Group Die P&P Group ist operativer Immobilieninvestor und Investorenplattform mit Standorten in München, Fürth und London. Mit ausgezeichneter Technikexpertise und 30-jähriger Historie werden komplexe Portfolios in den Segmenten Wohnen, Büro und Industrial realisiert. Aufgaben • Durchfü",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pp-group/projektcontroller-furth-265058",
-   "url": "https://www.arbeitnow.com/jobs/companies/pp-group/projektcontroller-furth-265058"
-  },
-  {
-   "id": "sy-a9c06d1fa19f92f7b46d",
-   "tags": [
-    "it"
-   ],
-   "title": "Traumpraktikum mit Perspektive: Werde Fachinformatiker für Anwendungsentwicklung (m/w/d)! - TenMedia GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "TenMedia ist ein erfolgreiches Softwareunternehmen im Herzen Berlins. Wir sind seit über 14 Jahren auf den Betrieb und die Entwicklung von Individualsoftware spezialisiert. Wir suchen ab sofort einen Praktikanten (m/w/d) im Bereich Fachinformatik für Anwendungsentwicklung. Wir glauben an die Stärke ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tenmedia-gmbh/traumpraktikum-mit-perspektive-werde-fachinformatiker-fur-anwendungsentwicklung-berlin-446313",
-   "url": "https://www.arbeitnow.com/jobs/companies/tenmedia-gmbh/traumpraktikum-mit-perspektive-werde-fachinformatiker-fur-anwendungsentwicklung-berlin-446313"
-  },
-  {
-   "id": "sy-a64d2210eb8ed5833b7d",
-   "tags": [
-    "it"
-   ],
-   "title": "Projektassistenz für Softwareprojekte (m/w/d) | Teilzeit/Vollzeit - TenMedia GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Seit über 14 Jahren entwickeln wir bei TenMedia Individualsoftware für Mittelstand, öffentliche Hand und KRITIS-Betreiber. Unsere Software läuft dort, wo Ausfälle keine Option sind: in Behörden, bei kritischen Infrastrukturen und im Mittelstand. Wir suchen dich für die Unterstützung unserer Projekte",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tenmedia-gmbh/projektassistenz-fur-softwareprojekte-teilzeit-vollzeit-berlin-443687",
-   "url": "https://www.arbeitnow.com/jobs/companies/tenmedia-gmbh/projektassistenz-fur-softwareprojekte-teilzeit-vollzeit-berlin-443687"
-  },
-  {
-   "id": "sy-c68c8aa0e7b49519321c",
-   "tags": [
-    "it"
-   ],
-   "title": "SW-Architect Managementsysteme (m/w/x) - K-tronik GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Projektbeschreibung: Technologie begeistert Sie? Uns auch! Zur Verstärkung unseres Expertenteams bei unserem Kunden aus der Funk- und Kommunikationsbranche suchen wir einen SW-Architect Managementsysteme (m/w/x) in Festanstellung bei K-tronik. Wir freuen uns darauf, Sie persönlich kennen zu lernen -",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/sw-architect-managementsysteme-berlin-462559",
-   "url": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/sw-architect-managementsysteme-berlin-462559"
-  },
-  {
-   "id": "sy-a786ba8b38a174b4c34c",
-   "tags": [],
-   "title": "AI Operations Builder/Founder's Associate (m/w/d) - Pflegia",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Über Pflegia Pflegia ist die größte Karriereplattform im Gesundheitswesen, mit jeden Monat über 1.100 Einstellungen in Festanstellung. Du arbeitest direkt mit der Geschäftsführung und unserer Leitung Key Account Management zusammen, lernst unsere Abläufe von innen kennen und baust Lösungen, die dem ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pflegia/ai-operations-builder-founders-associate-berlin-81031",
-   "url": "https://www.arbeitnow.com/jobs/companies/pflegia/ai-operations-builder-founders-associate-berlin-81031"
-  },
-  {
-   "id": "sy-51524aa1a8e7fd61fb34",
-   "tags": [],
-   "title": "(Junior) Customer Success Manager*in (m/w/d) - CARvinci®",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Du willst nicht Rädchen in einem großen Konzern sein, sondern Verantwortung übernehmen? Bei CARvinci® betreust du einen festen Stamm an Autohäusern, baust langfristige Beziehungen auf und sorgst dafür, dass sie mit unserer KI-Plattform erfolgreich sind. Dabei arbeitest du in einem Startup, das schne",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/carvinci/junior-customer-success-managerin-munster-497074",
-   "url": "https://www.arbeitnow.com/jobs/companies/carvinci/junior-customer-success-managerin-munster-497074"
-  },
-  {
-   "id": "sy-cc4d4b1b94f4bd3a2918",
-   "tags": [
-    "construction"
-   ],
-   "title": "Founders Associate Intern (Commercial) - m/f/d - Joy_",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Berlin, hybrid | Full-time | Paid internship, min. 6 months | Start: February 2027 What we do At Joy_ , we are building the infrastructure for AI Commerce. Our AI infrastructure navigates the open web the way humans do and executes the full purchase end-to-end: sourcing, checkout, payment, fulfilmen",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/joy/founders-associate-intern-commercial-berlin-366788",
-   "url": "https://www.arbeitnow.com/jobs/companies/joy/founders-associate-intern-commercial-berlin-366788"
-  },
-  {
-   "id": "sy-a449250ac06cbf6748f5",
-   "tags": [],
-   "title": "Content Creator:in mit Schwerpunkt TikTok - Mediengruppe Kreiszeitung",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Du weißt, warum Leute bei einem Video hängen bleiben – und wie aus einer guten Idee ein Clip wird, den sie bis zum Ende schauen. Mediengruppe Kreiszeitung · Syke bei Bremen · Vollzeit · ab sofort Der Job auf einen Blick Der TikTok-Kanal der Mediengruppe Kreiszeitung wird gerade neu aufgebaut. Du übe",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mediengruppe-kreiszeitung/content-creatorin-mit-schwerpunkt-tiktok-syke-257478",
-   "url": "https://www.arbeitnow.com/jobs/companies/mediengruppe-kreiszeitung/content-creatorin-mit-schwerpunkt-tiktok-syke-257478"
-  },
-  {
-   "id": "sy-506c2dda1c41d021c6de",
-   "tags": [
-    "it"
-   ],
-   "title": "Head of IT* UNITY Innovation Alliance - UNITY Consulting & Innovation",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Werde Head of IT * der UNITY Innovation Alliance UNITY Innovation Alliance · Büren bei Paderborn (Homeoffice und ca. 2 Tage Präsenz pro Woche) · Vollzeit · Start: nach Vereinbarung Du verantwortest und berätst in allen IT-Themen der UNITY Innovation Alliance-Unternehmen, mit Gesamtverantwortung für ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/unity-consulting-innovation/head-of-it-unity-innovation-alliance-paderborn-351323",
-   "url": "https://www.arbeitnow.com/jobs/companies/unity-consulting-innovation/head-of-it-unity-innovation-alliance-paderborn-351323"
-  },
-  {
-   "id": "sy-ed1b9a94a454770fe0cb",
-   "tags": [],
-   "title": "Kalkulator / Teamleiter Kalkulation SF-Hochbau (m/w/d) - Stuttgart 80k-115k - 4Chain Consulting",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Kalkulieren, wo Du das Angebot wirklich mitgestaltest – von der ersten Idee bis zur Vergabe, mit realistischen Fristen statt Last-Minute? Ein familiengeführter Schlüsselfertigbauer mit starkem Standort Stuttgart – Wohnungs-, Klinik- und Schulbau, voller Auftragsvorlauf. Sehr stark in Planen und Baue",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/4chain-consulting/kalkulator-teamleiter-kalkulation-sf-hochbau-stuttgart-80k-115k-439889",
-   "url": "https://www.arbeitnow.com/jobs/companies/4chain-consulting/kalkulator-teamleiter-kalkulation-sf-hochbau-stuttgart-80k-115k-439889"
-  },
-  {
-   "id": "sy-21606f2de6a9cdc5add0",
-   "tags": [],
-   "title": "Data Engineer (m/f/d) - Zoi",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "YOUR BRILLIANT FUTURE IN TECH IS NOW Welcome to the world of Zoi! We transform manufacturing and retail enterprises through AI-first strategies that deliver measurable business value. We don't just advise: we implement, operate, and scale solutions that turn AI adoption into competitive advantage, W",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zoi/data-engineer-berlin-458113",
-   "url": "https://www.arbeitnow.com/jobs/companies/zoi/data-engineer-berlin-458113"
-  },
-  {
-   "id": "sy-de8f29bdb0e52a4389ef",
-   "tags": [],
-   "title": "Fullstack-Softwareentwickler (m/w/d) - Lippe Personal GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Wir suchen jemanden, der wirklich mitbaut. Lippe Personal ist seit 2017 auf einen Markt spezialisiert, der gerade unter Druck steht: Arztpraxen, Zahnarztpraxen, Physiotherapeuten und Apotheken in Deutschland finden kaum noch qualifiziertes Personal. Der Fachkräftemangel ist real, die Digitalisierung",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lippe-personal-gmbh/remote-fullstack-softwareentwickler-dusseldorf-352356",
-   "url": "https://www.arbeitnow.com/jobs/companies/lippe-personal-gmbh/remote-fullstack-softwareentwickler-dusseldorf-352356"
-  },
-  {
-   "id": "sy-f4bd245c9d5ee0d01cbb",
-   "tags": [],
-   "title": "Senior Revenue Manager - Odyssey Hotel Group",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "JOIN THE STORY. BECOME A SENIOR REVENUE MANAGER (M/W/D) HQ FRANKFURT Would you like to be part of a fast-growing organisation and take ownership of revenue performance in a dynamic hotel environment? Then this is your opportunity! ODYSSEY HOTEL GROUP REGIONAL OFFICE – FRANKFURT Welcome to the engine",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/odyssey-hotel-group/senior-revenue-manager-offenbach-am-main-346724",
-   "url": "https://www.arbeitnow.com/jobs/companies/odyssey-hotel-group/senior-revenue-manager-offenbach-am-main-346724"
-  },
-  {
-   "id": "sy-b4212a46018ea1494055",
-   "tags": [],
-   "title": "Senior Administrator Datenbanken & Applikationssysteme (m/w/d) - virtual7 GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-administrator-datenbanken-applikationssysteme-schwerin-26250",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-administrator-datenbanken-applikationssysteme-schwerin-26250"
-  },
-  {
-   "id": "sy-502c85151ba6324d858c",
-   "tags": [],
-   "title": "Director Consulting Public Sector (m/w/d) - virtual7 GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und En",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-director-consulting-public-sector-karlsruhe-50348",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-director-consulting-public-sector-karlsruhe-50348"
-  },
-  {
-   "id": "sy-9949a8f565fe9a6309b9",
-   "tags": [],
-   "title": "Customer Support - Healthtech Startup (m/w/d) - Simpleprax",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Über Simpleprax Simpleprax wurde 2021 gegründet, um dem Papierkrieg im Gesundheitsbereich ein Ende zu bereiten. Medizinische Daten sollen nutz- und auswertbar gemacht machen und Prozesse in medizinischen Einrichtungen gleichzeitig optimiert werden. Jährlich füllen bereits über 7 Millionen Patienten ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/simpleprax/customer-support-healthtech-startup-munich-335822",
-   "url": "https://www.arbeitnow.com/jobs/companies/simpleprax/customer-support-healthtech-startup-munich-335822"
-  },
-  {
-   "id": "sy-a4c326466fd309885500",
-   "tags": [
-    "it"
-   ],
-   "title": "Fullstack Software Entwickler (m/w/d) - assemblean",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Über assemblean Bei assemblean machen die Beschaffung und Produktion von Bauteilen bis zu kompletten Produkten so einfach wie Online-Shopping. Mit Hilfe intelligenter Software optimieren und beschleunigen wir Bestellung- und Beschaffungsprozesse von der technischen Zeichnung bis zum fertigen Produkt",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/assemblean/fullstack-software-entwickler-paderborn-409337",
-   "url": "https://www.arbeitnow.com/jobs/companies/assemblean/fullstack-software-entwickler-paderborn-409337"
   }
  ]
 }
