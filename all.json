@@ -1,7 +1,230 @@
 {
- "generatedAt": "2026-12-12T14:30:38.773Z",
+ "generatedAt": "2026-12-12T16:08:42.166Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-9dbc3562e1fa8f3a2846",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Shipping Receiving and Inventory Clerks - Turing Enterprise Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Turing is looking for candidates with strong experience in logistics, manufacturing, and inventory management, particularly at the level expected for shipping or inventory clerks managing warehouse operations, materials handling, or production logistics in manufacturing environments. Role Overview: ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
+   "url": "https://remoteok.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875"
+  },
+  {
+   "id": "sy-37faa9cbb300b8c4c2fe",
+   "tags": [
+    "it"
+   ],
+   "title": "Junior Back-End Engineer - Management Solutions (Brazil) - Truelogic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their dig",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168602-junior-back-end-engineer-management-solutions-brazil",
+   "url": "https://jobicy.com/jobs/168602-junior-back-end-engineer-management-solutions-brazil"
+  },
+  {
+   "id": "sy-3f8d8046f3a5a50e1787",
+   "tags": [
+    "it"
+   ],
+   "title": "Junior Back-End Engineer - Management Solutions (Mexico) - Truelogic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their dig",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168603-junior-back-end-engineer-management-solutions-mexico",
+   "url": "https://jobicy.com/jobs/168603-junior-back-end-engineer-management-solutions-mexico"
+  },
+  {
+   "id": "sy-443cb63ea2909f13e252",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Fullstack Java Developer - Lingaro",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168604-fullstack-java-developer",
+   "url": "https://jobicy.com/jobs/168604-fullstack-java-developer"
+  },
+  {
+   "id": "sy-5ad83ef037b415a9b825",
+   "tags": [],
+   "title": "Marketing Specialist - Amazon US - SharkNinja",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "About Us SharkNinja is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively impact people’s lives in homes around the world. Powered by two trusted, global brands, Shark and Ninja, the company has a proven track record of br",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168647-marketing-specialist-amazon-us",
+   "url": "https://jobicy.com/jobs/168647-marketing-specialist-amazon-us"
+  },
+  {
+   "id": "sy-f595ac2b7768a33692a9",
+   "tags": [
+    "it"
+   ],
+   "title": "Director, Digital Analytics, Experimentation, & Automation - iFIT",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "iFIT’s vision is to create the world's most holistic health and fitness platform, integrating all elements of health - physical fitness, mental health, nutrition and active recovery - into a seamless interactive experience. We develop proprietary software that learns and adjusts to the habits of eac",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168651-director-digital-analytics-experimentation-automation",
+   "url": "https://jobicy.com/jobs/168651-director-digital-analytics-experimentation-automation"
+  },
+  {
+   "id": "sy-aee0cd8818f1c2a05574",
+   "tags": [],
+   "title": "Senior Manager, Continuous Improvement - SharkNinja",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "About Us SharkNinja is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively impact people’s lives in homes around the world. Powered by two trusted, global brands, Shark and Ninja, the company has a proven track record of br",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168653-senior-manager-continuous-improvement",
+   "url": "https://jobicy.com/jobs/168653-senior-manager-continuous-improvement"
+  },
+  {
+   "id": "sy-f79cfc9ec4fb003c9ef7",
+   "tags": [
+    "machinery",
+    "it"
+   ],
+   "title": "Principal Machine Learning Engineer - iFIT",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "iFIT’s vision is to create the world's most holistic health and fitness platform, integrating all elements of health - physical fitness, mental health, nutrition and active recovery - into a seamless interactive experience. We develop proprietary software that learns and adjusts to the habits of eac",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168656-principal-machine-learning-engineer-4",
+   "url": "https://jobicy.com/jobs/168656-principal-machine-learning-engineer-4"
+  },
+  {
+   "id": "sy-29e4c1c69d9657134c6c",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Data Integration Engineer (US, Remote) - Eleos Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "Who is Eleos Health? The people who deliver care in our communities and homes do some of the most important work in healthcare. But too often, theyʼre asked to spend their time navigating paperwork, administrative burden, and problems they only discover after something has already gone wrong. Eleos ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168657-senior-data-integration-engineer-us-remote",
+   "url": "https://jobicy.com/jobs/168657-senior-data-integration-engineer-us-remote"
+  },
+  {
+   "id": "sy-59245d05ca82b7771bc8",
+   "tags": [
+    "energy"
+   ],
+   "title": "Director, Solution Sales Engineering, Pacific region (Fiji) - Parallel Wireless",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "Parallel Wireless is reimagining mobile networks with innovative, energy-efficient Open RAN solutions. Join us as we lead the future of telecommunications, driving innovation through green and sustainable networks. Learn more about our mission, vision and values. We are looking for a Solution Sales ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168658-director-solution-sales-engineering-pacific-region-fiji",
+   "url": "https://jobicy.com/jobs/168658-director-solution-sales-engineering-pacific-region-fiji"
+  },
+  {
+   "id": "sy-0f4aeb3b9e04880668c8",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Manager, Product Analytics (Growth) - iFIT",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "iFIT’s vision is to create the world's most holistic health and fitness platform, integrating all elements of health - physical fitness, mental health, nutrition and active recovery - into a seamless interactive experience. We develop proprietary software that learns and adjusts to the habits of eac",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168661-senior-manager-product-analytics-growth",
+   "url": "https://jobicy.com/jobs/168661-senior-manager-product-analytics-growth"
+  },
+  {
+   "id": "sy-c6d056ef436a8d82168f",
+   "tags": [
+    "energy"
+   ],
+   "title": "Director, Solution Sales Engineering, Pacific region (PNG) - Parallel Wireless",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "Parallel Wireless is reimagining mobile networks with innovative, energy-efficient Open RAN solutions. Join us as we lead the future of telecommunications, driving innovation through green and sustainable networks. Learn more about our mission, vision and values. We are looking for a Solution Sales ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168662-director-solution-sales-engineering-pacific-region-png",
+   "url": "https://jobicy.com/jobs/168662-director-solution-sales-engineering-pacific-region-png"
+  },
+  {
+   "id": "sy-86eaad307b62e83f821f",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Manager, Subscription Analytics - iFIT",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "iFIT’s vision is to create the world's most holistic health and fitness platform, integrating all elements of health - physical fitness, mental health, nutrition and active recovery - into a seamless interactive experience. We develop proprietary software that learns and adjusts to the habits of eac",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168664-senior-manager-subscription-analytics",
+   "url": "https://jobicy.com/jobs/168664-senior-manager-subscription-analytics"
+  },
+  {
+   "id": "sy-e5ff637fecbb859ef2ff",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Principal Engineer, Stack - Parallel Wireless",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-12",
+   "deadline": "",
+   "summary": "About the Role Parallel Wireless is seeking a Principal Engineer, Stack, to work with our internal Engineering teams and external partners for our 5G products. In this role, you will contribute across the full embedded protocol stack development lifecycle, building new capabilities for future produc",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/168665-principal-engineer-stack",
+   "url": "https://jobicy.com/jobs/168665-principal-engineer-stack"
+  },
   {
    "id": "sy-aed0c60dd0edd34267b0",
    "tags": [],
@@ -30081,221 +30304,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/159603-ux-designer-developer-experience",
    "url": "https://jobicy.com/jobs/159603-ux-designer-developer-experience"
-  },
-  {
-   "id": "sy-8147b786d4b8f770f526",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "UX Designer - Infrastructure - Canonical",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers includ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/159604-ux-designer-infrastructure",
-   "url": "https://jobicy.com/jobs/159604-ux-designer-infrastructure"
-  },
-  {
-   "id": "sy-a6c1a9bc66ddab780a5e",
-   "tags": [
-    "it"
-   ],
-   "title": "Visual Designer - Canonical",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Visual Designer Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/159605-visual-designer",
-   "url": "https://jobicy.com/jobs/159605-visual-designer"
-  },
-  {
-   "id": "sy-bd06e070150f10717c12",
-   "tags": [
-    "it"
-   ],
-   "title": "Web Developer - Canonical",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/159606-web-developer",
-   "url": "https://jobicy.com/jobs/159606-web-developer"
-  },
-  {
-   "id": "sy-0064c46a90a986a90829",
-   "tags": [
-    "medical"
-   ],
-   "title": "English to German Linguist for Life Sciences - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "About Welo Life Sciences Welo Life Sciences, a Welo Global brand, is a specialized language and technology partner serving pharmaceutical, CRO, and medical device organizations operating in regulated global markets. We deliver regulator-ready translation, linguistic validation, and localization solu",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/159609-english-to-german-linguist-for-life-sciences",
-   "url": "https://jobicy.com/jobs/159609-english-to-german-linguist-for-life-sciences"
-  },
-  {
-   "id": "sy-e467f29351e7284172e2",
-   "tags": [
-    "it"
-   ],
-   "title": "English to Greek Linguist for Patent - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation services in translation, localization, and adaptation for over 2",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/159610-english-to-greek-linguist-for-patent",
-   "url": "https://jobicy.com/jobs/159610-english-to-greek-linguist-for-patent"
-  },
-  {
-   "id": "sy-2de39cd33ed50784cd56",
-   "tags": [],
-   "title": "German Advertising Reviewer - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Location: Spain, Remote (Work from Home) Type: Freelance, Part-time, Flexible Hours About the Role: We are looking for a passionate and tech-savvy individual to join our team as a German Advertising Reviewer. In this role, you will be responsible for reviewing and grading internet advertisements to ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/159635-german-advertising-reviewer",
-   "url": "https://jobicy.com/jobs/159635-german-advertising-reviewer"
-  },
-  {
-   "id": "sy-8fd4a2ad1307fe878f62",
-   "tags": [
-    "it"
-   ],
-   "title": "German Music Localization Specialist - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation services in translation, localization, and adaptation for over 2",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/159636-german-music-localization-specialist",
-   "url": "https://jobicy.com/jobs/159636-german-music-localization-specialist"
-  },
-  {
-   "id": "sy-9b2323ff49a30734537b",
-   "tags": [],
-   "title": "German Translator - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300 languages, enabling acc",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/159637-german-translator",
-   "url": "https://jobicy.com/jobs/159637-german-translator"
-  },
-  {
-   "id": "sy-cba46301a27d3cc09b58",
-   "tags": [
-    "it"
-   ],
-   "title": "Freelance Patent Linguists | English into Serbian Cyrillic- Biology - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "As a trusted global transformation partner, Welo Global accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welo Global delivers multilingual content transformation services in translation, localization, and adaptation for over",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/159631-freelance-patent-linguists-english-into-serbian-cyrillic-biology",
-   "url": "https://jobicy.com/jobs/159631-freelance-patent-linguists-english-into-serbian-cyrillic-biology"
-  },
-  {
-   "id": "sy-85c61d7aa04b16112e38",
-   "tags": [],
-   "title": "Senior Manager Influencer Marketing (m/w/d) - Pulse Advertising GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Introduction You have a passion for influencer marketing and want to take your career to the next level? As a Senior Manager in Influencer Marketing at Pulse, you’ll have every opportunity to succeed. Both operationally and as a team leader. In this role, you’ll independently manage our campaigns fr",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pulse-advertising-gmbh/senior-manager-influencer-marketing-hamburg-336168",
-   "url": "https://www.arbeitnow.com/jobs/companies/pulse-advertising-gmbh/senior-manager-influencer-marketing-hamburg-336168"
-  },
-  {
-   "id": "sy-4f2427a3b2516675c5ec",
-   "tags": [
-    "it"
-   ],
-   "title": "Projektmanager:in Shopify Agentur - Vollzeit (m/w/d) - apoio GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "apoio ist eine junge, schnell wachsende E-Commerce Agentur für Shopify, PlentyONE & individuelle E-Com Software. Wir lieben E-Commerce und haben uns deshalb zur Aufgabe gemacht, unseren Kund:innen in diesem interessanten, dynamischen Bereich als langfristiger Partner zur Seite zu stehen. Unser Team ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/apoio-gmbh/projektmanagerin-shopify-agentur-vollzeit-hamburg-478095",
-   "url": "https://www.arbeitnow.com/jobs/companies/apoio-gmbh/projektmanagerin-shopify-agentur-vollzeit-hamburg-478095"
-  },
-  {
-   "id": "sy-7498dddaa78b3bfa09bd",
-   "tags": [],
-   "title": "Senior Security Engineer (m/f/d) - emnify",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "<p><span class=\"TextRun SCXW186731910 BCX0\" lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW186731910 BCX0\">Awarded 2022’s Best Connectivity Solution, </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW186731910 BCX0\">EM</span></span><span class=\"TextRun SCXW186731910 BCX0\"",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/emnify/senior-security-engineer-berlin-33964",
-   "url": "https://www.arbeitnow.com/jobs/companies/emnify/senior-security-engineer-berlin-33964"
-  },
-  {
-   "id": "sy-a04bd1105461df3e8cee",
-   "tags": [],
-   "title": "Teamleiter (gn*) Incident Response & Digital Forensics - Certified Security Operations Center GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Wir, die Certified Security Operations Center GmbH, unterstützen Unternehmen mit unserem SOCaaS-Angebot bei der Verbesserung der IT-Sicherheit, der Detektion und der Abwehr von Angriffen auf ihre IT- und OT-Umgebungen. Zur Verstärkung unseres Teams am Standort Bonn (Bornheim) suchen wir ab dem einen",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/certified-security-operations-center-gmbh/teamleiter-gn-incident-response-digital-forensics-bornheim-86947",
-   "url": "https://www.arbeitnow.com/jobs/companies/certified-security-operations-center-gmbh/teamleiter-gn-incident-response-digital-forensics-bornheim-86947"
-  },
-  {
-   "id": "sy-8c5f4ed14e951d516ebc",
-   "tags": [
-    "it"
-   ],
-   "title": "Cloud Operations Engineer (m/w/d) - Hallo Welt! GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Sie haben den Kopf in den Wolken, aber die Füße fest auf dem Boden? Sie können Ihr System auf Kubernetes bereitstellen, aber das reicht Ihnen nicht? Weil Sie wissen, wie ein Cloud-System funktioniert und mit den Komponenten umgehen können. Wir suchen einen Cloud Operations Engineer für unsere BlueSp",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hallo-welt-gmbh/cloud-operations-engineer-regensburg-114191",
-   "url": "https://www.arbeitnow.com/jobs/companies/hallo-welt-gmbh/cloud-operations-engineer-regensburg-114191"
   }
  ]
 }
