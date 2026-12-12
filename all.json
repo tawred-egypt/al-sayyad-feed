@@ -1,7 +1,418 @@
 {
- "generatedAt": "2026-12-11T23:11:33.692Z",
+ "generatedAt": "2026-12-12T01:35:00.525Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-7c290e7c9a10f8d0fa62",
+   "tags": [],
+   "title": "Renouvellement des réseaux AEP 2026 phase 3",
+   "entity": "Eaux de Vienne - SIVEER",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-04",
+   "deadline": "2026-12-17",
+   "summary": "Eaux de Vienne - SIVEER - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106364",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106364"
+  },
+  {
+   "id": "sy-1a9cffbedf0d4f5de186",
+   "tags": [],
+   "title": "CREATION D'UN RESEAU DE COLLECTE D'EAUX USEES A HORBOURG-WHIR (68180)- Secteur Whir",
+   "entity": "COLMAR AGGLOMERATION",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-04",
+   "deadline": "2027-01-12",
+   "summary": "COLMAR AGGLOMERATION - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106732",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106732"
+  },
+  {
+   "id": "sy-a60e52dd86f157063f27",
+   "tags": [],
+   "title": "TRAVAUX DE CLIMATISATION/CHAUFFAGE DU CTA CODIS DE QUIMPER",
+   "entity": "SDIS 29",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-04",
+   "deadline": "2026-12-17",
+   "summary": "SDIS 29 - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107261",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107261"
+  },
+  {
+   "id": "sy-8e14531e28fff5cba7f5",
+   "tags": [],
+   "title": "PRESTATION D'ACCOMPAGNEMENT DES ENTREPRISES POUR ACCUEILLIR DU PUBLIC",
+   "entity": "Agence Régionale du Tourisme Grand-Est",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-04",
+   "deadline": "2026-12-15",
+   "summary": "Agence Régionale du Tourisme Grand-Est - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107292",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107292"
+  },
+  {
+   "id": "sy-74b20753b1b118930a0f",
+   "tags": [],
+   "title": "Marché de maitrise d'œuvre pour la réalisation d'une usine de traitement d'eau potable sur la commune de La-Brosse-Montceaux.",
+   "entity": "Communauté de Communes du Pays de Montereau",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2026-12-18",
+   "summary": "Communauté de Communes du Pays de Montereau - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106882",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106882"
+  },
+  {
+   "id": "sy-4d22d33342b9f38933d3",
+   "tags": [],
+   "title": "PLASTIFICATION, EQUIPEMENT ET RELIURE DE MONOGRAPHIES ET DE FASCICULES DE PERIODIQUES",
+   "entity": "Cité de l'architecture et du patrimoine",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2026-12-16",
+   "summary": "Cité de l'architecture et du patrimoine - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106951",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106951"
+  },
+  {
+   "id": "sy-5469b94264f1fe48a698",
+   "tags": [],
+   "title": "Travaux liés aux cavités souterraines : confortement, comblement, création de puits d'accès",
+   "entity": "Ville de Saint-Quentin",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2026-12-21",
+   "summary": "Ville de Saint-Quentin - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106785",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106785"
+  },
+  {
+   "id": "sy-c1cdff3631abd450d320",
+   "tags": [],
+   "title": "PRESTATIONS D'EXPERTISE COMPTABLE, DE PAIE, OBLIGATIONS SOCIALES, ASSISTANCE ADMINISTRATIVE ET FINANCIÈRE ET MISSIONS PONCTUELLES",
+   "entity": "Ener61",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2026-12-22",
+   "summary": "Ener61 - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106875",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106875"
+  },
+  {
+   "id": "sy-3537959c3d1ea34541a2",
+   "tags": [],
+   "title": "Dispositifs médicaux stériles radiovasculaires avec mise à disposition d'équipement au profit du groupement régional de commandes GCS Nouvelle-Aquitaine",
+   "entity": "CHU BORDEAUX",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2026-12-16",
+   "summary": "CHU BORDEAUX - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106137",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106137"
+  },
+  {
+   "id": "sy-f79c08aad1d882ad686b",
+   "tags": [],
+   "title": "Restructuration de l'Ancien Hôtel Dieu en Université Culturelle du Tempslibre - Lot 14 \"Peinture\"",
+   "entity": "Ville de Saint Maximin la Sainte Baume",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2026-12-18",
+   "summary": "Ville de Saint Maximin la Sainte Baume - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106658",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106658"
+  },
+  {
+   "id": "sy-90226e47be3de54897a0",
+   "tags": [
+    "machinery"
+   ],
+   "title": "EVOLUTION, MAINTENANCE ET ENTRETIEN DU RESEAU DE VIDEOPROTECTION",
+   "entity": "VILLE DE SAINTE-MAXIME",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2026-12-14",
+   "summary": "VILLE DE SAINTE-MAXIME - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106190",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106190"
+  },
+  {
+   "id": "sy-67ee3494d4e60fee202b",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Entretien et maintenance des installations techniques (Chauffage, ventilation, climatisation)",
+   "entity": "Golfe du Morbihan - Vannes agglomération",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2026-12-15",
+   "summary": "Golfe du Morbihan - Vannes agglomération - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106109",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106109"
+  },
+  {
+   "id": "sy-d32b807e50378b9c603c",
+   "tags": [
+    "construction"
+   ],
+   "title": "Construction d'une station de traitement des eaux usées sur la commune de Chemellier",
+   "entity": "Communauté de Communes Loire Layon Aubance",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2026-12-15",
+   "summary": "Communauté de Communes Loire Layon Aubance - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106527",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106527"
+  },
+  {
+   "id": "sy-8a70aba8f74c3e6046a0",
+   "tags": [],
+   "title": "Assurance dommages aux biens pour les besoins du département de l'Hérault",
+   "entity": "Conseil départemental de l'Hérault",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2026-12-18",
+   "summary": "Conseil départemental de l'Hérault - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106259",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106259"
+  },
+  {
+   "id": "sy-8009954d12b80aef2195",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Maintenance des scanners des plates-formes d’acquisition de données installées dans les établissements de services informatique (ESI) de la direction générale des finances publiques (DGFIP).",
+   "entity": "D.R.S.",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2026-12-17",
+   "summary": "D.R.S. - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106977",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106977"
+  },
+  {
+   "id": "sy-391381359436791c989b",
+   "tags": [],
+   "title": "TRAVAUX DE RENOVATION ENERGETIQUE DU GROUPE SCOLAIRE JACQUES PREVERT (ITE ISOLATION THERMIQUE PAR L'EXTERIEUR) A BOISSY-SAINT-LEGER",
+   "entity": "Mairie Boissy Saint Léger",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2026-12-23",
+   "summary": "Mairie Boissy Saint Léger - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106762",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106762"
+  },
+  {
+   "id": "sy-c2e49e1e2ce1f2bb9875",
+   "tags": [
+    "construction"
+   ],
+   "title": "Travaux De Rehabilitation Du Reservoir Sur Tour De Saint Eloi 3 - Commune De La Rochelle",
+   "entity": "Communauté d'Agglomération de La Rochelle",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2026-12-16",
+   "summary": "Communauté d'Agglomération de La Rochelle - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106667",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106667"
+  },
+  {
+   "id": "sy-d114ce9c53951d70125e",
+   "tags": [
+    "machinery"
+   ],
+   "title": "G6D0031RH - Marché de fourniture, mise en oeuvre et maintenance d'une solution de Protection des Travailleurs Isolés (PTI) pour les agents",
+   "entity": "Montpellier Méditerranée Métropole",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2027-01-12",
+   "summary": "Montpellier Méditerranée Métropole - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106132",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106132"
+  },
+  {
+   "id": "sy-2319af95b474decde3ec",
+   "tags": [],
+   "title": "Impression offset et numérique, le façonnage et la livraison de documents d'information",
+   "entity": "Région Auvergne Rhône Alpes",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2026-12-14",
+   "summary": "Région Auvergne Rhône Alpes - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106049",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106049"
+  },
+  {
+   "id": "sy-060dade09315f8a73712",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Tierce Maintenance du système d’information Décisionnel mutualisé (TMD)",
+   "entity": "Agence de l'eau Seine Normandie",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2027-01-14",
+   "summary": "Agence de l'eau Seine Normandie - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106077",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106077"
+  },
+  {
+   "id": "sy-c506965e5da4d2d578a5",
+   "tags": [],
+   "title": "Mission d'assistance à maîtrise d'ouvrage (AMO) pour les travaux de rénovation énergétique et d'aménagement à l'ENSAS",
+   "entity": "Ecole Nat Sup Architecture Strasbourg",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-02",
+   "deadline": "2026-12-15",
+   "summary": "Ecole Nat Sup Architecture Strasbourg - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106244",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106244"
+  },
+  {
+   "id": "sy-2779e4ab5b23ea9cd1ef",
+   "tags": [],
+   "title": "Changement de câbles de précontrainte additionnelle du Pont de Brotonne",
+   "entity": "Département de la Seine-Maritime",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-02",
+   "deadline": "2026-12-17",
+   "summary": "Département de la Seine-Maritime - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106355",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106355"
+  },
+  {
+   "id": "sy-6e96f88de74878cebaaa",
+   "tags": [],
+   "title": "PROGRAMME DE LUTTE CONTRE LE RUISSELLEMENT ET L’EROSION DES SOLS SUR LE TERRITOIRE DE LA CCPM (Scardon et Somme) - Mise en place d’aménagements d’hydraulique douce",
+   "entity": "Communauté de Communes Ponthieu Marquenterre",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-02",
+   "deadline": "2026-12-18",
+   "summary": "Communauté de Communes Ponthieu Marquenterre - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106398",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106398"
+  },
+  {
+   "id": "sy-3d633bb9bb6dd436f7c3",
+   "tags": [],
+   "title": "Prestation de confection et livraison de repas en liaison froide pour adultes",
+   "entity": "CIAS de Rodez Agglomération",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-02",
+   "deadline": "2027-01-04",
+   "summary": "CIAS de Rodez Agglomération - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106168",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106168"
+  },
+  {
+   "id": "sy-ee589e0c28513c19477d",
+   "tags": [
+    "it"
+   ],
+   "title": "Director, Customer Services - Elation Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Our team is committed to enhancing physician and patient quality of life through Elation Health, a SaaS cloud-based clinical platform. Since inception, weâve been focused on exceptional customer experience that delights our customers and enables physicians to deliver phenomenal care to patients. T",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-director-customer-services-elation-health-1138858",
+   "url": "https://remoteok.com/remote-jobs/remote-director-customer-services-elation-health-1138858"
+  },
+  {
+   "id": "sy-40b3ddf20bef659d50f6",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "Partner Solutions Architect, Public Sector - Everpure",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI ha",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-partner-solutions-architect-public-sector-everpure-1138859",
+   "url": "https://remoteok.com/remote-jobs/remote-partner-solutions-architect-public-sector-everpure-1138859"
+  },
+  {
+   "id": "sy-ebee9155ba0681997e73",
+   "tags": [],
+   "title": "Director, Production Engineering - Tailscale",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Thank you for considering Tailscale. If this job description resonates with you, please apply.Â Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-director-production-engineering-tailscale-1138861",
+   "url": "https://remoteok.com/remote-jobs/remote-director-production-engineering-tailscale-1138861"
+  },
+  {
+   "id": "sy-bef08dd4de2ba1286316",
+   "tags": [],
+   "title": "Junior Video Editor & Content Manager - The Better Cat",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-11",
+   "deadline": "",
+   "summary": "Über The Better Cat The Better Cat ist eine Hamburger Katzenfutter-Marke mit Fokus auf artgerechte, präventive Ernährung. Von Nass- und Trockenfutter über gefriergetrocknete Snacks bis zum Appetit Booster für wählerische Fellnasen entwickeln wir Produkte, die Katzen wirklich fressen und die ihnen la",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/the-better-cat/junior-video-editor-content-manager-hamburg-182162",
+   "url": "https://www.arbeitnow.com/jobs/companies/the-better-cat/junior-video-editor-content-manager-hamburg-182162"
+  },
   {
    "id": "sy-5584979f915cb87fa682",
    "tags": [],
@@ -6222,22 +6633,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105745"
   },
   {
-   "id": "sy-5d831cadb751d4e33048",
-   "tags": [
-    "plastics"
-   ],
-   "title": "Préclinical PET-CT",
-   "entity": "UCBL1",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-01",
-   "deadline": "2026-12-11",
-   "summary": "UCBL1 - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105699",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105699"
-  },
-  {
    "id": "sy-dfe550f04f5305815ed5",
    "tags": [],
    "title": "Marché de prestations de services ayant pour objet l'entretien des espaces verts de sites de France Travail Hauts-de-France",
@@ -6280,20 +6675,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105637"
   },
   {
-   "id": "sy-79ccd39c2ab3a65cb0ad",
-   "tags": [],
-   "title": "Installation et exploitation de distributeurs automatiques",
-   "entity": "CHU de Clermont-Ferrand",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-01",
-   "deadline": "2026-12-11",
-   "summary": "CHU de Clermont-Ferrand - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105904",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105904"
-  },
-  {
    "id": "sy-648ed143af48d7ed261d",
    "tags": [],
    "title": "Fourniture de munitions de force intermédiaire de calibre 12 au profit des Ministères de l’Intérieur et de la Justice",
@@ -6306,20 +6687,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105955",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105955"
-  },
-  {
-   "id": "sy-a7f3cbdf260130d9a6b6",
-   "tags": [],
-   "title": "MISE A DISPOSITION D’UNE PLATEFORME D’APPRENTISSAGE DU FRANÇAIS A DISTANCE A DESTINATION DES DEMANDEURS D’ASILE",
-   "entity": "OFII.",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-01",
-   "deadline": "2026-12-11",
-   "summary": "OFII. - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105903",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105903"
   },
   {
    "id": "sy-b624eff55480ad57a810",
@@ -6350,50 +6717,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105417",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105417"
-  },
-  {
-   "id": "sy-9765cf25cf6687e4b0ec",
-   "tags": [],
-   "title": "Concession cafétariat",
-   "entity": "63 CHU",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-31",
-   "deadline": "2026-12-11",
-   "summary": "63 CHU - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105459",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105459"
-  },
-  {
-   "id": "sy-8712bac92fe579ea9327",
-   "tags": [],
-   "title": "Concession de service public de restauration collective de la Ville de Vanves et de portage de repas à domicile du CCAS de Vanves",
-   "entity": "Ville de Vanves (92)",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-31",
-   "deadline": "2026-12-11",
-   "summary": "Ville de Vanves (92) - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105513",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105513"
-  },
-  {
-   "id": "sy-e3f60e2fc06fb33a3593",
-   "tags": [
-    "logistics"
-   ],
-   "title": "TRANSPORT SCOLAIRE ET SOCIAL ADAPTE-T2SA",
-   "entity": "Département du Puy-de-Dôme",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-31",
-   "deadline": "2026-12-11",
-   "summary": "Département du Puy-de-Dôme - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105584",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105584"
   },
   {
    "id": "sy-f63b05817de422e97258",
@@ -13167,20 +13490,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105271"
   },
   {
-   "id": "sy-384e6708386167196d4e",
-   "tags": [],
-   "title": "Acquisition de fournitures pour l'établissements d'accueil de jeunes enfants de 0 à 4 ans",
-   "entity": "Mairie d'Asnières sur Seine",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-30",
-   "deadline": "2026-12-11",
-   "summary": "Mairie d'Asnières sur Seine - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105267",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105267"
-  },
-  {
    "id": "sy-636d1eb0a5fd637e3685",
    "tags": [],
    "title": "GESTION ET EXPLOITATION DU RESTAURANT INTER-ADMINISTRATIF D'ANGOULEME",
@@ -13253,22 +13562,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105386"
   },
   {
-   "id": "sy-4b5f61eb308e53f3524f",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Acquisition et maintenance des copieurs et des imprimantes réseau du Conseil départemental du Finistère, de la Maison Départementale des Personnes Handicapées du Finistère (MDPH29) et du Syndicat des",
-   "entity": "Département du Finistère",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-30",
-   "deadline": "2026-12-11",
-   "summary": "Département du Finistère - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105380",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105380"
-  },
-  {
    "id": "sy-59d4fa8865f575d7891a",
    "tags": [],
    "title": "2026.06 Réhabilitation de la piscine Ariel Mignard à Bellot (77510)",
@@ -13297,20 +13590,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104996"
   },
   {
-   "id": "sy-b8447fe08322f1c21de6",
-   "tags": [],
-   "title": "Renouvellement de la conduite de refoulement et réhabilitation du poste de refoulement dit « Fauceille » sur la commune de Perpignan",
-   "entity": "Perpignan Méditerranée Métropole Communauté Urbaine",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-30",
-   "deadline": "2026-12-11",
-   "summary": "Perpignan Méditerranée Métropole Communauté Urbaine - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105627",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105627"
-  },
-  {
    "id": "sy-1968ebcfa437cff80921",
    "tags": [],
    "title": "Travaux de restauration de l'Ehn à Blaesheim",
@@ -13323,20 +13602,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105664",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105664"
-  },
-  {
-   "id": "sy-70489aa59adad19e5dc7",
-   "tags": [],
-   "title": "Formation en informatique, bureautique et aux métiers de l'animation pour la ville d'Asnières-sur-Seine",
-   "entity": "Mairie d'Asnières sur Seine",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-30",
-   "deadline": "2026-12-11",
-   "summary": "Mairie d'Asnières sur Seine - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105228",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105228"
   },
   {
    "id": "sy-854d06f9101d2e6f991a",
@@ -19938,22 +20203,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105289"
   },
   {
-   "id": "sy-91c9c6afa3eef45c894d",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Prestation de collecte et transport des déchets ménagers sur le territoire de Tours Métropole Val de Loire",
-   "entity": "Tours métropole Val de Loire",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-30",
-   "deadline": "2026-12-11",
-   "summary": "Tours métropole Val de Loire - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105195",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105195"
-  },
-  {
    "id": "sy-7bc77b4d6ed80a7a2e06",
    "tags": [],
    "title": "Traitement de l'oxydation de la charpente et déshumidification du Court Central de la Baumette",
@@ -20000,20 +20249,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104993"
   },
   {
-   "id": "sy-8a0fc80ade92ed438f3a",
-   "tags": [],
-   "title": "Travaux de désamiantage et de démolition de bâtiments légers de loisirs Département de la Somme (80)",
-   "entity": "CELRL 17",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-29",
-   "deadline": "2026-12-11",
-   "summary": "CELRL 17 - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105506",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105506"
-  },
-  {
    "id": "sy-de2561cfa6ce9710e87c",
    "tags": [],
    "title": "Accompagnement et prestations de dépistage stupéfiants et alcool",
@@ -20026,36 +20261,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105418",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105418"
-  },
-  {
-   "id": "sy-800ae449144b9ee38cbb",
-   "tags": [],
-   "title": "Travaux d’aménagement des casiers CB14 et CB15 sur l’Installation de Stockage de Déchets Non Dangereux (ISDND) de Tallud-Sainte-Gemme",
-   "entity": "Trivalis (85)",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-29",
-   "deadline": "2026-12-11",
-   "summary": "Trivalis (85) - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105464",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105464"
-  },
-  {
-   "id": "sy-c1f5b63e356461cf09f1",
-   "tags": [
-    "medical"
-   ],
-   "title": "2026-45CA DIAGNOSTIC ET SCHEMA DIRECTEUR DES SYSTEMES D’ASSAINISSEMENT D’AVIZE ET DE CRAMANT-CUIS-.",
-   "entity": "Communauté d'Agglomération Epernay Coteaux et Plaine de Champagne",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-29",
-   "deadline": "2026-12-11",
-   "summary": "Communauté d'Agglomération Epernay Coteaux et Plaine de Champagne - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104648",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104648"
   },
   {
    "id": "sy-f2b841b609d46ba83efd",
@@ -27970,34 +28175,6 @@
    "url": "https://remoteok.com/remote-jobs/remote-staff-integration-engineer-oura-1138685"
   },
   {
-   "id": "sy-b3b998b85b2edefe9bae",
-   "tags": [],
-   "title": "RECRUTEMENT AGENCE DE RELATIONS PRESSE POUR L'ÉLABORATION ET LA MISE EN OEUVRE D'UNE STRATÉGIE DE RELATIONS PRESSE ET DE PARTENARIATS MÉDIAS POUR L'ÉDITION 2028 DU FESTIVAL NORMANDIE IMPRESSIONNISTE",
-   "entity": "GIP Normandie Impressionniste",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-29",
-   "deadline": "2026-12-11",
-   "summary": "GIP Normandie Impressionniste - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104958",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104958"
-  },
-  {
-   "id": "sy-d7748ec680e21ab5a98b",
-   "tags": [],
-   "title": "Travaux divers sur les bâtiments communaux de Saint-Joseph - année 2027 (Marché n°26AO016)",
-   "entity": "Commune de Saint-Joseph",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-29",
-   "deadline": "2026-12-11",
-   "summary": "Commune de Saint-Joseph - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104757",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104757"
-  },
-  {
    "id": "sy-411d082a7e7038627d56",
    "tags": [],
    "title": "Travaux de restauration et d'entretien en rivières",
@@ -28210,36 +28387,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104233",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104233"
-  },
-  {
-   "id": "sy-041289a93ea761f34ed7",
-   "tags": [],
-   "title": "Accord-cadre pour la réalisation des obligations légales de débroussaillement du Département des Bouches-du-Rhône – 4 lots géographiques",
-   "entity": "Conseil Départemental des Bouches du Rhône",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-28",
-   "deadline": "2026-12-11",
-   "summary": "Conseil Départemental des Bouches du Rhône - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104402",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104402"
-  },
-  {
-   "id": "sy-add7e60abb3cc8faf4bf",
-   "tags": [
-    "machinery"
-   ],
-   "title": "CONCESSION DE SERVICE PUBLIC DE MISE À DISPOSITION, POSE, DÉPOSE, ENTRETIEN, MAINTENANCE ET EXPLOITATION DE MOBILIERS URBAINS DE COMMUNICATION PUBLICITAIRE ET D'AFFICHAGE D'INFORMATIONS MUNICIPALES...",
-   "entity": "Ville de Bois-Colombes",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-28",
-   "deadline": "2026-12-11",
-   "summary": "Ville de Bois-Colombes - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-104095",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104095"
   },
   {
    "id": "sy-76c8ee8e18ba8952005d",
@@ -30147,161 +30294,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/167895-digital-account-manager",
    "url": "https://jobicy.com/jobs/167895-digital-account-manager"
-  },
-  {
-   "id": "sy-038ef079807d59516a7f",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Financial Operations: Senior Collections Specialist - Loadsmart",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the future",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167897-financial-operations-senior-collections-specialist",
-   "url": "https://jobicy.com/jobs/167897-financial-operations-senior-collections-specialist"
-  },
-  {
-   "id": "sy-7ae53c548e9d9a8710a0",
-   "tags": [],
-   "title": "Senior Business Development Manager - Allica Bank",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "About Allica Bank Allica is the UK’s fastest growing company - and the fastest-growing financial technology (Fintech) firm ever. Our purpose is to help established SMEs, one of the last major underserved opportunities in Fintech. Established SMEs are the backbone of local communities - representing ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167898-senior-business-development-manager",
-   "url": "https://jobicy.com/jobs/167898-senior-business-development-manager"
-  },
-  {
-   "id": "sy-db68c68d36c549a6f4f8",
-   "tags": [
-    "construction",
-    "medical"
-   ],
-   "title": "Manager, Product Training and Quality - - Inizio Medical",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Join Inizio during an exciting period of growth as we expand our global Medical Information and Contact Centre teams. We are building high-performing teams across APAC and South Africa to support leading global healthcare organizations. If you're looking for the opportunity to grow your career, work",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167899-manager-product-training-and-quality",
-   "url": "https://jobicy.com/jobs/167899-manager-product-training-and-quality"
-  },
-  {
-   "id": "sy-68540418ced980583675",
-   "tags": [
-    "it"
-   ],
-   "title": "Threat Intelligence Analyst, Money Laundering Networks - TRM Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167900-threat-intelligence-analyst-money-laundering-networks",
-   "url": "https://jobicy.com/jobs/167900-threat-intelligence-analyst-money-laundering-networks"
-  },
-  {
-   "id": "sy-b65df4d36a8c56e2ea86",
-   "tags": [],
-   "title": "Digital Content Editor (Casual) - Newsweek",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms. Headquartered in New York C",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167901-digital-content-editor-casual",
-   "url": "https://jobicy.com/jobs/167901-digital-content-editor-casual"
-  },
-  {
-   "id": "sy-7db75f097ee6860f32d4",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Scheduling Representative - Loadsmart",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the future",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167903-scheduling-representative",
-   "url": "https://jobicy.com/jobs/167903-scheduling-representative"
-  },
-  {
-   "id": "sy-5e8c0733b53b7cce8ad2",
-   "tags": [],
-   "title": "Relationship Manager - London - Allica Bank",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "About Allica Bank Allica is the UK’s fastest growing company - and the fastest-growing financial technology (Fintech) firm ever. Our purpose is to help established SMEs, one of the last major underserved opportunities in Fintech. Established SMEs are the backbone of local communities - representing ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167904-relationship-manager-london",
-   "url": "https://jobicy.com/jobs/167904-relationship-manager-london"
-  },
-  {
-   "id": "sy-d9033ffc452fd3c826b1",
-   "tags": [
-    "construction",
-    "medical"
-   ],
-   "title": "Medical Information Specialist III - - Inizio Medical",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Join Inizio during an exciting period of growth as we expand our global Medical Information and Contact Centre teams. We are building high-performing teams across APAC and South Africa to support leading global healthcare organizations. If you're looking for the opportunity to grow your career, work",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167905-medical-information-specialist-iii",
-   "url": "https://jobicy.com/jobs/167905-medical-information-specialist-iii"
-  },
-  {
-   "id": "sy-6c44c7fe5c730038e4ee",
-   "tags": [],
-   "title": "Digital Video Producer (Casual Worker) - Newsweek",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms. Headquartered in New York C",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167907-digital-video-producer-casual-worker",
-   "url": "https://jobicy.com/jobs/167907-digital-video-producer-casual-worker"
-  },
-  {
-   "id": "sy-d110154f454bac83a02b",
-   "tags": [
-    "logistics",
-    "it"
-   ],
-   "title": "Senior Security Engineer - Blue Team - Loadsmart",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the future",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/167909-senior-security-engineer-blue-team",
-   "url": "https://jobicy.com/jobs/167909-senior-security-engineer-blue-team"
   }
  ]
 }
