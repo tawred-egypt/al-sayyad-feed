@@ -1,7 +1,46 @@
 {
- "generatedAt": "2026-12-13T17:11:21.254Z",
+ "generatedAt": "2026-12-13T19:11:27.178Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-af1d92f3f8392b068591",
+   "title": "Senior IT Systemadministrator (m/w/d) M365 & Azure - ANGEHEUERT GmbH Personalberatung",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "📍 Berlin | Bezirk Lichtenberg | 2 Tage Home Office 💻 Microsoft 365 | Azure | Automatisierung | Digitalisierung Du möchtest als zentrale IT Ansprechperson die technische Infrastruktur eines Unternehmens gestalten, weiterentwickeln und automatisieren? Dann könnte diese Position genau das Richtige fü",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/senior-it-systemadministrator-m365-azure-berlin-214929",
+   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/senior-it-systemadministrator-m365-azure-berlin-214929"
+  },
+  {
+   "id": "sy-f8cd3a882bf871950c80",
+   "title": "Embedded Software Entwickler (m/w/d) C++ - ANGEHEUERT GmbH Personalberatung",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Du möchtest nicht nur Software entwickeln, sondern direkt erleben, wie dein Code reale Systeme steuert und weiterentwickelt ? Dann könnte diese Position genau das Richtige für dich sein. Unser Kunde entwickelt und fertigt autonome Drohnensysteme, Einsatzsoftware und spezialisierte Lösungen für Indus",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/embedded-software-entwickler-c-rostock-275862",
+   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/embedded-software-entwickler-c-rostock-275862"
+  },
+  {
+   "id": "sy-162d3e9fc9743735eb57",
+   "title": "IT System Administrator Microsoft (m/w/d) - ANGEHEUERT GmbH Personalberatung",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "📍 Kempten oder Reutte | Vollzeit | Microsoft Infrastruktur Du möchtest nicht nur bestehende IT Systeme betreuen, sondern Verantwortung für eine moderne Microsoft Infrastruktur in einem international aufgestellten Unternehmen übernehmen? Dann könnte diese Position genau das Richtige für dich sein. U",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/it-system-administrator-microsoft-kempten-167787",
+   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/it-system-administrator-microsoft-kempten-167787"
+  },
   {
    "id": "sy-d2f5e55d40b7757b7f7c",
    "title": "Senior Channel Manager - Spain - Lightspeed Commerce",
@@ -25962,45 +26001,6 @@
    "sourceName": "RemoteOK",
    "sourceUrl": "https://remoteok.com/remote-jobs/remote-apac-sales-partnerships-manager-pulse-id-1138731",
    "url": "https://remoteok.com/remote-jobs/remote-apac-sales-partnerships-manager-pulse-id-1138731"
-  },
-  {
-   "id": "sy-d35cfe2a46b406f9c85c",
-   "title": "Siena - Fullstack Engineer - Silver.dev",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Meet Siena Siena is the Agent of Record for consumer brands. One agent that owns the entire customer journey, running on a shared intelligence layer no point tool can replicate. Consumer brands run ten or more disconnected tools to manage their customers. We collapse that stack into a single agent. ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168104-siena-fullstack-engineer",
-   "url": "https://jobicy.com/jobs/168104-siena-fullstack-engineer"
-  },
-  {
-   "id": "sy-28f0e875c1659bac8355",
-   "title": "Carefull - Sr. AI Engineer - Silver.dev",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Carefull Carefull is an AI-powered financial safety platform that helps banks, credit unions, and wealth advisors protect older-adult customers from fraud and money mistakes. We help financial institutions maintain whole-family relationships while protecting their clients. Carefull’s technology addr",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168105-carefull-sr-ai-engineer",
-   "url": "https://jobicy.com/jobs/168105-carefull-sr-ai-engineer"
-  },
-  {
-   "id": "sy-48f88cc4d3b88413f806",
-   "title": "TrashLab - Sr. Software Backend Engineer - Silver.dev",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Sr. Software Backend Engineer | TrashLab Join Trashlab — the operating system for waste haulers. We unify dispatch, billing, calls and routes into one powerful platform that transforms how waste fleets operate.By combining real‑time vehicle tracking, route optimization, integrated billing, and custo",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168106-trashlab-sr-software-backend-engineer",
-   "url": "https://jobicy.com/jobs/168106-trashlab-sr-software-backend-engineer"
   }
  ]
 }
