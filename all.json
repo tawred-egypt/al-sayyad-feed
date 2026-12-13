@@ -1,7 +1,582 @@
 {
- "generatedAt": "2026-12-13T07:59:15.021Z",
+ "generatedAt": "2026-12-13T09:49:20.618Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-f7bb348f7827713b0c05",
+   "tags": [],
+   "title": "Growth Marketing Manager (Studio) - Reedsy",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About Reedsy We’re here to give authors the tools and resources they need to create beautiful books. Our marketplace gathers the industry's best publishing professionals — the likes of Neil Gaiman's editor, Nora Roberts' book marketer, and GRRM’s cover designer. We’ve grown to a community of 5,000,0",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161543-growth-marketing-manager-studio",
+   "url": "https://jobicy.com/jobs/161543-growth-marketing-manager-studio"
+  },
+  {
+   "id": "sy-b738e24509b92b4314ab",
+   "tags": [
+    "construction"
+   ],
+   "title": "Technical Customer Success Manager - Neuroscale AI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About Neuroscale Neuroscale is building the AI recruiting operating system, one unified platform for your entire talent organization, from first touch to hired. Arbi eliminates fragmented workflows, integrates directly with your ATS, and orchestrates AI agents for sourcing, outreach, screening, and ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161557-technical-customer-success-manager-4",
+   "url": "https://jobicy.com/jobs/161557-technical-customer-success-manager-4"
+  },
+  {
+   "id": "sy-bb67ea6e8e2defd9d1c3",
+   "tags": [
+    "it"
+   ],
+   "title": "Founding Member of Technical Staff - Neuroscale AI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About Neuroscale Neuroscale is on a mission to fill the world’s most important roles. Recruiting is a zero-sum game. The best people get hired once, and the teams that move fastest win. We build Arbi, an AI recruiting platform that combines autonomous agents with elite recruiters so world-class comp",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161562-founding-member-of-technical-staff",
+   "url": "https://jobicy.com/jobs/161562-founding-member-of-technical-staff"
+  },
+  {
+   "id": "sy-3e036e19d5af8a4c9675",
+   "tags": [],
+   "title": "Growth Account Executive - Neuroscale AI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About Neuroscale Neuroscale is on a mission to transform hiring into a science. Our vision is to build the most intelligent recruiting platform in the world, where sourcing, screening, outreach, vetting, and hiring for the most ambitious companies on earth happen in one unified system, powered by AI",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161566-growth-account-executive",
+   "url": "https://jobicy.com/jobs/161566-growth-account-executive"
+  },
+  {
+   "id": "sy-611ccfc71cb12457e46e",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Data Scientist - Personalization & Predictions - Bloomreach",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Bloomreach is building the world’s premier agentic platform for personalization.We’re revolutionizing how businesses connect with their customers, building and deploying AI agents to personalize the entire customer journey. We're taking autonomous search mainstream, making product discovery more int",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161567-senior-data-scientist-personalization-predictions-2",
+   "url": "https://jobicy.com/jobs/161567-senior-data-scientist-personalization-predictions-2"
+  },
+  {
+   "id": "sy-533ec2004fba0ea18ad2",
+   "tags": [],
+   "title": "Product Lead, Predictive Platform - 6sense",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161577-product-lead-predictive-platform",
+   "url": "https://jobicy.com/jobs/161577-product-lead-predictive-platform"
+  },
+  {
+   "id": "sy-ff2e9b07596654a2db56",
+   "tags": [
+    "machinery",
+    "construction",
+    "logistics"
+   ],
+   "title": "Business Development Director – Supply Chain Center of Excellence (CoE) - Cognite",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "What Cognite is: Relentless to achieve Cognite operates at the forefront of industrial digitalization, building AI, and data solutions that solve the world’s hardest, highest-impact problems. With unmatched industrial heritage and a comprehensive suite of AI capabilities, including low-code AI agent",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161579-business-development-director-supply-chain-center-of-excellence-coe",
+   "url": "https://jobicy.com/jobs/161579-business-development-director-supply-chain-center-of-excellence-coe"
+  },
+  {
+   "id": "sy-7420d8520c9d639f6920",
+   "tags": [
+    "construction"
+   ],
+   "title": "Director of Platform Engineering [gn] Data Intelligence Platform - Actian",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Actian is the company behind the Data Intelligence Platform — an enterprise solution that helps organisations discover, govern, and trust their data at scale. Our platform connects metadata, data lineage, data quality, and business context into a single knowledge graph, enabling enterprises to turn ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161581-director-of-platform-engineering-gn-data-intelligence-platform",
+   "url": "https://jobicy.com/jobs/161581-director-of-platform-engineering-gn-data-intelligence-platform"
+  },
+  {
+   "id": "sy-4ccd693b07685f16e31c",
+   "tags": [],
+   "title": "Assistant Site Manager - Events (Bristol) - Fever",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. E",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161582-assistant-site-manager-events-bristol",
+   "url": "https://jobicy.com/jobs/161582-assistant-site-manager-events-bristol"
+  },
+  {
+   "id": "sy-94988af151aaba317443",
+   "tags": [],
+   "title": "Client Director, Sponsorship Sales - Fever",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. E",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161584-client-director-sponsorship-sales",
+   "url": "https://jobicy.com/jobs/161584-client-director-sponsorship-sales"
+  },
+  {
+   "id": "sy-3e2ee7e49062b6477020",
+   "tags": [
+    "it"
+   ],
+   "title": "Lead AI Engineer - Fever",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. E",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161586-lead-ai-engineer-2",
+   "url": "https://jobicy.com/jobs/161586-lead-ai-engineer-2"
+  },
+  {
+   "id": "sy-582dc44354860c01b568",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Backend Engineer - Fever",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. E",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161588-senior-backend-engineer-15",
+   "url": "https://jobicy.com/jobs/161588-senior-backend-engineer-15"
+  },
+  {
+   "id": "sy-79fa5ed1a7ecccbbdc42",
+   "tags": [],
+   "title": "Manager, Customer Success - UpMarket - 6sense",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161573-manager-customer-success-upmarket-2",
+   "url": "https://jobicy.com/jobs/161573-manager-customer-success-upmarket-2"
+  },
+  {
+   "id": "sy-0194f0a9ef5ce435dfe7",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "DRG Inpatient Coding Validator - Clover Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "The Payment Integrity team is a group of innovative thinkers sitting at the intersection of Clover's provider Network, Claims, and Tech teams. The Payment Integrity team ensures that Clover pays claims in an accurate manner, with a particular focus on reducing inappropriate medical spend. As an DRG ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161575-drg-inpatient-coding-validator",
+   "url": "https://jobicy.com/jobs/161575-drg-inpatient-coding-validator"
+  },
+  {
+   "id": "sy-785645c47e433f09b6f5",
+   "tags": [],
+   "title": "Executive Director, Clinical Supply Management - Jade Biosciences",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About Jade Biosciences Jade Biosciences is a clinical-stage biotechnology company focused on developing best-in-class therapies that address critical unmet needs in autoimmune diseases. Jade’s lead candidate, JADE101, targets the cytokine APRIL, and is currently being evaluated for the treatment of ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161594-executive-director-clinical-supply-management",
+   "url": "https://jobicy.com/jobs/161594-executive-director-clinical-supply-management"
+  },
+  {
+   "id": "sy-32c9b06b44c6a1b9bb6c",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Security Operations Specialist, LeapSec - Workleap",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Company Description Workleap is a Montreal-based tech company, founded in 2006. We're builders at heart, we make simple products that actually matter to the people who use them. We have two product lines: Workleap Agent, our newest solution built to make every manager more effective, and ShareGate, ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161595-staff-security-operations-specialist-leapsec",
+   "url": "https://jobicy.com/jobs/161595-staff-security-operations-specialist-leapsec"
+  },
+  {
+   "id": "sy-33aab37a9ab13d6cd548",
+   "tags": [
+    "it"
+   ],
+   "title": "Security Engineer - Latent",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About Latent Latent is the enterprise pharmacy intelligence platform, powered by a clinical agentic engine, that enables health systems to grow their pharmacy operations and serve more patients. One engine works across the pharmacy journey to identify patients who qualify for care, improve medicatio",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161597-security-engineer-7",
+   "url": "https://jobicy.com/jobs/161597-security-engineer-7"
+  },
+  {
+   "id": "sy-6c0e636097c70b53fd72",
+   "tags": [
+    "medical"
+   ],
+   "title": "Medical Director, Clinical Development(Nephrology) - Jade Biosciences",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About Jade Biosciences Jade Biosciences is a clinical-stage biotechnology company focused on developing best-in-class therapies that address critical unmet needs in autoimmune diseases. Jade’s lead candidate, JADE101, targets the cytokine APRIL, and is currently being evaluated for the treatment of ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161598-medical-director-clinical-developmentnephrology",
+   "url": "https://jobicy.com/jobs/161598-medical-director-clinical-developmentnephrology"
+  },
+  {
+   "id": "sy-f79ea9a5bbac4365fff4",
+   "tags": [],
+   "title": "Senior Consultant - Enable",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Managing pricing and rebates shouldn’t be a hassle. Enable’s intelligent platform is built for the speed of today’s market, eliminating disconnects between pricing strategy and rebate execution. We help companies to increase profitability and simplify the complex with accurate, AI-powered insights, ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161600-senior-consultant",
+   "url": "https://jobicy.com/jobs/161600-senior-consultant"
+  },
+  {
+   "id": "sy-bf6d706af36a9523ec82",
+   "tags": [
+    "medical"
+   ],
+   "title": "Board Certified Behavior Analyst (BCBA) (On the Ground) - Centria Autism",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Are you a BCBA looking for the flexibility of remote work without giving up clinical impact? At Centria Autism, our Telehealth BCBAs lead in-home ABA services virtually—partnering with families and technicians to bring compassionate, high-quality care directly into clients’ homes. Whether you’re bal",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161602-board-certified-behavior-analyst-bcba-on-the-ground",
+   "url": "https://jobicy.com/jobs/161602-board-certified-behavior-analyst-bcba-on-the-ground"
+  },
+  {
+   "id": "sy-6bde8a11e06fdea7a70d",
+   "tags": [],
+   "title": "Dealer Partner Support Specialist - Level 1 (United States) - AutoFi",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About AutoFi AutoFi is the leading provider of digital commerce technology that powers the sales and finance experiences for the most innovative brands and dealers in automotive. The AutoFi platform enables a more transactional buying experience with $4B in funded loans processed through AutoFi annu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161603-dealer-partner-support-specialist-level-1-united-states",
+   "url": "https://jobicy.com/jobs/161603-dealer-partner-support-specialist-level-1-united-states"
+  },
+  {
+   "id": "sy-fd6a5c3519d1369c5de3",
+   "tags": [],
+   "title": "Senior Strategic Customer Success Manager - Enable",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Managing pricing and rebates shouldn’t be a hassle. Enable’s intelligent platform is built for the speed of today’s market, eliminating disconnects between pricing strategy and rebate execution. We help companies to increase profitability and simplify the complex with accurate, AI-powered insights, ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161604-senior-strategic-customer-success-manager",
+   "url": "https://jobicy.com/jobs/161604-senior-strategic-customer-success-manager"
+  },
+  {
+   "id": "sy-b0bf3a5b532428163b14",
+   "tags": [],
+   "title": "Associate Director, Development Outsourcing - Jade Biosciences",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About Jade Biosciences Jade Biosciences is a clinical-stage biotechnology company focused on developing best-in-class therapies that address critical unmet needs in autoimmune diseases. Jade’s lead candidate, JADE101, targets the cytokine APRIL, and is currently being evaluated for the treatment of ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161589-associate-director-development-outsourcing",
+   "url": "https://jobicy.com/jobs/161589-associate-director-development-outsourcing"
+  },
+  {
+   "id": "sy-13bb084e082b7d6b7ab2",
+   "tags": [
+    "medical"
+   ],
+   "title": "Licensed Clinical Social Worker - BetterHelp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Private practice with no doors and no overhead. BetterHelp is one of the world’s largest online therapy platforms for mental health professionals who want to focus on client care — not admin or overhead. You provide the expertise. We handle the rest. Why Join BetterHelp Increased compensation: Thera",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161591-licensed-clinical-social-worker-2",
+   "url": "https://jobicy.com/jobs/161591-licensed-clinical-social-worker-2"
+  },
+  {
+   "id": "sy-37a3473b8aeebcc7f6f6",
+   "tags": [],
+   "title": "Senior Donor Relations Officer - Pacific Legal Foundation",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "You: The champion who turns belief in liberty into the resources to defend it. Every case PLF wins starts with someone who chose to fund the fight. You'll be that person's trusted partner. You'll get to know what drives our donors, show them the real impact of their giving, and invite them to make b",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161592-senior-donor-relations-officer",
+   "url": "https://jobicy.com/jobs/161592-senior-donor-relations-officer"
+  },
+  {
+   "id": "sy-d29acc4ee54a1525c4f7",
+   "tags": [
+    "medical"
+   ],
+   "title": "Clinical GTM Lead - Latent",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About Latent Latent is the enterprise pharmacy intelligence platform, powered by a clinical agentic engine, that enables health systems to grow their pharmacy operations and serve more patients. One engine works across the pharmacy journey to identify patients who qualify for care, improve medicatio",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161593-clinical-gtm-lead",
+   "url": "https://jobicy.com/jobs/161593-clinical-gtm-lead"
+  },
+  {
+   "id": "sy-e735de9ea37547a1e064",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Platform Engineer - Caylent",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161624-senior-platform-engineer-8",
+   "url": "https://jobicy.com/jobs/161624-senior-platform-engineer-8"
+  },
+  {
+   "id": "sy-dbbc31f0df8e964248c8",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Lead DevOps Engineer - Particle41",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Lead DevOps Engineer As a Lead DevOps Engineer at Particle41, you will own the DevOps strategy and the design, automation, and operation of the cloud infrastructure that powers our clients’ most complex digital projects. Working closely with cross-functional teams, you will champion DevOps culture a",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161625-lead-devops-engineer",
+   "url": "https://jobicy.com/jobs/161625-lead-devops-engineer"
+  },
+  {
+   "id": "sy-395daa7bb12829ae7b24",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Revenue Forecasting & Operations Business Partner - Caylent",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161634-senior-revenue-forecasting-operations-business-partner",
+   "url": "https://jobicy.com/jobs/161634-senior-revenue-forecasting-operations-business-partner"
+  },
+  {
+   "id": "sy-cfa4f6816d11428394d5",
+   "tags": [
+    "it"
+   ],
+   "title": "Enterprise Account Executive, Belgium - Horizon3.ai",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organisations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161635-enterprise-account-executive-belgium",
+   "url": "https://jobicy.com/jobs/161635-enterprise-account-executive-belgium"
+  },
+  {
+   "id": "sy-58d112c5f354aca0ba16",
+   "tags": [
+    "construction"
+   ],
+   "title": "Field Intelligence Analyst (Remote, UAE) - Sayari",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About Sayari: Sayari is the judgment infrastructure for trustworthy AI in economic security and commercial risk. The Sayari Commercial World Model resolves 11.7B+ primary-source records from 250+ jurisdictions forming the ground truth of global commerce. A Judgment Ontology, encoding over a decade o",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161636-field-intelligence-analyst-remote-uae",
+   "url": "https://jobicy.com/jobs/161636-field-intelligence-analyst-remote-uae"
+  },
+  {
+   "id": "sy-f856d7cb2303ccb5019c",
+   "tags": [
+    "machinery",
+    "construction",
+    "it"
+   ],
+   "title": "Senior Applications Engineer (West Coast) - Standard Bots",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About Standard Bots Standard Bots is building the next generation of industrial robots -- hardware that's powerful, affordable, and designed to scale. We're the largest U.S. industrial robotics company by robots shipped, and our robots are showing up on factory floors everywhere from independent mac",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161605-senior-applications-engineer-west-coast",
+   "url": "https://jobicy.com/jobs/161605-senior-applications-engineer-west-coast"
+  },
+  {
+   "id": "sy-6f01951b06a9f1da9fad",
+   "tags": [
+    "machinery",
+    "construction",
+    "it"
+   ],
+   "title": "Applications Engineering Manager (West Coast) - Standard Bots",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About Standard Bots Standard Bots is building the next generation of industrial robots -- hardware that's powerful, affordable, and designed to scale. We're the largest U.S. industrial robotics company by robots shipped, and our robots are showing up on factory floors everywhere from independent mac",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161607-applications-engineering-manager-west-coast",
+   "url": "https://jobicy.com/jobs/161607-applications-engineering-manager-west-coast"
+  },
+  {
+   "id": "sy-9a9a6d8742ba2d621ad3",
+   "tags": [],
+   "title": "Finance & Strategy Manager - Hopper",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About the Role As a Finance & Strategy Manager at Hopper, you will be a finance partner to business leaders across the company, helping them understand performance, evaluate opportunities and make better decisions. You will build the models behind our forecasts, partnerships and strategic plans, lea",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161608-finance-strategy-manager",
+   "url": "https://jobicy.com/jobs/161608-finance-strategy-manager"
+  },
+  {
+   "id": "sy-10ad8831cc90a451cbcd",
+   "tags": [
+    "it"
+   ],
+   "title": "Forward Deployed Engineer - Nearform",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "This is a full-time, permanent opportunity for candidates based in Italy. This position also requires frequent travel to client sites within Europe, with travel expenses covered by the company. About Nearform Nearform is an independent team of data & AI experts, engineers, and designers who build in",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161642-forward-deployed-engineer-10",
+   "url": "https://jobicy.com/jobs/161642-forward-deployed-engineer-10"
+  },
+  {
+   "id": "sy-15158a98e7b7249f5e0b",
+   "tags": [
+    "it"
+   ],
+   "title": "Enterprise Account Executive, Netherlands - Horizon3.ai",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organisations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161643-enterprise-account-executive-netherlands-2",
+   "url": "https://jobicy.com/jobs/161643-enterprise-account-executive-netherlands-2"
+  },
+  {
+   "id": "sy-76c89fd4325d14b7cf1a",
+   "tags": [
+    "energy",
+    "it"
+   ],
+   "title": "Regional Sales Director - EMEA - Energy Exemplar",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About Energy Exemplar In an era where the world is rapidly advancing towards a cleaner future through decarbonization, Energy Exemplar’s mission lies in ‘Empowering Transformative Energy Decisions’. Founded in 1999 in Adelaide, Australia, our award-winning software portfolio encompassing the modelin",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/161644-regional-sales-director-emea",
+   "url": "https://jobicy.com/jobs/161644-regional-sales-director-emea"
+  },
   {
    "id": "sy-cc83d778725ece51d21b",
    "tags": [
@@ -29692,581 +30267,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/growthside/pflichtpraktikum-ma-growth-frankfurt-am-main-327203",
    "url": "https://www.arbeitnow.com/jobs/companies/growthside/pflichtpraktikum-ma-growth-frankfurt-am-main-327203"
-  },
-  {
-   "id": "sy-b32762f68b6c9a8ddf87",
-   "tags": [],
-   "title": "(Senior) Performance Marketing Manager (m/w/d) - Lovebetter Gesellschaft für männliche Sexualität mbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Jobbeschreibung Über Erektionsprobleme und vorzeitigen Samenerguss spricht kaum ein Mann offen, deshalb suchen viele lange allein nach einer Lösung. Lovebetter hat mit seinen Online-Coachings schon tausende Kunden begleitet, profitabel und ohne Investor:innen. Als (Senior) Performance Marketing Mana",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lovebetter-gesellschaft-fur-mannliche-sexualitat-mbh/senior-performance-marketing-manager-berlin-345863",
-   "url": "https://www.arbeitnow.com/jobs/companies/lovebetter-gesellschaft-fur-mannliche-sexualitat-mbh/senior-performance-marketing-manager-berlin-345863"
-  },
-  {
-   "id": "sy-dbc01dbe89bad593078b",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Infrastructure Engineer Datacenter (m/w/d) - Mandl. Executives & Experts",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Ihre neue Herausforderung Sie möchten nicht nur bestehende IT-Infrastrukturen betreuen, sondern deren Weiterentwicklung aktiv mitgestalten? In dieser Position übernehmen Sie Verantwortung für den zuverlässigen Betrieb moderner Rechenzentrums- und Systemlandschaften. Neben der Sicherstellung eines st",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mandl-executives-experts/infrastructure-engineer-datacenter-ulm-345526",
-   "url": "https://www.arbeitnow.com/jobs/companies/mandl-executives-experts/infrastructure-engineer-datacenter-ulm-345526"
-  },
-  {
-   "id": "sy-769402645fb3ae8c890a",
-   "tags": [],
-   "title": "Audio Data Specialist (Recording & Labelling) - ai-coustics",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Voice is becoming the primary interface for technology. For the first time in history, we can use natural language to control and interact with our devices, services, and applications, and we're only at the beginning of the adoption of Voice and Physical AI across industries. Current voice interacti",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ai-coustics/audio-data-specialist-recording-labelling-berlin-337880",
-   "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/audio-data-specialist-recording-labelling-berlin-337880"
-  },
-  {
-   "id": "sy-1c4efaefb74fa59655e7",
-   "tags": [
-    "it"
-   ],
-   "title": "Kundenorientierter 1st-Level-Support & Anwendertrainer (m/w/d) für unsere Juwelier-Software - SelectLine Group",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Die Clarity & Success Software GmbH gehört zur SelectLine Group. Wir entwickeln Software für den Juwelier- und Uhrenfachhandel. Sie deckt Warenwirtschaft, Kasse, Reparaturannahme und Auswertungen ab. Für unseren Support suchen wir jemanden, der nicht nur Tickets löst, sondern unsere Kunden in ihrem ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/selectline-group/kundenorientierter-1st-level-support-anwendertrainer-fur-unsere-juwelier-software-oberhausen-411378",
-   "url": "https://www.arbeitnow.com/jobs/companies/selectline-group/kundenorientierter-1st-level-support-anwendertrainer-fur-unsere-juwelier-software-oberhausen-411378"
-  },
-  {
-   "id": "sy-1e4725a9d5f0032fe668",
-   "tags": [],
-   "title": "Senior Avionics Engineer EASA B2 (Français/Deutsche) - OnTarget Communications",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Français Suisse | Opportunité Permanente | Temps Plein | Aide à la Relocalisation Là où l'expertise technique rencontre l'excellence aéronautique Derrière chaque vol fiable se trouve un spécialiste avionique capable de diagnostiquer l'imprévisible, de résoudre des problématiques techniques complexes",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ontarget-communications/senior-avionics-engineer-easa-b2-francais-deutsche-berlin-117593",
-   "url": "https://www.arbeitnow.com/jobs/companies/ontarget-communications/senior-avionics-engineer-easa-b2-francais-deutsche-berlin-117593"
-  },
-  {
-   "id": "sy-706f38d4654708667f3f",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Founding Customer Success Manager (m/w/d) | Start ASAP - Draxon GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Munich | Full-time, permanent | Customer Success & GTM | Early career | Start ASAP | Fluent German & English Most ground crews still learn on the real aircraft, with real equipment and real risk. One mistake on the ramp can cost a life. We let them make that mistake in VR first. Built by the founder",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/draxon-gmbh/founding-customer-success-manager-start-asap-munich-241872",
-   "url": "https://www.arbeitnow.com/jobs/companies/draxon-gmbh/founding-customer-success-manager-start-asap-munich-241872"
-  },
-  {
-   "id": "sy-55a30b3b77f5ca79d61e",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Business Development Manager (m/w/d) | Start ASAP - Draxon GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Munich | Full-time, permanent | Business Development, Customer Success & GTM | Early career | Start ASAP | Fluent German & English Most ground crews still learn on the real aircraft, with real equipment and real risk. One mistake on the ramp can cost a life. We let them make that mistake in VR first",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/draxon-gmbh/business-development-manager-start-asap-munich-262000",
-   "url": "https://www.arbeitnow.com/jobs/companies/draxon-gmbh/business-development-manager-start-asap-munich-262000"
-  },
-  {
-   "id": "sy-46802250d95b670d3287",
-   "tags": [],
-   "title": "Personalsachbearbeiter:in (M/W/D) - mindline GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Hamburg · Teilzeit 20 Wochenstunden mindline ist ein Full-Service Institut für Marktforschung und Marketingberatung mit Sitz in Hamburg und weiteren Niederlassungen in Berlin und Nürnberg. Mit über 150 Mitarbeiter:innen zählt mindline zu den zehn größten Full-Service Marktforschungs-Anbietern in Deu",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mindline-gmbh/personalsachbearbeiterin-hamburg-419937",
-   "url": "https://www.arbeitnow.com/jobs/companies/mindline-gmbh/personalsachbearbeiterin-hamburg-419937"
-  },
-  {
-   "id": "sy-483331e3e7594edad2a8",
-   "tags": [
-    "energy",
-    "it"
-   ],
-   "title": "Werkstudent ISMS & Compliance (m/w/d) - Solarize",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Die Solarize Energy Solutions GmbH mit Büros in Berlin und Stuttgart revolutioniert die Energiewirtschaft mit innovativer Meter-to-Cash-Software . Wir ermöglichen es Energieunternehmen, innovative Produkte anzubieten, von denen sowohl die Kunden als auch die Energiewende profitieren. Ursprünglich f",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/solarize/werkstudent-isms-compliance-berlin-425728",
-   "url": "https://www.arbeitnow.com/jobs/companies/solarize/werkstudent-isms-compliance-berlin-425728"
-  },
-  {
-   "id": "sy-e71d5a11893e7e34af3c",
-   "tags": [
-    "machinery"
-   ],
-   "title": "KBS Maritime Diving Framework",
-   "entity": "KBS Maritime Ltd",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-08",
-   "deadline": "2027-01-15",
-   "summary": "KBS Maritime Ltd - KBS Maritime are looking for tender submissions from bidders for a newly created Framework Lot. Lot 5a Diving Install, Repair and Maintain (IRM) - Self Delivered This includes but is not limited to: Installation Works Repair and Maintenance Works Testing, Verification & Reporting ",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/a44225b4-5370-4433-84c2-f567c861c3a6",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/a44225b4-5370-4433-84c2-f567c861c3a6"
-  },
-  {
-   "id": "sy-9884c60b98aae72e3541",
-   "tags": [],
-   "title": "Nature Towns and Cities conference 2027",
-   "entity": "THE NATIONAL TRUST FOR PLACES OF HISTORIC INTEREST OR NATURAL BEAUTY",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-08",
-   "deadline": "2027-01-15",
-   "summary": "THE NATIONAL TRUST FOR PLACES OF HISTORIC INTEREST OR NATURAL BEAUTY - Nature Towns and Cities is a growing, UK wide coalition, united by a shared mission to create greener, healthier and more resilient urban places and for millions more people to have access to nature close to home, no matter where",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/d40d65bb-3523-4267-9b01-f4e28b846e6b",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/d40d65bb-3523-4267-9b01-f4e28b846e6b"
-  },
-  {
-   "id": "sy-144c7a1e1f44f0becc58",
-   "tags": [
-    "logistics",
-    "medical"
-   ],
-   "title": "Client Executive - Clarium",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Why Clarium? The healthcare industry overspends on its supply chain by over $25B each year, the result of fragmented data, inefficient workflows, and wasted supplies. Clarium is fixing that. Our AI-powered platform, Astra OS, gives hospitals end-to-end visibility into their supply chain operations, ",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-client-executive-clarium-1138717",
-   "url": "https://remoteok.com/remote-jobs/remote-client-executive-clarium-1138717"
-  },
-  {
-   "id": "sy-71547e6b0513c1cf70d3",
-   "tags": [],
-   "title": "Early Years Product Specialist - NECSWS",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Company Description Come join us and make a difference in the world! Discover more at www.necsws.comÂ NO AGENCIES PLEASE Role can be remote or Hybrid, Subject to LocationÂ Job Description As a Early Years Product Specialist, you will help shape and deliver digital products that support Early Years F",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-early-years-product-specialist-necsws-1138718",
-   "url": "https://remoteok.com/remote-jobs/remote-early-years-product-specialist-necsws-1138718"
-  },
-  {
-   "id": "sy-0b3ac44551edd329fe1d",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Engineering Manager - Platform Core *EU/UK remote* (m/f/d) - Pliant",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "ABOUT US Pliant is a modular B2B payments platform combining commercial card issuing, payment accounts, FX and spend management for businesses and AI agents. Businesses across travel, e-commerce, insurance and AI-native technology use Pliant to manage complex payment workflows, while fintechs, softw",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168044-engineering-manager-platform-core-eu-uk-remote-m-f-d",
-   "url": "https://jobicy.com/jobs/168044-engineering-manager-platform-core-eu-uk-remote-m-f-d"
-  },
-  {
-   "id": "sy-179975bfd11e64113089",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Staff Site Reliability Engineer, FinOps - Sumo Logic",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Staff SRE, FinOps *** 100% Remote — Costa Rica (optional office access in San José) Sumo Logic's FinOps team makes every dollar of cloud and AI spend visible, attributable and optimizable. As a Staff SRE, you'll apply SRE principles (measurement, observability, automation and accountability) to FinO",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168045-staff-site-reliability-engineer-finops",
-   "url": "https://jobicy.com/jobs/168045-staff-site-reliability-engineer-finops"
-  },
-  {
-   "id": "sy-38d8ae95c78d5fd90d31",
-   "tags": [
-    "energy"
-   ],
-   "title": "Director, Solution Sales Engineering, Asia region (Malaysia) - Parallel Wireless",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Parallel Wireless is reimagining mobile networks with innovative, energy-efficient Open RAN solutions. Join us as we lead the future of telecommunications, driving innovation through green and sustainable networks. Learn more about our mission, vision and values. We are looking for a Solution Sales ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168046-director-solution-sales-engineering-asia-region-malaysia",
-   "url": "https://jobicy.com/jobs/168046-director-solution-sales-engineering-asia-region-malaysia"
-  },
-  {
-   "id": "sy-fe6ca769d187603d243c",
-   "tags": [],
-   "title": "Customer Experience Manager (Education Adoption & Engagement) - Everway",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway, we change that by creating technology that helps everyone understand and be understood. By understanding and addressing the unique needs of each individual, we're cr",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168047-customer-experience-manager-education-adoption-engagement",
-   "url": "https://jobicy.com/jobs/168047-customer-experience-manager-education-adoption-engagement"
-  },
-  {
-   "id": "sy-5ef78d82e79769b0bfb0",
-   "tags": [
-    "construction"
-   ],
-   "title": "Enterprise KYB Manager - Airtm",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "About Us Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive. The problem is clear: in emerging markets, accessi",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168048-enterprise-kyb-manager",
-   "url": "https://jobicy.com/jobs/168048-enterprise-kyb-manager"
-  },
-  {
-   "id": "sy-0836bf2eff87689f5a57",
-   "tags": [
-    "it"
-   ],
-   "title": "Community & Events Specialist - Foundry for Good",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Be Part of a Mission-Driven Team At Foundry for Good, we don’t just build businesses—we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizations with innovative software, impactful marketing strategies, and tools that emp",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168049-community-events-specialist",
-   "url": "https://jobicy.com/jobs/168049-community-events-specialist"
-  },
-  {
-   "id": "sy-7f34f2ecb34a70c9c64a",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Payment Program Manager – Card Issuing (m/f/d) - Pliant",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "ABOUT US Pliant is a modular B2B payments platform combining commercial card issuing, payment accounts, FX and spend management for businesses and AI agents. Businesses across travel, e-commerce, insurance and AI-native technology use Pliant to manage complex payment workflows, while fintechs, softw",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168050-payment-program-manager-card-issuing-m-f-d",
-   "url": "https://jobicy.com/jobs/168050-payment-program-manager-card-issuing-m-f-d"
-  },
-  {
-   "id": "sy-e081e575610e2b91979f",
-   "tags": [
-    "energy"
-   ],
-   "title": "Director, Solution Sales Engineering, Asia region (Philippines) - Parallel Wireless",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Parallel Wireless is reimagining mobile networks with innovative, energy-efficient Open RAN solutions. Join us as we lead the future of telecommunications, driving innovation through green and sustainable networks. Learn more about our mission, vision and values. We are looking for a Solution Sales ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168051-director-solution-sales-engineering-asia-region-philippines",
-   "url": "https://jobicy.com/jobs/168051-director-solution-sales-engineering-asia-region-philippines"
-  },
-  {
-   "id": "sy-f2903007a41d77f9f1d3",
-   "tags": [],
-   "title": "Customer Experience Manager (Renewals) - Everway",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway, we change that by creating technology that helps everyone understand and be understood. By understanding and addressing the unique needs of each individual, we're cr",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168052-customer-experience-manager-renewals",
-   "url": "https://jobicy.com/jobs/168052-customer-experience-manager-renewals"
-  },
-  {
-   "id": "sy-b60506b11dbb42a6fc78",
-   "tags": [
-    "it"
-   ],
-   "title": "Video Editor - Foundry for Good",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Be Part of a Mission-Driven Team At Foundry for Good, we don’t just build businesses—we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizations with innovative software, impactful marketing strategies, and tools that emp",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168053-video-editor-4",
-   "url": "https://jobicy.com/jobs/168053-video-editor-4"
-  },
-  {
-   "id": "sy-71e8748b481b7cb17cc7",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Head of Product - Growth *EU/UK remote*(m/f/d) - Pliant",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "ABOUT US Pliant is a modular B2B payments platform combining commercial card issuing, payment accounts, FX and spend management for businesses and AI agents. Businesses across travel, e-commerce, insurance and AI-native technology use Pliant to manage complex payment workflows, while fintechs, softw",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168054-head-of-product-growth-eu-uk-remote-m-f-d",
-   "url": "https://jobicy.com/jobs/168054-head-of-product-growth-eu-uk-remote-m-f-d"
-  },
-  {
-   "id": "sy-47f279b23e5c8ad763c9",
-   "tags": [
-    "energy"
-   ],
-   "title": "Director, Solution Sales Engineering, Asia region (Singapore) - Parallel Wireless",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Parallel Wireless is reimagining mobile networks with innovative, energy-efficient Open RAN solutions. Join us as we lead the future of telecommunications, driving innovation through green and sustainable networks. Learn more about our mission, vision and values. We are looking for a Solution Sales ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168055-director-solution-sales-engineering-asia-region-singapore",
-   "url": "https://jobicy.com/jobs/168055-director-solution-sales-engineering-asia-region-singapore"
-  },
-  {
-   "id": "sy-69438542be9004082af2",
-   "tags": [],
-   "title": "Data Analyst - Everway",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway, we change that by creating technology that helps everyone understand and be understood. By understanding and addressing the unique needs of each individual, we're cr",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168056-data-analyst-5",
-   "url": "https://jobicy.com/jobs/168056-data-analyst-5"
-  },
-  {
-   "id": "sy-569256fd4f8ab3f6a7b7",
-   "tags": [
-    "it"
-   ],
-   "title": "QA Automation & DevOps Specialist - Foundry for Good",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Be Part of a Mission-Driven Team At Foundry for Good, we don’t just build businesses—we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizations with innovative software, impactful marketing strategies, and tools that emp",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist",
-   "url": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist"
-  },
-  {
-   "id": "sy-83a3d44ee6e0ae07ee1e",
-   "tags": [
-    "energy"
-   ],
-   "title": "Director, Solution Sales Engineering, Pacific region (New Zealand) - Parallel Wireless",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Parallel Wireless is reimagining mobile networks with innovative, energy-efficient Open RAN solutions. Join us as we lead the future of telecommunications, driving innovation through green and sustainable networks. Learn more about our mission, vision and values. We are looking for a Solution Sales ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168058-director-solution-sales-engineering-pacific-region-new-zealand",
-   "url": "https://jobicy.com/jobs/168058-director-solution-sales-engineering-pacific-region-new-zealand"
-  },
-  {
-   "id": "sy-22cd61abd55a7c79da8a",
-   "tags": [],
-   "title": "Director, Data Engineering - Everway",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway, we change that by creating technology that helps everyone understand and be understood. By understanding and addressing the unique needs of each individual, we're cr",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168059-director-data-engineering",
-   "url": "https://jobicy.com/jobs/168059-director-data-engineering"
-  },
-  {
-   "id": "sy-06eba3bffdc62d217e7a",
-   "tags": [
-    "it"
-   ],
-   "title": "Graphic Designer (In-House) - Foundry for Good",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Be Part of a Mission-Driven Team At Foundry for Good, we don’t just build businesses—we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizations with innovative software, impactful marketing strategies, and tools that emp",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168060-graphic-designer-in-house",
-   "url": "https://jobicy.com/jobs/168060-graphic-designer-in-house"
-  },
-  {
-   "id": "sy-e671bfd5f4bc9686a8ce",
-   "tags": [
-    "energy"
-   ],
-   "title": "Sales Director/ Customer Executive - South East Asia - Parallel Wireless",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Parallel Wireless is reimagining mobile networks with innovative, energy-efficient Open RAN solutions. Join us as we lead the future of telecommunications, driving innovation through green and sustainable networks. Learn more about our mission, vision and values. We are looking for a Sales Director/",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168061-sales-director-customer-executive-south-east-asia",
-   "url": "https://jobicy.com/jobs/168061-sales-director-customer-executive-south-east-asia"
-  },
-  {
-   "id": "sy-08b9b9c1bc09daf5c7b4",
-   "tags": [],
-   "title": "People Systems Specialist (12 Month, FTC) - Everway",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway, we change that by creating technology that helps everyone understand and be understood. By understanding and addressing the unique needs of each individual, we're cr",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168062-people-systems-specialist-12-month-ftc",
-   "url": "https://jobicy.com/jobs/168062-people-systems-specialist-12-month-ftc"
-  },
-  {
-   "id": "sy-8b6534363e7ab14c08d2",
-   "tags": [
-    "it"
-   ],
-   "title": "AI-Enabled Copywriter (In-House) - Foundry for Good",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Be Part of a Mission-Driven Team At Foundry for Good, we don’t just build businesses—we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizations with innovative software, impactful marketing strategies, and tools that emp",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168063-ai-enabled-copywriter-in-house",
-   "url": "https://jobicy.com/jobs/168063-ai-enabled-copywriter-in-house"
-  },
-  {
-   "id": "sy-0316e811f80aeddb75b9",
-   "tags": [],
-   "title": "Senior Data Analyst - Everway",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway, we change that by creating technology that helps everyone understand and be understood. By understanding and addressing the unique needs of each individual, we're cr",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168064-senior-data-analyst-7",
-   "url": "https://jobicy.com/jobs/168064-senior-data-analyst-7"
-  },
-  {
-   "id": "sy-01bca5ac73366517ded7",
-   "tags": [
-    "it"
-   ],
-   "title": "Product Designer - Foundry for Good",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Be Part of a Mission-Driven Team At Foundry for Good, we don’t just build businesses—we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizations with innovative software, impactful marketing strategies, and tools that emp",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168065-product-designer-9",
-   "url": "https://jobicy.com/jobs/168065-product-designer-9"
-  },
-  {
-   "id": "sy-d58dc1ad6ddedc70e9c4",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Salesforce Administrator (Service Cloud) - Everway",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway, we change that by creating technology that helps everyone understand and be understood. By understanding and addressing the unique needs of each individual, we're cr",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168066-senior-salesforce-administrator-service-cloud",
-   "url": "https://jobicy.com/jobs/168066-senior-salesforce-administrator-service-cloud"
-  },
-  {
-   "id": "sy-807e01b11f38b757c418",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior SEO & GEO Strategist (Subject Matter Expert) - Foundry for Good",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Be Part of a Mission-Driven Team At Foundry for Good, we don’t just build businesses—we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizations with innovative software, impactful marketing strategies, and tools that emp",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168067-senior-seo-geo-strategist-subject-matter-expert",
-   "url": "https://jobicy.com/jobs/168067-senior-seo-geo-strategist-subject-matter-expert"
   }
  ]
 }
