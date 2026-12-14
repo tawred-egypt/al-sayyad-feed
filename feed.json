@@ -1,7 +1,46 @@
 {
- "generatedAt": "2026-12-14T00:00:49.982Z",
+ "generatedAt": "2026-12-14T01:40:34.823Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-3e6687558a1d87f985d0",
+   "title": "Senior Technical Program Manager, CDP & Coinbase for Agents - Coinbase",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-technical-program-manager-cdp-coinbase-for-agents-coinbase-1138903",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-technical-program-manager-cdp-coinbase-for-agents-coinbase-1138903"
+  },
+  {
+   "id": "sy-34a2e7e8c09f61a392c9",
+   "title": "Senior IT Systems Engineer - Pantheon Systems, Inc",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "About Pantheon Pantheon brings together exceptional builders who take ownership, drive meaningful impact, and shape whatâs next for the web. We help professionals create, run, and evolve the sites that matter across teams and frameworks through our WebOps operating model. Our governed platform is ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904"
+  },
+  {
+   "id": "sy-d2d34e860dccf576a09d",
+   "title": "Associate Mainframe Systems Programmer - Network - Ensono",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-13",
+   "deadline": "",
+   "summary": "The Associate Mainframe Systems Programmer helps to plan, install, test, administer, maintain, updates and implement VTAM, TCPIP, FTP, SFTP, TLS, CA/Spool, LRS VPS/DRS, InfoPrint, JQP, XPTR, Connect : Direct, XCOM, Enterprise Extender, Session Manager and mainframe network related software. Diagnose",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-associate-mainframe-systems-programmer-network-ensono-1138906",
+   "url": "https://remoteok.com/remote-jobs/remote-associate-mainframe-systems-programmer-network-ensono-1138906"
+  },
   {
    "id": "sy-c97ecdc80ca67429db50",
    "title": "Entretien du parc et des espaces verts du parking du château de Chavaniac-Lafayette",
@@ -25962,45 +26001,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kollektiv-k-gmbh/social-media-manager-content-creation-video-in-teilzeit-ca-15h-pro-woche-berlin-296806",
    "url": "https://www.arbeitnow.com/jobs/companies/kollektiv-k-gmbh/social-media-manager-content-creation-video-in-teilzeit-ca-15h-pro-woche-berlin-296806"
-  },
-  {
-   "id": "sy-df848d7791b17498ee63",
-   "title": "Founder's Associate - alago",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Intro Die Bauindustrie verliert jährlich 1,6 Billionen USD durch Ineffizienzen. Einer der Hauptgründe: Dieselben Fehler wiederholen sich immer wieder , weil entscheidende Informationen noch immer in Papierdokumenten und unstrukturierten Dateien verborgen sind. Genau hier setzt alago an. Wir sind ein",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/alago/founders-associate-munich-310249",
-   "url": "https://www.arbeitnow.com/jobs/companies/alago/founders-associate-munich-310249"
-  },
-  {
-   "id": "sy-0d1e5e054d3fe9ad373b",
-   "title": "Founding Customer Experience Engineer (m/w/d) - alago",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Intro Die Bauindustrie verliert jährlich 1,6 Billionen USD durch Ineffizienzen. Einer der Hauptgründe: Dieselben Fehler wiederholen sich immer wieder , weil entscheidende Informationen noch immer in Papierdokumenten und unstrukturierten Dateien verborgen sind. Genau hier setzt alago an. Wir sind ein",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/alago/founding-customer-experience-engineer-munich-60084",
-   "url": "https://www.arbeitnow.com/jobs/companies/alago/founding-customer-experience-engineer-munich-60084"
-  },
-  {
-   "id": "sy-0622d00fa03c6062eaa0",
-   "title": "Quantum Sensing Engineer (NV Centers) (f/m/d) - Quantumdiamonds",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "The role You’ll take technical ownership of the sensing core of our widefield Quantum Diamond Microscope, around one central question: how do we get more performance out of the NV sensing system? You work across the full sensing chain, from the diamond sensor and laser excitation through microwave s",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/quantum-sensing-engineer-nv-centers-munich-466027",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/quantum-sensing-engineer-nv-centers-munich-466027"
   }
  ]
 }
