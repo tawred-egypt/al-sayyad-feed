@@ -1,7 +1,72 @@
 {
- "generatedAt": "2026-12-14T03:40:46.190Z",
+ "generatedAt": "2026-12-14T05:52:02.928Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-828e9fb5faa15c34c5bd",
+   "title": "Enterprise Account Executive - Turkish Speaking - Elliptic",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-14",
+   "deadline": "",
+   "summary": "Ready to Take on a New Challenge in Enterprise Sales? Are you a driven, energetic sales professional looking for your next big adventure? Do you thrive on taking ownership, unlocking strategic accounts, and closing complex, high-value deals in a fast-paced environment? Are you excited by cutting-edg",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/elliptic/enterprise-account-executive-turkish-speaking-frankfurt-297097",
+   "url": "https://www.arbeitnow.com/jobs/companies/elliptic/enterprise-account-executive-turkish-speaking-frankfurt-297097"
+  },
+  {
+   "id": "sy-e1cddc3e3efdbec5ef3e",
+   "title": "Senior Data Analyst, Product - Getyourguide",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-14",
+   "deadline": "",
+   "summary": "Change the way the world travels Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it’s all powered by our commitment to make every single journey extraordinary - including yours. Read",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/getyourguide/senior-data-analyst-product-berlin-372676",
+   "url": "https://www.arbeitnow.com/jobs/companies/getyourguide/senior-data-analyst-product-berlin-372676"
+  },
+  {
+   "id": "sy-d4b0df8df69f27c4bdc0",
+   "title": "Senior Consulting Engineer - mongodb",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-14",
+   "deadline": "",
+   "summary": "<h3>The team</h3> <p>MongoDB's Application Modernization Platform (AMP) organization is the front door of our modernization business. In our Data Migration practice we move production data - safely, repeatably, at enterprise scale - from relational estates (Oracle, SQL Server, PostgreSQL, MySQL) and",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mongodb/senior-consulting-engineer-356374",
+   "url": "https://www.arbeitnow.com/jobs/companies/mongodb/senior-consulting-engineer-356374"
+  },
+  {
+   "id": "sy-cfc2d309b5c48d365a66",
+   "title": "Solutions Architect - mongodb",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-14",
+   "deadline": "",
+   "summary": "<p>We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs of our customers.</p> <p>MongoDB Pre-Sales Solution Architects are responsible for guiding our customers an",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mongodb/solutions-architect-214324",
+   "url": "https://www.arbeitnow.com/jobs/companies/mongodb/solutions-architect-214324"
+  },
+  {
+   "id": "sy-e67b0e5739f13985cb1d",
+   "title": "Solutions Architect - mongodb",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-14",
+   "deadline": "",
+   "summary": "<p>We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs of our customers.</p> <p>MongoDB Pre-Sales Solution Architects are responsible for guiding our customers an",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mongodb/solutions-architect-271716",
+   "url": "https://www.arbeitnow.com/jobs/companies/mongodb/solutions-architect-271716"
+  },
   {
    "id": "sy-39774396c5e85025b3bb",
    "title": "Staff Backend Engineer, Unified Search and Query API - GitLab",
@@ -25936,71 +26001,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105418",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105418"
-  },
-  {
-   "id": "sy-f2b841b609d46ba83efd",
-   "title": "Partner Account Executive SMB North America Region India - JumpCloud",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "All roles at JumpCloudÂ® are Remote unless otherwise specified in the Job Description. About JumpCloudÂ® JumpCloudÂ® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, sec",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-partner-account-executive-smb-north-america-region-india-jumpcloud-1138733",
-   "url": "https://remoteok.com/remote-jobs/remote-partner-account-executive-smb-north-america-region-india-jumpcloud-1138733"
-  },
-  {
-   "id": "sy-45c43cfa0824ecb17642",
-   "title": "Technical Support Expert 2 - Twilio",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Who we areÂ At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first wo",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
-   "url": "https://remoteok.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732"
-  },
-  {
-   "id": "sy-9b6b6586dbc6cf95b0d8",
-   "title": "Assistant Store Manager/in (m/w/d) - Nhas City Chicken (1993)",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Du möchtest nicht einfach einen Store leiten, sondern aktiv eine Marke mitgestalten? Als Store Manager/in bei Nhas City Chicken führst du dein Team, organisierst den täglichen Betrieb und sorgst dafür, dass unsere Gäste jeden Tag das bestmögliche Erlebnis haben. Werde Teil eines wachsenden Unternehm",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nhas-city-chicken-1993/assistant-store-manager-in-cologne-114235",
-   "url": "https://www.arbeitnow.com/jobs/companies/nhas-city-chicken-1993/assistant-store-manager-in-cologne-114235"
-  },
-  {
-   "id": "sy-bf27a963da91033b49d4",
-   "title": "Customer Support Specialist (w/m/d) - Kizuna Personalberatung GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "Für unseren Kunden, ein innovatives Unternehmen im Raum Stuttgart, suchen wir im Rahmen der Personalvermittlung eine engagierte Persönlichkeit als Customer Support Specialist mit Englischkenntnissen (w/m/d). Ihre Aufgaben Sie sind die zentrale Anlaufstelle für eingehende Kundenanliegen über verschie",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kizuna-personalberatung-gmbh/customer-support-specialist-stuttgart-139685",
-   "url": "https://www.arbeitnow.com/jobs/companies/kizuna-personalberatung-gmbh/customer-support-specialist-stuttgart-139685"
-  },
-  {
-   "id": "sy-dfdd212e1b3c6278d3b2",
-   "title": "Senior Product Manager (gn) @ Growth-Stage PropTech-Fintech Venture, Berlin (hybrid) - atlantic.vc",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "This is an Atlantic portfolio company. https://www.getmomo.de About the Venture Getmomo is a Berlin fintech building AI-centric banking infrastructure for property management. Our platform covers deposit, rent and condominium accounts, virtual accounts across multiple partner banks, an open connecti",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/atlanticvc/senior-product-manager-gn-at-growth-stage-proptech-fintech-venture-berlin-hybrid-269962",
-   "url": "https://www.arbeitnow.com/jobs/companies/atlanticvc/senior-product-manager-gn-at-growth-stage-proptech-fintech-venture-berlin-hybrid-269962"
   }
  ]
 }
