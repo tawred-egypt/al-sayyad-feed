@@ -1,7 +1,46 @@
 {
- "generatedAt": "2026-12-15T01:38:27.515Z",
+ "generatedAt": "2026-12-15T03:41:28.563Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-1d670df658b991cc72fd",
+   "title": "Senior/Staff Engineer - Agent Shield - Twilio",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-14",
+   "deadline": "",
+   "summary": "Who we areÂ At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first wo",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915"
+  },
+  {
+   "id": "sy-e29f659e47e4ff3cb80d",
+   "title": "Forward Deployed Engineer Data (m/f/d) - Zoi",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "YOUR BRILLIANT FUTURE IN TECH IS NOW Welcome to the world of Zoi! We transform manufacturing and retail enterprises through AI-first strategies that deliver measurable business value. We don't just advise: we implement, operate, and scale solutions that turn AI adoption into competitive advantage, W",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zoi/forward-deployed-engineer-data-berlin-480116",
+   "url": "https://www.arbeitnow.com/jobs/companies/zoi/forward-deployed-engineer-data-berlin-480116"
+  },
+  {
+   "id": "sy-220462883576c994363b",
+   "title": "Consulting Architect - Security (EMEA / Public Sector eligible ) - Elastic",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p>Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/elastic/consulting-architect-security-emea-public-sector-eligible-17238",
+   "url": "https://www.arbeitnow.com/jobs/companies/elastic/consulting-architect-security-emea-public-sector-eligible-17238"
+  },
   {
    "id": "sy-0b3ed865ec8f45394a70",
    "title": "TRAVAUX DE RESTRUCTURATION ET EXTENSION ECOLE MATERNELLE DE LA PROFONDINE",
@@ -25962,45 +26001,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105378",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105378"
-  },
-  {
-   "id": "sy-e35171a545847fb787e2",
-   "title": "INFOGERANCE DES SYSTÈMES D'INFORMATION",
-   "entity": "ETBT du Château de Versailles",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-30",
-   "deadline": "2026-12-18",
-   "summary": "ETBT du Château de Versailles - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105386",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105386"
-  },
-  {
-   "id": "sy-59d4fa8865f575d7891a",
-   "title": "2026.06 Réhabilitation de la piscine Ariel Mignard à Bellot (77510)",
-   "entity": "Communauté de Communes des 2 Morin",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-30",
-   "deadline": "2026-12-21",
-   "summary": "Communauté de Communes des 2 Morin - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105969",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105969"
-  },
-  {
-   "id": "sy-1968ebcfa437cff80921",
-   "title": "Travaux de restauration de l'Ehn à Blaesheim",
-   "entity": "Eurométropole de Strasbourg",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-10-30",
-   "deadline": "2026-12-15",
-   "summary": "Eurométropole de Strasbourg - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105664",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105664"
   }
  ]
 }
