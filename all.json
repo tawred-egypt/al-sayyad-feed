@@ -1,7 +1,252 @@
 {
- "generatedAt": "2026-12-16T08:57:27.620Z",
+ "generatedAt": "2026-12-16T09:54:10.691Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-e960a2e2e9c0dce05ea8",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Senior Applied Research Scientist â Computational Geometry and Meshing - NVIDIA",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "Industrial simulation depends on turning product and device geometry into valid, efficient discretizations. This role will advance computational geometry, meshing, simulation-ready representations, and AI-native algorithms for NVIDIA GPU platforms. We are looking for an applied researcher who can bu",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992"
+  },
+  {
+   "id": "sy-0519cbc62c49a51e8e30",
+   "tags": [
+    "it"
+   ],
+   "title": "Talent Acquisition Consultant - BrowserStack",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "Who are we and what do we do? BrowserStack is the world's leading software testing platform powering over two million tests every day across 22 global data centers. BrowserStack's products help developers build bug-free software for the 5 billion internet users accessing websites and mobile applicat",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-talent-acquisition-consultant-browserstack-1138994",
+   "url": "https://remoteok.com/remote-jobs/remote-talent-acquisition-consultant-browserstack-1138994"
+  },
+  {
+   "id": "sy-ffef6496af0e473c53fd",
+   "tags": [],
+   "title": "Licensed Insurance Agent, Customer Experience - Matic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "The Importance of this Role As a licensed specialist on Matic’s Customer Experience team, you own one part of the customer journey and see it through from start to finish. Based on your experience and interests, you’ll join one of four specialist teams: Onboarding: help new customers start strong by",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169267-licensed-insurance-agent-customer-experience",
+   "url": "https://jobicy.com/jobs/169267-licensed-insurance-agent-customer-experience"
+  },
+  {
+   "id": "sy-9970f99c3d7523fdc035",
+   "tags": [],
+   "title": "Principal Sales Compensation & Strategy Manager - Cloudflare, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169268-principal-sales-compensation-strategy-manager",
+   "url": "https://jobicy.com/jobs/169268-principal-sales-compensation-strategy-manager"
+  },
+  {
+   "id": "sy-e27305eab18db919054a",
+   "tags": [],
+   "title": "Director, Customer Operations - Demandbase, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Introduction to Demandbase: Demandbase is the only pipeline AI platform that empowers GTM teams to automate growth at scale. With a unified view of data, insights, actions, and outcomes, B2B enterprises can seamlessly align and execute their account-based GTM strategies with confidence. Thousands of",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169269-director-customer-operations",
+   "url": "https://jobicy.com/jobs/169269-director-customer-operations"
+  },
+  {
+   "id": "sy-49a82f6e6a7f9c60cc4f",
+   "tags": [
+    "energy",
+    "it"
+   ],
+   "title": "Energy Market Analyst (Support) - Energy Exemplar",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "About Energy Exemplar In an era where the world is rapidly advancing towards a cleaner future through decarbonization, Energy Exemplar’s mission lies in ‘Empowering Transformative Energy Decisions’. Founded in 1999 in Adelaide, Australia, our award-winning software portfolio encompassing the modelin",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169272-energy-market-analyst-support",
+   "url": "https://jobicy.com/jobs/169272-energy-market-analyst-support"
+  },
+  {
+   "id": "sy-ce923ac3986cb886d946",
+   "tags": [
+    "it"
+   ],
+   "title": "Client Experience Manager, Payment Integrity - Rialtic, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Rialtic is an enterprise software platform empowering health insurers and healthcare providers to run their most critical business functions. Founded in 2020 and backed by leading investors including Oak HC/FT, F-Prime Capital, Health Velocity Capital and Noro-Moseley Partners, Rialtic's best-in-cla",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169273-client-experience-manager-payment-integrity",
+   "url": "https://jobicy.com/jobs/169273-client-experience-manager-payment-integrity"
+  },
+  {
+   "id": "sy-c986f552f3ccbae89cf0",
+   "tags": [
+    "construction"
+   ],
+   "title": "Lead Engineer, Dev Ops - WWE 2K - Visual Concepts",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "At Visual Concepts, we believe great games are made by diverse and empowered teams with a shared passion for play. As one of the world’s top game development studios, we have shipped over 100 multi-sku titles to critical acclaim and commercial success. Our teams are independent and entrepreneurial. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169275-lead-engineer-dev-ops-wwe-2k",
+   "url": "https://jobicy.com/jobs/169275-lead-engineer-dev-ops-wwe-2k"
+  },
+  {
+   "id": "sy-cd995bc05b50ad812deb",
+   "tags": [
+    "energy"
+   ],
+   "title": "Commercial Operations Manager - Skillsoft",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "At Skillsoft, we believe skills fuel growth. Our mission is to empower every organization and every learner to turn constant change into continuous growth. As part of the team, your skills will help organizations understand what skills they have, what they need next, and how to apply them in ways th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169276-commercial-operations-manager",
+   "url": "https://jobicy.com/jobs/169276-commercial-operations-manager"
+  },
+  {
+   "id": "sy-1f471b52bd3bf166a72e",
+   "tags": [],
+   "title": "Internal Communications, Senior Manager - Demandbase, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Introduction to Demandbase: Demandbase is the only pipeline AI platform that empowers GTM teams to automate growth at scale. With a unified view of data, insights, actions, and outcomes, B2B enterprises can seamlessly align and execute their account-based GTM strategies with confidence. Thousands of",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169278-internal-communications-senior-manager",
+   "url": "https://jobicy.com/jobs/169278-internal-communications-senior-manager"
+  },
+  {
+   "id": "sy-aace32293ccf1a88d1b4",
+   "tags": [
+    "energy",
+    "it"
+   ],
+   "title": "Senior Energy Market Analyst - Energy Exemplar",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "About Energy Exemplar In an era where the world is rapidly advancing towards a cleaner future through decarbonization, Energy Exemplar’s mission lies in ‘Empowering Transformative Energy Decisions’. Founded in 1999 in Adelaide, Australia, our award-winning software portfolio encompassing the modelin",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169280-senior-energy-market-analyst-2",
+   "url": "https://jobicy.com/jobs/169280-senior-energy-market-analyst-2"
+  },
+  {
+   "id": "sy-a6292be4f60290c2ecf0",
+   "tags": [
+    "energy",
+    "it"
+   ],
+   "title": "Senior Engineer, Scientific Software and Developer Platform, Modeling and Simulation - Kairos Power",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Company Overview Kairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the environment. This goal will be accomplished through",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169281-senior-engineer-scientific-software-and-developer-platform-modeling-and-simulation",
+   "url": "https://jobicy.com/jobs/169281-senior-engineer-scientific-software-and-developer-platform-modeling-and-simulation"
+  },
+  {
+   "id": "sy-65dabda86d392332d0b1",
+   "tags": [
+    "medical"
+   ],
+   "title": "Manager/ Architect SAP Business Intelligence (m/w/d) im Application Management Support - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-architect-sap-business-intelligence-im-application-management-support-raunheim-298216",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-architect-sap-business-intelligence-im-application-management-support-raunheim-298216"
+  },
+  {
+   "id": "sy-cf214bdda24ea6c7b603",
+   "tags": [],
+   "title": "Immobilienverwalter (m/w/d) – Quereinstieg in die Softwareberatung & den Vertrieb (remote) - etg24 GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Zeit für einen Perspektivwechsel? Du kennst den Alltag einer Immobilienverwaltung und hast dir schon häufiger gedacht: Das muss doch einfacher, digitaler und effizienter gehen? Du möchtest der Immobilienbranche treu bleiben, dich aber beruflich weiterentwickeln und deine Erfahrungen künftig aus eine",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/etg24-gmbh/immobilienverwalter-quereinstieg-in-die-softwareberatung-den-vertrieb-remote-berlin-361741",
+   "url": "https://www.arbeitnow.com/jobs/companies/etg24-gmbh/immobilienverwalter-quereinstieg-in-die-softwareberatung-den-vertrieb-remote-berlin-361741"
+  },
+  {
+   "id": "sy-37fc1abff29c4ca638f1",
+   "tags": [],
+   "title": "Group Controller (m/w/d) - OPUS ONE Recruitment GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Unser Kunde ist ein in der Baustoffbranche angesiedeltes Unternehmen. Das Unternehmen entwickelt und produziert hochwertige Materialien und beliefert Kunden überregional und international. Mitarbeitende profitieren von einem langfristig orientierten Arbeitsumfeld, vielseitigen fachlichen Entwicklung",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/group-controller-rosenheim-403017",
+   "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/group-controller-rosenheim-403017"
+  },
+  {
+   "id": "sy-cd225071b379e4eb6259",
+   "tags": [],
+   "title": "Spezialist Baufinanzierungen (m/w/d) - OPUS ONE Recruitment GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Für unseren Kunden, ein führendes und internationales Finanzinstitut, suchen wir einen engagierten Bankkaufmann als Spezialist Baufinanzierungen (m/w/d) . Als Mitarbeiter bei unserem Kunden profitieren Sie von einer attraktiven Vergütung, flexiblen Arbeitszeiten, vielfältigen Karrierewegen und profe",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/spezialist-baufinanzierungen-munich-61714",
+   "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/spezialist-baufinanzierungen-munich-61714"
+  },
   {
    "id": "sy-748c5b9b4a69a30cbe41",
    "tags": [
@@ -30173,253 +30418,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/161058-director-industry-practice-lead-higher-education",
    "url": "https://jobicy.com/jobs/161058-director-industry-practice-lead-higher-education"
-  },
-  {
-   "id": "sy-31da3d54f9feab267b2b",
-   "tags": [
-    "construction"
-   ],
-   "title": "Customer Success Manager - Mom&#8217;s Meals",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "The Customer Success Manager (CSM) is responsible for building strong client relationships, driving customer satisfaction, improving retention, and ensuring clients achieve maximum value from the company’s products and services. The CSM serves as a trusted advisor and primary point of contact for as",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161059-customer-success-manager-44",
-   "url": "https://jobicy.com/jobs/161059-customer-success-manager-44"
-  },
-  {
-   "id": "sy-c1c2de97e8e47f0d01be",
-   "tags": [],
-   "title": "Sr. Technical Program Manager (Remote Eligible in Bulgaria) - Smartsheet",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161062-sr-technical-program-manager-remote-eligible-in-bulgaria",
-   "url": "https://jobicy.com/jobs/161062-sr-technical-program-manager-remote-eligible-in-bulgaria"
-  },
-  {
-   "id": "sy-2aa175e4c2cb9e0e5bc1",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Software Engineer — AI-Native Engineering (XTM Foundation) - Filigran",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "The Company Founded in 2022, Filigran is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action. Filigran stands out in the cybersecurity ecosystem through its open-source, AI-powered and threat-informe",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161063-senior-software-engineer-ai-native-engineering-xtm-foundation",
-   "url": "https://jobicy.com/jobs/161063-senior-software-engineer-ai-native-engineering-xtm-foundation"
-  },
-  {
-   "id": "sy-d8cf1cd00efd72259f87",
-   "tags": [
-    "construction"
-   ],
-   "title": "Account Executive (ENT) - Italy - Dandy",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach globall",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161064-account-executive-ent-italy-2",
-   "url": "https://jobicy.com/jobs/161064-account-executive-ent-italy-2"
-  },
-  {
-   "id": "sy-957f879227f26035d29e",
-   "tags": [
-    "it"
-   ],
-   "title": "AI Content Specialist - Firework",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "About Firework Join Firework – Where Innovation Meets Impact Firework is redefining the future of commerce as an AI and video commerce company — combining cutting-edge technology, an exclusive network of enterprise brands and retailers, and a first-mover position to win the agentic commerce race. We",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161081-ai-content-specialist",
-   "url": "https://jobicy.com/jobs/161081-ai-content-specialist"
-  },
-  {
-   "id": "sy-6a420bb76937620a6973",
-   "tags": [],
-   "title": "3D Environment & Prop Artist - HyperHug",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island, an immersive multiplayer survival shooter for mobile platforms, and we’re a",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161082-3d-environment-prop-artist",
-   "url": "https://jobicy.com/jobs/161082-3d-environment-prop-artist"
-  },
-  {
-   "id": "sy-297dba60b04d9a0186f4",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior GTM Engineer - PubNub",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Location: Poland, Remote Employment Type: Full-time, B2B ContractCompensation: PLN 12,000–22,000 net + VAT per month About PubNub PubNub powers real-time interactive experiences that drive engagement, retention, and monetization. Our market-leading platform for real-time interactive apps enables cus",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161067-senior-gtm-engineer",
-   "url": "https://jobicy.com/jobs/161067-senior-gtm-engineer"
-  },
-  {
-   "id": "sy-cc398cb91abf801520e3",
-   "tags": [],
-   "title": "Customer Support Engineer (UK) — Phaselaw - Pear VC",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Location: United Kingdom Type: Full-time Salary: £35,000-£45,000 About Phaselaw Phaselaw is the leading eDiscovery platform for in-house legal and privacy teams. We save teams thousands of hours with tools for document production and redaction. We're a Seed stage startup but are already working with",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161068-customer-support-engineer-uk-phaselaw",
-   "url": "https://jobicy.com/jobs/161068-customer-support-engineer-uk-phaselaw"
-  },
-  {
-   "id": "sy-76e622ff07d6ad2ec0b4",
-   "tags": [],
-   "title": "Senior Customer Success Manager, International - Tremendous",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Tremendous is the global platform built for businesses to send thousands of payouts to anyone, anywhere, for free. We're trusted by 20,000 organizations like Atlassian, MIT, and United Way to deliver gift cards and money to millions of recipients worldwide. Our customers (researchers, marketers, HR ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161069-senior-customer-success-manager-international",
-   "url": "https://jobicy.com/jobs/161069-senior-customer-success-manager-international"
-  },
-  {
-   "id": "sy-2815c195dcf8e78b3ac2",
-   "tags": [],
-   "title": "Mid-Market Implementation Specialist - EMEA (German speaking) - Ashby",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Mid-Market Implementation Specialist (German Speaking) Hi! I'm Daryl, and I'm the Manager of High Touch (Mid-Market) Implementations at Ashby. One of my favorite things about this team is that we're the first real proof point for a new customer; from day 1, we get the hands-on opportunity to show th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161070-mid-market-implementation-specialist-emea-german-speaking",
-   "url": "https://jobicy.com/jobs/161070-mid-market-implementation-specialist-emea-german-speaking"
-  },
-  {
-   "id": "sy-47d3213573314a001e5e",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Technical Support Engineer - Chainguard",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprise",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161071-senior-technical-support-engineer-2",
-   "url": "https://jobicy.com/jobs/161071-senior-technical-support-engineer-2"
-  },
-  {
-   "id": "sy-d59341fb20568c3ad896",
-   "tags": [
-    "machinery",
-    "energy"
-   ],
-   "title": "Customer Success Specialist I (Spanish Bilingual) - Palmetto Clean Technology",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Company Description Palmetto is a consumer energy platform that provides homeowners with a single destination to discover, purchase, finance, install, monitor and manage home energy products and services. By offering one integrated platform across solar, battery storage, HVAC, heat pumps and more, P",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161072-customer-success-specialist-i-spanish-bilingual",
-   "url": "https://jobicy.com/jobs/161072-customer-success-specialist-i-spanish-bilingual"
-  },
-  {
-   "id": "sy-b5fb69fc491177a05e05",
-   "tags": [
-    "it"
-   ],
-   "title": "Principal Security Operations Center Analyst - Huntress",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161073-principal-security-operations-center-analyst",
-   "url": "https://jobicy.com/jobs/161073-principal-security-operations-center-analyst"
-  },
-  {
-   "id": "sy-9ef76b16c8818b0a0277",
-   "tags": [
-    "it"
-   ],
-   "title": "LATAM Enterprise Account Executive - Spanish speaker - Canonical",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "We are looking for enterprise sales people based in LATAM and fluent in Spanish. Colombia is currently the highest priority. We deliver better open source from the data center to cloud and edge. Our Linux distribution Ubuntu is now the leading platform for public cloud compute, and the favorite plat",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161102-latam-enterprise-account-executive-spanish-speaker",
-   "url": "https://jobicy.com/jobs/161102-latam-enterprise-account-executive-spanish-speaker"
-  },
-  {
-   "id": "sy-4920f74d28fc16f62c45",
-   "tags": [
-    "it"
-   ],
-   "title": "Lead HR Generalist - Americas - Canonical",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers includ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161104-lead-hr-generalist-americas",
-   "url": "https://jobicy.com/jobs/161104-lead-hr-generalist-americas"
-  },
-  {
-   "id": "sy-e6248d97d8ed618806fa",
-   "tags": [
-    "it"
-   ],
-   "title": "Partner Marketing Manager - Canonical",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161105-partner-marketing-manager",
-   "url": "https://jobicy.com/jobs/161105-partner-marketing-manager"
   }
  ]
 }
