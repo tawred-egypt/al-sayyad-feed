@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-16T03:43:10.272Z",
+ "generatedAt": "2026-12-16T04:45:36.470Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-171dd1e13b6ea5cd2e96",
+   "tags": [],
+   "title": "SaaS Account Executive, North America - Machinio",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "The Position This role is open to candidates based in the Central or Eastern Time Zones. Applicants residing outside of these time zones will not be considered. The Account Executive role is a key driver of growth for our SaaS product, Machinio System . This is an excellent opportunity for an ambiti",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-saas-account-executive-north-america-machinio-1138977",
+   "url": "https://remoteok.com/remote-jobs/remote-saas-account-executive-north-america-machinio-1138977"
+  },
+  {
+   "id": "sy-8faf9a3ba1b257499092",
+   "tags": [
+    "it"
+   ],
+   "title": "Implementation Consultant - Valsoft Corporation",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "Flexigrant is one of the specialist software businesses within a portfolio of Fluent Software Group, which is an operating group under Valsoft Corporation, an acquirer of specialist vertical-market software businesses with a long-term, buy-and-hold approach. Â Being part of the wider group provides ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-implementation-consultant-valsoft-corporation-1138979",
+   "url": "https://remoteok.com/remote-jobs/remote-implementation-consultant-valsoft-corporation-1138979"
+  },
   {
    "id": "sy-c3ca5cdd6758d2783e86",
    "tags": [],
@@ -30354,34 +30384,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ralph/mv-verwalterin-berlin-465056",
    "url": "https://www.arbeitnow.com/jobs/companies/ralph/mv-verwalterin-berlin-465056"
-  },
-  {
-   "id": "sy-659a68494fb87e120b70",
-   "tags": [],
-   "title": "Principal Product Manager (m/w/d) - Ralph",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Ralph baut das Operating System für Wohnimmobilien. Der Markt ist riesig, und er läuft noch größtenteils auf Aktenordnern, Outlook und USB-Sticks. Wir sind der erste AI Property Manager, der auf einem eigenen Operating System läuft, und betreiben Gebäude damit End-to-End. Ralph OS automatisiert Zahl",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ralph/principal-product-manager-berlin-134880",
-   "url": "https://www.arbeitnow.com/jobs/companies/ralph/principal-product-manager-berlin-134880"
-  },
-  {
-   "id": "sy-c42dbbf9c899d6f54614",
-   "tags": [],
-   "title": "Sachbearbeiter Schadenmanagement (m/w/d) - Ralph",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Ralph baut das Operating System für Wohnimmobilien. Der Markt ist riesig, und er läuft noch größtenteils auf Aktenordnern, Outlook und USB-Sticks. Wir sind der erste AI Property Manager, der auf einem eigenen Operating System läuft, und betreiben Gebäude damit End-to-End. Ralph OS automatisiert Zahl",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ralph/sachbearbeiter-schadenmanagement-berlin-30437",
-   "url": "https://www.arbeitnow.com/jobs/companies/ralph/sachbearbeiter-schadenmanagement-berlin-30437"
   }
  ]
 }
