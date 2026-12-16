@@ -1,7 +1,38 @@
 {
- "generatedAt": "2026-12-16T20:43:02.947Z",
+ "generatedAt": "2026-12-16T21:40:06.074Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-356de595387edcd0275b",
+   "tags": [],
+   "title": "Service d’impression, de livraison et d’expédition de publications savantes",
+   "entity": "ACADEMIE INSCRIPTIONS BELLES-LETTRES",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-01",
+   "deadline": "2027-01-07",
+   "summary": "ACADEMIE INSCRIPTIONS BELLES-LETTRES - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105693",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105693"
+  },
+  {
+   "id": "sy-e126aeb41bd6072b5980",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Product Designer (f/m/d) - NDI - Neue Deutsche Infrastruktur GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "NDI – Neue Deutsche Infrastruktur GmbH is a Berlin-based technology company building digital infrastructure for a resilient and sovereign Germany. We develop, integrate and operate software solutions that simplify access to administrative processes, automate them and connect them with one another. O",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/senior-product-designer-berlin-397680",
+   "url": "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/senior-product-designer-berlin-397680"
+  },
   {
    "id": "sy-70bf8b59b6597712f5f3",
    "tags": [
@@ -30456,38 +30487,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/161445-mid-senior-talent-acquisition-specialist-remote-romania",
    "url": "https://jobicy.com/jobs/161445-mid-senior-talent-acquisition-specialist-remote-romania"
-  },
-  {
-   "id": "sy-0d83ac44cd3332e13336",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Professional Services Project Manager, Paris - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161448-senior-professional-services-project-manager-paris",
-   "url": "https://jobicy.com/jobs/161448-senior-professional-services-project-manager-paris"
-  },
-  {
-   "id": "sy-1097d714cae113381a62",
-   "tags": [
-    "construction"
-   ],
-   "title": "Mid/Senior Talent Acquisition Specialist (Remote - Hungary) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top 15 Largest & Fastest-Growing AI Companies in the World 50 Million Users in 2 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 50 million users&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/161449-mid-senior-talent-acquisition-specialist-remote-hungary",
-   "url": "https://jobicy.com/jobs/161449-mid-senior-talent-acquisition-specialist-remote-hungary"
   }
  ]
 }
