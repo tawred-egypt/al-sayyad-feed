@@ -1,7 +1,51 @@
 {
- "generatedAt": "2026-12-16T02:44:53.382Z",
+ "generatedAt": "2026-12-16T03:43:10.272Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-c3ca5cdd6758d2783e86",
+   "tags": [],
+   "title": "Engineering - Internal AI Transformation - ElevenLabs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
+   "url": "https://remoteok.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974"
+  },
+  {
+   "id": "sy-536e2eba57f0888590bc",
+   "tags": [],
+   "title": "Public Sector Partnerships - US - ElevenLabs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-public-sector-partnerships-us-elevenlabs-1138975",
+   "url": "https://remoteok.com/remote-jobs/remote-public-sector-partnerships-us-elevenlabs-1138975"
+  },
+  {
+   "id": "sy-6b27819412677b927963",
+   "tags": [
+    "construction"
+   ],
+   "title": "Staff Product Designer, AI Agents - Oscilar",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976",
+   "url": "https://remoteok.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976"
+  },
   {
    "id": "sy-095c85bad1df43cca5f9",
    "tags": [],
@@ -30338,50 +30382,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ralph/sachbearbeiter-schadenmanagement-berlin-30437",
    "url": "https://www.arbeitnow.com/jobs/companies/ralph/sachbearbeiter-schadenmanagement-berlin-30437"
-  },
-  {
-   "id": "sy-32b6c8256430f56d634b",
-   "tags": [],
-   "title": "Customer Incident Response Manager - ElevenLabs",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-customer-incident-response-manager-313067",
-   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-customer-incident-response-manager-313067"
-  },
-  {
-   "id": "sy-8e05c12e02e8371d3c8c",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Senior Mechanical Engineer | Germany - Kirbygroupengineering",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p></p> <ul> <li><strong>Permanent position available with a considerable portfolio of works for the next 5+ years</strong></li> <li><strong>To build your career by assisting in the delivery of ‘leading edge’ engineering projects.</strong></li> <li><strong>To work with a v",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kirbygroupengineering/senior-mechanical-engineer-germany-80418",
-   "url": "https://www.arbeitnow.com/jobs/companies/kirbygroupengineering/senior-mechanical-engineer-germany-80418"
-  },
-  {
-   "id": "sy-96ac425f88bf4c0fc7ac",
-   "tags": [],
-   "title": "Mid Market Account Executive - Elastic",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p>Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/elastic/mid-market-account-executive-25796",
-   "url": "https://www.arbeitnow.com/jobs/companies/elastic/mid-market-account-executive-25796"
   }
  ]
 }
