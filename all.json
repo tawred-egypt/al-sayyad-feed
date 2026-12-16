@@ -1,7 +1,38 @@
 {
- "generatedAt": "2026-12-16T14:52:12.118Z",
+ "generatedAt": "2026-12-16T15:42:15.878Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-23a1a5e008a025c7cd64",
+   "tags": [
+    "food",
+    "construction"
+   ],
+   "title": "CA18842 - LET Education Trust tender for catering services",
+   "entity": "LET EDUCATION TRUST",
+   "country": "المملكة المتحدة",
+   "type": "tender",
+   "published": "2026-12-16",
+   "deadline": "2027-02-08",
+   "summary": "LET EDUCATION TRUST - LET Education Trust is a growing family of primary and secondary schools across Lancashire. The Trust are seeking a catering contractor to provide catering services to four of their schools, two primary and two secondary. The contract will be awarded for a period of 3 years com",
+   "sourceName": "UK Contracts Finder",
+   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/1cacc039-e68d-48cb-a250-fe044870d829",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/1cacc039-e68d-48cb-a250-fe044870d829"
+  },
+  {
+   "id": "sy-81b64414058223a6cbc8",
+   "tags": [],
+   "title": "Panel Content Manager - M3USA",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "Company Description About M3: Â A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia, and Europe with over 5.8 million physician members globally via its physician websites w",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-panel-content-manager-m3usa-1139013",
+   "url": "https://remoteok.com/remote-jobs/remote-panel-content-manager-m3usa-1139013"
+  },
   {
    "id": "sy-c02e2d98669db84e099c",
    "tags": [
@@ -30411,34 +30442,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/applike-group/it-support-technician-hamburg-181441",
    "url": "https://www.arbeitnow.com/jobs/companies/applike-group/it-support-technician-hamburg-181441"
-  },
-  {
-   "id": "sy-a902aaef644a6746b1eb",
-   "tags": [],
-   "title": "Platform Engineer - Augustus",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Few people get to build a bank from scratch. Even fewer get to build one at a moment when banking itself is being reinvented. The Dollar is the best product in the history of the world - there is infinite global demand. But international fintechs and banks are left with two unsatisfying options to c",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/augustus/platform-engineer-berlin-94081",
-   "url": "https://www.arbeitnow.com/jobs/companies/augustus/platform-engineer-berlin-94081"
-  },
-  {
-   "id": "sy-700a2456f3ff9dd36c47",
-   "tags": [],
-   "title": "Werkstudent Marketing (F/M/*) - Amber",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Aus Europa, für Europa – Wir bauen Europas Business-KI. Wir sind amber, eines der am schnellsten wachsenden KI-Startups aus Deutschland. KMUs profitieren davon, wenn internes Wissen sofort nutzbar wird und intelligente Agenten darauf reagieren können. Wir glauben an eine Zukunft, in der Business-KI,",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/amber/werkstudent-marketing-f-m-koln-242580",
-   "url": "https://www.arbeitnow.com/jobs/companies/amber/werkstudent-marketing-f-m-koln-242580"
   }
  ]
 }
