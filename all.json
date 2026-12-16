@@ -1,7 +1,283 @@
 {
- "generatedAt": "2026-12-15T23:19:38.842Z",
+ "generatedAt": "2026-12-16T01:15:35.317Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-4134f0609f56a692567f",
+   "tags": [],
+   "title": "Reprise de missions de maîtrise d’œuvre d’aménagement des espaces publics",
+   "entity": "Société Publique de l'Agglomération Dunkerquoise",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-06",
+   "deadline": "2026-12-18",
+   "summary": "Société Publique de l'Agglomération Dunkerquoise - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107398",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107398"
+  },
+  {
+   "id": "sy-0fd32cff013ef29106a1",
+   "tags": [],
+   "title": "AUDIOVISUEL",
+   "entity": "ENSA Lyon",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-05",
+   "deadline": "2027-01-04",
+   "summary": "ENSA Lyon - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107014",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107014"
+  },
+  {
+   "id": "sy-dadc7caff482388ce72d",
+   "tags": [],
+   "title": "Endoscopie digestive - désobstruction- endoprothèse",
+   "entity": "CHR METZ-THIONVILLE",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-05",
+   "deadline": "2027-01-04",
+   "summary": "CHR METZ-THIONVILLE - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107227",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107227"
+  },
+  {
+   "id": "sy-ddfb005755abe439028e",
+   "tags": [
+    "machinery"
+   ],
+   "title": "FOURNITURE, INSTALLATION, MAINTENANCE ET SUPERVISION DE BORNES DE RECHARGE POUR VEHICULES ELECTRIQUES DANS LES SITES DEPARTEMENTAUX",
+   "entity": "Département du Val-de-Marne",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-05",
+   "deadline": "2026-12-17",
+   "summary": "Département du Val-de-Marne - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106948",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106948"
+  },
+  {
+   "id": "sy-1067ee2423d0c404109d",
+   "tags": [],
+   "title": "MARCHE DE RÉHABILITATION D'UN ENSEMBLE IMMOBILIER AU 22-24-26 RUE DE L'ABBÉ GLATZ - 92600 ASNIÈRES-SUR-SEINE",
+   "entity": "Hauts-de-Seine Habitat - OPH",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-05",
+   "deadline": "2026-12-21",
+   "summary": "Hauts-de-Seine Habitat - OPH - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107749",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107749"
+  },
+  {
+   "id": "sy-b753bfb34f85a6be8a9b",
+   "tags": [],
+   "title": "étude Hydrologique Et De Ruissellement Sur Le Bassin Versant De L'Oudan",
+   "entity": "Syndicat Roannaise de l'Eau",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-05",
+   "deadline": "2027-01-08",
+   "summary": "Syndicat Roannaise de l'Eau - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107745",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107745"
+  },
+  {
+   "id": "sy-9d74f45846d7c7addfe8",
+   "tags": [],
+   "title": "Prestations d’entretien des espaces verts au profit des organismes soutenus par la DICOM FAG.",
+   "entity": "DICOM GUYANE",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-05",
+   "deadline": "2026-12-17",
+   "summary": "DICOM GUYANE - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107181",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107181"
+  },
+  {
+   "id": "sy-5e02d6db8981619d4b0d",
+   "tags": [],
+   "title": "Acquisition et l’installation d’un profilomètre optique confocale laser à haute résolution en z",
+   "entity": "CTRE NAT DE LA RECHERCHE SCIENTIFIQUE",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-05",
+   "deadline": "2027-01-06",
+   "summary": "CTRE NAT DE LA RECHERCHE SCIENTIFIQUE - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107131",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107131"
+  },
+  {
+   "id": "sy-0913575a5f34e3037ee4",
+   "tags": [],
+   "title": "NAT0542026 Marché d’assurances Dommages aux biens Responsabilité civile Cyber risques pour INRIA",
+   "entity": "Inria - Service achats marchés",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-05",
+   "deadline": "2026-12-21",
+   "summary": "Inria - Service achats marchés - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106822",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106822"
+  },
+  {
+   "id": "sy-b732f32e336948482676",
+   "tags": [],
+   "title": "Travaux d'entretien et d'aménagement des voiries et réseaux divers",
+   "entity": "COMMUNE DE WITTELSHEIM",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-05",
+   "deadline": "2027-01-15",
+   "summary": "COMMUNE DE WITTELSHEIM - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107602",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107602"
+  },
+  {
+   "id": "sy-2825541f256d458ad410",
+   "tags": [],
+   "title": "FOURNITURE ET LIVRAISON DE REPAS EN LIAISON FROIDE",
+   "entity": "SIIS Lyons La Forêt - Le Tronquay (OZG - 27)",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-05",
+   "deadline": "2026-12-17",
+   "summary": "SIIS Lyons La Forêt - Le Tronquay (OZG - 27) - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107283",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107283"
+  },
+  {
+   "id": "sy-a9279f74ee796cf92411",
+   "tags": [],
+   "title": "Prestations de nettoyage et d'entretien des locaux du Conservatoire Pierre Barbizet Marseille, de son annexe dite Melchion et des salles de cours de l'école Cours Julien",
+   "entity": "INSEAMM",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-05",
+   "deadline": "2026-12-16",
+   "summary": "INSEAMM - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106884",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106884"
+  },
+  {
+   "id": "sy-b00fe44baf664e5bb884",
+   "tags": [],
+   "title": "Lot 12 – Signalétique",
+   "entity": "TRAJECTOIRES",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-05",
+   "deadline": "2026-12-17",
+   "summary": "TRAJECTOIRES - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107984",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107984"
+  },
+  {
+   "id": "sy-0ec708561f58afb0055f",
+   "tags": [],
+   "title": "Aménagement et requalification de la rue Gabriel Deveze",
+   "entity": "Commune de Cayenne",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-05",
+   "deadline": "2026-12-18",
+   "summary": "Commune de Cayenne - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107997",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107997"
+  },
+  {
+   "id": "sy-6120b55efa204ee97c52",
+   "tags": [
+    "it"
+   ],
+   "title": "Product Owner, Integrations - agiloft",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the found",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963",
+   "url": "https://remoteok.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963"
+  },
+  {
+   "id": "sy-1718a19c52778160e714",
+   "tags": [
+    "it"
+   ],
+   "title": "Splunk SOAR Engineer II - UV Cyber",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "Make a difference here. UltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security practitioners with decades of experience, the UltraViolet Cyber security-as-code platform com",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
+   "url": "https://remoteok.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965"
+  },
+  {
+   "id": "sy-f450b6856a4422f8a6ec",
+   "tags": [
+    "construction"
+   ],
+   "title": "Content Marketing Manager - Salesloft",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "Title: Content Marketing Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY Revenue is complex, and clarity is rare. Our mission at Salesloft is to transform revenue complexity into clear, decisive ac",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967",
+   "url": "https://remoteok.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967"
+  },
+  {
+   "id": "sy-2f929e4a1ac1fea8aac7",
+   "tags": [],
+   "title": "AI Specialist (m/w/d) – KI-Agenten & Automatisierung - The Good Caf GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "NO COFFEE macht entkoffeinierten Kaffee, der schmeckt: ausschließlich mit Wasser entkoffeiniert, ausschließlich Bio-Arabica. Seit 2020 wachsen wir von Erfurt aus, ohne Investoren, mit einem kleinen Team und kurzen Wegen. Unser Kaffee geht an Endkunden über unseren eigenen Shop, über Amazon, in den H",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/the-good-caf-gmbh/ai-specialist-ki-agenten-automatisierung-erfurt-461020",
+   "url": "https://www.arbeitnow.com/jobs/companies/the-good-caf-gmbh/ai-specialist-ki-agenten-automatisierung-erfurt-461020"
+  },
+  {
+   "id": "sy-fad21874ac810e8b9591",
+   "tags": [
+    "it"
+   ],
+   "title": "Cloud & Security Engineer (m/w/d) - AJAT GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "Jobbeschreibung Cloud & Security Engineer (m/w/d) Microsoft Cloud · Azure · AWS · Endpoint- und Patchmanagement AJAT GmbH | Standort Köln/ Hybrid | Ausschließlich vor Ort in der Probezeit Deutsch mindestens C1 | Mindestens 5 Jahre Berufserfahrung im Bereich Cloud Security Wir suchen einen erfahrenen",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ajat-gmbh/cloud-security-engineer-cologne-309307",
+   "url": "https://www.arbeitnow.com/jobs/companies/ajat-gmbh/cloud-security-engineer-cologne-309307"
+  },
   {
    "id": "sy-501985f85199b54fcc6e",
    "tags": [
@@ -7555,20 +7831,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107145"
   },
   {
-   "id": "sy-d590c7329ce01cb3a36d",
-   "tags": [],
-   "title": "Marché de prestation intellectuelle pour la réalisation missions de coordination en matière de sécurité et de protection de la santé des travailleurs (CSPS) pour la réalisation du projet du BHNS Tr...",
-   "entity": "Région Auvergne-Rhône-Alpes",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-05",
-   "deadline": "2026-12-15",
-   "summary": "Région Auvergne-Rhône-Alpes - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106936",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106936"
-  },
-  {
    "id": "sy-e6ef7189eed1d0b61db2",
    "tags": [],
    "title": "Gestion d'une structure d'hébergement",
@@ -7581,20 +7843,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107891",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107891"
-  },
-  {
-   "id": "sy-2289b15592035304f028",
-   "tags": [],
-   "title": "Equipement et raccordement du forage F3 de Puyricard - Commune de Cuges les Pins",
-   "entity": "L'Eau des Collines",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-05",
-   "deadline": "2026-12-15",
-   "summary": "L'Eau des Collines - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107637",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107637"
   },
   {
    "id": "sy-72ec65bef8799394e2ba",
@@ -7667,20 +7915,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107255"
   },
   {
-   "id": "sy-c33171ff827d8cf32be6",
-   "tags": [],
-   "title": "Entretien des espaces verts et de loisirs du Département du Territoire de Belfort",
-   "entity": "DEPARTEMENT DU TERRITOIRE DE BELFORT",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-05",
-   "deadline": "2026-12-15",
-   "summary": "DEPARTEMENT DU TERRITOIRE DE BELFORT - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107055",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107055"
-  },
-  {
    "id": "sy-e603dc057a5b4f5210de",
    "tags": [],
    "title": "Appel à projets pour la passation d'un bail emphytéotique administratif (BEA) en vue du réaménagement voire de l'extension de l'ancien chalet d'accueil du centre équestre aux fins d'exploitation d'un",
@@ -7735,22 +7969,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107567",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107567"
-  },
-  {
-   "id": "sy-b8676e0ad85bb6034de6",
-   "tags": [
-    "metals"
-   ],
-   "title": "Travaux de rénovation et de réhabilitation de menuiseries aluminium et de remplacement de vitrages en 2 lots",
-   "entity": "Ville de Toulon",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-05",
-   "deadline": "2026-12-15",
-   "summary": "Ville de Toulon - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107140",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107140"
   },
   {
    "id": "sy-42c2cb12232e6638ee28",
@@ -10772,20 +10990,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mvz-dres-daniel-stephan-krause-egbr/it-projektmanager-digital-solutions-developer-dortmund-335699",
    "url": "https://www.arbeitnow.com/jobs/companies/mvz-dres-daniel-stephan-krause-egbr/it-projektmanager-digital-solutions-developer-dortmund-335699"
-  },
-  {
-   "id": "sy-17d0bef3860d6c7d8cc9",
-   "tags": [],
-   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
-   "entity": "East Sussex County Council",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-11",
-   "deadline": "2026-12-15",
-   "summary": "East Sussex County Council - Vehicle type: Saloon Passenger Assistant Required: No Proposed Taxi Route: From: BN8 5PD To: LVS Hassocks, BN6 9HT Frequency: Monday to Friday Daily School Time: 09:30-16:00 Comments for Operator: No PA required. This opportunity has been distributed on SProc.net",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/f2de8798-67bb-4ce2-bf18-bcebecd75e6b",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/f2de8798-67bb-4ce2-bf18-bcebecd75e6b"
   },
   {
    "id": "sy-ba3702c966e536234929",
@@ -14466,34 +14670,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106393"
   },
   {
-   "id": "sy-339fb80225516f3d2cf8",
-   "tags": [],
-   "title": "Confortement route de Praz Cornet et route du Mont Lachat",
-   "entity": "Mairie de Villards sur Thônes",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-04",
-   "deadline": "2026-12-15",
-   "summary": "Mairie de Villards sur Thônes - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106506",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106506"
-  },
-  {
-   "id": "sy-4af9e3b0f05b78f16af5",
-   "tags": [],
-   "title": "Schéma Directeur de gestion des boues et sous-produits issus des stations d’épuration de la MEL",
-   "entity": "Métropole européenne de Lille",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-04",
-   "deadline": "2026-12-15",
-   "summary": "Métropole européenne de Lille - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106714",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106714"
-  },
-  {
    "id": "sy-27987699cf5b5e569e61",
    "tags": [],
    "title": "Elaboration Du Plan De Paysage De La Commune",
@@ -14536,20 +14712,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107279",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107279"
-  },
-  {
-   "id": "sy-83320ddb2fcbace27a6a",
-   "tags": [],
-   "title": "TRAVAUX D'EXTENSION-RESTRUCTURATION DE L'EHPAD DE PRECOUMIN - LE LUC EN PROVENCE L'opération vise à réhabiliter et à créer une extension de l'EHPAD Précoumin, permettant d'augmenter la capacité n",
-   "entity": "Centre Hospitalier Intercommunal de Toulon la Seyne sur Mer",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-04",
-   "deadline": "2026-12-15",
-   "summary": "Centre Hospitalier Intercommunal de Toulon la Seyne sur Mer - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106738",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106738"
   },
   {
    "id": "sy-a0fb92184f080cf48d6d",
@@ -18546,20 +18708,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107167",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107167"
-  },
-  {
-   "id": "sy-2b0664a4d30ea0a7789f",
-   "tags": [],
-   "title": "CONTRUCTION D'UN HANGAR TECHNIQUE-.",
-   "entity": "Commune de La Rivière-de-Corps",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-04",
-   "deadline": "2026-12-15",
-   "summary": "Commune de La Rivière-de-Corps - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107064",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107064"
   },
   {
    "id": "sy-712044bf9c6613cc8a5b",
@@ -24285,20 +24433,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107261"
   },
   {
-   "id": "sy-8e14531e28fff5cba7f5",
-   "tags": [],
-   "title": "PRESTATION D'ACCOMPAGNEMENT DES ENTREPRISES POUR ACCUEILLIR DU PUBLIC",
-   "entity": "Agence Régionale du Tourisme Grand-Est",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-04",
-   "deadline": "2026-12-15",
-   "summary": "Agence Régionale du Tourisme Grand-Est - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107292",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107292"
-  },
-  {
    "id": "sy-74b20753b1b118930a0f",
    "tags": [],
    "title": "Marché de maitrise d'œuvre pour la réalisation d'une usine de traitement d'eau potable sur la commune de La-Brosse-Montceaux.",
@@ -24381,38 +24515,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106658",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106658"
-  },
-  {
-   "id": "sy-67ee3494d4e60fee202b",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Entretien et maintenance des installations techniques (Chauffage, ventilation, climatisation)",
-   "entity": "Golfe du Morbihan - Vannes agglomération",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-03",
-   "deadline": "2026-12-15",
-   "summary": "Golfe du Morbihan - Vannes agglomération - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106109",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106109"
-  },
-  {
-   "id": "sy-d32b807e50378b9c603c",
-   "tags": [
-    "construction"
-   ],
-   "title": "Construction d'une station de traitement des eaux usées sur la commune de Chemellier",
-   "entity": "Communauté de Communes Loire Layon Aubance",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-03",
-   "deadline": "2026-12-15",
-   "summary": "Communauté de Communes Loire Layon Aubance - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106527",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106527"
   },
   {
    "id": "sy-8a70aba8f74c3e6046a0",
@@ -24505,20 +24607,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106077",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106077"
-  },
-  {
-   "id": "sy-c506965e5da4d2d578a5",
-   "tags": [],
-   "title": "Mission d'assistance à maîtrise d'ouvrage (AMO) pour les travaux de rénovation énergétique et d'aménagement à l'ENSAS",
-   "entity": "Ecole Nat Sup Architecture Strasbourg",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-02",
-   "deadline": "2026-12-15",
-   "summary": "Ecole Nat Sup Architecture Strasbourg - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106244",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106244"
   },
   {
    "id": "sy-2779e4ab5b23ea9cd1ef",
@@ -30295,94 +30383,6 @@
    "sourceName": "RemoteOK",
    "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
    "url": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839"
-  },
-  {
-   "id": "sy-2bd6f262738ac9cd2dff",
-   "tags": [
-    "construction"
-   ],
-   "title": "Commercial Account Executive DACH - Kong",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you'",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kong/commercial-account-executive-dach-berlin-323744",
-   "url": "https://www.arbeitnow.com/jobs/companies/kong/commercial-account-executive-dach-berlin-323744"
-  },
-  {
-   "id": "sy-8704b0a6d312100e50ab",
-   "tags": [
-    "construction"
-   ],
-   "title": "Sales Director, Enterprise - Kong",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you'",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kong/sales-director-enterprise-berlin-448229",
-   "url": "https://www.arbeitnow.com/jobs/companies/kong/sales-director-enterprise-berlin-448229"
-  },
-  {
-   "id": "sy-45fce0514809a14d2fd0",
-   "tags": [],
-   "title": "Revenue Operations Specialist - Peec AI",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "About Peec AI AI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google’s AI answers what they used to search for, and AI assistants increasingly shape the journey from discovery to purchase. Winning customers now means winning over the AI systems ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/peec-ai/revenue-operations-specialist-berlin-23453",
-   "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/revenue-operations-specialist-berlin-23453"
-  },
-  {
-   "id": "sy-7c4f70615b3ff957e2b0",
-   "tags": [],
-   "title": "Senior Solutions Consultant (Pre-Sales) (f/m/d) - Upvest",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "About Us: At Upvest, we are on a mission to make investing as easy as spending money . Upvest empowers businesses to offer a wide range of investment products and the best experience in the field of capital market investment and retirement planning. Upvest’s Investment API is easy to integrate so th",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/upvest/senior-solutions-consultant-pre-sales-berlin-386805",
-   "url": "https://www.arbeitnow.com/jobs/companies/upvest/senior-solutions-consultant-pre-sales-berlin-386805"
-  },
-  {
-   "id": "sy-bc1cb5aaff6734c930af",
-   "tags": [],
-   "title": "Senior Solutions Consultant (Pre-Sales) - French speaking (f/m/d) - Upvest",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "About Us: At Upvest, we are on a mission to make investing as easy as spending money . Upvest empowers businesses to offer a wide range of investment products and the best experience in the field of capital market investment and retirement planning. Upvest’s Investment API is easy to integrate so th",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/upvest/senior-solutions-consultant-pre-sales-french-speaking-berlin-237676",
-   "url": "https://www.arbeitnow.com/jobs/companies/upvest/senior-solutions-consultant-pre-sales-french-speaking-berlin-237676"
-  },
-  {
-   "id": "sy-9b4262fe32e700cdc033",
-   "tags": [],
-   "title": "Senior Solutions Consultant (Pre-Sales) - Italian speaking (f/m/d) - Upvest",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "About Us: At Upvest, we are on a mission to make investing as easy as spending money . Upvest empowers businesses to offer a wide range of investment products and the best experience in the field of capital market investment and retirement planning. Upvest’s Investment API is easy to integrate so th",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/upvest/senior-solutions-consultant-pre-sales-italian-speaking-berlin-328458",
-   "url": "https://www.arbeitnow.com/jobs/companies/upvest/senior-solutions-consultant-pre-sales-italian-speaking-berlin-328458"
   }
  ]
 }
