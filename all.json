@@ -1,7 +1,619 @@
 {
- "generatedAt": "2026-12-16T05:43:17.108Z",
+ "generatedAt": "2026-12-16T06:55:33.497Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-0eaa664366cab6b8684b",
+   "tags": [],
+   "title": "Leadership Development & Culture Lead - NielsenIQ",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "Job Description About This job At NIQ, developing our people is how our strategy comes to life, and culture is what sustains it. In this role you will build and evolve scalable development and culture solutions that help our associates and managers perform at their best. Your focus will be on three ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-leadership-development-culture-lead-nielseniq-1138984",
+   "url": "https://remoteok.com/remote-jobs/remote-leadership-development-culture-lead-nielseniq-1138984"
+  },
+  {
+   "id": "sy-bf9608926c8db3129390",
+   "tags": [],
+   "title": "Product Marketing Operations Director - Workiva",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-15",
+   "deadline": "",
+   "summary": "We are seeking a highly organized, strategic, and execution-oriented Product Marketing Operations Director to serve as a strategic partner and operational right hand to the SVP of Product Marketing and GTM Marketing. Operating as a high-impact individual contributor at the center of the organization",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985",
+   "url": "https://remoteok.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985"
+  },
+  {
+   "id": "sy-9cd91fdc135b5b08a865",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Engagement Manager - Professional Services Sales, EMEA - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162411-senior-engagement-manager-professional-services-sales-emea",
+   "url": "https://jobicy.com/jobs/162411-senior-engagement-manager-professional-services-sales-emea"
+  },
+  {
+   "id": "sy-4c0d0ab9e65515549a8c",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Data Analyst, Marketing Measurement - Airalo",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people acro",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162412-senior-data-analyst-marketing-measurement",
+   "url": "https://jobicy.com/jobs/162412-senior-data-analyst-marketing-measurement"
+  },
+  {
+   "id": "sy-941c86803b9f573da7a8",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Director, Brand - Airalo",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Help Us Build The Future of Travel At Airalo, we make it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access mobile data in over 200 countries and regions. We’re a fully remote team of 400+ people across 60+ countries, build",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162413-senior-director-brand",
+   "url": "https://jobicy.com/jobs/162413-senior-director-brand"
+  },
+  {
+   "id": "sy-40b7fb4d33c4a5c3f00e",
+   "tags": [
+    "construction"
+   ],
+   "title": "Staff Data Scientist, Pricing - Airalo",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people acro",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162414-staff-data-scientist-pricing",
+   "url": "https://jobicy.com/jobs/162414-staff-data-scientist-pricing"
+  },
+  {
+   "id": "sy-258a3d639b184c3e962e",
+   "tags": [
+    "energy",
+    "it"
+   ],
+   "title": "Senior Marketing Manager - Enode",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "About Enode The grid was built for predictable, centralised power. Today it's absorbing intermittent supply from grid scale solar and wind, alongside dynamic demand from EVs, heat pumps, and home batteries. The missing piece is software that can connect and orchestrate these devices at scale. We’re ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162416-senior-marketing-manager-2",
+   "url": "https://jobicy.com/jobs/162416-senior-marketing-manager-2"
+  },
+  {
+   "id": "sy-d0c48422a456d6c4aca4",
+   "tags": [],
+   "title": "Strategic Account Executive (Spain) - Ping Identity",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a c",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162408-strategic-account-executive-spain-2",
+   "url": "https://jobicy.com/jobs/162408-strategic-account-executive-spain-2"
+  },
+  {
+   "id": "sy-5c40658870f0b1efc033",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Enterprise Account Executive - 1mind",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "About 1mind 1mind is building the next generation of revenue teams. We are creating a new category of enterprise software: Autonomous Customer Experience. Our platform deploys Superhumans, go-to-market teammates with a face, a voice, and a GTM brain that serve the buyer across the entire journey wit",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162426-enterprise-account-executive-39",
+   "url": "https://jobicy.com/jobs/162426-enterprise-account-executive-39"
+  },
+  {
+   "id": "sy-02f4025c088b48f004fc",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Engineering Manager, Mobile Products - NerdWallet",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "At NerdWallet, we’re on a mission to bring clarity to all of life’s financial decisions and every great mission needs a team of exceptional Nerds. We’ve built an inclusive, flexible, and candid culture where you’re empowered to grow, take smart risks, and be unapologetically yourself (cape optional)",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162427-software-engineering-manager-mobile-products",
+   "url": "https://jobicy.com/jobs/162427-software-engineering-manager-mobile-products"
+  },
+  {
+   "id": "sy-08e9682262bd1443e8ef",
+   "tags": [
+    "it"
+   ],
+   "title": "Salesforce Developer (f/m/x) - CarOnSale",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "40,000 buyers. 20+ countries. One Salesforce org carrying all of it. You own the two-way sync between Salesforce and our core platform, plus the migration off Aura and Visualforce that has been waiting for someone senior enough to do it properly. Location: Remote from anywhere in Brazil, on a freela",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162430-salesforce-developer-f-m-x",
+   "url": "https://jobicy.com/jobs/162430-salesforce-developer-f-m-x"
+  },
+  {
+   "id": "sy-b8c32ab2803f29dd0215",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Software Engineer (Full Stack | Node.js & React | AI Focus) - Oowlish Technology",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contrib",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162431-senior-software-engineer-full-stack-node-js-react-ai-focus-2",
+   "url": "https://jobicy.com/jobs/162431-senior-software-engineer-full-stack-node-js-react-ai-focus-2"
+  },
+  {
+   "id": "sy-807c285cd42b660b86cc",
+   "tags": [
+    "it"
+   ],
+   "title": "Director of Product - Network - Nomi Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "We were tired of hearing that healthcare is broken, so we decided to do something about it. At Nomi Health, we believe the care itself isn’t broken — it’s the business of healthcare that gets in the way. Every year, more than $1 trillion is wasted on paperwork, delays, and middle layers that drive u",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162417-director-of-product-network",
+   "url": "https://jobicy.com/jobs/162417-director-of-product-network"
+  },
+  {
+   "id": "sy-8803e37abe439945604f",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "DRG Validation Auditor - Clover Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "The Payment Integrity team is a group of innovative thinkers sitting at the intersection of Clover's provider Network, Claims, and Tech teams. The Payment Integrity team ensures that Clover pays claims in an accurate manner, with a particular focus on reducing inappropriate medical spend. As an DRG ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162418-drg-validation-auditor",
+   "url": "https://jobicy.com/jobs/162418-drg-validation-auditor"
+  },
+  {
+   "id": "sy-9b3b0edb5c2291623794",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Account Executive - 1mind",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "About 1mind 1mind is building the next generation of revenue teams. We are creating a new category of enterprise software: Autonomous Customer Experience. Our platform deploys Superhumans, go-to-market teammates with a face, a voice, and a GTM brain that serve the buyer across the entire journey wit",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162420-account-executive-38",
+   "url": "https://jobicy.com/jobs/162420-account-executive-38"
+  },
+  {
+   "id": "sy-1486f0117a6a6b14f144",
+   "tags": [
+    "it"
+   ],
+   "title": "Engineering Manager, Dashboards - Smartsheet",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162422-engineering-manager-dashboards",
+   "url": "https://jobicy.com/jobs/162422-engineering-manager-dashboards"
+  },
+  {
+   "id": "sy-71d6d18866d284324e6c",
+   "tags": [],
+   "title": "Legal Operations and Contracts Specialist - Nomi Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Who We Are Nomi Health is rebuilding healthcare with services and technology solutions designed to make access to quality, affordable care simpler and more direct. We connect buyers, providers, and patients through an operating model focused on reducing complexity, improving transparency, and removi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162423-legal-operations-and-contracts-specialist",
+   "url": "https://jobicy.com/jobs/162423-legal-operations-and-contracts-specialist"
+  },
+  {
+   "id": "sy-0266c4f28a3244fada2e",
+   "tags": [
+    "it"
+   ],
+   "title": "Engineering Lead, Clinical Operations - Clover Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "At Clover, the Business Enablement team leads our technological advancement while ensuring robust security and compliance. We deliver user-friendly corporate applications, manage complex data ecosystems, and provide efficient tech solutions across the organization. Our goal is simple: we make it eas",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162424-engineering-lead-clinical-operations",
+   "url": "https://jobicy.com/jobs/162424-engineering-lead-clinical-operations"
+  },
+  {
+   "id": "sy-8dda83f1a298f313afda",
+   "tags": [],
+   "title": "Virtual Lab Manager - Quartzy",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Quartzy is seeking a Virtual Lab Manager to be the driving force behind our innovative BioPASS procurement program. In this role, you'll be the strategic and operational cornerstone for our customers, providing seamless purchasing services that empower the world’s leading life science organizations ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162455-virtual-lab-manager",
+   "url": "https://jobicy.com/jobs/162455-virtual-lab-manager"
+  },
+  {
+   "id": "sy-a88b9168062fe8876524",
+   "tags": [
+    "construction"
+   ],
+   "title": "Regional Vice President, Taft-Hartley & Labor - Maven Clinic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162458-regional-vice-president-taft-hartley-labor",
+   "url": "https://jobicy.com/jobs/162458-regional-vice-president-taft-hartley-labor"
+  },
+  {
+   "id": "sy-07134dcbf02ed639046e",
+   "tags": [],
+   "title": "Paid Search Specialist (PPC) - Brazil - Brafton",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Brafton is one of the world's leading content marketing firms, with offices in Boston, London, Toronto and Sydney. We aspire to continually raise the bar on what people consider \"marketing content.\" We create result-focused strategies and content to drive SEO, social engagement and leads for our cli",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162433-paid-search-specialist-ppc-brazil",
+   "url": "https://jobicy.com/jobs/162433-paid-search-specialist-ppc-brazil"
+  },
+  {
+   "id": "sy-922f084c0fcb3cf483ac",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Security Engineer - Caylent",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162434-senior-security-engineer-4",
+   "url": "https://jobicy.com/jobs/162434-senior-security-engineer-4"
+  },
+  {
+   "id": "sy-df1e6caec6bb71fa667f",
+   "tags": [],
+   "title": "Human Resources Generalist - Alimentiv",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162435-human-resources-generalist",
+   "url": "https://jobicy.com/jobs/162435-human-resources-generalist"
+  },
+  {
+   "id": "sy-45c98b1b304e7165c85b",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Backend Engineer (f/m/x) - CarOnSale",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "You don't want another agency contract where someone else owns the architecture and you own the tickets. Here you pick the technology, design the architecture, and set the standards the backend runs on. 40,000 buyers. 20+ countries. 130,000 vehicles sold a year through one auction backend, and you d",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162438-senior-backend-engineer-f-m-x",
+   "url": "https://jobicy.com/jobs/162438-senior-backend-engineer-f-m-x"
+  },
+  {
+   "id": "sy-d53105e5145131d125d9",
+   "tags": [],
+   "title": "Talent Acquisition Specialist (1year Limited Term) - Alimentiv",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162440-talent-acquisition-specialist-1year-limited-term",
+   "url": "https://jobicy.com/jobs/162440-talent-acquisition-specialist-1year-limited-term"
+  },
+  {
+   "id": "sy-476f6552eae76da44019",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Sales Engineer, Nordics - Horizon3.ai",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162441-senior-sales-engineer-nordics",
+   "url": "https://jobicy.com/jobs/162441-senior-sales-engineer-nordics"
+  },
+  {
+   "id": "sy-5b671865a7d9151a1564",
+   "tags": [
+    "construction",
+    "logistics"
+   ],
+   "title": "Product Manager, Care Delivery - Maven Clinic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162451-product-manager-care-delivery",
+   "url": "https://jobicy.com/jobs/162451-product-manager-care-delivery"
+  },
+  {
+   "id": "sy-a727a4e5c037becf9581",
+   "tags": [],
+   "title": "Account Executive, Enterprise - Zscaler",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162478-account-executive-enterprise-5",
+   "url": "https://jobicy.com/jobs/162478-account-executive-enterprise-5"
+  },
+  {
+   "id": "sy-bd7ab8264e8931be97a8",
+   "tags": [],
+   "title": "Commercial Account Executive - Zscaler",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162480-commercial-account-executive-9",
+   "url": "https://jobicy.com/jobs/162480-commercial-account-executive-9"
+  },
+  {
+   "id": "sy-3e5a1272fb8c81040427",
+   "tags": [],
+   "title": "Business Intelligence Analytics Engineer - Carrot",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162465-business-intelligence-analytics-engineer",
+   "url": "https://jobicy.com/jobs/162465-business-intelligence-analytics-engineer"
+  },
+  {
+   "id": "sy-445da1e78e443dd77488",
+   "tags": [
+    "energy"
+   ],
+   "title": "Solution Consultant - Smartling",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Overview Smartling is an AI-native translation platform that's redefining how the world's biggest brands go global — ranked #3 on Fast Company's Most Innovative Companies list. We're growing rapidly at scale and are backed by Battery Ventures, a global technology-focused investment firm. While most ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162468-solution-consultant",
+   "url": "https://jobicy.com/jobs/162468-solution-consultant"
+  },
+  {
+   "id": "sy-041ce7fa0b70baa6a4c2",
+   "tags": [],
+   "title": "Clinical Growth SDR - Prosper Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Prosper Health is on a mission to make life happier and healthier for autistic and neurodivergent adults. Despite autism diagnoses increasing more than 5x in the past 25 years, autistic adults have been systematically overlooked. This has led to extremely poor outcomes, including high rates of co-oc",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162469-clinical-growth-sdr",
+   "url": "https://jobicy.com/jobs/162469-clinical-growth-sdr"
+  },
+  {
+   "id": "sy-3f41418563432e4d4134",
+   "tags": [],
+   "title": "ESI Director, Suitability - National Life Insurance Company",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Come join one of America’s fastest-growing insurance companies. Since 1848, National Life Group has aimed to keep our promises, providing families with stability in good times and in bad. Throughout that history, we have provided peace of mind to those families as they plan their futures. Our missio",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162474-esi-director-suitability",
+   "url": "https://jobicy.com/jobs/162474-esi-director-suitability"
+  },
+  {
+   "id": "sy-7c5135bf964acc8cdd4f",
+   "tags": [
+    "construction",
+    "energy"
+   ],
+   "title": "Senior Manager, Contracts - Data Center - SB Energy",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Do you want to work with high-caliber professionals in a dynamic and growing company? Are you entrepreneurial, hard-working, and collegial? Join us at SB Energy, a leading infrastructure company backed by SoftBank Group and Ares Infrastructure, pairing cutting-edge innovation with best-in-class exec",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162475-senior-manager-contracts-data-center",
+   "url": "https://jobicy.com/jobs/162475-senior-manager-contracts-data-center"
+  },
+  {
+   "id": "sy-3f6525086f776ed8053a",
+   "tags": [
+    "construction"
+   ],
+   "title": "Business Development Representative, EMEA - Temporal Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Summary Are you eager to launch your sales career in a fast-growing, innovative tech company? Temporal is seeking a motivated and enthusiastic Business Development Representatives (BDRs) to join our team in London, England. As a BDR, you’ll play a pivotal role in driving growth by connecting with po",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162485-business-development-representative-emea-2",
+   "url": "https://jobicy.com/jobs/162485-business-development-representative-emea-2"
+  },
+  {
+   "id": "sy-7454e57fce734448ee07",
+   "tags": [],
+   "title": "Senior Account Executive, New Logo (France) - Temporal Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Role Summary Our fast-moving and highly successful Strategic Sales team is growing, and we are seeking the next Account Executive in Paris, France to join our team! Temporal is a remote-first company; however, this role is focused on EMEA to better support our customers and collaborate more effectiv",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162477-senior-account-executive-new-logo-france",
+   "url": "https://jobicy.com/jobs/162477-senior-account-executive-new-logo-france"
+  },
+  {
+   "id": "sy-7ee48e556f30f1cbe9da",
+   "tags": [],
+   "title": "Senior Account Executive, New Logo - Temporal Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Role Summary Temporal is shaping the future of application development by enabling organizations to build, scale, and run resilient applications. We are seeking a highly skilled and experienced Senior Account Executive based in Germany to join our New Logo team and drive revenue within some of the l",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162479-senior-account-executive-new-logo",
+   "url": "https://jobicy.com/jobs/162479-senior-account-executive-new-logo"
+  },
+  {
+   "id": "sy-6d92697ced48a7d47d17",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Developer Advocate, Enterprise - EMEA - Temporal Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Role Summary Enterprise engineering teams adopt Temporal when someone they trust shows them how. The Staff Developer Advocate, Enterprise (EMEA) is a field-facing technical practitioner embedded in our enterprise motion, focused on helping enterprise engineering teams across Europe adopt and scale T",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/162481-staff-developer-advocate-enterprise-emea",
+   "url": "https://jobicy.com/jobs/162481-staff-developer-advocate-enterprise-emea"
+  },
+  {
+   "id": "sy-34371e111833e18619ab",
+   "tags": [],
+   "title": "Compliance Engineer Intern - CertiK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "About the Company Born from groundbreaking research at Columbia University and Yale University, CertiK is a leading Web3 security company focused on securing blockchain protocols, smart contracts, and decentralized applications through cutting-edge security research, formal verification, and AI-powe",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/153136-compliance-engineer-intern",
+   "url": "https://jobicy.com/jobs/153136-compliance-engineer-intern"
+  },
+  {
+   "id": "sy-06e7ad539a1a9fb4b1c5",
+   "tags": [],
+   "title": "Störungstechniker / Technischer Support (m/w/d) - Stadtritter GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Technischer Erstsupport in der Leitstelle Potsdam · Vollzeit · 32.000–36.000 € brutto pro Jahr Eine Alarmanlage meldet eine technische Störung, eine Kamera liefert kein Bild oder ein Arbeitsplatzrechner funktioniert nicht richtig: Du gehst der Ursache auf den Grund und unterstützt bei der Lösung. In",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/stadtritter-gmbh/storungstechniker-technischer-support-potsdam-295545",
+   "url": "https://www.arbeitnow.com/jobs/companies/stadtritter-gmbh/storungstechniker-technischer-support-potsdam-295545"
+  },
   {
    "id": "sy-d372cffabebedd15c107",
    "tags": [
@@ -29807,605 +30419,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/152796-vice-president-banking-financial-services-industry-leader",
    "url": "https://jobicy.com/jobs/152796-vice-president-banking-financial-services-industry-leader"
-  },
-  {
-   "id": "sy-50c3a2a9b72e2b702d13",
-   "tags": [],
-   "title": "Senior Manager, Product Marketing (remote within the United States) - League",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "About League League is one of the fastest-growing technology companies in Canada and the leading healthcare experience platform. Getting healthcare is often the easy part — finishing it is where things fall apart: people book the appointment and skip the follow-up, fill the prescription and stop tak",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163559-senior-manager-product-marketing-remote-within-the-united-states",
-   "url": "https://jobicy.com/jobs/163559-senior-manager-product-marketing-remote-within-the-united-states"
-  },
-  {
-   "id": "sy-ea0cd8f3eb47aa87e6e2",
-   "tags": [
-    "construction",
-    "medical"
-   ],
-   "title": "Forecasting & Trend Analytics Director - SmithRx",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Who We Are: SmithRx is a rapidly growing, venture-backed Health-Tech company. Our mission is to disrupt the expensive and inefficient Pharmacy Benefit Management (PBM) sector by building a next-generation drug acquisition platform driven by cutting edge technology, innovative cost saving tools, and ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168401-forecasting-trend-analytics-director",
-   "url": "https://jobicy.com/jobs/168401-forecasting-trend-analytics-director"
-  },
-  {
-   "id": "sy-d3ff4217978d6108ceda",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "IT Systems & Operations Manager NA & APJ (Contractor 3 days a week) - Filigran",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "The Company Founded in 2022, Filigran is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action. Filigran stands out in the cybersecurity ecosystem through its open-source, AI-powered and threat-informe",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168402-it-systems-operations-manager-na-apj-contractor-3-days-a-week",
-   "url": "https://jobicy.com/jobs/168402-it-systems-operations-manager-na-apj-contractor-3-days-a-week"
-  },
-  {
-   "id": "sy-538386b21b8df9bdab75",
-   "tags": [],
-   "title": "Capital Formation Manager - RootstockLabs Ltd.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "ABOUT THE ROLE RootstockLabs is seeking a hunter to help raise capital for an institutional grade, BTC denominated fund that is being built from the ground up. The fund gives institutional and private Bitcoin holders a regulated vehicle to put their Bitcoin to work, unlocking yield and managing cred",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168403-capital-formation-manager",
-   "url": "https://jobicy.com/jobs/168403-capital-formation-manager"
-  },
-  {
-   "id": "sy-89dbb0373cf0d9db9668",
-   "tags": [
-    "medical"
-   ],
-   "title": "Director, National Accounts, Medicaid & Government Accounts - Xenon Pharmaceuticals Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168404-director-national-accounts-medicaid-government-accounts",
-   "url": "https://jobicy.com/jobs/168404-director-national-accounts-medicaid-government-accounts"
-  },
-  {
-   "id": "sy-20fcbe60af762e00c9da",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior Director, Integrated Marketing - Noodle",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Noodle is higher education’s leading strategy, services, and technology partner. We develop infrastructure, provide life-changing learning experiences, and grow the awareness of and the enrollment in some of the best academic institutions in the world. Our vision is “to empower universities to chang",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168405-senior-director-integrated-marketing-2",
-   "url": "https://jobicy.com/jobs/168405-senior-director-integrated-marketing-2"
-  },
-  {
-   "id": "sy-a37a05c8ee2f97412ac2",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Full-Stack Software Engineer - Fin",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "About Fin Fin is a next-generation payments platform built for high-value, global, and instant transactions. We are a Series A-stage company backed by Sequoia, Circle, and other notable investors. Powered by stablecoins, Fin enables users and businesses to move millions of dollars in seconds - wheth",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168406-senior-full-stack-software-engineer-3",
-   "url": "https://jobicy.com/jobs/168406-senior-full-stack-software-engineer-3"
-  },
-  {
-   "id": "sy-10d2235e43192ff115cd",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Enterprise Account Executive, TOLA - Astronomer",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Astronomer empowers data teams to bring mission-critical software, analytics, and AI to life and is the company behind Astro, the industry-leading unified DataOps platform powered by Apache Airflow®. Astro accelerates building reliable data products that unlock insights, unleash AI value, and power ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168407-enterprise-account-executive-tola-2",
-   "url": "https://jobicy.com/jobs/168407-enterprise-account-executive-tola-2"
-  },
-  {
-   "id": "sy-4754b794b1e189c3d981",
-   "tags": [
-    "it"
-   ],
-   "title": "Field CTO, GSI & Technology Alliances - Filigran",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "The Company Founded in 2022, Filigran is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action. Filigran stands out in the cybersecurity ecosystem through its open-source, AI-powered and threat-informe",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168409-field-cto-gsi-technology-alliances",
-   "url": "https://jobicy.com/jobs/168409-field-cto-gsi-technology-alliances"
-  },
-  {
-   "id": "sy-6ec956a80de4cc4f1dab",
-   "tags": [],
-   "title": "Director of Sales - RootstockLabs Ltd.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "ABOUT THE ROLE The Director of Sales will represent Rootstock Vaults as the sell side and find the buy side for its products. You will sign funds, treasuries and trusts, bitcoin holders and bitcoin companies as customers for dollar loans, dollar yield and, as they become available, bitcoin yield opp",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168410-director-of-sales-3",
-   "url": "https://jobicy.com/jobs/168410-director-of-sales-3"
-  },
-  {
-   "id": "sy-d3775e72f0be9c9677d9",
-   "tags": [
-    "medical"
-   ],
-   "title": "Director, National Accounts - Xenon Pharmaceuticals Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168411-director-national-accounts",
-   "url": "https://jobicy.com/jobs/168411-director-national-accounts"
-  },
-  {
-   "id": "sy-7409aea56121fc461f3b",
-   "tags": [],
-   "title": "Customer Success Manager, LATAM - Harvey",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generation",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168413-customer-success-manager-latam",
-   "url": "https://jobicy.com/jobs/168413-customer-success-manager-latam"
-  },
-  {
-   "id": "sy-6d8047b3600465cbe769",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Creative Director - Vonage",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Join Vonage and help us innovate cloud communications for businesses worldwide! Why this role matters: Vonage is looking for a Senior Director, Creative to turn the brand vision into high-quality creative work at scale. You’ll lead a distributed, multidisciplinary in-house studio and build the proce",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168414-senior-creative-director",
-   "url": "https://jobicy.com/jobs/168414-senior-creative-director"
-  },
-  {
-   "id": "sy-9128d71856bab534a834",
-   "tags": [],
-   "title": "Legal Engineer Manager, Germany - Harvey",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generation",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168415-legal-engineer-manager-germany",
-   "url": "https://jobicy.com/jobs/168415-legal-engineer-manager-germany"
-  },
-  {
-   "id": "sy-d9df3e2158adfe79a773",
-   "tags": [],
-   "title": "Account Executive, Enterprise - Harvey",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generation",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168416-account-executive-enterprise-8",
-   "url": "https://jobicy.com/jobs/168416-account-executive-enterprise-8"
-  },
-  {
-   "id": "sy-eef5b3933d84355d014e",
-   "tags": [],
-   "title": "Enterprise Customer Success Manager - Harvey",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generation",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168417-enterprise-customer-success-manager-15",
-   "url": "https://jobicy.com/jobs/168417-enterprise-customer-success-manager-15"
-  },
-  {
-   "id": "sy-fbe3a7365626650cdf57",
-   "tags": [],
-   "title": "Customer Success Manager, Enterprise, Frankfurt - Harvey",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generation",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168418-customer-success-manager-enterprise-frankfurt",
-   "url": "https://jobicy.com/jobs/168418-customer-success-manager-enterprise-frankfurt"
-  },
-  {
-   "id": "sy-70800499f1d9f103b0ce",
-   "tags": [],
-   "title": "Customer Success Manager, Enterprise, Dusseldorf - Harvey",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generation",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168419-customer-success-manager-enterprise-dusseldorf",
-   "url": "https://jobicy.com/jobs/168419-customer-success-manager-enterprise-dusseldorf"
-  },
-  {
-   "id": "sy-99e5dc5c0ef8a2ebd04f",
-   "tags": [
-    "construction"
-   ],
-   "title": "Mid-level DevOps Engineer (Remote) - Brazil - AlphaSights",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "The role: AlphaSights' Platform Engineers work hard to make sure we’re performant, highly available and resilient to failures. As a DevOps Engineer, you will be responsible for planning, building and maintaining our core AWS infrastructure and our CI/CD pipelines and toolset. We're looking for peopl",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168421-mid-level-devops-engineer-remote-brazil-2",
-   "url": "https://jobicy.com/jobs/168421-mid-level-devops-engineer-remote-brazil-2"
-  },
-  {
-   "id": "sy-cc5117d9814cefb175ba",
-   "tags": [],
-   "title": "Senior Salesforce Administrator - brightwheel",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Our Mission and Opportunity Early education is one of the most important determinants of childhood outcomes, a critical support for working families, and a $175B market that remains underserved by modern technology. Brightwheel is the largest, fastest growing, and most loved platform in early ed, tr",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168424-senior-salesforce-administrator-3",
-   "url": "https://jobicy.com/jobs/168424-senior-salesforce-administrator-3"
-  },
-  {
-   "id": "sy-1030576c7c62820e4fcd",
-   "tags": [],
-   "title": "Lead Officiating Manager – Argentina (SAOT) - Genius Sports",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "By bringing together next-gen technology and the finest live data available, Genius Sports is enabling a new era of sports for fans worldwide, delivering experiences that are more immersive, interactive and personalised than ever before. Learn more at geniussports.com. We're upfront about where we u",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168425-lead-officiating-manager-argentina-saot",
-   "url": "https://jobicy.com/jobs/168425-lead-officiating-manager-argentina-saot"
-  },
-  {
-   "id": "sy-f67a5275f70f06ede820",
-   "tags": [
-    "it"
-   ],
-   "title": "Account Executive - German Speaking (Fully Remote) - Soracom",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "About Soracom At Soracom, our mission is Making Things Happen for a world that works together . We believe technologies such as connectivity, cloud and AI have the power to transform industries, enable innovation, and help businesses solve real-world challenges. From startups launching their first c",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/soracom/account-executive-german-speaking-fully-remote-germany-259713",
-   "url": "https://www.arbeitnow.com/jobs/companies/soracom/account-executive-german-speaking-fully-remote-germany-259713"
-  },
-  {
-   "id": "sy-f8ddb3315565413e3200",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Founding Sales Development Representative 🇩🇪 - Bigblue",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "E-commerce is booming — but independent brands still struggle to match the seamless logistics of giants like Amazon. At Bigblue , we’re on a mission to change that. We help brands by democratizing best-in-class operations: scaling faster while delivering a five-star customer experience. Since 2018, ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bigblue/founding-sales-development-representative-berlin-457935",
-   "url": "https://www.arbeitnow.com/jobs/companies/bigblue/founding-sales-development-representative-berlin-457935"
-  },
-  {
-   "id": "sy-0b13f65680b17d27f153",
-   "tags": [
-    "construction"
-   ],
-   "title": "Customer Success Manager - Germany - Cohere",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe tha",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cohere/customer-success-manager-germany-berlin-459537",
-   "url": "https://www.arbeitnow.com/jobs/companies/cohere/customer-success-manager-germany-berlin-459537"
-  },
-  {
-   "id": "sy-46f0151ce806b9e905cc",
-   "tags": [
-    "construction",
-    "logistics",
-    "energy"
-   ],
-   "title": "Senior Client Delivery Lead - GenerationFlex (w/f/d) - Kraken",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable generation, building a more intelligent g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kraken/remote-senior-client-delivery-lead-generationflex-289665",
-   "url": "https://www.arbeitnow.com/jobs/companies/kraken/remote-senior-client-delivery-lead-generationflex-289665"
-  },
-  {
-   "id": "sy-43c6f24d64f442b291e9",
-   "tags": [
-    "construction"
-   ],
-   "title": "Enterprise Account Executive - DACH- Germany Based - Clickup",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as par",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/clickup/remote-enterprise-account-executive-dach-germany-based-36547",
-   "url": "https://www.arbeitnow.com/jobs/companies/clickup/remote-enterprise-account-executive-dach-germany-based-36547"
-  },
-  {
-   "id": "sy-0632c0cc8f8b19701a08",
-   "tags": [
-    "it"
-   ],
-   "title": "MSR Programmierer CODESYS für Gebäudeautomation (m/w/d) - Pfänder GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Verantwortungsbereich: Als Softwareentwickler in unserem Unternehmen bist du verantwortlich für die Entwicklung und Pflege von Softwarelösungen in CODESYS V3.5. Du programmierst Steuerungen für Gebäudeautomationssysteme und begleitest den Entwicklungsprozess bis zur Endabnahme. Um die Qualität der S",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pfander-gmbh/msr-programmierer-codesys-fur-gebaudeautomation-rot-am-see-hausen-am-bach-174082",
-   "url": "https://www.arbeitnow.com/jobs/companies/pfander-gmbh/msr-programmierer-codesys-fur-gebaudeautomation-rot-am-see-hausen-am-bach-174082"
-  },
-  {
-   "id": "sy-57bc3cd2911f06b964e6",
-   "tags": [],
-   "title": "Senior Media-Buyer – Vollzeit (m/w/d) - Cordes Consulting GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Wir sind eine der am schnellstwachsenden Digitalagenturen Hamburgs und suchen zum nächstmöglichen Zeitpunkt neue Mitarbeiter/innen für den Bereich Online-Marketing und Media-Buying! Gemeinsam mit unserem Team betreust du eigenständig unsere Kundenprojekte und erstellst Online-Marketing-Kampagnen. Da",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-media-buyer-vollzeit-hamburg-227625",
-   "url": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-media-buyer-vollzeit-hamburg-227625"
-  },
-  {
-   "id": "sy-9caddc355d8f54afa0b4",
-   "tags": [],
-   "title": "Senior Foto- & Videograph/-in - Vollzeit (m/w/d) - Cordes Consulting GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Wir suchen Foto- und Videografen (m/w/d) für den Bereich Social Media, die uns bei der Erstellung und Gestaltung des täglichen Contents und bei der Umsetzung unserer Kundenprojekte unterstützen. Was macht die Cordes Consulting GmbH? Wir sind eine Werbeagentur, welche Handwerksunternehmen durch innov",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-foto-videograph-in-vollzeit-hamburg-257104",
-   "url": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-foto-videograph-in-vollzeit-hamburg-257104"
-  },
-  {
-   "id": "sy-a1cee86648ae0002beb5",
-   "tags": [],
-   "title": "Senior Webdesigner - Vollzeit (m/w/d) - Cordes Consulting GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Wir gehören zu den am schnellsten wachsenden Digitalagenturen in Hamburg und suchen zum nächstmöglichen Zeitpunkt engagierte Mitarbeiterinnen und Mitarbeiter im Bereich Webdesign, die unser Team verstärken und gemeinsam mit uns anspruchsvolle Projekte umsetzen wollen! Als Senior Webdesigner (m/w/d) ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-webdesigner-vollzeit-hamburg-190594",
-   "url": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-webdesigner-vollzeit-hamburg-190594"
-  },
-  {
-   "id": "sy-b1130c85042aa37f63e9",
-   "tags": [],
-   "title": "Senior Grafikdesigner/in – Vollzeit (m/w/d) - Cordes Consulting GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Wir sind eine der am schnellstwachsenden Digitalagenturen Hamburgs und suchen zum nächstmöglichen Zeitpunkt neue Mitarbeiter/innen für den Bereich Grafikdesign und Bildbearbeitung! Gemeinsam mit unserem Team betreust du eigenständig unsere Kundenprojekte und erstellst Designs für unsere Agenturkunde",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-grafikdesigner-in-vollzeit-hamburg-448561",
-   "url": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-grafikdesigner-in-vollzeit-hamburg-448561"
-  },
-  {
-   "id": "sy-3ab85f065572b85c3baa",
-   "tags": [],
-   "title": "Junior Grafikdesigner/in – Vollzeit (m/w/d) - Cordes Consulting GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Wir sind eine der am schnellstwachsenden Digitalagenturen Hamburgs und suchen zum nächstmöglichen Zeitpunkt neue Mitarbeiter/innen für den Bereich Grafikdesign und Bildbearbeitung! Gemeinsam mit unserem Team betreust du eigenständig unsere Kundenprojekte und erstellst Designs für unsere Agenturkunde",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/junior-grafikdesigner-in-vollzeit-hamburg-169306",
-   "url": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/junior-grafikdesigner-in-vollzeit-hamburg-169306"
-  },
-  {
-   "id": "sy-6ae17edae375d704dab0",
-   "tags": [],
-   "title": "Senior-Performance-Marketer/in – Vollzeit (m/w/d) - Cordes Consulting GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Wir sind eine der am schnellstwachsenden Digitalagenturen Hamburgs und suchen zum nächstmöglichen Zeitpunkt neue Mitarbeiter/innen für den Bereich Online-Marketing und Media-Buying! Gemeinsam mit unserem Team betreust du eigenständig unsere Kundenprojekte und erstellst Online-Marketing-Kampagnen. Da",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-performance-marketer-in-vollzeit-hamburg-36140",
-   "url": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-performance-marketer-in-vollzeit-hamburg-36140"
-  },
-  {
-   "id": "sy-9cf0230b0766107a6858",
-   "tags": [],
-   "title": "Grafikdesigner/in – Vollzeit (m/w/d) - Cordes Consulting GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Wir sind eine der am schnellstwachsenden Digitalagenturen Hamburgs und suchen zum nächstmöglichen Zeitpunkt neue Mitarbeiter/innen für den Bereich Grafikdesign und Bildbearbeitung! Gemeinsam mit unserem Team betreust du eigenständig unsere Kundenprojekte und erstellst Designs für unsere Agenturkunde",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/grafikdesigner-in-vollzeit-hamburg-61170",
-   "url": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/grafikdesigner-in-vollzeit-hamburg-61170"
-  },
-  {
-   "id": "sy-242710d3b4c703c6868e",
-   "tags": [],
-   "title": "Senior Projektmanager - Vollzeit (m/w/d) - Cordes Consulting GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Wir sind eine der am schnellstwachsenden Digitalagenturen Hamburgs und suchen zum nächstmöglichen Zeitpunkt neue Mitarbeiter/innen für das Projektmanagement. Was macht die Cordes Consulting GmbH genau? Wir sind eine Werbeagentur, welche Handwerksunternehmen durch innovative Social-Media-Strategien d",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-projektmanager-vollzeit-hamburg-208808",
-   "url": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-projektmanager-vollzeit-hamburg-208808"
-  },
-  {
-   "id": "sy-3be3bc6ce8287136508c",
-   "tags": [],
-   "title": "Senior Key-Account-Manager/in - Vollzeit (m/w/d) - Cordes Consulting GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Wir sind eine der am schnellstwachsenden Digitalagenturen Hamburgs und suchen zum nächstmöglichen Zeitpunkt neue Mitarbeiter/innen für Key-Account-Management in unserem Customer-Success-Team! Was macht die Cordes Consulting GmbH genau? Wir sind eine Werbeagentur, welche Handwerksunternehmen durch in",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-key-account-manager-in-vollzeit-hamburg-456609",
-   "url": "https://www.arbeitnow.com/jobs/companies/cordes-consulting-gmbh/senior-key-account-manager-in-vollzeit-hamburg-456609"
-  },
-  {
-   "id": "sy-e6ea85aeab91185e2aa5",
-   "tags": [],
-   "title": "IT-Administrator / System Engineer (m/w/d) - Hall Tabakwaren e.K",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Kommen Sie ins Team – gestalten Sie unsere Personalarbeit aktiv mit Hall Tabakwaren ist bundesweit in aller Munde. 1903 als Ladengeschäft für Zigarren, Rauchtabak und Zigaretten gegründet, sind wir heute einer der führenden Tabakwarengroßhändler in Deutschland. In unserem in 5. Generation inhabergef",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hall-tabakwaren-ek/it-administrator-system-engineer-monchengladbach-469153",
-   "url": "https://www.arbeitnow.com/jobs/companies/hall-tabakwaren-ek/it-administrator-system-engineer-monchengladbach-469153"
-  },
-  {
-   "id": "sy-f70f5733d69529d990e2",
-   "tags": [],
-   "title": "Senior SAP IS-U Consultant (m/w/d) Energiedatenmanagement – Aufbau eines neuen EDM Teams - Natuvion GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Fühlst du dich in der Energiewirtschaft zu Hause und willst weiter an ihrer Digitalisierung arbeiten? Du hast in den letzten Jahren bereits viel Erfahrung als Berater gesammelt, hast aber jetzt Lust auf neue Projekte und Kunden ? Dann passt du perfekt in unser Team! Die Umsetzung verschiedenster The",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-is-u-consultant-energiedatenmanagement-aufbau-eines-neuen-edm-teams-berlin-493973",
-   "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-is-u-consultant-energiedatenmanagement-aufbau-eines-neuen-edm-teams-berlin-493973"
-  },
-  {
-   "id": "sy-1ab65acbef06ba921fae",
-   "tags": [],
-   "title": "(Senior) SAP IS-U / SAP S/4HANA Marktkommunikation Consultant (m/w/d) - Natuvion GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Du fühlst dich in der Energiebranche zu Hause und willst weiter an ihrer Digitalisierung mitarbeiten? Du hast in den letzten Jahren bereits viel Erfahrung als Berater gesammelt, hast aber jetzt Lust auf neue Projekte und Kunden ? Dann passt du perfekt in unser Team! 💚 Die Umsetzung verschiedenster ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-is-u-sap-s-4hana-marktkommunikation-consultant-berlin-429014",
-   "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-is-u-sap-s-4hana-marktkommunikation-consultant-berlin-429014"
-  },
-  {
-   "id": "sy-3e8fdea6bc34d7800cfa",
-   "tags": [
-    "it"
-   ],
-   "title": "Strategic Account Executive - Jfrog",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "<p>Residency in Germany is required. Currently, this position is remote and does not require working from the office.&nbsp;<span style=\"color: rgb(255, 255, 255);\">&nbsp;</span><span style=\"color: rgb(255, 255, 255);\">#LI-Remote</span></p> <p>At JFrog, we’re reinventing DevSecOps to help the world’s",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/jfrog/remote-strategic-account-executive-125350",
-   "url": "https://www.arbeitnow.com/jobs/companies/jfrog/remote-strategic-account-executive-125350"
   }
  ]
 }
