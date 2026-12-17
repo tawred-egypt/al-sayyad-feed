@@ -1,7 +1,37 @@
 {
- "generatedAt": "2026-12-17T02:47:09.271Z",
+ "generatedAt": "2026-12-17T03:41:42.256Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-e980efcd124a259ad711",
+   "tags": [
+    "construction"
+   ],
+   "title": "Product Marketing Manager (B2B) - Salsify",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distributors, and retailers in over 80 countries collaborate to win on the digital shelf. As the market leade",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026",
+   "url": "https://remoteok.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026"
+  },
+  {
+   "id": "sy-40b3d4488938e5b20890",
+   "tags": [],
+   "title": "Senior Sales Engineer - Atlanta, GA - Saviynt",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce compliance costs. Built for the AI age, Sa",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028"
+  },
   {
    "id": "sy-5346e00e66eb9eec1c6e",
    "tags": [],
@@ -30449,34 +30479,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sunday-natural/head-of-regulatory-affairs-food-supplements-all-genders-berlin-55044",
    "url": "https://www.arbeitnow.com/jobs/companies/sunday-natural/head-of-regulatory-affairs-food-supplements-all-genders-berlin-55044"
-  },
-  {
-   "id": "sy-2575b4e6b95af69cee35",
-   "tags": [],
-   "title": "SEO / GEO Manager - Nutrition & Science (all genders) - Sunday Natural",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Your role We are looking for a passionate SEO / GEO Manager (all genders) with a flair for writing and a background in nutritional science to join our team in Berlin and share our passion for health. If you have a strong eye for copy and visuals, are passionate about nutrition, sports, vitamins, lon",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sunday-natural/seo-geo-manager-nutrition-science-all-genders-berlin-108245",
-   "url": "https://www.arbeitnow.com/jobs/companies/sunday-natural/seo-geo-manager-nutrition-science-all-genders-berlin-108245"
-  },
-  {
-   "id": "sy-dd92642d38b99a661adf",
-   "tags": [],
-   "title": "AI Architect - capco",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "<p>&nbsp;</p> <p><strong>Your Mission</strong></p> <p>As an AI Architect you will define scalable and resilient AI agent architectures while establishing reusable patterns, components, and frameworks to support consistent and efficient development.</p> <p>&nbsp;</p> <p><strong>What You’ll Do</strong",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/capco/ai-architect-14604",
-   "url": "https://www.arbeitnow.com/jobs/companies/capco/ai-architect-14604"
   }
  ]
 }
