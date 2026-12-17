@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-17T20:40:33.376Z",
+ "generatedAt": "2026-12-17T21:40:20.447Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-c260177afc6286011404",
+   "tags": [],
+   "title": "Business Development Manager SAP PPG / PLM (m/w/d) - BDF EXPERTS",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Netzwerken ist Dein Ding? Und Du zeigst lieber, was ein Produkt kann, statt es nur zu beschreiben? Dann lies weiter. Bring SAP PPG zu den Unternehmen, die es brauchen. Wer wir sind und warum Du zu uns passt Ein Produkt, einmal beschrieben, in allen Prozessen nutzbar: Mit SAP PPG führen Maschinen- un",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bdf-experts/business-development-manager-sap-ppg-plm-dusseldorf-492706",
+   "url": "https://www.arbeitnow.com/jobs/companies/bdf-experts/business-development-manager-sap-ppg-plm-dusseldorf-492706"
+  },
   {
    "id": "sy-7a1eb5c48f25d2522c05",
    "tags": [
@@ -30389,22 +30403,6 @@
    "sourceName": "World Bank Procurement",
    "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479721",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479721"
-  },
-  {
-   "id": "sy-e854092bd1214765c4d2",
-   "tags": [
-    "construction"
-   ],
-   "title": "Invitation for Bids: Construction of the First Landfill Cell – a stand-alone design-build contract using the FIDIC Yellow Book.",
-   "entity": "Egyptian Environmental Affairs Agency",
-   "country": "مصر",
-   "type": "tender",
-   "published": "2026-11-24",
-   "deadline": "2026-12-24",
-   "summary": "Egyptian Environmental Affairs Agency | Greater Cairo Air Pollution Management and Climate Change Project | Works | آخر موعد",
-   "sourceName": "World Bank Procurement",
-   "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477299",
-   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477299"
   }
  ]
 }
