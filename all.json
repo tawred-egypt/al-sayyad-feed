@@ -1,7 +1,54 @@
 {
- "generatedAt": "2026-12-17T18:45:19.285Z",
+ "generatedAt": "2026-12-17T19:42:23.218Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-f49e105b137341510676",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Product Engineer - Tekkr Network - Tekkr",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Product Engineer, AI Agents (Partner Company, Berlin) About us We run a talent network that hires for fast-growing B2B startups. This role is with one of our Partner companies, an early-stage startup building AI agents that already run in production with enterprise customers. The role As a Product E",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tekkr/product-engineer-tekkr-network-berlin-351488",
+   "url": "https://www.arbeitnow.com/jobs/companies/tekkr/product-engineer-tekkr-network-berlin-351488"
+  },
+  {
+   "id": "sy-4b55bde9608245f700f7",
+   "tags": [],
+   "title": "UI/UX & Communication Designer (AI-Native, Design & Code) (m/f/d) - ZAUBAR",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "You were an excellent designer before generative AI existed. Today, you can bring almost anything you imagine to life yourself. We're looking for an exceptional multidisciplinary designer with outstanding visual taste, strong UI/UX expertise, a passion for communication design and the technical abil",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zaubar/ui-ux-communication-designer-ai-native-design-code-berlin-257938",
+   "url": "https://www.arbeitnow.com/jobs/companies/zaubar/ui-ux-communication-designer-ai-native-design-code-berlin-257938"
+  },
+  {
+   "id": "sy-0f8354d390ed6b92e078",
+   "tags": [
+    "it"
+   ],
+   "title": "IT- und ERP-Anwendungsbetreuer - Klaus Bauer Kabel GmbH & Co.KG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Über uns Wir sind ein deutschlandweit agierender, mittelständischer Baustoffgroßhandel und Produzent von Betonfertigteilen. Wir suchen Verstärkung für unsere interne IT. Ihre Aufgaben Betreuung und Weiterentwicklung unserer Branchenlösungen OGS und RAW Interner IT-Anwendersupport und Schulung unsere",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/klaus-bauer-kabel-gmbh-cokg/it-und-erp-anwendungsbetreuer-goslar-108441",
+   "url": "https://www.arbeitnow.com/jobs/companies/klaus-bauer-kabel-gmbh-cokg/it-und-erp-anwendungsbetreuer-goslar-108441"
+  },
   {
    "id": "sy-c7dc76d08221439d078b",
    "tags": [
@@ -30359,55 +30406,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/168786-delivery-manager-acquisitions",
    "url": "https://jobicy.com/jobs/168786-delivery-manager-acquisitions"
-  },
-  {
-   "id": "sy-29e44d06114838a6ad21",
-   "tags": [
-    "machinery",
-    "construction",
-    "logistics"
-   ],
-   "title": "Director of Data Science - Motional",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-13",
-   "deadline": "",
-   "summary": "Motional is a leading autonomous driving company on a mission to make driverless vehicles a safe, reliable, and accessible reality. Backed by Hyundai Motor Group, Motional is at the forefront of the physical AI revolution. Motional isn’t just building first-of-its-kind technology; we are transformin",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168787-director-of-data-science",
-   "url": "https://jobicy.com/jobs/168787-director-of-data-science"
-  },
-  {
-   "id": "sy-591630d347702cbd66f1",
-   "tags": [
-    "textiles",
-    "medical"
-   ],
-   "title": "Registered Nurse, Triage - Vynca",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-13",
-   "deadline": "",
-   "summary": "Join the dynamic journey at Vynca, where we're passionate about transforming care for individuals with complex needs. We’re more than just a team; we're a close-knit community. Our shared commitment to caring for each other and those we serve is what sets us apart. Guided by our unwavering core valu",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168788-registered-nurse-triage",
-   "url": "https://jobicy.com/jobs/168788-registered-nurse-triage"
-  },
-  {
-   "id": "sy-f8e80377bd3669b24d2a",
-   "tags": [],
-   "title": "Associate, Talent Success (Chicago - Remote) - Axiom",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-13",
-   "deadline": "",
-   "summary": "About Axiom Axiom is where legal teams go to find the right talent for everything from everyday in-house tasks to complex outside counsel work. Too many legal departments are stuck having to choose between paying the high fees of their law firm, hiring full-time employees they don’t need, or turning",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168790-associate-talent-success-chicago-remote",
-   "url": "https://jobicy.com/jobs/168790-associate-talent-success-chicago-remote"
   }
  ]
 }
