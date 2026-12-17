@@ -1,7 +1,416 @@
 {
- "generatedAt": "2026-12-17T06:57:17.100Z",
+ "generatedAt": "2026-12-17T07:59:01.029Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-864fba19639dba01ce4c",
+   "tags": [],
+   "title": "Customer Success Manager (E-Invoicing) - Thomson Reuters",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-16",
+   "deadline": "",
+   "summary": "Job Description In this opportunity as a Customer Success Manager , you will play a critical role in driving customer value, adoption, and long-term success. You will serve as the primary trusted advisor for your customer portfolio, ensuring clients fully adopt and leverage our e-invoicing solutions",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-customer-success-manager-e-invoicing-thomson-reuters-1139038",
+   "url": "https://remoteok.com/remote-jobs/remote-customer-success-manager-e-invoicing-thomson-reuters-1139038"
+  },
+  {
+   "id": "sy-a0e9a5e4e715e1c4f9e4",
+   "tags": [],
+   "title": "Director, Product Marketing Management - United States - JumpCloud",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About JumpCloud® JumpCloud® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, secure",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169512-director-product-marketing-management-united-states",
+   "url": "https://jobicy.com/jobs/169512-director-product-marketing-management-united-states"
+  },
+  {
+   "id": "sy-fe911b8d07cb21143a44",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR) - Truelogic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their dig",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr",
+   "url": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr"
+  },
+  {
+   "id": "sy-ab0995631329afdbac11",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Engineer, AI & Data Platform - Vantage",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "About the Team The AI & Data Platform team builds the foundation that makes Vantage's retail media platform intelligent. We own the data platform that turns campaign activity across onsite, offsite, and in-store channels into the trusted reporting that retailers and brands rely on to understand what",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169514-senior-engineer-ai-data-platform",
+   "url": "https://jobicy.com/jobs/169514-senior-engineer-ai-data-platform"
+  },
+  {
+   "id": "sy-62cce52071576edb4ad1",
+   "tags": [],
+   "title": "Salesforce Administrator - Unison",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "About the role: We are seeking a dynamic Salesforce Administrator who shares our passion for enabling homeownership. In this role, you will tackle challenges that reward creative thinking and inspired execution. You thrive in a collaborative, cross-functional environment, bringing intellectual curio",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169515-salesforce-administrator-4",
+   "url": "https://jobicy.com/jobs/169515-salesforce-administrator-4"
+  },
+  {
+   "id": "sy-bc67364a7cb3c9e82169",
+   "tags": [
+    "chemicals",
+    "construction",
+    "it"
+   ],
+   "title": "Customer Success Manager (North America) - Valdera",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "About Valdera Every physical product you touch starts with raw materials & chemicals that someone has to find, qualify, and buy. The soap you wash your hands with, the laptop you’re looking at right now, and even the concrete sidewalk under your feet. That’s a $6T industry. Most of it still runs on ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169516-customer-success-manager-north-america-2",
+   "url": "https://jobicy.com/jobs/169516-customer-success-manager-north-america-2"
+  },
+  {
+   "id": "sy-850d1b406910c3af4257",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Automation Engineer - RFA",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Automation Engineer RFA is investing heavily in automation and AI to improve client experience, reduce ticket volume, and free our engineers for higher-value work. As an Automation Engineer, you will design, build, and maintain automations across our RMM, PSA, security, and cloud platforms, combinin",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169517-automation-engineer",
+   "url": "https://jobicy.com/jobs/169517-automation-engineer"
+  },
+  {
+   "id": "sy-bc6c584b44e5a0ff79fb",
+   "tags": [
+    "it"
+   ],
+   "title": "Director of Talent Development - Tekmetric",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "About Tekmetric Tekmetric is the all-in-one, cloud-based software helping auto repair shops run smarter, grow faster, and serve customers better. Built by a shop owner and shaped by the needs of the industry, Tekmetric brings together innovation, real-world experience, and a thriving community to he",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169518-director-of-talent-development",
+   "url": "https://jobicy.com/jobs/169518-director-of-talent-development"
+  },
+  {
+   "id": "sy-1ca1928e378867d9379c",
+   "tags": [
+    "construction"
+   ],
+   "title": "Large Enterprise Account Executive - Dandy",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach globall",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169519-large-enterprise-account-executive-2",
+   "url": "https://jobicy.com/jobs/169519-large-enterprise-account-executive-2"
+  },
+  {
+   "id": "sy-0bf3f8f51a58d8ecd5e2",
+   "tags": [],
+   "title": "Director, Enterprise Sales, Key Accounts - Ironclad",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Ironclad is the leading AI contracting platform that transforms agreements into assets. Contracts move faster, insights surface instantly, and agents push work forward, all with you in control. Whether you’re buying or selling, Ironclad unifies the entire process on one intelligent platform, providi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169520-director-enterprise-sales-key-accounts",
+   "url": "https://jobicy.com/jobs/169520-director-enterprise-sales-key-accounts"
+  },
+  {
+   "id": "sy-9d51fc2c0a147aba23b8",
+   "tags": [],
+   "title": "SEO Content Experience Manager (m/w/d) - Better Sell Online GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Festanstellung, Vollzeit, ab sofort, Hannover (hybrid) und remote In unserer schnelllebigen Welt ist kreatives SEO-Copywriting der Schlüssel, um blitzschnell eine Verbindung zwischen Unternehmen und ihrer Community herzustellen. Hast du das Zeug dazu, komplexe Themen in packende Inhalte zu verwandel",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/better-sell-online-gmbh/seo-content-experience-manager-hanover-141734",
+   "url": "https://www.arbeitnow.com/jobs/companies/better-sell-online-gmbh/seo-content-experience-manager-hanover-141734"
+  },
+  {
+   "id": "sy-c4b92fb9345b290e5f1c",
+   "tags": [],
+   "title": "Technical Sales Manager – Composites (gn) (gn) - Vality One Recruitment GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Dein Aufgabengebiet Eigenverantwortliche Vermarktung und Weiterentwicklung eines Rohstoffportfolios für glas- und carbonfaserverstärkte Kunststoffe, insbesondere Harzsysteme, Glas- und Carbonfasern sowie weitere funktionale Zusatzstoffe Fachliche Beratung von Bestandskunden in technischen und wirtsc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vality-one-recruitment-gmbh/technical-sales-manager-composites-gn-gn-munich-175115",
+   "url": "https://www.arbeitnow.com/jobs/companies/vality-one-recruitment-gmbh/technical-sales-manager-composites-gn-gn-munich-175115"
+  },
+  {
+   "id": "sy-06e50b0bc285debed558",
+   "tags": [
+    "plastics",
+    "construction"
+   ],
+   "title": "Deployment Specialist - Lupa Pets",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "About Us Lupa is building a category defining product the industry has never seen before. We’re the AI-native operating system for veterinary practices and pet parents, replacing the fragmented, clunky systems vets have tolerated for years with a single intelligent platform for scheduling, client co",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lupa-pets/deployment-specialist-munich-341760",
+   "url": "https://www.arbeitnow.com/jobs/companies/lupa-pets/deployment-specialist-munich-341760"
+  },
+  {
+   "id": "sy-9fbecf0f5da3388a2438",
+   "tags": [],
+   "title": "Sales Development Representative - Lupa Pets",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Über uns Lupa entwickelt ein Produkt, das eine völlig neue Kategorie schafft und das es in der Branche so noch nicht gegeben hat. Wir sind das KI-native Betriebssystem für Tierarztpraxen und Tierhalter. Unsere intelligente All-in-one-Plattform ersetzt die fragmentierten, umständlichen Systeme, mit d",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lupa-pets/sales-development-representative-munich-463076",
+   "url": "https://www.arbeitnow.com/jobs/companies/lupa-pets/sales-development-representative-munich-463076"
+  },
+  {
+   "id": "sy-efe92191b0cf858189c0",
+   "tags": [],
+   "title": "Trainee Finance - futrue",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Über uns FUTRUE ist mehr als eine international ausgerichtete Healthcare-Gruppe! Mit mittlerweile über 20 Unternehmen und mehr als 90 Arzneimittelzulassungen sind wir u.a. in den Bereichen Brain-Computer-Interfaces, Mikrobiomtherapie, innovative Schmerztherapien sowie chemiefreie Arzneimittel weltwe",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/futrue/trainee-finance-grafelfing-265758",
+   "url": "https://www.arbeitnow.com/jobs/companies/futrue/trainee-finance-grafelfing-265758"
+  },
+  {
+   "id": "sy-ca3862d8aaa9d842d66e",
+   "tags": [],
+   "title": "Controller - futrue",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Über uns FUTRUE ist mehr als eine international ausgerichtete Healthcare-Gruppe! Mit mittlerweile über 20 Unternehmen und mehr als 90 Arzneimittelzulassungen sind wir u.a. in den Bereichen Brain-Computer-Interfaces, Mikrobiomtherapie, innovative Schmerztherapien sowie chemiefreie Arzneimittel weltwe",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/futrue/controller-grafelfing-148939",
+   "url": "https://www.arbeitnow.com/jobs/companies/futrue/controller-grafelfing-148939"
+  },
+  {
+   "id": "sy-d1f2927b62acd0cf65ad",
+   "tags": [],
+   "title": "Werkstudent Product Management - OMFORTA / FUTRUE - futrue",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Über uns FUTRUE ist mehr als eine international ausgerichtete Healthcare-Gruppe! Mit mittlerweile über 20 Unternehmen und mehr als 90 Arzneimittelzulassungen sind wir u.a. in den Bereichen Brain-Computer-Interfaces, Mikrobiomtherapie, innovative Schmerztherapien sowie chemiefreie Arzneimittel weltwe",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/futrue/werkstudent-product-management-omforta-futrue-grafelfing-235464",
+   "url": "https://www.arbeitnow.com/jobs/companies/futrue/werkstudent-product-management-omforta-futrue-grafelfing-235464"
+  },
+  {
+   "id": "sy-c5aa5fd27f37c1e752f4",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Account Director, Majors - Germany South & Austria (DACH) - Cognition",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "We are an applied AI lab building end-to-end software agents. We're the makers of Devin, the first AI software engineer. Our team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI inc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cognition/account-director-majors-germany-south-austria-dach-munich-391066",
+   "url": "https://www.arbeitnow.com/jobs/companies/cognition/account-director-majors-germany-south-austria-dach-munich-391066"
+  },
+  {
+   "id": "sy-fde889434b433669a3ae",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Account Director, Enterprise (DACH) - Cognition",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "We are an applied AI lab building end-to-end software agents. We're the makers of Devin, the first AI software engineer. Our team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI inc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cognition/account-director-enterprise-dach-munich-496840",
+   "url": "https://www.arbeitnow.com/jobs/companies/cognition/account-director-enterprise-dach-munich-496840"
+  },
+  {
+   "id": "sy-13844bb7111e10d89574",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Founding GTM, DACH - Gigs",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "About Gigs At Gigs, we're building the operating system for mobile services—a platform that lets tech companies embed global connectivity into their products effortlessly. Just as Stripe lets any business add a payment button in seconds, Gigs empowers platforms to weave in connectivity—bridging the ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gigs/founding-gtm-dach-berlin-149052",
+   "url": "https://www.arbeitnow.com/jobs/companies/gigs/founding-gtm-dach-berlin-149052"
+  },
+  {
+   "id": "sy-6f57b03a89a86c54d168",
+   "tags": [
+    "energy"
+   ],
+   "title": "Business Development Manager – Dual Use (all genders) - væridion",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Your Mission: At VÆRIDION, our core development is the Microliner, our all-electric aircraft for nine passengers. As we develop and build the airborne battery system ourselves, we are now also bringing this proprietary technology to other platforms and partners. Our batteries are platform-agnostic a",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/business-development-manager-dual-use-all-genders-munich-326640",
+   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/business-development-manager-dual-use-all-genders-munich-326640"
+  },
+  {
+   "id": "sy-ca54523b4f8718d0402f",
+   "tags": [
+    "machinery",
+    "construction",
+    "logistics",
+    "agriculture"
+   ],
+   "title": "IT Operations Engineer EMEA - Applied",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital infrastructure needed to bring intelligence to every moving machine on the planet. Applied Intuition services the automotive, defense, truc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/applied/it-operations-engineer-emea-stuttgart-316178",
+   "url": "https://www.arbeitnow.com/jobs/companies/applied/it-operations-engineer-emea-stuttgart-316178"
+  },
+  {
+   "id": "sy-0cc00709db3a6e793252",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Technical Program Manager - Rhoda Ai",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "At Rhoda AI, we’re building the next generation of generalist intelligent robots. We own the full robotics stack from high-performance hardware and robot systems to the infrastructure and state-of-the-art foundation world models that control our robots. Our robots are designed to be generalists capa",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/rhoda-ai/technical-program-manager-munich-germany-430126",
+   "url": "https://www.arbeitnow.com/jobs/companies/rhoda-ai/technical-program-manager-munich-germany-430126"
+  },
+  {
+   "id": "sy-d384ff150ca4cce0f321",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Solutions Engineer - Rhoda Ai",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "At Rhoda AI, we’re building the next generation of generalist intelligent robots. We own the full robotics stack from high-performance hardware and robot systems to the infrastructure and state-of-the-art foundation world models that control our robots. Our robots are designed to be generalists capa",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/rhoda-ai/solutions-engineer-munich-germany-313566",
+   "url": "https://www.arbeitnow.com/jobs/companies/rhoda-ai/solutions-engineer-munich-germany-313566"
+  },
+  {
+   "id": "sy-4a198b5566784c4dc189",
+   "tags": [
+    "it"
+   ],
+   "title": "Working Student - Product (f/m/d) - Think Cell",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "<p><strong><span data-contrast=\"auto\">Working Student - Product </span></strong><strong><span data-contrast=\"auto\">- Join Our Innovative Team at think-cell Software</span></strong><span data-ccp-props=\"{}\">&nbsp;</span></p> <p><strong><span data-contrast=\"auto\">Our Story</span></strong>&nbsp;</p> <p",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/think-cell/working-student-product-396590",
+   "url": "https://www.arbeitnow.com/jobs/companies/think-cell/working-student-product-396590"
+  },
+  {
+   "id": "sy-5bb4233a3f8c41d123c0",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Technical Program Manager I - Axon",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><h4><strong>Join Axon and be a Force for Good.</strong></h4> <p>At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better toge",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/axon/senior-technical-program-manager-i-431353",
+   "url": "https://www.arbeitnow.com/jobs/companies/axon/senior-technical-program-manager-i-431353"
+  },
   {
    "id": "sy-54187843437d0a3cc251",
    "tags": [
@@ -30065,417 +30474,6 @@
    "sourceName": "RemoteOK",
    "sourceUrl": "https://remoteok.com/remote-jobs/remote-sales-manager-account-executives-100-remote-north-america-hostaway-1138871",
    "url": "https://remoteok.com/remote-jobs/remote-sales-manager-account-executives-100-remote-north-america-hostaway-1138871"
-  },
-  {
-   "id": "sy-e237f6364fb9d9022ffd",
-   "tags": [],
-   "title": "Senior Accounting Manager - Metabase",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Metabase is the easiest way for people to get insights from their data, from tiny startups who get up and running quickly to major corporations with tens of thousands of users. That's why people love us . Â We bring data tools with the elegance and simplicity of consumer products to the crufty world",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-accounting-manager-metabase-1138873",
-   "url": "https://remoteok.com/remote-jobs/remote-senior-accounting-manager-metabase-1138873"
-  },
-  {
-   "id": "sy-5a5844f359c5d522ace4",
-   "tags": [],
-   "title": "Internal Audit Manager - Trading 212",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Our mission is to enable everyone to build wealth We reinvent how trading and investing work by creating exceptional products people love. Fostering a culture of excellence and high velocity is the key to our success. Тoday, we serve over 5 million clients, with more than €30 billion in assets under",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168596-internal-audit-manager",
-   "url": "https://jobicy.com/jobs/168596-internal-audit-manager"
-  },
-  {
-   "id": "sy-881ea571835d70b0fe9f",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Application Security Engineer - ShopFully",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "We are the platform turning browsing into shopping. We connect 200 million shoppers with deals they love while boosting local sales for hundreds of top retailers and brands. We help consumers save time and money while making smart shopping decisions, and we support retailers and brands in engaging c",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168597-senior-application-security-engineer-7",
-   "url": "https://jobicy.com/jobs/168597-senior-application-security-engineer-7"
-  },
-  {
-   "id": "sy-841bdf3ab4311aae378d",
-   "tags": [],
-   "title": "Head of APAC Client Services - StackAdapt",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable resul",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168598-head-of-apac-client-services-2",
-   "url": "https://jobicy.com/jobs/168598-head-of-apac-client-services-2"
-  },
-  {
-   "id": "sy-5a06e74dacc8d71d54a2",
-   "tags": [
-    "it"
-   ],
-   "title": "Talent Sourcer (Strategy & Consulting) - Technology & Creative Network - Truelogic",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their dig",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168599-talent-sourcer-strategy-consulting-technology-creative-network",
-   "url": "https://jobicy.com/jobs/168599-talent-sourcer-strategy-consulting-technology-creative-network"
-  },
-  {
-   "id": "sy-76c920f02f7353b94be5",
-   "tags": [],
-   "title": "Senior Account Executive - StackAdapt",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable resul",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168600-senior-account-executive-20",
-   "url": "https://jobicy.com/jobs/168600-senior-account-executive-20"
-  },
-  {
-   "id": "sy-a6ad8892b616fb2db3a2",
-   "tags": [
-    "it"
-   ],
-   "title": "Talent Sourcer (Design & Creative) - Technology & Creative Network - Truelogic",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their dig",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168601-talent-sourcer-design-creative-technology-creative-network",
-   "url": "https://jobicy.com/jobs/168601-talent-sourcer-design-creative-technology-creative-network"
-  },
-  {
-   "id": "sy-0f6bbb6b2b360c3d61ad",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Fullstack Python Developer - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168605-fullstack-python-developer",
-   "url": "https://jobicy.com/jobs/168605-fullstack-python-developer"
-  },
-  {
-   "id": "sy-8c136ca29457edab7812",
-   "tags": [
-    "construction"
-   ],
-   "title": "Fullstack Senior Data Scientist - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168606-fullstack-senior-data-scientist",
-   "url": "https://jobicy.com/jobs/168606-fullstack-senior-data-scientist"
-  },
-  {
-   "id": "sy-413c98c999364e064825",
-   "tags": [
-    "construction"
-   ],
-   "title": "GCP Data Architect - freelance - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168607-gcp-data-architect-freelance",
-   "url": "https://jobicy.com/jobs/168607-gcp-data-architect-freelance"
-  },
-  {
-   "id": "sy-e74c1003b0ff711c20d0",
-   "tags": [
-    "construction"
-   ],
-   "title": "GCP Data Engineer - freelance - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168609-gcp-data-engineer-freelance",
-   "url": "https://jobicy.com/jobs/168609-gcp-data-engineer-freelance"
-  },
-  {
-   "id": "sy-f5a602c54a8124f51a41",
-   "tags": [
-    "construction"
-   ],
-   "title": "Junior Business Analyst - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168610-junior-business-analyst",
-   "url": "https://jobicy.com/jobs/168610-junior-business-analyst"
-  },
-  {
-   "id": "sy-d531bb7fbda29147d177",
-   "tags": [
-    "construction"
-   ],
-   "title": "Lead QA Engineer (AI Voice) - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168611-lead-qa-engineer-ai-voice",
-   "url": "https://jobicy.com/jobs/168611-lead-qa-engineer-ai-voice"
-  },
-  {
-   "id": "sy-7b7b4f9085ef8aa10f79",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "ML / AI Engineer - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168612-ml-ai-engineer",
-   "url": "https://jobicy.com/jobs/168612-ml-ai-engineer"
-  },
-  {
-   "id": "sy-36130c176105e87769b8",
-   "tags": [
-    "construction"
-   ],
-   "title": "Project Manager - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168613-project-manager-13",
-   "url": "https://jobicy.com/jobs/168613-project-manager-13"
-  },
-  {
-   "id": "sy-116b5e0359d350faa57a",
-   "tags": [
-    "construction"
-   ],
-   "title": "QA Engineer (AI Voice) - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168614-qa-engineer-ai-voice",
-   "url": "https://jobicy.com/jobs/168614-qa-engineer-ai-voice"
-  },
-  {
-   "id": "sy-c41fba642172d296b366",
-   "tags": [
-    "construction"
-   ],
-   "title": "SAP Data & Analytics Developer - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168615-sap-data-analytics-developer",
-   "url": "https://jobicy.com/jobs/168615-sap-data-analytics-developer"
-  },
-  {
-   "id": "sy-c013763bf335a4f2a3e1",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior AWS Data Engineer - freelance - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168616-senior-aws-data-engineer-freelance",
-   "url": "https://jobicy.com/jobs/168616-senior-aws-data-engineer-freelance"
-  },
-  {
-   "id": "sy-5f7492b9c97e868e54ed",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior Business Analysis - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168617-senior-business-analysis",
-   "url": "https://jobicy.com/jobs/168617-senior-business-analysis"
-  },
-  {
-   "id": "sy-8003903e5dbeaa56804c",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior Change Manager - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168618-senior-change-manager",
-   "url": "https://jobicy.com/jobs/168618-senior-change-manager"
-  },
-  {
-   "id": "sy-e6f97c67a3a49144d328",
-   "tags": [
-    "construction"
-   ],
-   "title": "Test Automation Engineer - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168619-test-automation-engineer",
-   "url": "https://jobicy.com/jobs/168619-test-automation-engineer"
-  },
-  {
-   "id": "sy-d1d7b510640c967504fc",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Customer Success Manager I | Spain - ExtraHop",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "At ExtraHop, we’re on a mission to protect and empower the connected enterprise. We reveal what is happening in the very infrastructure that sustains businesses, lives, and communities, and ensure the integrity of networks, data, systems, and processes. Organizations rely on ExtraHop to provide visi",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168622-customer-success-manager-i-spain-2",
-   "url": "https://jobicy.com/jobs/168622-customer-success-manager-i-spain-2"
-  },
-  {
-   "id": "sy-304c8a5d10fa4cda979e",
-   "tags": [
-    "construction"
-   ],
-   "title": "Regional Alliance Manager, Mexico - Okta",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world s",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168626-regional-alliance-manager-mexico",
-   "url": "https://jobicy.com/jobs/168626-regional-alliance-manager-mexico"
-  },
-  {
-   "id": "sy-ab315ed8982b69aca055",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior Manager, Customer Success - Okta",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world s",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168630-senior-manager-customer-success-4",
-   "url": "https://jobicy.com/jobs/168630-senior-manager-customer-success-4"
-  },
-  {
-   "id": "sy-83ab92b8a379be8dc4d5",
-   "tags": [
-    "it"
-   ],
-   "title": "Full Stack Developer - Java & React (f/m/d) - ecosio",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX).",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168632-full-stack-developer-java-react-f-m-d-4",
-   "url": "https://jobicy.com/jobs/168632-full-stack-developer-java-react-f-m-d-4"
-  },
-  {
-   "id": "sy-77e1530953e20efb70ce",
-   "tags": [
-    "it"
-   ],
-   "title": "Director of Technology, Ad Tech - Newsweek",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-12",
-   "deadline": "",
-   "summary": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms. Headquartered in New York C",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/168633-director-of-technology-ad-tech",
-   "url": "https://jobicy.com/jobs/168633-director-of-technology-ad-tech"
   }
  ]
 }
