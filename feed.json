@@ -1,7 +1,20 @@
 {
- "generatedAt": "2026-12-18T01:53:53.441Z",
+ "generatedAt": "2026-12-18T02:47:23.737Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-0e6bb18a6fa3490cf8f1",
+   "title": "Senior Deal Desk Manager - ClickHouse",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "Deal Desk Manager (US) About the Role As a Deal Desk Manager at ClickHouse, you will be the day-to-day owner of how we structure, price, negotiate, and close complex deals for our US field teams. You will sit inside Revenue Operations and work alongside account teams, Sales leadership, Finance, Lega",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-deal-desk-manager-clickhouse-1139074",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-deal-desk-manager-clickhouse-1139074"
+  },
   {
    "id": "sy-078b20ab135c8717c54e",
    "title": "Strategic Account Executive, France - GitLab",
@@ -25988,19 +26001,6 @@
    "sourceName": "Remotive",
    "sourceUrl": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
    "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177"
-  },
-  {
-   "id": "sy-33dd81d608641a6732a2",
-   "title": "WordPress Theme & Plugin Developer - Steward Web Development",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-11-24",
-   "deadline": "",
-   "summary": "About the Role We're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress projects, including theme and plugin development, and potentially some Joomla projects (with appropriate support, depending on your familiarity",
-   "sourceName": "Remotive",
-   "sourceUrl": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-   "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179"
   }
  ]
 }
