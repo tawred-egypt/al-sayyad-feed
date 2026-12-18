@@ -1,7 +1,164 @@
 {
- "generatedAt": "2026-12-18T20:37:43.801Z",
+ "generatedAt": "2026-12-18T21:37:48.748Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-8ec9da7f259c842dadb7",
+   "tags": [
+    "medical"
+   ],
+   "title": "In-House CRA I (Mexico) - Precision Medicine Group",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "We’re expanding across Mexico, Brazil, Argentina, Colombia, Chile and Peru, and we’re looking for an In-house CRA I to help build the foundation of this new regional function in Mexico! The In-house CRA provides overall support to study sites and clinical project teams engaged in clinical research s",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169914-in-house-cra-i-mexico",
+   "url": "https://jobicy.com/jobs/169914-in-house-cra-i-mexico"
+  },
+  {
+   "id": "sy-0f935ceb3763544d1dac",
+   "tags": [],
+   "title": "Demand Creation Regional Campaign Marketing Manager - Twilio",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169915-demand-creation-regional-campaign-marketing-manager",
+   "url": "https://jobicy.com/jobs/169915-demand-creation-regional-campaign-marketing-manager"
+  },
+  {
+   "id": "sy-1cc7be44778f1fb75d4b",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Talent Acquisition Partner GTM – APJ (4-Month Contract) - Filigran",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "The Company Founded in 2022, Filigran is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action. Filigran stands out in the cybersecurity ecosystem through its open-source, AI-powered and threat-informe",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169916-senior-talent-acquisition-partner-gtm-apj-4-month-contract",
+   "url": "https://jobicy.com/jobs/169916-senior-talent-acquisition-partner-gtm-apj-4-month-contract"
+  },
+  {
+   "id": "sy-d3529f5d9ed2330c076f",
+   "tags": [
+    "it"
+   ],
+   "title": "Strategic Account Executive (Thailand Market) - Datadog",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Our Strategic Account Executives target and close new business with Datadog’s largest, most strategic customers and prospects in Thailand. In this role you’ll be focused on uncovering the pain points organizations face as they operate in or migrate to a cloud environment at scale as well as deliveri",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169918-strategic-account-executive-thailand-market",
+   "url": "https://jobicy.com/jobs/169918-strategic-account-executive-thailand-market"
+  },
+  {
+   "id": "sy-82b375e3f5f79158d1c2",
+   "tags": [
+    "medical"
+   ],
+   "title": "Manager, Start Up Leads - Precision Medicine Group",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "At Precision for Medicine, our uniquely integrated offering enables the science of precision medicine by combining novel clinical trial designs, industry-leading operational and medical authorities, advanced biomarker and data analytics solutions, and an unequivocal real passion for rare diseases an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169919-manager-start-up-leads",
+   "url": "https://jobicy.com/jobs/169919-manager-start-up-leads"
+  },
+  {
+   "id": "sy-f5fd3b5ee81d1d9e79c6",
+   "tags": [
+    "it"
+   ],
+   "title": "Forward Deployed Engineer - Twilio",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169920-forward-deployed-engineer-21",
+   "url": "https://jobicy.com/jobs/169920-forward-deployed-engineer-21"
+  },
+  {
+   "id": "sy-e1156262a2b0b7253b1d",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Software Engineer - XTM One - Filigran",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "The Company Founded in 2022, Filigran is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action. Filigran stands out in the cybersecurity ecosystem through its open-source, AI-powered and threat-informe",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169921-senior-software-engineer-xtm-one",
+   "url": "https://jobicy.com/jobs/169921-senior-software-engineer-xtm-one"
+  },
+  {
+   "id": "sy-f78515464eadf9ba0c5d",
+   "tags": [
+    "construction",
+    "medical"
+   ],
+   "title": "Technical Data Specialist - Precision Medicine Group",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Precision for Medicine is growing and seeking a Technical Data Specialist to join our team in Serbia. This is permanent and remote job opportunity. Position Summary: Technical Data Specialist serves as technical bridge between functional Data Management and database programming. The role translates ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169923-technical-data-specialist",
+   "url": "https://jobicy.com/jobs/169923-technical-data-specialist"
+  },
+  {
+   "id": "sy-330cc0350ae9fe6a3177",
+   "tags": [],
+   "title": "Orientierungspraktikum Business Development & AI (m/w/d) - oCKai",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Über oCKai Wir sind oCKai , ein junges KI-Startup mit einer klaren Mission: Unternehmen dabei zu helfen, künstliche Intelligenz sinnvoll in ihre Geschäftsprozesse zu integrieren. Wir entwickeln individuelle KI-Agenten und intelligente Automatisierungslösungen für Marketing, Sales und M&A. Dabei verb",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ockai/orientierungspraktikum-business-development-ai-munich-424447",
+   "url": "https://www.arbeitnow.com/jobs/companies/ockai/orientierungspraktikum-business-development-ai-munich-424447"
+  },
+  {
+   "id": "sy-31cc81af886444966130",
+   "tags": [
+    "it"
+   ],
+   "title": "ERP-Consultant (m/w/d) - enterDATA Consulting GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Als ERP-Consultant (m/w/d) bei enterDATA GmbH haben Sie die Möglichkeit, in einem dynamischen und innovativen Unternehmen zu arbeiten. Wir bieten umfassende Beratungsdienstleistungen in den Bereichen ERP, Digitalisierung und Prozessoptimierung an. Sie werden in spannenden Projekten tätig sein, die n",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enterdata-consulting-gmbh/erp-consultant-berlin-95512",
+   "url": "https://www.arbeitnow.com/jobs/companies/enterdata-consulting-gmbh/erp-consultant-berlin-95512"
+  },
   {
    "id": "sy-f419de6778b29ec1d4e7",
    "tags": [
@@ -30174,160 +30331,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/oh-so/internal-agentic-operations-engineer-hamburg-483384",
    "url": "https://www.arbeitnow.com/jobs/companies/oh-so/internal-agentic-operations-engineer-hamburg-483384"
-  },
-  {
-   "id": "sy-0e6bf4c6e1aaf9b092bc",
-   "tags": [
-    "logistics"
-   ],
-   "title": "(Senior) Data Engineer – PostgreSQL (m/w/d) - IP Dynamics GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Ab sofort Das erwartet dich Design und Entwicklung robuster PostgreSQL-Datenmodelle und -Architekturen für unsere SaaS-Plattformen Konzeption und Umsetzung von Data-Warehouse-Systemen und ETL-Strecken Performance-Optimierung von Datenbank-Queries und -Strukturen aus Entwicklungssicht Technische Begl",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ip-dynamics-gmbh/senior-data-engineer-postgresql-dortmund-282454",
-   "url": "https://www.arbeitnow.com/jobs/companies/ip-dynamics-gmbh/senior-data-engineer-postgresql-dortmund-282454"
-  },
-  {
-   "id": "sy-dbed5730463133ce2e0b",
-   "tags": [],
-   "title": "FR - FR - Sales Account Executive (m/w/d) – Saarbrücken, Französisch - Athereon",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Your mission We are looking for a committed Account Executive / Sales Executive to drive our growth in French-speaking markets. In this role, you are responsible for the entire sales cycle of our SaaS solution Athereon GRC – in French – and you support organisations in implementing innovative govern",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/athereon/fr-fr-sales-account-executive-saarbrucken-franzosisch-487639",
-   "url": "https://www.arbeitnow.com/jobs/companies/athereon/fr-fr-sales-account-executive-saarbrucken-franzosisch-487639"
-  },
-  {
-   "id": "sy-032e037d06ed7375d517",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior Operations specialist - P&C claims (f/m/x) - Feather",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Intro As our Senior Operations Specialist for P&C claims, you'll own liability, household and dog liability claims from day one. You'll make the claims decisions, interface with our risk carrier, and help build the automations that help us move faster. And as we grow our MGA business across Europe, ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/feather/remote-senior-operations-specialist-pc-claims-205058",
-   "url": "https://www.arbeitnow.com/jobs/companies/feather/remote-senior-operations-specialist-pc-claims-205058"
-  },
-  {
-   "id": "sy-68439dd11e0b7419b2ca",
-   "tags": [],
-   "title": "Senior Projektsteuerer:in (m/w/d) – Technische Infrastruktur & Verkehrswege - Tractebel",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Was erwartet Sie? Steuerung und Unterstützung von Projekten der technischen Infrastruktur in Außenanlagen (öffentliches Straßenland und Liegenschaften) sowie Projekten des Verkehrswegebaus (Straße, Straßenbahn) über alle Projektstufen und Handlungsfelder Kostenmanagement inklusive Budgetplanung, For",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tractebel/senior-projektsteuererin-technische-infrastruktur-verkehrswege-berlin-ella-barowsky-strasse-247971",
-   "url": "https://www.arbeitnow.com/jobs/companies/tractebel/senior-projektsteuererin-technische-infrastruktur-verkehrswege-berlin-ella-barowsky-strasse-247971"
-  },
-  {
-   "id": "sy-2363408c3775c3f036df",
-   "tags": [],
-   "title": "DevOps Engineer (m/w/d) KI-Plattform | Öffentlicher Sektor | 100 % remote in Deutschland - ACT DIGITAL Deutschland GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Wir bei act digital sind Full-Service-IT-Dienstleister und arbeiten über einen großen Rahmenvertrag für den öffentlichen Sektor. Auf einer zentralen KI-Plattform der Bundesverwaltung nutzen Behörden generative KI-Anwendungen in einer sicheren Umgebung. Für 2027 suchen wir zwei DevOps Engineers, die ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-ki-plattform-offentlicher-sektor-100-remote-in-deutschland-452511",
-   "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-ki-plattform-offentlicher-sektor-100-remote-in-deutschland-452511"
-  },
-  {
-   "id": "sy-32d60da1c340599c35e9",
-   "tags": [],
-   "title": "DevOps Engineer (m/w/d) Kubernetes & OpenShift Betrieb | Öffentlicher Sektor | 100 % remote in Deutschland - ACT DIGITAL Deutschland GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Wir bei act digital sind Full-Service-IT-Dienstleister und arbeiten über einen großen Rahmenvertrag für den öffentlichen Sektor. Für den Betrieb einer geschäftskritischen Plattform der Bundesverwaltung bauen wir ab Januar 2027 ein eigenes Team aus fünf DevOps Engineers und einer Teamleitung auf. Du ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-kubernetes-openshift-betrieb-offentlicher-sektor-100-remote-in-deutschland-363106",
-   "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-kubernetes-openshift-betrieb-offentlicher-sektor-100-remote-in-deutschland-363106"
-  },
-  {
-   "id": "sy-8a713e44a9052abcbabf",
-   "tags": [
-    "it"
-   ],
-   "title": "Automotive MCU Chip Architect - Hop",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "We are looking for an experienced Automotive MCU Chip Architect to define the system and subsystem architecture of next-generation automotive microcontrollers. The role includes ownership of chip-level architecture concepts, subsystem partitioning, compute and memory architecture, interconnect strat",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hop/automotive-mcu-chip-architect-duesseldorf-179791",
-   "url": "https://www.arbeitnow.com/jobs/companies/hop/automotive-mcu-chip-architect-duesseldorf-179791"
-  },
-  {
-   "id": "sy-a29d76df1b60d34f09d8",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Principal Engineer, Application Engineering (f/m/d) - Hop",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "This is a great time to be in the Automotive space. Cars are undergoing a big transformation into software platforms on wheels, as they move to become Electric, Automated & Personalized. Under the hood, the electronics infrastructure is a key enabler with domain & zonal electronic architectures. Ren",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hop/principal-engineer-application-engineering-munich-421113",
-   "url": "https://www.arbeitnow.com/jobs/companies/hop/principal-engineer-application-engineering-munich-421113"
-  },
-  {
-   "id": "sy-566680c735742075d3ba",
-   "tags": [
-    "machinery",
-    "construction"
-   ],
-   "title": "Marketing MTPE Linguist (Payments & Fintech) – Offers & Promotions - Georgian (ka-GE) · Russian for Kazakhstan (ru-KZ) · Kazakh (kk-KZ) · Montenegrin (cnr) - LILT (Production)",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "ABOUT THE PROJECT LILT is building a dedicated team of linguists for a recurring localization program with a leading global payments company. The content is short marketing copy for card offers and promotions, translated from English into Georgian (Georgia), Russian (Kazakhstan), Kazakh (Kazakhstan)",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-marketing-mtpe-linguist-payments-fintech-offers-promotions-georgian-ka-ge-russian-for-kazakhstan-ru-kz-kazakh-kk-kz-monte-170409",
-   "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-marketing-mtpe-linguist-payments-fintech-offers-promotions-georgian-ka-ge-russian-for-kazakhstan-ru-kz-kazakh-kk-kz-monte-170409"
-  },
-  {
-   "id": "sy-fbcb46832e000a4ecd5a",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior Product Engineer - Cosuno",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Your mission Join our Engineering team and own features from the problem to the shipped product, in a platform used by thousands of construction professionals. Own problems end to end: Take a customer or business problem all the way to production. You shape the solution and its acceptance criteria, ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-product-engineer-berlin-428491",
-   "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-product-engineer-berlin-428491"
   }
  ]
 }
