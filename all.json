@@ -1,7 +1,304 @@
 {
- "generatedAt": "2026-12-18T16:39:48.099Z",
+ "generatedAt": "2026-12-18T17:38:03.392Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-d23e118e66aabc943f11",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Transport de personnes par véhicules pour les services de la Ville de Calais",
+   "entity": "Ville de Calais",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-03",
+   "deadline": "2027-01-14",
+   "summary": "Ville de Calais - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-106162",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106162"
+  },
+  {
+   "id": "sy-3d73443317beb8332589",
+   "tags": [],
+   "title": "Head of Marketing & Communications - garden3d",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "We are hiring a Head of Marketing & Communications to tell the garden3d story across the internet, from wherever in the world you happen to be. Original job posting link ð About garden3d We are worker owned creative collective, innovating on everything from brands and IRL communities to IoT devic",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
+   "url": "https://remoteok.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114"
+  },
+  {
+   "id": "sy-f36c8c3c545188e7de5e",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Bellatrix: English > Thai Lyric Translation Reviewer - Welo Global",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "About the Role: We are seeking bilingual language specialists to evaluate machine-translated song lyrics. The focus is on assessing the quality and accuracy of translations from English to Thai. Project Details: Job Title: Lyric Translation Reviewer Pay Rate: $6/hrs. Location: Remote (Thailand) Sche",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169806-bellatrix-english-thai-lyric-translation-reviewer",
+   "url": "https://jobicy.com/jobs/169806-bellatrix-english-thai-lyric-translation-reviewer"
+  },
+  {
+   "id": "sy-3ca5b21993ac8dd6b4be",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Bellatrix: English > Turkish Lyric Translation Reviewer - Welo Global",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "About the Role: We are seeking bilingual language specialists to evaluate machine-translated song lyrics. The focus is on assessing the quality and accuracy of translations from English to Turkish. Project Details: Job Title: Lyric Translation Reviewer Pay Rate: $5.5/hrs. Location: Remote (Türkiye) ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169808-bellatrix-english-turkish-lyric-translation-reviewer",
+   "url": "https://jobicy.com/jobs/169808-bellatrix-english-turkish-lyric-translation-reviewer"
+  },
+  {
+   "id": "sy-fbc8106739f47a5aed80",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Bellatrix: Japanese > Korean Lyric Translation Reviewer - Welo Global",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "About the Role: We are seeking bilingual language specialists to evaluate machine-translated song lyrics. The focus is on assessing the quality and accuracy of translations from Japanese to Korean. Project Details: Job Title: Lyric Translation Reviewer Pay Rate: $8.80/hrs. Location: Remote (China) S",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169810-bellatrix-japanese-korean-lyric-translation-reviewer",
+   "url": "https://jobicy.com/jobs/169810-bellatrix-japanese-korean-lyric-translation-reviewer"
+  },
+  {
+   "id": "sy-26768b6b20be165c0a3e",
+   "tags": [],
+   "title": "Creative Director Concept Automotive (m/w/d) - We Are Social 1",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Wir suchen am Standort München nach einem/r Creative Director Concept Automotive (m/w/d) zur kreativen Führung eines unserer Teams. Wir sind eine globale, socially-led creative Agency, mit konkurrenzlosem Know-how im Bereich der sozialen Medien. Mit über 1.300 Mitarbeiter*innen in 19 Büros auf der g",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/we-are-social-1/creative-director-concept-automotive-munich-101198",
+   "url": "https://www.arbeitnow.com/jobs/companies/we-are-social-1/creative-director-concept-automotive-munich-101198"
+  },
+  {
+   "id": "sy-caaa91f3c8a8d6aa9b2b",
+   "tags": [],
+   "title": "Incident Responder (CERT) (m/w/d) - c.cure - Geschäftsbereich der Megamaris GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Du hast bereits Erfahrung im CERT/ DFIR gesammelt und möchtest deine Skills einsetzen, um Unternehmen dabei zu helfen, wieder betriebsfähig zu werden? Dann ist diese Position eine einmalige Möglichkeit für dich! Für unseren Kunden, ein agiles, dynamisch wachsendes Unternehmen, mit mehreren Standorte",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ccure-geschaftsbereich-der-megamaris-gmbh/incident-responder-cert-berlin-212818",
+   "url": "https://www.arbeitnow.com/jobs/companies/ccure-geschaftsbereich-der-megamaris-gmbh/incident-responder-cert-berlin-212818"
+  },
+  {
+   "id": "sy-d1a21a2da413dc654b2e",
+   "tags": [],
+   "title": "Berater/in Risiko- und Qualitätsmanagement (m/w/d) - argus-Riskmanagement GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Mitarbeiter (m/w/d) im Risiko- und Qualitätsmanagement Minijob | Teilzeit | Vollzeit | Werkstudent Sie möchten beruflich neu durchstarten und sich in ein spannendes Tätigkeitsfeld einarbeiten? Dann sind Sie bei uns richtig! Wir bieten Ihnen eine umfassende und strukturierte Einarbeitung und vermitte",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/argus-riskmanagement-gmbh/berater-in-risiko-und-qualitatsmanagement-berlin-434740",
+   "url": "https://www.arbeitnow.com/jobs/companies/argus-riskmanagement-gmbh/berater-in-risiko-und-qualitatsmanagement-berlin-434740"
+  },
+  {
+   "id": "sy-a4db98ef145ba42bf034",
+   "tags": [],
+   "title": "Creative Strategist – Performance Marketing (m/w/d) - VF Nutrition GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Jobbeschreibung Hey! Wir sind vly – ein innovatives FoodTech-Startup aus Berlin, das die Lebensmittelindustrie revolutioniert. Unser Ziel: Gesunde, pflanzliche Milchalternativen, die nicht nur dir guttun, sondern auch unserem Planeten. Nach jahrelanger Forschung haben wir Produkte entwickelt, die de",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vf-nutrition-gmbh/creative-strategist-performance-marketing-berlin-429089",
+   "url": "https://www.arbeitnow.com/jobs/companies/vf-nutrition-gmbh/creative-strategist-performance-marketing-berlin-429089"
+  },
+  {
+   "id": "sy-10d7d4251c67bcdece33",
+   "tags": [],
+   "title": "Konstrukteur (m/w/d) - Velco Gesellschaft für Förder-, Spritz- und Silo- Anlagen mbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Wir sind ein mittelständiges Maschinenbau -Unternehmen welches Maschinen für die Hütten-, Giesserei- und Bauindustrie fertigt. Dies sind Pneumatische Förderanlagen für Schüttgüter sowie Spritzmaschinen und –manipulatoren für Feuerfestmassen. Unsere Maschinen und Anlagen werden in Velbert entwickelt,",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/velco-gesellschaft-fur-forder-spritz-und-silo-anlagen-mbh/konstrukteur-velbert-248382",
+   "url": "https://www.arbeitnow.com/jobs/companies/velco-gesellschaft-fur-forder-spritz-und-silo-anlagen-mbh/konstrukteur-velbert-248382"
+  },
+  {
+   "id": "sy-bf93b9f5e99bf71795eb",
+   "tags": [],
+   "title": "Fraud Analyst - spotixx GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "💸 spotixx ist ein in Frankfurt ansässiges FinTech-Unternehmen, das Technologien für den regulierten Finanzsektor entwickelt. Seit 2019 sind wir zu einem Team von 70 Fachleuten herangewachsen, das tief in der deutschen und europäischen Bankenlandschaft verwurzelt ist und durch jahrelange praktische ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/spotixx-gmbh/fraud-analyst-frankfurt-am-main-306657",
+   "url": "https://www.arbeitnow.com/jobs/companies/spotixx-gmbh/fraud-analyst-frankfurt-am-main-306657"
+  },
+  {
+   "id": "sy-5bd351ec8aba4d713316",
+   "tags": [],
+   "title": "Prozessanalyst/in (m/w/d) - argus-Riskmanagement GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Minijob | Teilzeit | Vollzeit | Werkstudent Quereinsteiger willkommen – keine Vorerfahrung erforderlich! Sie interessieren sich dafür, wie Unternehmen arbeiten, möchten Abläufe verstehen und verbessern und suchen eine neue berufliche Herausforderung? Dann sind Sie bei uns richtig! Auch ohne bisherig",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/argus-riskmanagement-gmbh/prozessanalyst-in-berlin-250024",
+   "url": "https://www.arbeitnow.com/jobs/companies/argus-riskmanagement-gmbh/prozessanalyst-in-berlin-250024"
+  },
+  {
+   "id": "sy-6350387237a1037feaae",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Tech Recruiter (m/f/d) - Codesphere",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "About Codesphere Codesphere is a Virtual Cloud Provider from Germany building the future of sovereign cloud infrastructure. Our platform gives enterprises and governments full sovereignty without giving up modern cloud capability – a vision recently validated by a series of multi-million European go",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/codesphere/senior-tech-recruiter-karlsruhe-443001",
+   "url": "https://www.arbeitnow.com/jobs/companies/codesphere/senior-tech-recruiter-karlsruhe-443001"
+  },
+  {
+   "id": "sy-3474aa8b00e790390df2",
+   "tags": [],
+   "title": "Solutions Architect - Digital Natives and Startups - databricks",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "<p>FEQ128R103</p> <p>Look at all the apps you have on your mobile. Many of these are built by customers that are within our Digital Natives and Startup patch and are using Databricks to support their business.</p> <p>We aim to inspire our customers to make informed decisions that push their business",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-digital-natives-and-startups-berlin-munich-478988",
+   "url": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-digital-natives-and-startups-berlin-munich-478988"
+  },
+  {
+   "id": "sy-a360bade356acd4394dc",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Director, Global Logistics Standards - hellofresh",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "<p></p> <h3><strong>About the role: What's in the Box</strong></h3> <p>As a Director on the Global Logistics Standards team, you will lead the strategic direction and execution model for standardizing logistics operations across the HelloFresh Group. You will manage the GLS team, set the department’",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-global-logistics-standards-berlin-berlin-146212",
+   "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-global-logistics-standards-berlin-berlin-146212"
+  },
+  {
+   "id": "sy-1feb98cb2ee4bc09da4f",
+   "tags": [],
+   "title": "Director, Performance Marketing ( all genders) - hellofresh",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "<h4><strong>About the role: What's in the Box</strong></h4> <p>As <strong>Director, Performance Marketing</strong>, you will have two mandates. You will lead Paid Search globally: our largest performance channel, with an eight-figure budget across 16 countries and 8 brands. You will also be our firs",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-performance-marketing-all-genders-berlin-berlin-377006",
+   "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-performance-marketing-all-genders-berlin-berlin-377006"
+  },
+  {
+   "id": "sy-5a29ef3efc49a410dfdf",
+   "tags": [],
+   "title": "Senior Backend Engineer - Marketing Automation (all genders) - hellofresh",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "<h2><strong>The role</strong></h2> <p>We are looking for a hands-on Senior Marketing Automation Engineer to join our Marketing Automation team. We build and run the services, integrations and internal tools that automate how HelloFresh does performance marketing. That means connecting to advertising",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-backend-engineer-marketing-automation-all-genders-berlin-berlin-408463",
+   "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-backend-engineer-marketing-automation-all-genders-berlin-berlin-408463"
+  },
+  {
+   "id": "sy-bcdc931e9003f3d9d058",
+   "tags": [],
+   "title": "Werkstudent / Minijobber (m/w/d) technischer Planer Photovoltaik - ad fontes Solartechnik",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Wir sind ad fontes Solartechnik, Pioniere und Experten für Erneuerbare Energie in Schleswig-Holstein . Mit 30 Jahren Erfahrung bieten wir unseren Kunden umfassende Lösungen sowohl für Einfamilienhäuser als auch für Unternehmen. Aufgaben Mithilfe einer Planungssoftware entwirfst und visualisierst du ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ad-fontes-solartechnik/werkstudent-minijobber-technischer-planer-photovoltaik-kiel-204093",
+   "url": "https://www.arbeitnow.com/jobs/companies/ad-fontes-solartechnik/werkstudent-minijobber-technischer-planer-photovoltaik-kiel-204093"
+  },
+  {
+   "id": "sy-be56ca6cf7e9eac295df",
+   "tags": [
+    "it"
+   ],
+   "title": "Werkstudent Softwareentwicklung (w/m/d) - Startup für sichere KI - Edgeless Systems GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Wir sind eine junge Softwarefirma aus Bochum. Entwickle mit uns die nächste Generation sicherer KI- und Cloud-Software, lerne spannende Technologien kennen und wachse in und mit einem Weltklasse-Team (Ex-Google, Ex-Microsoft, RUB-Alumni)! Wir suchen motivierte und exzellente Studierende für die Soft",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/edgeless-systems-gmbh/werkstudent-softwareentwicklung-startup-fur-sichere-ki-bochum-441478",
+   "url": "https://www.arbeitnow.com/jobs/companies/edgeless-systems-gmbh/werkstudent-softwareentwicklung-startup-fur-sichere-ki-bochum-441478"
+  },
+  {
+   "id": "sy-ead030cce46a13bc01f5",
+   "tags": [
+    "it"
+   ],
+   "title": "Automation Engineer (m/w/d) - group24 AG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "DEINE AUFGABEN Du konzipierst, entwickelst und betreibst Workflows , zum Beispiel für Ticket-Routing, User-Onboarding und -Offboarding, Lizenz- und Asset-Verwaltung, Monitoring-Alarme und Kunden-Reportings. Du automatisierst unsere internen Managed-Service-Prozesse und Abläufe in Kundenumgebungen Du",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
+   "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298"
+  },
   {
    "id": "sy-0b48f7ae73f75e90b602",
    "tags": [
@@ -30042,313 +30339,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/jetbrains/remote-staff-software-developer-iam-388287",
    "url": "https://www.arbeitnow.com/jobs/companies/jetbrains/remote-staff-software-developer-iam-388287"
-  },
-  {
-   "id": "sy-160d3c6bb14c07271905",
-   "tags": [
-    "construction"
-   ],
-   "title": "DHAPROC26_863: Civil and Landscape Works – Muirhead North Stages 1B, 1C and 2, Lee Point, NT",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-11-06",
-   "deadline": "",
-   "summary": "<p>Defence Housing Australia (DHA) invites tenders from suitability qualified civil contractors to this Request for Tender (RFT) for the provision of civil construction in the Northern Territory to be carried out in accordance with these Conditions of Tender for Muirhead North Stages 1B, 1C and 2 Le",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/d764311d-d58f-4c29-b464-ed1ab8e43e60",
-   "url": "https://www.tenders.gov.au/Atm/Show/d764311d-d58f-4c29-b464-ed1ab8e43e60"
-  },
-  {
-   "id": "sy-46072ae3cb43c91c910f",
-   "tags": [
-    "food"
-   ],
-   "title": "26CPU208: 2028 Comcare National Conference venue hire and catering",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-11-18",
-   "deadline": "",
-   "summary": "<p>Venue services for Comcare’s biennial national conference, including conference facilities, catering, and support services in a major Australian city.</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/4221de83-b3bf-4c00-bd8a-9aeb9324ec71",
-   "url": "https://www.tenders.gov.au/Atm/Show/4221de83-b3bf-4c00-bd8a-9aeb9324ec71"
-  },
-  {
-   "id": "sy-eb024759ab502a4f0ba9",
-   "tags": [
-    "construction"
-   ],
-   "title": "Antarctic ATM26/3310: ATM 26/3310 BMCS Backplanes",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-02",
-   "deadline": "",
-   "summary": "<p>Provision of Building Control Management System (BMCS) Backplanes to the Australian Antarctic Division</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/a0e0acdd-43d0-46f1-970a-4e23c474d87a",
-   "url": "https://www.tenders.gov.au/Atm/Show/a0e0acdd-43d0-46f1-970a-4e23c474d87a"
-  },
-  {
-   "id": "sy-635f476317e8dc25174b",
-   "tags": [
-    "construction",
-    "energy",
-    "it"
-   ],
-   "title": "A26/29: Central Basin Lighting Project Construction",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-01",
-   "deadline": "",
-   "summary": "<p>The Central Basin Lighting Project has been established to improve the lighting for the pedestrian paths around the Central Basin of Lake Burley Griffin.&nbsp;</p> <p>The project involves installation of new lighting and electrical infrastructure, including associated civil works, and replacement",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/cf8fb39c-b9b9-4369-a312-36ac6af0e0bc",
-   "url": "https://www.tenders.gov.au/Atm/Show/cf8fb39c-b9b9-4369-a312-36ac6af0e0bc"
-  },
-  {
-   "id": "sy-15426fd92de28a9a9f18",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Content Creator & Strategist (m/w/d) - GORNATION GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "Du denkst in Hooks, Formaten und Trends, für Reels genauso wie für Ads? Wir sind GORNATION - eine Sportmarke aus Münster, gegründet 2015 mit der Mission, Calisthenics weltweit zu stärken. Unsere Produkte werden in über 100 Ländern genutzt - von Trainings-Equipment bis Streetwear. Auf Instagram errei",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gornation-gmbh/content-creator-strategist-munster-33058",
-   "url": "https://www.arbeitnow.com/jobs/companies/gornation-gmbh/content-creator-strategist-munster-33058"
-  },
-  {
-   "id": "sy-90fe927435637f61cd43",
-   "tags": [],
-   "title": "Specialist (m/w/d) Product Information & Digital Asset Management - TecTake",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "tectake vertreibt Produkte rund um Haus, Garten, Freizeit und Sport über eigene Online-Shops und die großen Marktplätze in mehr als 14 Ländern. Ob ein Produkt gefunden wird, hängt heute nicht mehr nur von Suchmaschinen und Marktplatz-Algorithmen ab, sondern zunehmend auch von KI-Assistenten und KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tectake/specialist-product-information-digital-asset-management-hochberg-74407",
-   "url": "https://www.arbeitnow.com/jobs/companies/tectake/specialist-product-information-digital-asset-management-hochberg-74407"
-  },
-  {
-   "id": "sy-8ff28a5dd9bc54b4fff4",
-   "tags": [],
-   "title": "Leiter Produkt- und Portfoliomanagement Heiztechnik (m/w/d) - Laszlo & Kollegen Personalberatung GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "Für unseren Kunden, einen etablierten und erfolgreichen Protagonisten der SHK-Branche, suchen wir eine erfahrene Führungspersönlichkeit, die die strategische Ausrichtung und Weiterentwicklung des Produktportfolios im Bereich Heiztechnik verantwortet. Aufgaben Strategische Steuerung und Weiterentwick",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/laszlo-kollegen-personalberatung-gmbh/leiter-produkt-und-portfoliomanagement-heiztechnik-wurzburg-72426",
-   "url": "https://www.arbeitnow.com/jobs/companies/laszlo-kollegen-personalberatung-gmbh/leiter-produkt-und-portfoliomanagement-heiztechnik-wurzburg-72426"
-  },
-  {
-   "id": "sy-923f59b7e2222b6abd7f",
-   "tags": [
-    "food",
-    "construction"
-   ],
-   "title": "Marketing & Communications Manager (m/f/d) - Oyster Bay Venture Capital",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "Our core belief is that the global food system needs to be rethought and transformed in the next decade, and our job is to back the most daring founders building towards that future. Oyster Bay is a European Food- & AgTech early-stage fund, investing from Seed to Series A across the entire food valu",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/oyster-bay-venture-capital/marketing-communications-manager-hamburg-143555",
-   "url": "https://www.arbeitnow.com/jobs/companies/oyster-bay-venture-capital/marketing-communications-manager-hamburg-143555"
-  },
-  {
-   "id": "sy-4ee2d5f7937d719bb613",
-   "tags": [
-    "it"
-   ],
-   "title": "Lead Engineer / Tech Lead (w/m/d) Full-Stack - Evalion GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "Die Evalion Group denkt Immobiliengutachten ganzheitlich: mit einem deutschlandweiten Gutachterbüro mit eigenen Sachverständigen und Juristen, einer angeschlossenen Rechts- und Steuerkanzlei und eigener Software für den Bewertungsmarkt. Unsere Software begleitet jedes Gutachten von der Anfrage über ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/evalion-gmbh/lead-engineer-tech-lead-full-stack-berlin-21772",
-   "url": "https://www.arbeitnow.com/jobs/companies/evalion-gmbh/lead-engineer-tech-lead-full-stack-berlin-21772"
-  },
-  {
-   "id": "sy-7559e196cfb538fe31b7",
-   "tags": [],
-   "title": "Werkstudent Social Media & Marketing (m/w/d) - Nhas City Chicken (1993)",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "Social Media ist für dich mehr als nur Scrollen? Dann gestalte mit uns den Content von morgen. Nhas City Chicken ist eine moderne Halal-Chicken-Marke mit Standorten in Berlin und Köln. Was 1993 als Familienbetrieb begann, ist heute eine wachsende Marke mit großen Ambitionen – auch auf Social Media. ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nhas-city-chicken-1993/werkstudent-social-media-marketing-berlin-399180",
-   "url": "https://www.arbeitnow.com/jobs/companies/nhas-city-chicken-1993/werkstudent-social-media-marketing-berlin-399180"
-  },
-  {
-   "id": "sy-b1438229b73c72fd9995",
-   "tags": [],
-   "title": "Werkstudent (m/w/d) People Function - Werfen GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "Mit weltweit mehr als 7.000 Mitarbeitern entwickeln und vertreiben wir hochwertige Produkte in den Bereichen Blutgerinnung, Blutgasanalytik, klinische Chemie, Patient Blood Management und Autoimmundiagnostik sowie Transfusions- und Transplantationsdiagnostik. Unsere Anwender in Deutschland und Öster",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/werfen-gmbh/werkstudent-people-function-munich-478238",
-   "url": "https://www.arbeitnow.com/jobs/companies/werfen-gmbh/werkstudent-people-function-munich-478238"
-  },
-  {
-   "id": "sy-4473d9496084a159989b",
-   "tags": [
-    "energy",
-    "it"
-   ],
-   "title": "Senior HR Manager:in (m/w/d) - encosa energy GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "🚀 Werde Teil unseres Teams und gestalte die Energiewende aktiv mit! encosa steht für „energy cost savings“. Unsere Mission ist es, Unternehmen dabei zu unterstützen, ihre Stromkosten zu senken und gleichzeitig CO₂-Emissionen zu reduzieren. Das erreichen wir durch den Einsatz von Batteriespeichern i",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/encosa-energy-gmbh/senior-hr-managerin-munich-137438",
-   "url": "https://www.arbeitnow.com/jobs/companies/encosa-energy-gmbh/senior-hr-managerin-munich-137438"
-  },
-  {
-   "id": "sy-44c2d553604dfd3408a6",
-   "tags": [],
-   "title": "Pflichtpraktikum im Filmvertrieb - Picture Tree International GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "Du magst Filme? Wir auch! Picture Tree International (PTI) ist ein dynamischer und schnell wachsender Weltvertrieb mit Hauptsitz in Berlin. Unser Kerngeschäft ist die weltweite Lizensierung von Spielfilmen für alle Auswertungsplattformen. Seit unserer Gründung 2012 sind wir auf allen großen Filmfest",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/picture-tree-international-gmbh/pflichtpraktikum-im-filmvertrieb-berlin-445328",
-   "url": "https://www.arbeitnow.com/jobs/companies/picture-tree-international-gmbh/pflichtpraktikum-im-filmvertrieb-berlin-445328"
-  },
-  {
-   "id": "sy-4c7835e69bc005b44eb4",
-   "tags": [],
-   "title": "Head of Operations (m/w/d) - Nature Heart NEM GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "Head of Operations (m/w/d) – 100 % Remote Vollzeit · Remote · Operations Gemeinsam für natürliche Gesundheit – von Herz zu Herz Bei Nature Heart glauben wir an die Kraft der Natur und daran, dass Qualität bei Nahrungsergänzung keine Kompromisse zulässt. Nature Heart ist ein dynamisch wachsendes E-Co",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/head-of-operations-nidderau-471495",
-   "url": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/head-of-operations-nidderau-471495"
-  },
-  {
-   "id": "sy-17a26e1b98b4939ab5e4",
-   "tags": [],
-   "title": "Customer Support Team Lead (m/w/d) - Nature Heart NEM GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "Customer Support Team Lead (m/w/d) – 100 % Remote Vollzeit · Remote · Customer Support Gemeinsam für natürliche Gesundheit – von Herz zu Herz Bei Nature Heart glauben wir an die Kraft der Natur und daran, dass Qualität bei Nahrungsergänzung keine Kompromisse zulässt. Nature Heart ist ein stark wachs",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/customer-support-team-lead-nidderau-23301",
-   "url": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/customer-support-team-lead-nidderau-23301"
-  },
-  {
-   "id": "sy-b671c34f746f56124f25",
-   "tags": [
-    "construction"
-   ],
-   "title": "Influencer Marketing & Brand- Working Student - Flybaby GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "Flybaby makes baby carriers that parents and babies love. We're a small, passionate team in Berlin building a brand that stands for movement, freedom, and the joy of keeping your little one close. We're growing fast and looking for a motivated working student to help us grow our creator community an",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/flybaby-gmbh/influencer-marketing-brand-working-student-berlin-27134",
-   "url": "https://www.arbeitnow.com/jobs/companies/flybaby-gmbh/influencer-marketing-brand-working-student-berlin-27134"
-  },
-  {
-   "id": "sy-f70e9ecc1581103c3120",
-   "tags": [
-    "construction",
-    "logistics"
-   ],
-   "title": "Engineering Manager, Enterprise Delivery - Workmotion",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "Contract type: Full-time Salary: Starting from €75,000 per annum gross, subject to location, skills and experience Not Your Typical Workplace… Tired of the 9-to-5 grind? Imagine a world without borders, where opportunities are endless. That's the future of work, and what we are building at WorkMotio",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/workmotion/remote-engineering-manager-enterprise-delivery-germany-48833",
-   "url": "https://www.arbeitnow.com/jobs/companies/workmotion/remote-engineering-manager-enterprise-delivery-germany-48833"
-  },
-  {
-   "id": "sy-d94a66d1a2765865b5f3",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Content Strategist Social Media (m/w/d) - GORNATION GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "Du denkst in Hooks, Formaten und Trends, für Reels genauso wie für Ads? Wir sind GORNATION - eine Sportmarke aus Münster, gegründet 2015 mit der Mission, Calisthenics weltweit zu stärken. Unsere Produkte werden in über 100 Ländern genutzt - von Trainings-Equipment bis Streetwear. Auf Instagram errei",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gornation-gmbh/content-strategist-social-media-munster-355697",
-   "url": "https://www.arbeitnow.com/jobs/companies/gornation-gmbh/content-strategist-social-media-munster-355697"
-  },
-  {
-   "id": "sy-c08c8b0d07ae63d9d212",
-   "tags": [],
-   "title": "Schweißer/ Konstruktionsmechaniker/ Schlosser (m/w/d) als Teamleiter im Bereich Anarbeitung Metall- und Anlagenbau Freital in Vollzeit - VEAXO Unternehmensgruppe",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "Du bist Profi in der Metallbearbeitung und willst nicht nur ausführen, sondern Verantwortung im Fertigungsprozess übernehmen und dein Team aktiv mit voranbringen Dann werde Teil der FMA Freitaler Metall und Anlagenbau GmbH . FMA - Freitaler Metall- und Anlagenbau GmbH · Poststr. 23 · 01705 Freital D",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/veaxo-unternehmensgruppe/schweisser-konstruktionsmechaniker-schlosser-als-teamleiter-im-bereich-anarbeitung-metall-und-anlagenbau-freital-in-vollzeit-360763",
-   "url": "https://www.arbeitnow.com/jobs/companies/veaxo-unternehmensgruppe/schweisser-konstruktionsmechaniker-schlosser-als-teamleiter-im-bereich-anarbeitung-metall-und-anlagenbau-freital-in-vollzeit-360763"
-  },
-  {
-   "id": "sy-b76fcea2da2c94bf8fff",
-   "tags": [],
-   "title": "Global Events Lead - ElevenLabs",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-14",
-   "deadline": "",
-   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-global-events-lead-171495",
-   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-global-events-lead-171495"
   }
  ]
 }
