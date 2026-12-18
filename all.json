@@ -1,7 +1,410 @@
 {
- "generatedAt": "2026-12-18T22:36:10.054Z",
+ "generatedAt": "2026-12-18T23:30:55.127Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-861aa22a884d8aeaa68b",
+   "tags": [
+    "office"
+   ],
+   "title": "GIS Systemarchitekt (m/w/x) – ArcGIS Enterprise - VertiGIS Group",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Die VertiGIS Unternehmensgruppe entwickelt Softwarelösungen für Geografische Informationssysteme (GIS). Wir sind führender Lösungsanbieter in den Bereichen Energieversorgung, Wasserwirtschaft, Landmanagement, Behörden, Infrastruktur, Facility Management und Telekommunikation. Unsere Produkte helfen ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vertigis-group/gis-systemarchitekt-arcgis-enterprise-bonn-90987",
+   "url": "https://www.arbeitnow.com/jobs/companies/vertigis-group/gis-systemarchitekt-arcgis-enterprise-bonn-90987"
+  },
+  {
+   "id": "sy-3276967474d4d517d198",
+   "tags": [],
+   "title": "Praktikant (m/w/d) im Bereich touristische Medien & Projekte - SÜDKURIER Medienhaus",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Deine Aufgaben Betreuung und Pflege unserer Social-Media-Kanäle (Instagram, Facebook) zur Steigerung von Reichweite und Interaktion Unterstützung bei der Erstellung von kreativem Content (Bilder, Videos, Stories, Reels) Planung und Umsetzung von Social-Media-Postings und -Kampagnen Vorbereitung und ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sudkurier-medienhaus/praktikant-im-bereich-touristische-medien-projekte-konstanz-296173",
+   "url": "https://www.arbeitnow.com/jobs/companies/sudkurier-medienhaus/praktikant-im-bereich-touristische-medien-projekte-konstanz-296173"
+  },
+  {
+   "id": "sy-58a74efc87021bf9cc4a",
+   "tags": [],
+   "title": "IT-Projektmanager – Projektcontrolling & Qualitätssicherung (m/w/d) - virtual7 GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-it-projektmanager-projektcontrolling-qualitatssicherung-bonn-169400",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-it-projektmanager-projektcontrolling-qualitatssicherung-bonn-169400"
+  },
+  {
+   "id": "sy-c294227bf6b10356b060",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d) - virtual7 GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-410904",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-410904"
+  },
+  {
+   "id": "sy-c2fb8a5251e21f1d4336",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior GCA Infrastructure Engineer (m/w/d) - virtual7 GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-384387",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-384387"
+  },
+  {
+   "id": "sy-fdd05a53a942e554c0c0",
+   "tags": [],
+   "title": "Senior DevSecOps Engineer (m/w/d) - virtual7 GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und En",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-343016",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-343016"
+  },
+  {
+   "id": "sy-400ca4201c50266f98d0",
+   "tags": [],
+   "title": "Data Analytics Engineer (m/w/d) - virtual7 GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-479589",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-479589"
+  },
+  {
+   "id": "sy-5d8351a5ee3a5349faea",
+   "tags": [
+    "logistics"
+   ],
+   "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d) - virtual7 GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und En",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-216446",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-216446"
+  },
+  {
+   "id": "sy-89a4afda451cb96cacc4",
+   "tags": [],
+   "title": "(Senior) Java Fullstack Developer (m/w/d) - virtual7 GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und En",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-187246",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-187246"
+  },
+  {
+   "id": "sy-f17a3c4a68a249da3fcf",
+   "tags": [],
+   "title": "Senior Java Fullstack Developer (m/w/d) - virtual7 GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und En",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-322009",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-322009"
+  },
+  {
+   "id": "sy-ecad81d2ff572869e57f",
+   "tags": [
+    "it"
+   ],
+   "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d) - virtual7 GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und En",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044"
+  },
+  {
+   "id": "sy-34f3653fc036404c709f",
+   "tags": [],
+   "title": "Senior Sales Research Specialist (SDR) - DACH - N2JSoft",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "N2F ist ein schnell wachsendes, französisches B2B-SaaS-Fintech. Über 220 Mitarbeiter treiben die Digitalisierung von Finanzprozessen voran. Mit über 20.000 Kunden und mehr als 1 Million Nutzern in 98 Ländern ist unsere innovative Lösung N2F auf dem europäischen Markt bestens etabliert. N2F ist eine ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/n2jsoft/remote-senior-sales-research-specialist-sdr-dach-koln-421200",
+   "url": "https://www.arbeitnow.com/jobs/companies/n2jsoft/remote-senior-sales-research-specialist-sdr-dach-koln-421200"
+  },
+  {
+   "id": "sy-5bf4fa9c0c540c87038f",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Junior Software/Data Engineer - CoW DAO",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "About CoW DAO CoW DAO (the team behind CoW Protocol and CoW Swap) is on a mission to build the most user-protective trading infrastructure in DeFi. Operating as a dominant player in DeFi, CoW Protocol recently crossed a massive milestone of over $200 Billion in lifetime trading volume and consistent",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
+   "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655"
+  },
+  {
+   "id": "sy-0d0f5c680c665b3fdbdd",
+   "tags": [],
+   "title": "DACH Policy & Partnerships Lead - OpenAI",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "About the team OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. Our Global Affairs team builds relationships with public officials, civil society and the wider policy community. We bring their perspectives into OpenAI’s work and help shape policies and sta",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/openai/dach-policy-partnerships-lead-berlin-169363",
+   "url": "https://www.arbeitnow.com/jobs/companies/openai/dach-policy-partnerships-lead-berlin-169363"
+  },
+  {
+   "id": "sy-894bb3b3fe12c3371498",
+   "tags": [],
+   "title": "Digitale Lohnbuchhaltung (w/m/d) - Skalar",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "SKALAR – Wir bauen die Steuerkanzlei der Zukunft Radikal einfach. Voll digital. 100% mandantenfokussiert. Wir denken Steuerberatung komplett neu: einfacher, schneller und transparenter für Mandanten und Kanzleiteam zugleich. Wo andere Kanzleien mit manuellen Prozessen, langen Wartezeiten und intrans",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/skalar/digitale-lohnbuchhaltung-munich-366472",
+   "url": "https://www.arbeitnow.com/jobs/companies/skalar/digitale-lohnbuchhaltung-munich-366472"
+  },
+  {
+   "id": "sy-f8427f6eda36ff86bfe1",
+   "tags": [],
+   "title": "Lead Product Marketing Manager - Deepsetai",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "TL;DR We're hiring a Lead Product Marketing Manager to own the go-to-market for our products: from the first idea with Product Engineering, through testing and customer proof, to launches big and small. You'll turn what we build into positioning, messaging and enablement that land with the market, o",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/deepsetai/lead-product-marketing-manager-berlin-27662",
+   "url": "https://www.arbeitnow.com/jobs/companies/deepsetai/lead-product-marketing-manager-berlin-27662"
+  },
+  {
+   "id": "sy-23ac52f45309cf40d22a",
+   "tags": [
+    "construction"
+   ],
+   "title": "(Senior) Manager M&A & Corporate Development (m/f/d) - Yoummday",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Lead the deals that shape our next chapter. We have just closed our second acquisition. Now we are building the team behind the next ones, and we would love you to be part of it from the very start. yoummday is how modern companies run customer service and sales: 30,000+ vetted freelance specialists",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-manager-ma-corporate-development-munich-404182",
+   "url": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-manager-ma-corporate-development-munich-404182"
+  },
+  {
+   "id": "sy-b3f6d65bf5a9be62ee80",
+   "tags": [
+    "it"
+   ],
+   "title": "Flight Structures Test Engineer (m/f/d) - Stealthrocketrystartup",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "We are looking for a Flight Structures Test Engineer to plan, build, and execute the component and structural tests that prove our hardware is ready to fly. Test is where analysis meets reality. Your data will qualify our hardware, validate our models, and give the team the evidence needed to make t",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/flight-structures-test-engineer-germany-192948",
+   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/flight-structures-test-engineer-germany-192948"
+  },
+  {
+   "id": "sy-633f19629e355a6dc52e",
+   "tags": [
+    "plastics",
+    "it"
+   ],
+   "title": "Composites Manufacturing Engineer - Filament Winding (m/f/d) - Stealthrocketrystartup",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "We are looking for a Composite Manufacturing Engineer to turn composite designs into flight-quality hardware. You will develop and improve carbon-fibre-reinforced polymer manufacturing processes, with a particular focus on filament winding. Our rocket is only as good as the process that builds it. Y",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/composites-manufacturing-engineer-filament-winding-germany-400119",
+   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/composites-manufacturing-engineer-filament-winding-germany-400119"
+  },
+  {
+   "id": "sy-4e7eaa44521c00918607",
+   "tags": [
+    "it"
+   ],
+   "title": "Project Coordinator - Structures (m/f/d) - Stealthrocketrystartup",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "We are looking for a Project Coordinator to keep our structures projects on track from requirements through to delivered hardware. Working as the right hand of the Head of Structures, you will plan, coordinate, and drive projects across all structures teams. Structures touches every part of the rock",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/project-coordinator-structures-germany-281768",
+   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/project-coordinator-structures-germany-281768"
+  },
+  {
+   "id": "sy-b51e645f0638dad1dbb9",
+   "tags": [
+    "metals",
+    "machinery",
+    "it"
+   ],
+   "title": "Process / Production Engineer (Equipment Design) (m/f/d) - Stealthrocketrystartup",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "We are looking for a Process / Production Engineer to design the hardware that turns our process into a repeatable, scalable production line. As hardware designer, you will develop the equipment, tooling and fixtures for dosing, mixing, casting, curing and demolding of solid rocket motors, and take ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/process-production-engineer-equipment-design-germany-463412",
+   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/process-production-engineer-equipment-design-germany-463412"
+  },
+  {
+   "id": "sy-eb74375215074f7f6b9f",
+   "tags": [
+    "machinery",
+    "logistics",
+    "it"
+   ],
+   "title": "Automation Engineer (PLC/SCADA) (m/f/d) - Stealthrocketrystartup",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "We are looking for an Automation Engineer to design the control software and automation architecture of our production line. As software and automation designer, you will develop PLC and HMI logic, define the interfaces between robots, transport systems, quality stations and the MES/ERP, and make th",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/automation-engineer-plc-scada-germany-79615",
+   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/automation-engineer-plc-scada-germany-79615"
+  },
+  {
+   "id": "sy-a69ec9b53e4f24838efd",
+   "tags": [
+    "food",
+    "construction",
+    "logistics"
+   ],
+   "title": "CRM Content Assistant – Working Student - Wolt - English",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "About Wolt At Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we're building the delivery of (almost) everything and you'll find us in over 500 cities in 30 countries around the world. In ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/wolt-english/crm-content-assistant-working-student-berlin-220019",
+   "url": "https://www.arbeitnow.com/jobs/companies/wolt-english/crm-content-assistant-working-student-berlin-220019"
+  },
+  {
+   "id": "sy-99d9e4aa81a60054c8f4",
+   "tags": [],
+   "title": "Senior Bilanzbuchhalter*in (m/w/d) - Apaleo",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Werde Teil unseres Teams Apaleo ist die offene Hospitality-Plattform, die Hotels die Freiheit gibt, ihre Technologie so zusammenzustellen, wie sie sie wirklich brauchen. Wir waren von Anfang an API-first, und jetzt denken wir unsere Plattform AI-first weiter: Mit Agent Hub, dem ersten KI-Agenten-Mar",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/apaleo/senior-bilanzbuchhalterin-munich-284613",
+   "url": "https://www.arbeitnow.com/jobs/companies/apaleo/senior-bilanzbuchhalterin-munich-284613"
+  },
+  {
+   "id": "sy-564e3c19356fb92ea5fd",
+   "tags": [],
+   "title": "Senior Bilanzbuchhalter*in - Teilzeit (m/w/d) - Apaleo",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Werde Teil unseres Teams Apaleo ist die offene Hospitality-Plattform, die Hotels die Freiheit gibt, ihre Technologie so zusammenzustellen, wie sie sie wirklich brauchen. Wir waren von Anfang an API-first, und jetzt denken wir unsere Plattform AI-first weiter: Mit Agent Hub, dem ersten KI-Agenten-Mar",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/apaleo/senior-bilanzbuchhalterin-teilzeit-munich-219734",
+   "url": "https://www.arbeitnow.com/jobs/companies/apaleo/senior-bilanzbuchhalterin-teilzeit-munich-219734"
+  },
+  {
+   "id": "sy-69e8cc69f6d636bfb193",
+   "tags": [
+    "machinery",
+    "construction",
+    "it"
+   ],
+   "title": "Senior Software Engineer - Keyfactorinc",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p><strong>About Keyfactor&nbsp;</strong></p> <p><span data-teams=\"true\">Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world's largest enterprises and government agen",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/keyfactorinc/senior-software-engineer-aachen-492743",
+   "url": "https://www.arbeitnow.com/jobs/companies/keyfactorinc/senior-software-engineer-aachen-492743"
+  },
   {
    "id": "sy-8ec9da7f259c842dadb7",
    "tags": [
@@ -29935,402 +30338,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/salonkee/sales-representative-all-genders-quereinstieg-ingolstadt-186596",
    "url": "https://www.arbeitnow.com/jobs/companies/salonkee/sales-representative-all-genders-quereinstieg-ingolstadt-186596"
-  },
-  {
-   "id": "sy-42881ea0d643d791b59f",
-   "tags": [],
-   "title": "Account Executive (all genders) im Außendienst - Ingolstadt - Salonkee",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "WAS DICH ERWARTET Echter Impact: We power your passion – mit jedem Abschluss schenkst du Salons mehr Zeit für das, was sie lieben. Dienstwagen: Inklusive Tankkarte. 30 Tage Urlaub: Volle Power im Job, echte Pausen zum Auftanken. Betriebliche Altersvorsorge: Wir investieren in deine Zukunft. Dein Weg",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/salonkee/account-executive-all-genders-im-aussendienst-ingolstadt-270857",
-   "url": "https://www.arbeitnow.com/jobs/companies/salonkee/account-executive-all-genders-im-aussendienst-ingolstadt-270857"
-  },
-  {
-   "id": "sy-b5edea1f252e218cc1a6",
-   "tags": [
-    "packaging",
-    "it"
-   ],
-   "title": "Software Developer - C++ / Linux (m/f/d) - Anydesk",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><div class=\"container\"> <div class=\"row\"> <div class=\"col-12\"> <h4>About Us</h4> <br>AnyDesk was founded under the belief that software technology and global connectivity can be a means to improve the way society functions. Today, AnyDesk builds a platform technology to re",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/anydesk/software-developer-c-linux-stuttgart-baden-wurttemberg-353853",
-   "url": "https://www.arbeitnow.com/jobs/companies/anydesk/software-developer-c-linux-stuttgart-baden-wurttemberg-353853"
-  },
-  {
-   "id": "sy-83001d509a700464a8f7",
-   "tags": [
-    "machinery",
-    "construction"
-   ],
-   "title": "Founder’s Associate Intern Go-to-Market | North America - Carbmee",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Intro carbmee builds the EIS™, the Environmental Intelligence System for enterprise manufacturing. Industrial leaders like Schaeffler, Boeing and ZF use it to turn supplier, material and product data into decisions on cost, compliance and carbon. We’re backed by a €20M Series A and building from Mun",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/carbmee/founders-associate-intern-go-to-market-north-america-munich-363605",
-   "url": "https://www.arbeitnow.com/jobs/companies/carbmee/founders-associate-intern-go-to-market-north-america-munich-363605"
-  },
-  {
-   "id": "sy-552a820fe41ae7c25596",
-   "tags": [],
-   "title": "Senior B2B Digital & Content Marketing Manager (all genders) | Carbmee - Carbmee",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Intro carbmee works with the largest companies in automotive, defense and industrials on some of their hardest data problems. Their transactional data, bills of materials and unstructured data sit in different systems and rarely talk to each other. The EIS™, the Environmental Intelligence System, co",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/carbmee/senior-b2b-digital-content-marketing-manager-all-genders-carbmee-munich-216041",
-   "url": "https://www.arbeitnow.com/jobs/companies/carbmee/senior-b2b-digital-content-marketing-manager-all-genders-carbmee-munich-216041"
-  },
-  {
-   "id": "sy-e84c2fb5df9d2cb10ca4",
-   "tags": [],
-   "title": "Senior Accountant / Bilanzbuchhalter (m/w/d) - Deutsche GigaNetz GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Unser Angebot Deine Gesundheit liegt uns am Herzen: Mit dem Wellpass kannst du deutschlandweit günstig in Fitnessstudios trainieren oder auf unseren beiden Booten auf der Alster segeln. Für deine tägliche Portion Vitamine ist gesorgt: In unseren Büros findest du kostenfreie Obstkörbe . Freie Getränk",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/deutsche-giganetz-gmbh/senior-accountant-bilanzbuchhalter-hamburg-405668",
-   "url": "https://www.arbeitnow.com/jobs/companies/deutsche-giganetz-gmbh/senior-accountant-bilanzbuchhalter-hamburg-405668"
-  },
-  {
-   "id": "sy-87e854edf7d526a982d2",
-   "tags": [
-    "construction"
-   ],
-   "title": "(Senior) Accounting Specialist (all genders) in Berlin - Homaris",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "We're building the future of urban stays. One city at a time. Homaris exists to solve one of the most persistent problems in modern cities: People from abroad need places to live, work, and just feel at home. We build and operate fully digitised serviced apartments across Germany´s major cities – ne",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/homaris/senior-accounting-specialist-all-genders-in-berlin-164080",
-   "url": "https://www.arbeitnow.com/jobs/companies/homaris/senior-accounting-specialist-all-genders-in-berlin-164080"
-  },
-  {
-   "id": "sy-a83e403c400276b63c91",
-   "tags": [
-    "machinery",
-    "energy"
-   ],
-   "title": "Product Manager (Italy Market) - Autarcenergy",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Your Impact autarc is established in Italy: a significant number of Italian installers already run their solar, storage, heat pump and air conditioning business on autarc, supported by a dedicated local team. Italy is one of Europe's largest solar markets and added 4.83 GW of solar in the first nine",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/autarcenergy/product-manager-italy-market-berlin-221648",
-   "url": "https://www.arbeitnow.com/jobs/companies/autarcenergy/product-manager-italy-market-berlin-221648"
-  },
-  {
-   "id": "sy-8714eda56d7916f8483c",
-   "tags": [
-    "it"
-   ],
-   "title": "(Senior) Account Executive (m/w/d) - Jedox GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Was ist Jedox? Jedox hilft Unternehmen weltweit, eine bessere Zukunft zu planen. Unsere Enterprise Performance Management (EPM)-Software ermöglicht es Finanz-, Vertriebs- und anderen Abteilungen, Daten zu budgetieren, zu prognostizieren und zu analysieren, alles auf einer intuitiven Plattform. Als a",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/jedox-gmbh/remote-senior-account-executive-430236",
-   "url": "https://www.arbeitnow.com/jobs/companies/jedox-gmbh/remote-senior-account-executive-430236"
-  },
-  {
-   "id": "sy-5f8b27a47a71cea86ddb",
-   "tags": [
-    "it"
-   ],
-   "title": "Customer Support / Dispatcher (m/w/d) – Software im Gesundheitswesen - DMRZ",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Deine Aufgaben Du bist die erste Anlaufstelle für Versicherte im deutschen Gesundheitswesen, die einen Fahrt buchen möchten Du unterstützt unsere Kunden bei technischen und anwendungsbezogenen Fragen rund um die Fahrtbuchung. Du nimmst Supportanfragen freundlich und serviceorientiert entgegen, analy",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dmrz/customer-support-dispatcher-software-im-gesundheitswesen-dusseldorf-289090",
-   "url": "https://www.arbeitnow.com/jobs/companies/dmrz/customer-support-dispatcher-software-im-gesundheitswesen-dusseldorf-289090"
-  },
-  {
-   "id": "sy-89eb782fc0002f4b3bbe",
-   "tags": [
-    "it"
-   ],
-   "title": "Werkstudent (m/w/d) Sales – Healthcare SaaS - DMRZ",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Deine Aufgaben Du möchtest das Gesundheitswesen nicht nur von außen sehen, sondern mitgestalten? Beim Deutschen Medizinrechenzentrum (DMRZ) entwickeln wir Cloud-Software, die Leistungserbringer wirklich entlastet, von der Pflege über Heilmittel bis zum Krankentransport. Als Werkstudent im Sales arbe",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dmrz/werkstudent-sales-healthcare-saas-dusseldorf-11797",
-   "url": "https://www.arbeitnow.com/jobs/companies/dmrz/werkstudent-sales-healthcare-saas-dusseldorf-11797"
-  },
-  {
-   "id": "sy-bdc3842bf55d7b14cc4f",
-   "tags": [],
-   "title": "Grafikdesigner (m/w/x) - Deutscher BundeswehrVerband e.V.",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Ihre Aufgaben Unsere Abteilung Presse- und Öffentlichkeitsarbeit informiert die Mitglieder, aber auch die Öffentlichkeit sowie die politischen Akteure über die Arbeit des DBwV. Wir setzen Akzente in der digitalen Kommunikation auf unserer Website, in unserer App und in den sozialen Netzwerken. Theme",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/deutscher-bundeswehrverband-ev/grafikdesigner-berlin-bgst-352645",
-   "url": "https://www.arbeitnow.com/jobs/companies/deutscher-bundeswehrverband-ev/grafikdesigner-berlin-bgst-352645"
-  },
-  {
-   "id": "sy-da376546da3d723452b0",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior Projektleiter Realisierung Batteriespeicher (Senior Construction Manager) (m/w/d) - Wpower",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Deine Aufgaben Als Senior Construction Manager verantwortest Du die Realisierung unserer Batteriespeicherprojekte auf Eigentümerseite – von der Baureife (Ready to Build, RtB) bis zum Beginn des kommerziellen Betriebs (Commercial Operation Date, COD). Du steuerst unsere EPC-Partner und stellst sicher",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/wpower/senior-projektleiter-realisierung-batteriespeicher-senior-construction-manager-heidelberg-93448",
-   "url": "https://www.arbeitnow.com/jobs/companies/wpower/senior-projektleiter-realisierung-batteriespeicher-senior-construction-manager-heidelberg-93448"
-  },
-  {
-   "id": "sy-ff37491ade3b92b48816",
-   "tags": [],
-   "title": "Senior Manager Applied AI (m/w/x) - Christundcompany",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Über die Position Sie gestalten KI-Anwendungen als Ganzes, von der Idee über Logik und Sprache bis zur Oberfläche? Sie verbinden technisches Verständnis mit einem hohen Anspruch an Gestaltung? Dann passt diese Position zu Ihnen. Christ & Company setzt in der täglichen Arbeit auf eigene digitale Werk",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/christundcompany/senior-manager-applied-ai-berlin-kurfurstendamm-161870",
-   "url": "https://www.arbeitnow.com/jobs/companies/christundcompany/senior-manager-applied-ai-berlin-kurfurstendamm-161870"
-  },
-  {
-   "id": "sy-e4c02d11cd7bf11a55e5",
-   "tags": [],
-   "title": "Junior Product Manager & Business Analyst (m/w/d) - Doo",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Werde Teil unseres Teams! Du interessierst Dich für digitale Produkte, denkst analytisch und möchtest verstehen, wie Daten, Prozesse und Systeme zusammenwirken? Gleichzeitig arbeitest Du gerne eigenverantwortlich, bringst neue Ideen ein und fühlst Dich sowohl in der Analyse als auch im Austausch mit",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/doo/junior-product-manager-business-analyst-munchen-157256",
-   "url": "https://www.arbeitnow.com/jobs/companies/doo/junior-product-manager-business-analyst-munchen-157256"
-  },
-  {
-   "id": "sy-58af58aaf96cc2c2a65b",
-   "tags": [],
-   "title": "Werkstudent*in im Bereich Sales & Communications - Doo",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Werde Teil unseres Teams! Du bist auf der Suche nach einem spannenden und flexiblen Job, bei dem Du von wertschätzenden Teamkollegen lernen kannst? Du möchtest nicht bloß Themen abarbeiten, sondern auch eigenen Input einbringen? Dann freuen wir uns, mit Dir gemeinsam unsere Kunden begeistern zu könn",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/doo/werkstudentin-im-bereich-sales-communications-munchen-234693",
-   "url": "https://www.arbeitnow.com/jobs/companies/doo/werkstudentin-im-bereich-sales-communications-munchen-234693"
-  },
-  {
-   "id": "sy-766b161e85e495cbbd48",
-   "tags": [],
-   "title": "Werkstudent HR / Personal (m/w/d) - Es Group",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Deine Aufgaben Bei der Eberhardt Service Group ist HR keine Verwaltung. Als Werkstudent (m/w/d) im HR-Team arbeitest du von Anfang an an echten Aufgaben mit: Du unterstützt das Recruiting, bereitest Verträge und Dokumente vor und lernst, wie Personalarbeit über Kennzahlen statt über Bauchgefühl gest",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/es-group/werkstudent-hr-personal-berlin-185471",
-   "url": "https://www.arbeitnow.com/jobs/companies/es-group/werkstudent-hr-personal-berlin-185471"
-  },
-  {
-   "id": "sy-63fdfc7e7fcbac12564d",
-   "tags": [
-    "office"
-   ],
-   "title": "Werkstudent Projekt- und Accountmanagement (m/w/d) im Facility Management - Es Group",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Deine Aufgaben Du pflegst Kunden- und Auftragsdaten in unseren Systemen. Du bereitest Angebote und Rechnungen vor und verfolgst sie nach. Du koordinierst Termine für Aufträge und Einsätze. Du arbeitest in internen Digitalisierungsprojekten mit. Du unterstützt die Betreuung unserer Bestandskunden. De",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/es-group/werkstudent-projekt-und-accountmanagement-im-facility-management-stuttgart-151313",
-   "url": "https://www.arbeitnow.com/jobs/companies/es-group/werkstudent-projekt-und-accountmanagement-im-facility-management-stuttgart-151313"
-  },
-  {
-   "id": "sy-ecaf8beab78efa951178",
-   "tags": [
-    "construction"
-   ],
-   "title": "(Senior) Projektmanager:in - Energielösungen & Quartiere - Emp 1",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Wer ist empact? building tomorrow. Das treibt uns an. empact baut den dezentralen Energieversorger für den Gebäudesektor und bereitet damit den Weg in eine klimaneutrale und lebenswerte Zukunft. Für dieses Vorhaben suchen wir engagierte Persönlichkeiten, die gemeinsam mit uns an der Schnittstelle zw",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/emp-1/senior-projektmanagerin-energielosungen-quartiere-koln-306078",
-   "url": "https://www.arbeitnow.com/jobs/companies/emp-1/senior-projektmanagerin-energielosungen-quartiere-koln-306078"
-  },
-  {
-   "id": "sy-d43f96d0bc03a5cf6300",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior Corporate Finance Manager (m/w/d) - Emp 1",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Wer ist empact? building tomorrow . Das treibt uns an. empact baut den dezentralen Energieversorger für den Gebäudesektor und bereitet damit den Weg in eine klimaneutrale und lebenswerte Zukunft. Für dieses Vorhaben suchen wir engagierte Persönlichkeiten, die gemeinsam mit uns an der Schnittstelle z",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/emp-1/senior-corporate-finance-manager-koln-145863",
-   "url": "https://www.arbeitnow.com/jobs/companies/emp-1/senior-corporate-finance-manager-koln-145863"
-  },
-  {
-   "id": "sy-de6662d8a032ee88da56",
-   "tags": [],
-   "title": "Praktikant:in (m/w/d) Vertrieb & Partnerakquise - Talentspring Academy",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Das sind wir. We're not here to maintain the status quo. Über 6 Millionen Menschen in Deutschland haben keinen anerkannten Berufsabschluss. Gleichzeitig verändern KI, Automatisierung und neue Technologien unsere Arbeitswelt rasant. Die Herausforderung ist riesig. Die Chance, etwas zu verändern, auch",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/talentspring-academy/praktikantin-vertrieb-partnerakquise-berlin-495647",
-   "url": "https://www.arbeitnow.com/jobs/companies/talentspring-academy/praktikantin-vertrieb-partnerakquise-berlin-495647"
-  },
-  {
-   "id": "sy-28a3d68f226dcf7c42bd",
-   "tags": [
-    "machinery",
-    "it"
-   ],
-   "title": "Senior IT Security Engineer (m/w/d) - Netcom Connected Services Gmbh",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Deine Rolle Als Verstärkung für unser Team suchen wir zum nächstmöglichen Zeitpunkt einen erfahrenen Senior IT Security Engineer (m/w/d) am Standort Berlin-Mitte in Vol l zeit (5 Tage pro Woche). Die Netcom CS plant, baut und betreibt Kommunikations- und IT-Lösungen für Betreiber kritischer Infrastr",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/netcom-connected-services-gmbh/senior-it-security-engineer-berlin-27309",
-   "url": "https://www.arbeitnow.com/jobs/companies/netcom-connected-services-gmbh/senior-it-security-engineer-berlin-27309"
-  },
-  {
-   "id": "sy-6875bafb1547fb174eb7",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Network Engineer LAN/WAN (m/w/d) - Netcom Connected Services Gmbh",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Deine Rolle Als Verstärkung für unser Team \"Network Operations\" suchen wir zum nächstmöglichen Zeitpunkt einen erfahrenen Senior Network Engineer LAN/WAN (m/w/d) am Standort Berlin Mitte in Vol l zeit (5 Tage pro Woche). Du übernimmst die technische Verantwortung für unsere IP-Infrastruktur : Du bet",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/netcom-connected-services-gmbh/senior-network-engineer-lan-wan-berlin-450389",
-   "url": "https://www.arbeitnow.com/jobs/companies/netcom-connected-services-gmbh/senior-network-engineer-lan-wan-berlin-450389"
-  },
-  {
-   "id": "sy-a8f1adb4de7564c7c035",
-   "tags": [],
-   "title": "Senior System Engineer Voice - Mitel und AudioCodes (m/w/d) - Netcom Connected Services Gmbh",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Deine Rolle Als Verstärkung für unser Team \"Telecommunications Voice\" suchen wir zum nächstmöglichen Zeitpunkt einen erfahrenen Senior System Engineer Voice - Mitel und AudioCodes (m/w/d) am Standort Berlin Mitte oder Hamburg in Vol l zeit (5 Tage pro Woche). Du übernimmst die technische Verantwortu",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/netcom-connected-services-gmbh/senior-system-engineer-voice-mitel-und-audiocodes-berlin-54901",
-   "url": "https://www.arbeitnow.com/jobs/companies/netcom-connected-services-gmbh/senior-system-engineer-voice-mitel-und-audiocodes-berlin-54901"
-  },
-  {
-   "id": "sy-8fc1c9fea974878db390",
-   "tags": [],
-   "title": "Standortbetreuung München (m/w/d) – Werkstudentenjob oder Minijob - Zukunftsmotor Gmbh",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Über uns Menschen willkommen heißen? Liebst du. Den Überblick behalten, wenn am ersten Kurstag alle gleichzeitig ins WLAN wollen? Machst du mit Leichtigkeit. Dann bist du bei uns richtig: Als Standortbetreuung bist du vor Ort das Gesicht des Zukunftsmotors und sorgst dafür, dass sich unsere Teilnehm",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zukunftsmotor-gmbh/standortbetreuung-munchen-werkstudentenjob-oder-minijob-234329",
-   "url": "https://www.arbeitnow.com/jobs/companies/zukunftsmotor-gmbh/standortbetreuung-munchen-werkstudentenjob-oder-minijob-234329"
-  },
-  {
-   "id": "sy-7b42eaa88f132b95791a",
-   "tags": [],
-   "title": "Data Governance Lead - Reeeliance",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "About the role Data only becomes a real asset when people can trust it, find it and understand it. Join reeeliance as our Data Governance Lead and turn this conviction into a dedicated practice: you advise our multinational clients on data governance and, at the same time, build and lead your own Da",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/reeeliance/data-governance-lead-hamburg-83042",
-   "url": "https://www.arbeitnow.com/jobs/companies/reeeliance/data-governance-lead-hamburg-83042"
-  },
-  {
-   "id": "sy-66e140577a0e2a37ec28",
-   "tags": [
-    "it"
-   ],
-   "title": "Internal Agentic Operations Engineer (f/m/d) - Oh So",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "What to expect We're growing fast. Our toolset is growing even faster. And somewhere between a new Vercel project, a fresh Google Cloud setup and the next API key shared \"just this once\", our back office started doing things by hand that really shouldn't be done by hand anymore. That's where you com",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/oh-so/internal-agentic-operations-engineer-hamburg-483384",
-   "url": "https://www.arbeitnow.com/jobs/companies/oh-so/internal-agentic-operations-engineer-hamburg-483384"
   }
  ]
 }
