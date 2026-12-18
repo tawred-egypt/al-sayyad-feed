@@ -1,7 +1,186 @@
 {
- "generatedAt": "2026-12-18T00:57:18.055Z",
+ "generatedAt": "2026-12-18T01:53:53.441Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-078b20ab135c8717c54e",
+   "tags": [
+    "it"
+   ],
+   "title": "Strategic Account Executive, France - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-17",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-strategic-account-executive-france-gitlab-1139070",
+   "url": "https://remoteok.com/remote-jobs/remote-strategic-account-executive-france-gitlab-1139070"
+  },
+  {
+   "id": "sy-5c6810537af6052a0227",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Technical Program Manager, Software - Swarmaero",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command & Control software to mobilize swarms of thousand",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-technical-program-manager-software-63170",
+   "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-technical-program-manager-software-63170"
+  },
+  {
+   "id": "sy-4926377327ff136899ef",
+   "tags": [
+    "construction"
+   ],
+   "title": "Founding Key Account Manager - Kuro Technology",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "tl;dr After 14 years in construction tech, Lea & Jonas are building the AI foundation for the construction industry. 6 of the 20 largest construction companies in the German-speaking region, who represent >€40bn in annual construction volume, already rely on Kuro every day to win more bids and mitig",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kuro-technology/founding-key-account-manager-berlin-290160",
+   "url": "https://www.arbeitnow.com/jobs/companies/kuro-technology/founding-key-account-manager-berlin-290160"
+  },
+  {
+   "id": "sy-a44aee535471266e07db",
+   "tags": [
+    "construction"
+   ],
+   "title": "GTM Manager - Kuro Technology",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "tl;dr After 14 years in construction tech, Lea & Jonas are building the AI foundation for the construction industry. 6 of the 20 largest construction companies in the German-speaking region, who represent >€40bn in annual construction volume, already rely on Kuro every day to win more bids and mitig",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kuro-technology/gtm-manager-berlin-172232",
+   "url": "https://www.arbeitnow.com/jobs/companies/kuro-technology/gtm-manager-berlin-172232"
+  },
+  {
+   "id": "sy-bf42f2164e62f64564da",
+   "tags": [],
+   "title": "Senior Site Reliability Engineer (f/m/d) - Upvest",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "At Upvest, we are on a mission to make investing as easy as spending money . Upvest empowers businesses to offer a wide range of investment products and the best experience in the field of capital market investment and retirement planning. Upvest’s Investment API is easy to integrate so that fintech",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/upvest/senior-site-reliability-engineer-berlin-454518",
+   "url": "https://www.arbeitnow.com/jobs/companies/upvest/senior-site-reliability-engineer-berlin-454518"
+  },
+  {
+   "id": "sy-b681e9a83e4be10e6484",
+   "tags": [],
+   "title": "Sales Development Representative - Peec AI",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "About Peec AI AI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google’s AI answers what they used to search for, and AI assistants increasingly shape the journey from discovery to purchase. Winning customers now means winning over the AI systems ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/peec-ai/sales-development-representative-berlin-113363",
+   "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/sales-development-representative-berlin-113363"
+  },
+  {
+   "id": "sy-b0a6bb2a761b660e16ef",
+   "tags": [],
+   "title": "Sales Manager - Enterprise - Peec AI",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "About Peec AI AI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google’s AI answers what they used to search for, and AI assistants increasingly shape the journey from discovery to purchase. Winning customers now means winning over the AI systems ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/peec-ai/sales-manager-enterprise-berlin-277844",
+   "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/sales-manager-enterprise-berlin-277844"
+  },
+  {
+   "id": "sy-83cff55011fa98e51a34",
+   "tags": [],
+   "title": "Senior Communications Manager - Ninjaone",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><h3>About us</h3> <p>NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries<br><br>The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ninjaone/senior-communications-manager-berlin-165478",
+   "url": "https://www.arbeitnow.com/jobs/companies/ninjaone/senior-communications-manager-berlin-165478"
+  },
+  {
+   "id": "sy-68113818e99a6da6367b",
+   "tags": [],
+   "title": "Director of Sales (ENT) (DACH, Eastern Europe) - knowbe4",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p>KnowBe4 empowers the modern workforce to make smarter security decisions every day. Trusted by more than 70,000 organizations worldwide, KnowBe4 is the pioneer of digital workforce security, securing both AI agents and humans. The KnowBe4 Platform provides attack simula",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/knowbe4/director-of-sales-ent-dach-eastern-europe-berlin-256931",
+   "url": "https://www.arbeitnow.com/jobs/companies/knowbe4/director-of-sales-ent-dach-eastern-europe-berlin-256931"
+  },
+  {
+   "id": "sy-3373e1eff0fd84f59798",
+   "tags": [],
+   "title": "SEO Manager - tide",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><h3><strong>A</strong><strong>BOUT TIDE</strong></h3> <p>At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tide/seo-manager-berlin-188032",
+   "url": "https://www.arbeitnow.com/jobs/companies/tide/seo-manager-berlin-188032"
+  },
+  {
+   "id": "sy-8ecdb1f8e38f1f65ef87",
+   "tags": [],
+   "title": "Senior AI Engineer – Agentic AI & Business Automation (m/f/d) - autoscout24",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "<p><strong><span data-contrast=\"auto\">A career driven by you. </span></strong><span data-ccp-props=\"{\"134233117\":false,\"134233118\":false,\"201341983\":0,\"335551550\":1,\"335551620\":1,\"335559685\":0,\"335559737\":0,\"335559738\":0,\"335559739\":160,\"335559740\":257}\">Join our AI Accelerators team at AutoScout24 ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-ai-engineer-agentic-ai-business-automation-102739",
+   "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-ai-engineer-agentic-ai-business-automation-102739"
+  },
+  {
+   "id": "sy-eb4cd30ae6c0ea4021a8",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Software Engineer, AI Platform Engineering (m/f/d) - autoscout24",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "<p><strong><span data-contrast=\"auto\">A career driven by you. </span></strong><span data-contrast=\"auto\">Join AutoScout24 Group and experience life in the fast lane. We’re not just leading the market; we’re creating it. We’re constantly innovating, evolving and transforming things for our customers.",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-ai-platform-engineering-86472",
+   "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-ai-platform-engineering-86472"
+  },
   {
    "id": "sy-a0e21e2d2753b4f670d2",
    "tags": [],
@@ -30239,185 +30418,6 @@
    "sourceName": "Remotive",
    "sourceUrl": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
    "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179"
-  },
-  {
-   "id": "sy-df4098830538e051bfc3",
-   "tags": [],
-   "title": "Produktspezialist:in (German-speaking) - Creative Force",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-11-25",
-   "deadline": "",
-   "summary": "You know SaaS. You like helping people get it right. And you'd rather have a real conversation than a hard sell. Do you speak German natively and want to help organisations get the most from a world-class SaaS platform? Then this might be the role you're looking for. Join a lean-by-design, globally ",
-   "sourceName": "Remotive",
-   "sourceUrl": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212",
-   "url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212"
-  },
-  {
-   "id": "sy-7a393d18fdc9a3b95f14",
-   "tags": [
-    "it"
-   ],
-   "title": "Full-Stack Developer - Fluence International, Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-11-29",
-   "deadline": "",
-   "summary": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product ",
-   "sourceName": "Remotive",
-   "sourceUrl": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-   "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
-  },
-  {
-   "id": "sy-987e0637599d42aae5ba",
-   "tags": [],
-   "title": "Freelance Writer - IAPWE",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-04",
-   "deadline": "",
-   "summary": "Our organization is seeking content writers to create articles and blog posts on a variety of topics. The rate of pay is $20 per 100 words (this comes out to approximately $100 per article or $50 per hour). Some topics you may be asked to write about include the following (you can always turn down a",
-   "sourceName": "Remotive",
-   "sourceUrl": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
-   "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979"
-  },
-  {
-   "id": "sy-bade555aa0a073441546",
-   "tags": [],
-   "title": "US Remote Patient Care Advocate (Customer Service) - VXI Global Solutions",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-05",
-   "deadline": "",
-   "summary": "Job Title: Patient Care Advocate Job Location: Remote About Us: We are a dedicated team focused on improving access to affordable prescription medications for patients. By partnering with insurance companies, healthcare providers, and pharmacies, we work to reduce the financial burden of medications",
-   "sourceName": "Remotive",
-   "sourceUrl": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
-   "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168"
-  },
-  {
-   "id": "sy-c59f108aa0998c07bb92",
-   "tags": [
-    "it"
-   ],
-   "title": "Tier III Service Desk Engineer - Unio Digital",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-07",
-   "deadline": "",
-   "summary": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 Service Desk Technici",
-   "sourceName": "Remotive",
-   "sourceUrl": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
-   "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045"
-  },
-  {
-   "id": "sy-d3070d3d7c7ed7ca3d72",
-   "tags": [
-    "construction"
-   ],
-   "title": "Inside Sales Contractor - Credit Wellness, LLC",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-08",
-   "deadline": "",
-   "summary": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive training and continuous sales coaching to help",
-   "sourceName": "Remotive",
-   "sourceUrl": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
-   "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540"
-  },
-  {
-   "id": "sy-46353c1afb800b36d211",
-   "tags": [],
-   "title": "Customer Service Representative - ShyftOff",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff! Tired of traditional jobs that expect you to build your life around a fixed schedule? At ShyftOff, we believe work should fit into your life, not the other way around! We're changing the way customer service works by connectin",
-   "sourceName": "Remotive",
-   "sourceUrl": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
-   "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171"
-  },
-  {
-   "id": "sy-cc565c7be202590b3dad",
-   "tags": [],
-   "title": "Remote Office Assistant - Coalition Technologies",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, reporting, data entry, and internal operations tasks. This role is ideal for someone with strong communication skills, discretion, attention to",
-   "sourceName": "Remotive",
-   "sourceUrl": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
-   "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495"
-  },
-  {
-   "id": "sy-ade7ba9924f4fa6bd5b3",
-   "tags": [],
-   "title": "Saudi Arabia – Public relations consultancy services – EU Outreach and Partnership Facility for the GCC",
-   "entity": "European Commission, FPI - Service for Foreign Policy Instruments",
-   "country": "",
-   "type": "tender",
-   "published": "2026-09-15",
-   "deadline": "",
-   "summary": "European Commission, FPI - Service for Foreign Policy Instruments | TED",
-   "sourceName": "TED (EU tenders)",
-   "sourceUrl": "https://ted.europa.eu/en/notice/634070-2026/html",
-   "url": "https://ted.europa.eu/en/notice/634070-2026/html"
-  },
-  {
-   "id": "sy-9978d7c4779b5eaeadba",
-   "tags": [
-    "machinery",
-    "construction"
-   ],
-   "title": "Egypt – Works for complete or part construction and civil engineering work – Construction of Zaghloul El Bahary Wastewater Treatment Plant (WWTP), Design – Build, Defect Liability Year, and Optional One (1) Year of Oper…",
-   "entity": "Kafr El-Sheikh Water Supply and Sanitation Company (KSWSSC), Project Implementation Unit (PIU)",
-   "country": "مصر",
-   "type": "tender",
-   "published": "2026-09-03",
-   "deadline": "",
-   "summary": "Kafr El-Sheikh Water Supply and Sanitation Company (KSWSSC), Project Implementation Unit (PIU) | TED",
-   "sourceName": "TED (EU tenders)",
-   "sourceUrl": "https://ted.europa.eu/en/notice/607930-2026/html",
-   "url": "https://ted.europa.eu/en/notice/607930-2026/html"
-  },
-  {
-   "id": "sy-b997ea84789a4462ea14",
-   "tags": [
-    "energy"
-   ],
-   "title": "Egypt – Research and development services and related consultancy services – Advancing Egypt’s Energy Transition - AEET",
-   "entity": "European Union, represented by the European Commission on behalf of and for the account of Egypt",
-   "country": "مصر",
-   "type": "tender",
-   "published": "2026-11-05",
-   "deadline": "",
-   "summary": "European Union, represented by the European Commission on behalf of and for the account of Egypt | TED",
-   "sourceName": "TED (EU tenders)",
-   "sourceUrl": "https://ted.europa.eu/en/notice/767646-2026/html",
-   "url": "https://ted.europa.eu/en/notice/767646-2026/html"
-  },
-  {
-   "id": "sy-b419e63731fc040aeb10",
-   "tags": [],
-   "title": "Egypt – Natural resources management or conservation strategy planning services – EU Water Sector Technical Assistance and Reforms Strengthening (EU WATER STARS-PHASE II)",
-   "entity": "European Union, represented by the European Commission on behalf of and for the account of Egypt",
-   "country": "مصر",
-   "type": "tender",
-   "published": "2026-11-06",
-   "deadline": "",
-   "summary": "European Union, represented by the European Commission on behalf of and for the account of Egypt | TED",
-   "sourceName": "TED (EU tenders)",
-   "sourceUrl": "https://ted.europa.eu/en/notice/775100-2026/html",
-   "url": "https://ted.europa.eu/en/notice/775100-2026/html"
   }
  ]
 }
