@@ -1,7 +1,418 @@
 {
- "generatedAt": "2026-12-18T23:30:55.127Z",
+ "generatedAt": "2026-12-19T00:56:48.349Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-d2532ee3fc1b2ee1f043",
+   "tags": [],
+   "title": "Accord cadre mono attributaire à bons de commandes d'installation et de prestations de vidéo protection sur les sites du SIAVED",
+   "entity": "SIAVED",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-10",
+   "deadline": "2027-01-11",
+   "summary": "SIAVED - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-109264",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109264"
+  },
+  {
+   "id": "sy-cd31218d4764b7c967fa",
+   "tags": [],
+   "title": "Aménagement du quartier Dessaix à Thonon-les-Bains",
+   "entity": "Commune de Thonon-les-Bains",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-10",
+   "deadline": "2026-12-21",
+   "summary": "Commune de Thonon-les-Bains - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-109516",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109516"
+  },
+  {
+   "id": "sy-d55cebbcb0d3cae86d6e",
+   "tags": [],
+   "title": "Etude hydromorphologique, hydrologique et hydraulique du Tescou de Saint-Nauphary à Montauban",
+   "entity": "Grand Montauban Communauté d'Agglomeration",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-10",
+   "deadline": "2027-01-08",
+   "summary": "Grand Montauban Communauté d'Agglomeration - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-109485",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109485"
+  },
+  {
+   "id": "sy-cd9048b317356d8e4a16",
+   "tags": [],
+   "title": "Analyses de polluants",
+   "entity": "Agence de l'eau Loire-Bretagne",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-10",
+   "deadline": "2027-01-06",
+   "summary": "Agence de l'eau Loire-Bretagne - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108641",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108641"
+  },
+  {
+   "id": "sy-3ba23ae176c09bf871bc",
+   "tags": [],
+   "title": "Travaux de corps central nord phase 2 - lot lustrerie",
+   "entity": "OPPIC",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-10",
+   "deadline": "2026-12-22",
+   "summary": "OPPIC - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-109604",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109604"
+  },
+  {
+   "id": "sy-a25bc7d352bb1e195139",
+   "tags": [
+    "construction"
+   ],
+   "title": "Marchés de travaux pour la construction du groupe scolaire Jacques Prévert à Lorient",
+   "entity": "Morbihan Habitat (56)",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-10",
+   "deadline": "2026-12-22",
+   "summary": "Morbihan Habitat (56) - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108864",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108864"
+  },
+  {
+   "id": "sy-35de01b02754a6c4e562",
+   "tags": [],
+   "title": "Acquisition d’un RiverLab (laboratoire de terrain de préparation et analyse d’échantillons) pour le laboratoire OSUNA de Nantes Université",
+   "entity": "NANTES UNIVERSITE",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-10",
+   "deadline": "2026-12-23",
+   "summary": "NANTES UNIVERSITE - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108852",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108852"
+  },
+  {
+   "id": "sy-49e71286e159f0f6e7f7",
+   "tags": [],
+   "title": "Fourniture de distributeurs de produits menstruels et fourniture de protections périodiques",
+   "entity": "UNIVERSITE GUSTAVE EIFFEL",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-10",
+   "deadline": "2027-01-11",
+   "summary": "UNIVERSITE GUSTAVE EIFFEL - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-109385",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109385"
+  },
+  {
+   "id": "sy-908bb9ef8030b429715b",
+   "tags": [],
+   "title": "Remplacement complet et modernisation d'ascenseurs sur deux parkings",
+   "entity": "Societe Publique Locale Du Stationnement Grenoblois",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-10",
+   "deadline": "2027-02-25",
+   "summary": "Societe Publique Locale Du Stationnement Grenoblois - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-109179",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109179"
+  },
+  {
+   "id": "sy-57780ed3fe97614e1fa0",
+   "tags": [],
+   "title": "Prestations d’assistance juridique en matière de droit public et de finances publiques",
+   "entity": "CNOUS",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-10",
+   "deadline": "2027-01-15",
+   "summary": "CNOUS - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108685",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108685"
+  },
+  {
+   "id": "sy-477ac047d0a736b9b29e",
+   "tags": [],
+   "title": "Fourniture de repas aux restaurants scolaires du territoire de la Communauté de communes",
+   "entity": "Communauté de Communes du Pays Noyonnais",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-10",
+   "deadline": "2027-01-15",
+   "summary": "Communauté de Communes du Pays Noyonnais - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108672",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108672"
+  },
+  {
+   "id": "sy-54a1c299b17db9e6ff8b",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Appel d'Offres Ouvert en vue des prestations d'assistance à maîtrise d'ouvrage en vue de la réalisation d'études de faisabilité et de programmation d'aménagement du port Méjean",
+   "entity": "Ville de Toulon",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-10",
+   "deadline": "2027-01-20",
+   "summary": "Ville de Toulon - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108662",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108662"
+  },
+  {
+   "id": "sy-77d2fb4623eb3b88360b",
+   "tags": [],
+   "title": "Marché de gestion des services de la Fourrière Animale Intercommunale (Y compris la capture des chiens et chats errants et ramassage des chiens et chats morts)",
+   "entity": "Communauté d'Agglomération Territoire de la Côte Ouest (974)",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-10",
+   "deadline": "2027-02-16",
+   "summary": "Communauté d'Agglomération Territoire de la Côte Ouest (974) - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108697",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108697"
+  },
+  {
+   "id": "sy-b6767a6cda23a2ecf4f7",
+   "tags": [],
+   "title": "BAMAC-2026-367-Europe",
+   "entity": "MEFSIEN",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-09",
+   "deadline": "2027-01-08",
+   "summary": "MEFSIEN - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108775",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108775"
+  },
+  {
+   "id": "sy-298c94295489c268306f",
+   "tags": [],
+   "title": "Concession du service public d'assainissement - Contrat de concession 2027-2032",
+   "entity": "MAIRIE DE BELLEVILLE SUR LOIRE",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-09",
+   "deadline": "2026-12-23",
+   "summary": "MAIRIE DE BELLEVILLE SUR LOIRE - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108928",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108928"
+  },
+  {
+   "id": "sy-a64d60b445072db7e4e0",
+   "tags": [
+    "machinery"
+   ],
+   "title": "LOCATION LONGUE DUREE ET MAINTENANCE ASSOCIEE D'UNE BALAYEUSE ASPIRATRICE POIDS LOURDS",
+   "entity": "COMMUNE DE HEM",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-09",
+   "deadline": "2027-01-15",
+   "summary": "COMMUNE DE HEM - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108605",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108605"
+  },
+  {
+   "id": "sy-0d0b0bf02ff51a54480b",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Vérification et maintenance des moyens de lutte contre les incendies pour l'Epic Cfc",
+   "entity": "Epic U Caminu di Ferru di a Corsica",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-09",
+   "deadline": "2027-01-12",
+   "summary": "Epic U Caminu di Ferru di a Corsica - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108734",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108734"
+  },
+  {
+   "id": "sy-512609e8032db4f5c8b5",
+   "tags": [
+    "medical"
+   ],
+   "title": "ELABORATION DU DIAGNOSTIC DE VULNERABILITE DE LA MOYENNE DURANCE DE L'ESCALE A CADARACHE",
+   "entity": "SMAVD",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-09",
+   "deadline": "2027-01-11",
+   "summary": "SMAVD - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108691",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108691"
+  },
+  {
+   "id": "sy-617ff59b9d9561617b5c",
+   "tags": [],
+   "title": "Concession d'une aire de service Aire du Caylar",
+   "entity": "DIR MC",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-08",
+   "deadline": "2027-02-02",
+   "summary": "DIR MC - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108217",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108217"
+  },
+  {
+   "id": "sy-53f7ea96295f81ca42cd",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Marché relatif à l'exécution de services de transport à la demande (TAD)",
+   "entity": "Communauté de communes Plaine Limagne",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-08",
+   "deadline": "2027-01-05",
+   "summary": "Communauté de communes Plaine Limagne - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108356",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108356"
+  },
+  {
+   "id": "sy-452fd69dab1ad29e76a0",
+   "tags": [],
+   "title": "Marché de fournitures et de services pour la gestion du trafic et la sécurité Routière sur l'Eurométropole de Strasbourg",
+   "entity": "Eurométropole de Strasbourg",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-08",
+   "deadline": "2027-01-05",
+   "summary": "Eurométropole de Strasbourg - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108439",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108439"
+  },
+  {
+   "id": "sy-b3cc51f103218e001b35",
+   "tags": [],
+   "title": "Liaison Routière Est Francilien Réalisation d'un viaduc routier PI8 sur les communes de Gressy et Messy",
+   "entity": "Conseil Départemental de Seine-et-Marne",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-08",
+   "deadline": "2027-01-15",
+   "summary": "Conseil Départemental de Seine-et-Marne - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108202",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108202"
+  },
+  {
+   "id": "sy-e2db08e66df306b434c1",
+   "tags": [],
+   "title": "EXPLOITATION DU SERVICE DE RESTAURATION COLLECTIVE DE LA VILLE DE CAVAILLON DANS LE CADRE D'UNE DELEGATION DE SERVICE PUBLIC",
+   "entity": "Mairie de Cavaillon",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-08",
+   "deadline": "2027-01-11",
+   "summary": "Mairie de Cavaillon - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108132",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108132"
+  },
+  {
+   "id": "sy-4f48e1b32e95d090e352",
+   "tags": [],
+   "title": "Bilingual Contact Center Specialist - Protective Life",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "The work we do has an impact on millions of lives, and you can be a part of it. WeÂ help protect our customers against lifeâs uncertainties.Â Regardless ofÂ where you work within theÂ company, youâll beÂ helping provide protection and peace of mind when our customers need it most. About Protecti",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-bilingual-contact-center-specialist-protective-life-1139115",
+   "url": "https://remoteok.com/remote-jobs/remote-bilingual-contact-center-specialist-protective-life-1139115"
+  },
+  {
+   "id": "sy-1f8c28594298efd9fce6",
+   "tags": [
+    "construction"
+   ],
+   "title": "Firearms and Ammunition Specialist - Prointegrate",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Role Title: Firearms and Ammunition Specialist Role Type: Contractor Location: Remote Pay Range: $80.00-$250.00/hr we are engaging Firearms and Ammunition Specialists to contribute expert knowledge to a customer-driven project. In this role, you'll apply your expertise to help train next-generation ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117",
+   "url": "https://remoteok.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117"
+  },
+  {
+   "id": "sy-7e5043d28bba3b88f761",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "Controller - Kaizen",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Government technology has failed citizens, veterans, public servants, and service members for decades. Kaizen powers Americaâs application layer. We replace the legacy systems federal agencies run on with modern software, built with craft. The ticketing platform a resident uses to visit a presiden",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-controller-kaizen-1139119",
+   "url": "https://remoteok.com/remote-jobs/remote-controller-kaizen-1139119"
+  },
+  {
+   "id": "sy-445f7423970d893ac544",
+   "tags": [],
+   "title": "Account Executive, Ad Sales - Z1 Tech",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "VDO.AI is a global advertising technology company that delivers intelligent, high-impact solutions to help brands and premium web publishers capture consumer attention. The company's video-driven, customized ad experiences are designed to turn brand awareness into measurable results, reaching more t",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-account-executive-ad-sales-z1-tech-1139121",
+   "url": "https://remoteok.com/remote-jobs/remote-account-executive-ad-sales-z1-tech-1139121"
+  },
+  {
+   "id": "sy-c9da4f7a7581982bccab",
+   "tags": [
+    "it"
+   ],
+   "title": "IT-Administrator / Systemadministrator (m/w/d) – Burgermeister HQ Berlin - Burgermeister",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Auf einen Blick Berlin HQ + regelmäßige Einsätze in unseren Restaurants und bei Liefermeister Vollzeit, 40 Std./Woche · befristet Hybrid Wenn am Freitagabend am Kotti die Kasse hängt, merkt das jeder Gast. Bei Burgermeister läuft vieles digital: vom Laptop im HQ über Kassen, Bestellkioske und Küchen",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/burgermeister/it-administrator-systemadministrator-burgermeister-hq-berlin-25181",
+   "url": "https://www.arbeitnow.com/jobs/companies/burgermeister/it-administrator-systemadministrator-burgermeister-hq-berlin-25181"
+  },
   {
    "id": "sy-861aa22a884d8aeaa68b",
    "tags": [
@@ -6566,34 +6977,6 @@
    "url": "https://www.arbeitnow.com/jobs/companies/project-bay-workation-hotel-ug-haftungsbeschrankt/digital-communitymanagerin-lietzow-425939"
   },
   {
-   "id": "sy-e445195830b3ca049b20",
-   "tags": [],
-   "title": "Travaux de remplacement écrans anti-bruit rocade ouest de Rennes",
-   "entity": "DIR O",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-08",
-   "deadline": "2026-12-18",
-   "summary": "DIR O - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108498",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108498"
-  },
-  {
-   "id": "sy-8fe70f4766b3d04c6904",
-   "tags": [],
-   "title": "Marché d’infogérance réseau, sécurité et surveillance cybersécurité (SOC)",
-   "entity": "OPCO SANTE",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-08",
-   "deadline": "2026-12-18",
-   "summary": "OPCO SANTE - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108581",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108581"
-  },
-  {
    "id": "sy-7ed721ef332b3a119ab3",
    "tags": [],
    "title": "Fourniture de produits pharmaceutiques : Dispositifs Médicaux Stériles (250 lots) au Groupement GAULoYS",
@@ -6652,36 +7035,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108601"
   },
   {
-   "id": "sy-a548b2338c830ec1504d",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Prestations de développements et de maintenance des applications informatiques du programme « MesAides » en mode agile",
-   "entity": "Centre national du cinéma et de l’image animée",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-08",
-   "deadline": "2026-12-18",
-   "summary": "Centre national du cinéma et de l’image animée - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108210",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108210"
-  },
-  {
-   "id": "sy-e646527561c9af7909d9",
-   "tags": [],
-   "title": "FOURNITURE D'ORDONNANCES SECURISEES POUR LES ETABLISSEMENTS DU GHT DE MARTINIQUE",
-   "entity": "CHU de Martinique",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-08",
-   "deadline": "2026-12-18",
-   "summary": "CHU de Martinique - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108444",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108444"
-  },
-  {
    "id": "sy-afc847095146b192226f",
    "tags": [],
    "title": "La fourniture de matériels et matériaux pour le Centre technique municipal de WITTELSHEIM",
@@ -6694,20 +7047,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108058",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108058"
-  },
-  {
-   "id": "sy-d102098e59edb62c1629",
-   "tags": [],
-   "title": "Fourniture et pose de signalisation routière verticale 2027-2031",
-   "entity": "Conseil Départemental de l'Ariège (09)",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-08",
-   "deadline": "2026-12-18",
-   "summary": "Conseil Départemental de l'Ariège (09) - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108554",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108554"
   },
   {
    "id": "sy-7a996d5f218668a0dd1c",
@@ -6740,20 +7079,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108193"
   },
   {
-   "id": "sy-0f8facb56756a3c79b4d",
-   "tags": [],
-   "title": "Mission de Maîtrise d'OEuvre pour la réhabilitation du barrage du Bois Joalland",
-   "entity": "VILLE DE SAINT NAZAIRE",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-07",
-   "deadline": "2026-12-18",
-   "summary": "VILLE DE SAINT NAZAIRE - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107972",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107972"
-  },
-  {
    "id": "sy-4198c014c0a45f1bef22",
    "tags": [],
    "title": "Appareils élévateurs Cde19",
@@ -6782,36 +7107,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108585",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108585"
-  },
-  {
-   "id": "sy-b1a6f8a59ced28184b0b",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Aménagement du local G pour la S.A.B. - Port de Toga",
-   "entity": "Communauté d'Agglomération de Bastia",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-06",
-   "deadline": "2026-12-18",
-   "summary": "Communauté d'Agglomération de Bastia - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108103",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108103"
-  },
-  {
-   "id": "sy-002fa3b985312c9c0177",
-   "tags": [],
-   "title": "mission de maîtrise d'oeuvre à la réalisation de deux sites d'accueil pour la communauté des Gens du Voyage, sur les communes de Villeneuve-les-Cerfs et Maringues",
-   "entity": "Communauté de communes Plaine Limagne",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-06",
-   "deadline": "2026-12-18",
-   "summary": "Communauté de communes Plaine Limagne - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108355",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108355"
   },
   {
    "id": "sy-43740b5c1058e29be33a",
@@ -16037,20 +16332,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108504"
   },
   {
-   "id": "sy-dbf0b0e9cf4441913337",
-   "tags": [],
-   "title": "RD 44 - Aménagement du secteur entre Razès et Saint-Pardoux",
-   "entity": "Conseil Départemental Haute-Vienne",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-06",
-   "deadline": "2026-12-18",
-   "summary": "Conseil Départemental Haute-Vienne - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-108354",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108354"
-  },
-  {
    "id": "sy-9ecb5b0eab3a9b2a188e",
    "tags": [],
    "title": "Prestations audiovisuelles, scéniques et évènementielles-.",
@@ -16109,20 +16390,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107477",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107477"
-  },
-  {
-   "id": "sy-069efc5a3ce53d6fd7db",
-   "tags": [],
-   "title": "Fourniture de vêtements de travail, de chaussures de sécurité et d'équipement de protection individuelle",
-   "entity": "Communauté d'agglomération Seine Eure",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-06",
-   "deadline": "2026-12-18",
-   "summary": "Communauté d'agglomération Seine Eure - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107642",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107642"
   },
   {
    "id": "sy-0e564f0536851a60a69a",
@@ -23304,20 +23571,6 @@
    "url": "https://www.arbeitnow.com/jobs/companies/ninjaone/enterprise-solutions-engineer-channel-french-111650"
   },
   {
-   "id": "sy-4134f0609f56a692567f",
-   "tags": [],
-   "title": "Reprise de missions de maîtrise d’œuvre d’aménagement des espaces publics",
-   "entity": "Société Publique de l'Agglomération Dunkerquoise",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-06",
-   "deadline": "2026-12-18",
-   "summary": "Société Publique de l'Agglomération Dunkerquoise - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107398",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107398"
-  },
-  {
    "id": "sy-0fd32cff013ef29106a1",
    "tags": [],
    "title": "AUDIOVISUEL",
@@ -23414,20 +23667,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107602",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107602"
-  },
-  {
-   "id": "sy-0ec708561f58afb0055f",
-   "tags": [],
-   "title": "Aménagement et requalification de la rue Gabriel Deveze",
-   "entity": "Commune de Cayenne",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-05",
-   "deadline": "2026-12-18",
-   "summary": "Commune de Cayenne - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-107997",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107997"
   },
   {
    "id": "sy-6120b55efa204ee97c52",
@@ -28454,20 +28693,6 @@
    "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306"
   },
   {
-   "id": "sy-1c37121789e23c59ae7c",
-   "tags": [],
-   "title": "Taxi and MPV (1-8 seats) Passenger Assistant - Taxi and MPV (1-8 seats) Passenger Assistant",
-   "entity": "East Sussex County Council",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-15",
-   "deadline": "2026-12-18",
-   "summary": "East Sussex County Council - Vehicle type: Saloon Passenger Assistant Required: Yes Proposed Taxi Route: From: TN38 8BQ To: BN26 6TX Tuesday, BN8 6HQ Thursday EOTAS Hale Farm 18.5 miles EOTAS Jijies Rest Alpaca Farm 20.9 miles Frequency: Tuesday and Thursday only Daily School Time: 09:00 to 11:45 bo",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/e124beb0-d89d-46f0-834d-8ccff7f461ef",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/e124beb0-d89d-46f0-834d-8ccff7f461ef"
-  },
-  {
    "id": "sy-af464b795eedfdf9479d",
    "tags": [],
    "title": "Current Openings - Remote Raven",
@@ -30119,225 +30344,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/muraytech/rd-working-student-hamburg-417768",
    "url": "https://www.arbeitnow.com/jobs/companies/muraytech/rd-working-student-hamburg-417768"
-  },
-  {
-   "id": "sy-460f02b72e4276d045ce",
-   "tags": [
-    "machinery",
-    "construction"
-   ],
-   "title": "Founder’s Associate Intern Go-to-Market | Europe - Carbmee",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Intro carbmee builds the EIS™, the Environmental Intelligence System for enterprise manufacturing. Industrial leaders like Schaeffler, Boeing and ZF use it to turn supplier, material and product data into decisions on cost, compliance and carbon. We’re backed by a €20M Series A and building from Mun",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/carbmee/founders-associate-intern-go-to-market-europe-munich-374058",
-   "url": "https://www.arbeitnow.com/jobs/companies/carbmee/founders-associate-intern-go-to-market-europe-munich-374058"
-  },
-  {
-   "id": "sy-c58a786ad45ca0de6686",
-   "tags": [],
-   "title": "Werkstudent Finance (m/w/d) - Deutsche GigaNetz GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Unser Angebot Deine Gesundheit liegt uns am Herzen: Mit dem Wellpass kannst du deutschlandweit günstig in Fitnessstudios trainieren oder auf unseren beiden Booten auf der Alster segeln. Für deine tägliche Portion Vitamine ist gesorgt: In unseren Büros findest du kostenfreie Obstkörbe. Freie Getränke",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/deutsche-giganetz-gmbh/werkstudent-finance-hamburg-210101",
-   "url": "https://www.arbeitnow.com/jobs/companies/deutsche-giganetz-gmbh/werkstudent-finance-hamburg-210101"
-  },
-  {
-   "id": "sy-f073fffecccf7ed90005",
-   "tags": [],
-   "title": "Senior Verkäufer – Hamburg Rahlstedt (m/w/d) - PEPCO Germany",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Kein Job wie jeder andere! Bist du bereit für eine spannende Herausforderung bei Pepco um dein volles Potential zu entfalten? Der Preis unserer Produkte sollte niemals ein Hindernis für unsere Kunden sein, wenn sie sich um ihre Liebsten und sich selbst kümmern wollen. Darum bieten wir eine große Men",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pepco-germany/senior-verkaufer-hamburg-rahlstedt-filiale-hamburg-rahlstedt-33209",
-   "url": "https://www.arbeitnow.com/jobs/companies/pepco-germany/senior-verkaufer-hamburg-rahlstedt-filiale-hamburg-rahlstedt-33209"
-  },
-  {
-   "id": "sy-97cade02731fc4d6a887",
-   "tags": [],
-   "title": "Working Student Data & AI (m/f/d) - Betterdoc",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "About BetterDoc We are BetterDoc, a digital health company with more than 200 employees in Cologne and Basel. We support patients with serious illnesses and complex diagnoses in finding the right specialists for their health concerns. To do this, we bundle, structure and analyze quality-relevant dat",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/betterdoc/working-student-data-ai-koln-331087",
-   "url": "https://www.arbeitnow.com/jobs/companies/betterdoc/working-student-data-ai-koln-331087"
-  },
-  {
-   "id": "sy-b8026c2a93c624c10304",
-   "tags": [],
-   "title": "Praktikant*In (M/W/D) Brand Marketing Omr Festival - Ramp106 Gmbh",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Dein Team Ein leeres Messegelände, nackte Hallen. Dann kommen wir und machen daraus das OMR Festival. Ein Jahr Vorplanung wird zu drei Festivaltagen mit 70.000 Menschen. Bei OMR kümmert sich eine eigene Abteilung um alles, was es dafür braucht. Dein neues Team Festival Production ist ein Teil davo",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ramp106-gmbh/praktikantin-brand-marketing-omr-festival-hamburg-217080",
-   "url": "https://www.arbeitnow.com/jobs/companies/ramp106-gmbh/praktikantin-brand-marketing-omr-festival-hamburg-217080"
-  },
-  {
-   "id": "sy-dd9ae116c2413787cae7",
-   "tags": [],
-   "title": "SENIOR PROJEKT MANAGER*IN (m/w/d) Branded Podcast - Audio & Video - Ramp106 Gmbh",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Dein Team Butter bei die Fische! Du liebst Audio und Podcasts, behältst auch bei vielen parallelen Produktionen den Überblick und sprichst gern mit Kund*innen? Du bist clever, offen und möchtest das Podcast-Thema in Deutschland mit uns vorantreiben? Dann werde Podstar und Teil unserer OMR-Familie. P",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ramp106-gmbh/senior-projekt-managerin-branded-podcast-audio-video-hamburg-377955",
-   "url": "https://www.arbeitnow.com/jobs/companies/ramp106-gmbh/senior-projekt-managerin-branded-podcast-audio-video-hamburg-377955"
-  },
-  {
-   "id": "sy-d98d64babf1fdab88342",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Werkstudent*In (M/W/D) Crm Operations – Data & Automation - Ramp106 Gmbh",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Dein Team Unser Data & Automation Team sorgt dafür, dass alle Teams im OMR Kosmos mit sauberen Daten und gut eingerichteten Systemen arbeiten. Herzstück ist ein gemeinsames HubSpot für fünf Units: OMR Festival, OMR Reviews, Podstars, OMR Education und OMR Jobs & HR. Damit Sales, Marketing und Servic",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ramp106-gmbh/werkstudentin-crm-operations-data-automation-hamburg-260863",
-   "url": "https://www.arbeitnow.com/jobs/companies/ramp106-gmbh/werkstudentin-crm-operations-data-automation-hamburg-260863"
-  },
-  {
-   "id": "sy-997f2a22da744a7a6a4c",
-   "tags": [],
-   "title": "Werkstudent*In (M/W/D) Sales Bei Podstars By Omr - Ramp106 Gmbh",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Dein Team Podstars by OMR ist das größte B2B-Podcast-Netzwerk im DACH-Raum. Wir vermarkten Shows wie den OMR Podcast mit Philipp Westermeyer, Fast & Curious, Kassenzone, Imperium oder On the Way to New Work. Außerdem produzieren wir Branded Podcasts für Unternehmen aus allen Branchen. Wenn in Deutsc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ramp106-gmbh/werkstudentin-sales-bei-podstars-by-omr-hamburg-226898",
-   "url": "https://www.arbeitnow.com/jobs/companies/ramp106-gmbh/werkstudentin-sales-bei-podstars-by-omr-hamburg-226898"
-  },
-  {
-   "id": "sy-3fa3e2b64002dfffba05",
-   "tags": [],
-   "title": "(Senior) Media Manager (m/w/d) – in Teilzeit - Christundcompany",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Deine Rolle Bei Cosmonauts & Kings gestaltest du als (Senior) Media Manager:in die mediale Umsetzung unserer Kommunikationsprojekte in der politischen Arena mit und bringst deine Expertise in unterschiedliche Mandate ein – von Ministerien über Verbände bis zu NGOs. Dabei verbindest du strategisches ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/christundcompany/senior-media-manager-in-teilzeit-berlin-alexanderplatz-285648",
-   "url": "https://www.arbeitnow.com/jobs/companies/christundcompany/senior-media-manager-in-teilzeit-berlin-alexanderplatz-285648"
-  },
-  {
-   "id": "sy-fb245da9e047199c1c18",
-   "tags": [],
-   "title": "Senior Consultant Defence & Geostrategy (m/w/x) - Christundcompany",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Über die Position Christ & Company versteht Sicherheit und Verteidigung als gesamtgesellschaftliche Aufgabe – und baut Brücken zwischen Politik, Wirtschaft und Gesellschaft. Wir begleiten unsere Mandanten dabei, geopolitische Komplexität in strategische Chancen zu übersetzen – mit Weitblick, Erfahru",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/christundcompany/senior-consultant-defence-geostrategy-berlin-mitte-333093",
-   "url": "https://www.arbeitnow.com/jobs/companies/christundcompany/senior-consultant-defence-geostrategy-berlin-mitte-333093"
-  },
-  {
-   "id": "sy-8cdf210d559a6707e73f",
-   "tags": [
-    "it"
-   ],
-   "title": "Agentic Software Engineer (m/w/d) - Erneuerbare Energien - Allgeier Inovar Gmbh",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Unser Set-Up Wie baust du ein Produkt, wenn KI-Agenten einen Großteil des Codes schreiben? Bei uns ist das schon Entwicklungsalltag. Unsere Software-Fabrik, also die Plattform, auf der KI-Agenten Arbeitspakete umsetzen, ist im Einsatz. Du übernimmst die technische Verantwortung für ein Produkt im Be",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/allgeier-inovar-gmbh/remote-agentic-software-engineer-erneuerbare-energien-419800",
-   "url": "https://www.arbeitnow.com/jobs/companies/allgeier-inovar-gmbh/remote-agentic-software-engineer-erneuerbare-energien-419800"
-  },
-  {
-   "id": "sy-9b025f7312a932806b69",
-   "tags": [
-    "packaging"
-   ],
-   "title": "Werkstudent (m/w/d) - KULT | OLYMP & HADES",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Studenten gesucht!! Fashion ist deine Passion? Du sprühst vor Kreativität und arbeitest gerne mit Menschen? Dann suchen WIR genau DICH für unsere Filiale! In unseren Filialen OLYMP & HADES sowie KULT erlebst Du die Vielfalt angesagter Styles und arbeitest mit aufstrebenden Newcomern und Labels zusam",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kult-olymp-hades/werkstudent-berlin-140965",
-   "url": "https://www.arbeitnow.com/jobs/companies/kult-olymp-hades/werkstudent-berlin-140965"
-  },
-  {
-   "id": "sy-14eff448eb3b630516ba",
-   "tags": [],
-   "title": "Team Lead (all genders) Field Sales - Saarland - Salonkee",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "WAS DICH ERWARTET Echter Impact: We power your passion – mit jedem Abschluss schenkst du Salons mehr Zeit für das, was sie lieben. Dienstwagen: Inklusive Tankkarte. 30 Tage Urlaub: Volle Power im Job, echte Pausen zum Auftanken. Betriebliche Altersvorsorge: Wir investieren in deine Zukunft. Dein Weg",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/salonkee/team-lead-all-genders-field-sales-saarland-saarlouis-349964",
-   "url": "https://www.arbeitnow.com/jobs/companies/salonkee/team-lead-all-genders-field-sales-saarland-saarlouis-349964"
-  },
-  {
-   "id": "sy-daea02b604c58c5005ce",
-   "tags": [],
-   "title": "Sales Representative (all genders) - Ingolstadt - Salonkee",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "WAS DICH ERWARTET Echter Impact: We power your passion – mit jedem Abschluss schenkst du Salons mehr Zeit für das, was sie lieben. Dienstwagen: Inklusive Tankkarte. 30 Tage Urlaub: Volle Power im Job, echte Pausen zum Auftanken. Betriebliche Altersvorsorge: Wir investieren in deine Zukunft. Dein Weg",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/salonkee/sales-representative-all-genders-ingolstadt-378144",
-   "url": "https://www.arbeitnow.com/jobs/companies/salonkee/sales-representative-all-genders-ingolstadt-378144"
-  },
-  {
-   "id": "sy-21690ce5200342b6af36",
-   "tags": [],
-   "title": "Sales Representative (all genders) Quereinstieg - Ingolstadt - Salonkee",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "WAS DICH ERWARTET Echter Impact: We power your passion – mit jedem Abschluss schenkst du Salons mehr Zeit für das, was sie lieben. Dienstwagen: Inklusive Tankkarte. 30 Tage Urlaub: Volle Power im Job, echte Pausen zum Auftanken. Betriebliche Altersvorsorge: Wir investieren in deine Zukunft. Dein Weg",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/salonkee/sales-representative-all-genders-quereinstieg-ingolstadt-186596",
-   "url": "https://www.arbeitnow.com/jobs/companies/salonkee/sales-representative-all-genders-quereinstieg-ingolstadt-186596"
   }
  ]
 }
