@@ -1,7 +1,46 @@
 {
- "generatedAt": "2026-12-19T03:42:00.783Z",
+ "generatedAt": "2026-12-19T04:41:07.594Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-82a0d05da3a603fb56f1",
+   "title": "Solutions Architect - Sweden - ClickHouse",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to unlock the full potential of ClickHouse.Â Our ideal candidat",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138",
+   "url": "https://remoteok.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138"
+  },
+  {
+   "id": "sy-f706b49ffbe441ecfc16",
+   "title": "Commercial Solutions Architect - United Kingdom - ClickHouse",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to unlock the full potential of ClickHouse.Â Our ideal candidat",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144",
+   "url": "https://remoteok.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144"
+  },
+  {
+   "id": "sy-3ec06a4537931b004bbc",
+   "title": "Solutions Architect - United Kingdom - ClickHouse",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to unlock the full potential of ClickHouse.Â Our ideal candidat",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156",
+   "url": "https://remoteok.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156"
+  },
   {
    "id": "sy-008217f0e0690e395f1a",
    "title": "Creator & Social Marketing Manager - Duolingo",
@@ -25962,45 +26001,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/162253-director-strategic-engagements-northeast",
    "url": "https://jobicy.com/jobs/162253-director-strategic-engagements-northeast"
-  },
-  {
-   "id": "sy-6d2c967fdad1a800d15b",
-   "title": "Senior Mechanical Design Engineer - Structures & Systems - Quest Defense Systems &#038; Solutions, Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Embark on a journey with QDSS at the forefront of technological innovation as we seek talented Engineers to shape the future of cutting-edge projects and contribute to a culture of excellence and creativity. What we do matters. Quest Defense Systems & Solutions is seeking an experienced Mechanical D",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162237-senior-mechanical-design-engineer-structures-systems",
-   "url": "https://jobicy.com/jobs/162237-senior-mechanical-design-engineer-structures-systems"
-  },
-  {
-   "id": "sy-c629384e52d18d6a83ea",
-   "title": "Accountant I - Mexico remote - Proper AI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Proper AI is an AI-first accounting service built for property managers and real estate operators. By combining automation, technology, and a global team of accounting experts, we deliver faster, more accurate financial operations at scale. We’re a team of builders, problem-solvers, and operators fr",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162238-accountant-i-mexico-remote",
-   "url": "https://jobicy.com/jobs/162238-accountant-i-mexico-remote"
-  },
-  {
-   "id": "sy-6e495b11fb9c5ba5450e",
-   "title": "Navy Account Executive - Public Sector - Unstructured Technologies Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Unstructured is defining the standard for enterprise data transformation in the age of LLMs and generative AI. In just two years, we've raised over $65M from world-class investors, including Menlo Ventures, Bain Capital, Databricks, NVIDIA, Microsoft, and IBM. Our open-source toolkit has been downlo",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162244-navy-account-executive-public-sector",
-   "url": "https://jobicy.com/jobs/162244-navy-account-executive-public-sector"
   }
  ]
 }
