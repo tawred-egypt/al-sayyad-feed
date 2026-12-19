@@ -1,7 +1,46 @@
 {
- "generatedAt": "2026-12-19T12:46:07.637Z",
+ "generatedAt": "2026-12-19T13:40:41.853Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-3602ad62edb3ce224502",
+   "title": "Strategist, Customer Advocacy Programs - Zoom",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "What You Can Expect As Strategist, Customer Advocacy Programs, you will lead Zoom's end-to-end customer reviews strategy across Gartner Peer Insights, TrustRadius, and G2, building a sustainable, always-on program that transforms customer evidence into a strategic engine for market proof and competi",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-strategist-customer-advocacy-programs-zoom-1139235",
+   "url": "https://remoteok.com/remote-jobs/remote-strategist-customer-advocacy-programs-zoom-1139235"
+  },
+  {
+   "id": "sy-5e53e1bd9fc97c215289",
+   "title": "Senior Full Stack Software Engineer (C#/.NET and Angular) - Motorola Solutions",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236"
+  },
+  {
+   "id": "sy-13be11159bce9ffeef5f",
+   "title": "Founding Advisor (m/w/d) Einkaufsdienstleistung – Freie Mitarbeit, remote - Peters und Partner",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-19",
+   "deadline": "",
+   "summary": "Unterstützen Sie mit Ihrem Netzwerk und Ihrem Know-how aus dem Einkauf ein junges Unternehmen beim Wachstum. Freie Mitarbeit · knapp 2 Stunden pro Woche · remote, weltweit Über facura facura aus Karlsruhe beschafft Einmalbedarfe für Industriekunden über einen einzigen Kreditor. Der Einkauf muss dadu",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/peters-und-partner/founding-advisor-einkaufsdienstleistung-freie-mitarbeit-remote-reichartshausen-84438",
+   "url": "https://www.arbeitnow.com/jobs/companies/peters-und-partner/founding-advisor-einkaufsdienstleistung-freie-mitarbeit-remote-reichartshausen-84438"
+  },
   {
    "id": "sy-de23238d3156af30c5f4",
    "title": "Senior Engineer - Managed Services - Mainframe z/OS ISV - CDW",
@@ -25962,45 +26001,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/qant/senior-developer-relations-manager-photonic-ai-stuttgart-425025",
    "url": "https://www.arbeitnow.com/jobs/companies/qant/senior-developer-relations-manager-photonic-ai-stuttgart-425025"
-  },
-  {
-   "id": "sy-cfe66f7852be53a7d219",
-   "title": "Fellow Packaging (m/f/d) - Qant",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "About Q.ANT Q.ANT develops photonic processors that compute with light instead of electrons. Our technology is built on thin-film lithium niobate (TFLN) photonic integrated circuits (PICs). It promises faster and far more energy-efficient computing for AI and high-performance applications. Join our ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/qant/fellow-packaging-stuttgart-459228",
-   "url": "https://www.arbeitnow.com/jobs/companies/qant/fellow-packaging-stuttgart-459228"
-  },
-  {
-   "id": "sy-a12db686c6968e018b53",
-   "title": "(Senior) Production Engineer – System Integration & Test (m/f/d) - Qant",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "About Q.ANT Q.ANT develops photonic processors that compute with light instead of electrons. Our technology is built on thin-film lithium niobate (TFLN) photonic integrated circuits (PICs). It promises faster and far more energy-efficient computing for AI and high-performance applications. Join our ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/qant/senior-production-engineer-system-integration-test-stuttgart-80453",
-   "url": "https://www.arbeitnow.com/jobs/companies/qant/senior-production-engineer-system-integration-test-stuttgart-80453"
-  },
-  {
-   "id": "sy-984c5e03de05f6f66602",
-   "title": "LLVM / MLIR Compiler Architect - Photonic Computing (m/f/d) - Qant",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "About Q.ANT Q.ANT develops photonic processors that compute with light instead of electrons. Our technology is built on thin-film lithium niobate (TFLN) photonic integrated circuits (PICs). It promises faster and far more energy-efficient computing for AI and high-performance applications. Join our ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/qant/llvm-mlir-compiler-architect-photonic-computing-stuttgart-10491",
-   "url": "https://www.arbeitnow.com/jobs/companies/qant/llvm-mlir-compiler-architect-photonic-computing-stuttgart-10491"
   }
  ]
 }
