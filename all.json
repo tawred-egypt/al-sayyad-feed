@@ -1,7 +1,74 @@
 {
- "generatedAt": "2026-12-19T16:38:37.465Z",
+ "generatedAt": "2026-12-19T17:30:35.543Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-fefc963c5cb8137ce7a4",
+   "tags": [],
+   "title": "Mitarbeiter in der Kundenbetreuung (m,f,d) - Nelly Solutions",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-19",
+   "deadline": "",
+   "summary": "Wir suchen eine empathische und kundenorientierte Person, für den Patient:innen Support unserer Kunden. Die Stelle ist zunächst auf ein Jahr befristet. Das Gehalt liegt zwischen € Brutto im Jahr. Die Stelle kann auch Remote durchgeführt werden. Was dich in der Rolle als Mitarbeiter:in in der Kundenb",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nelly-solutions/mitarbeiter-in-der-kundenbetreuung-mfd-berlin-111881",
+   "url": "https://www.arbeitnow.com/jobs/companies/nelly-solutions/mitarbeiter-in-der-kundenbetreuung-mfd-berlin-111881"
+  },
+  {
+   "id": "sy-921e4a500001037fce1c",
+   "tags": [
+    "machinery",
+    "construction",
+    "energy"
+   ],
+   "title": "Account Executive - DACH - Andercore",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-19",
+   "deadline": "",
+   "summary": "About Andercore Andercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end, on our own account, at the speed of compute - and we are becoming the supplier of record for the entire industry. Industrial procurement ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/andercore/account-executive-dach-berlin-266139",
+   "url": "https://www.arbeitnow.com/jobs/companies/andercore/account-executive-dach-berlin-266139"
+  },
+  {
+   "id": "sy-68081251b63a3b4e325c",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Instrumentation Development Embedded Engineer - Proxima Fusion GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-19",
+   "deadline": "",
+   "summary": "WHO WE ARE Proxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are devel",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/instrumentation-development-embedded-engineer-munich-458897",
+   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/instrumentation-development-embedded-engineer-munich-458897"
+  },
+  {
+   "id": "sy-775e023c77e7a28b7201",
+   "tags": [
+    "construction",
+    "textiles",
+    "it"
+   ],
+   "title": "Senior Software Engineer - AI/ML - mitratech",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-19",
+   "deadline": "",
+   "summary": "<p>At Mitratech, we are a team of technocrats focused on building world-class products that simplify operations in the Legal, Risk, Compliance, and HR functions. We are a close-knit, globally dispersed team that thrives in an ecosystem that supports individual excellence and takes pride in its diver",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mitratech/senior-software-engineer-ai-ml-7227",
+   "url": "https://www.arbeitnow.com/jobs/companies/mitratech/senior-software-engineer-ai-ml-7227"
+  },
   {
    "id": "sy-0b62ee9eef74e209c203",
    "tags": [
@@ -30319,66 +30386,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
    "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations"
-  },
-  {
-   "id": "sy-83af81dadef0c4089a50",
-   "tags": [
-    "construction"
-   ],
-   "title": "Site Reliability Engineer (f/m/d) - ecosio",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX).",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169231-site-reliability-engineer-f-m-d-2",
-   "url": "https://jobicy.com/jobs/169231-site-reliability-engineer-f-m-d-2"
-  },
-  {
-   "id": "sy-8d7fa2e4dcb1f49a456a",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Engineering Manager – Payments (100% Remote within Spain) - Docplanner",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Welcome to the good side of tech At Docplanner, we’re on a mission to help people live longer, healthier lives. We built the ultimate healthcare powerhouse: doctors partnered with AI. Having already built one of the world’s largest digital healthcare ecosystems—simplifying practice management for do",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169232-senior-engineering-manager-payments-100-remote-within-spain",
-   "url": "https://jobicy.com/jobs/169232-senior-engineering-manager-payments-100-remote-within-spain"
-  },
-  {
-   "id": "sy-321b4ebd61e8fabfda2a",
-   "tags": [],
-   "title": "Full-Stack-Developer in Telzeit (m/w/d) - Jameda",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Start : Ab sofort oder nach Vereinbarung Standort : Berlin Hybrid : 2 Tage / Woche im Office Stunden : 30h/Woche Jameda ist Deutschlands größtes digitales Gesundheitsportal. Millionen von Patient:innen vertrauen jeden Monat auf unsere Plattform, um die passenden Ärzt:innen zu finden und Termine unko",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/jameda/full-stack-developer-in-telzeit-berlin-117931",
-   "url": "https://www.arbeitnow.com/jobs/companies/jameda/full-stack-developer-in-telzeit-berlin-117931"
-  },
-  {
-   "id": "sy-01b1527c3287dba067fe",
-   "tags": [],
-   "title": "(Junior) Project Manager (m/w/d) - Planeco",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Planeco macht Real Estate Planning auf Autopilot. Wir krempeln eine der größten Industrien Deutschlands um. Als Erste in der EU bauen wir einen AI-Agent, der die komplette Planung von Real Estate Projekten übernimmt, und treiben damit die Transformation einer ganzen Branche an. Über 3.000 Projekte i",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/planeco/junior-project-manager-germany-361006",
-   "url": "https://www.arbeitnow.com/jobs/companies/planeco/junior-project-manager-germany-361006"
   }
  ]
 }
