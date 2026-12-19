@@ -1,7 +1,53 @@
 {
- "generatedAt": "2026-12-19T11:35:11.453Z",
+ "generatedAt": "2026-12-19T12:46:07.637Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-de23238d3156af30c5f4",
+   "tags": [],
+   "title": "Senior Engineer - Managed Services - Mainframe z/OS ISV - CDW",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "The primary purpose of this particular position is z/OS operating system installation and customization using the IBM ServerPac for z/OS process program. This position will apply operating system and program product fixes on a regular basis, as well as analyze and debug operating system and program ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-engineer-managed-services-mainframe-z-os-isv-cdw-1139232",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-engineer-managed-services-mainframe-z-os-isv-cdw-1139232"
+  },
+  {
+   "id": "sy-aa546da84115b054b9f5",
+   "tags": [
+    "construction"
+   ],
+   "title": "Developer Relations Manager - WDK - Tether Operations Limited",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-18",
+   "deadline": "",
+   "summary": "Join Tether and Shape the Future of Digital Finance At Tether, weâre not just building products, weâre pioneering a global financial revolution. Our cutting-edge solutions empower businessesâfrom exchanges and wallets to payment processors and ATMsâto seamlessly integrate reserve-backed toke",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233",
+   "url": "https://remoteok.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233"
+  },
+  {
+   "id": "sy-0d299108a863d20aa478",
+   "tags": [
+    "construction"
+   ],
+   "title": "Trainee - Planungsingenieur:in Fernwärme - Ingenieurbüro Fokus Versorgung GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-19",
+   "deadline": "",
+   "summary": "Fernwärme gestalten – von der ersten Netzphilosophie bis zur fertigen Trasse. Wer ganze Städte mit Wärme versorgen will, lernt das bei uns überall - auf der Baustelle, im Büro, vor Ort bei Kunden und beim mobilen Arbeiten am privaten Schreibtisch: Als Trainee bei der Fokus Versorgung GmbH läufst du ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ingenieurburo-fokus-versorgung-gmbh/trainee-planungsingenieurin-fernwarme-neustadt-am-rubenberge-232518",
+   "url": "https://www.arbeitnow.com/jobs/companies/ingenieurburo-fokus-versorgung-gmbh/trainee-planungsingenieurin-fernwarme-neustadt-am-rubenberge-232518"
+  },
   {
    "id": "sy-9884c60b98aae72e3541",
    "tags": [],
@@ -30298,57 +30344,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/qant/llvm-mlir-compiler-architect-photonic-computing-stuttgart-10491",
    "url": "https://www.arbeitnow.com/jobs/companies/qant/llvm-mlir-compiler-architect-photonic-computing-stuttgart-10491"
-  },
-  {
-   "id": "sy-4f6bac2076bc1e7ba960",
-   "tags": [
-    "packaging",
-    "energy"
-   ],
-   "title": "Senior Linux Engineer (m/f/d) - Qant",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "About Q.ANT Q.ANT develops photonic processors that compute with light instead of electrons. Our technology is built on thin-film lithium niobate (TFLN) photonic integrated circuits (PICs). It promises faster and far more energy-efficient computing for AI and high-performance applications. Join our ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/qant/senior-linux-engineer-stuttgart-365833",
-   "url": "https://www.arbeitnow.com/jobs/companies/qant/senior-linux-engineer-stuttgart-365833"
-  },
-  {
-   "id": "sy-55a25ab4defc0dce8f9f",
-   "tags": [
-    "packaging",
-    "energy"
-   ],
-   "title": "Senior Firmware Engineer (m/f/d) - Qant",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "About Q.ANT Q.ANT develops photonic processors that compute with light instead of electrons. Our technology is built on thin-film lithium niobate (TFLN) photonic integrated circuits (PICs). It promises faster and far more energy-efficient computing for AI and high-performance applications. Join our ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/qant/senior-firmware-engineer-stuttgart-330125",
-   "url": "https://www.arbeitnow.com/jobs/companies/qant/senior-firmware-engineer-stuttgart-330125"
-  },
-  {
-   "id": "sy-4f1033c5ab55905b4c79",
-   "tags": [
-    "packaging",
-    "energy"
-   ],
-   "title": "Senior Hybrid Integration Engineer (m/f/d) - Qant",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "About Q.ANT Q.ANT develops photonic processors that compute with light instead of electrons. Our technology is built on thin-film lithium niobate (TFLN) photonic integrated circuits (PICs). It promises faster and far more energy-efficient computing for AI and high-performance applications. Join our ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/qant/senior-hybrid-integration-engineer-stuttgart-322678",
-   "url": "https://www.arbeitnow.com/jobs/companies/qant/senior-hybrid-integration-engineer-stuttgart-322678"
   }
  ]
 }
