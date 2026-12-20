@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-20T00:53:48.013Z",
+ "generatedAt": "2026-12-20T01:47:49.365Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-85b6325f541a524b1781",
+   "tags": [],
+   "title": "Senior Accounting Manager - Lemnis",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-19",
+   "deadline": "",
+   "summary": "Position Type: Full-Time (Primarily Remote) Salary: $125,000-$145,000 DOE Join our team at Lemnis! Lemnis is a public charity dedicated to harnessing transformative change to expand learning for all. We are excited to announce a new opportunity for a Senior Accounting Manager to join our innovative,",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-accounting-manager-lemnis-1139248",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-accounting-manager-lemnis-1139248"
+  },
   {
    "id": "sy-c80ca2d2254bfd6023f3",
    "tags": [],
@@ -30344,23 +30358,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/169186-customer-account-specialist-2",
    "url": "https://jobicy.com/jobs/169186-customer-account-specialist-2"
-  },
-  {
-   "id": "sy-9a3de7aa1e866c217fdd",
-   "tags": [
-    "machinery",
-    "construction"
-   ],
-   "title": "Mid-Market Regional Sales Director - Keyfactor, Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "About Keyfactor Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world's largest enterprises and government agencies take control of the cryptographic identities that safeguard every digital inter",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169191-mid-market-regional-sales-director",
-   "url": "https://jobicy.com/jobs/169191-mid-market-regional-sales-director"
   }
  ]
 }
