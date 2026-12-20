@@ -1,7 +1,165 @@
 {
- "generatedAt": "2026-12-20T17:51:41.393Z",
+ "generatedAt": "2026-12-20T18:47:41.200Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-ebf022496711fc06c1c1",
+   "tags": [
+    "energy"
+   ],
+   "title": "Account Director, Corporate (Energy and Industrials) - AlphaSense",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-20",
+   "deadline": "",
+   "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 50",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170185-account-director-corporate-energy-and-industrials",
+   "url": "https://jobicy.com/jobs/170185-account-director-corporate-energy-and-industrials"
+  },
+  {
+   "id": "sy-02fc8e70c5cd99c76291",
+   "tags": [
+    "it"
+   ],
+   "title": "AI Engineer - Ent",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-20",
+   "deadline": "",
+   "summary": "AI Engineer About Ent Ent is the intent-aware workspace security platform for securing human and AI-driven work. Built to protect productivity, the new attack surface, Ent understands not just what users and agents do but why, and intervenes at the moment of risk before incidents occur. Where existi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170186-ai-engineer-8",
+   "url": "https://jobicy.com/jobs/170186-ai-engineer-8"
+  },
+  {
+   "id": "sy-e1c20071441349e6934c",
+   "tags": [
+    "construction"
+   ],
+   "title": "Video Editor, Social Media (Contract) - Intro",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-20",
+   "deadline": "",
+   "summary": "Come join us at Intro Intro is growing our team of amazing people who are on a mission to give everyone access to anyone, empowering each other to create a better world. Intro started in 2022 by first building a tool for the world’s top founders and experts, enabling their audiences from all over th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170187-video-editor-social-media-contract",
+   "url": "https://jobicy.com/jobs/170187-video-editor-social-media-contract"
+  },
+  {
+   "id": "sy-49b9266b3791ac3feb32",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Physical Security Systems Administrator - Bogaard Group International",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-20",
+   "deadline": "",
+   "summary": "Position Overview We are seeking an experienced Physical Security Systems Administrator to support a large-scale enterprise physical security environment for a leading Global Technology & Entertainment Company. This role is responsible for the administration, configuration, maintenance, and optimiza",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170188-physical-security-systems-administrator",
+   "url": "https://jobicy.com/jobs/170188-physical-security-systems-administrator"
+  },
+  {
+   "id": "sy-12af5dcffac049994282",
+   "tags": [],
+   "title": "Sr. Customer Success Executive - Luma Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-20",
+   "deadline": "",
+   "summary": "WE'RE LUMA HEALTH. Needing healthcare can be hard — getting care shouldn’t be. We built Luma Health because we are all patients. We believe it should be easy to see and connect with our doctor. To get the care we need, when we need it. So, we’ve created solutions to fix this problem. Our technology&",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170190-sr-customer-success-executive",
+   "url": "https://jobicy.com/jobs/170190-sr-customer-success-executive"
+  },
+  {
+   "id": "sy-45e97307234595765c8f",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Member of Technical Staff, Engineering - FirstPrinciples",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-20",
+   "deadline": "",
+   "summary": "Member of Technical Staff, Engineering About FirstPrinciples At FirstPrinciples, we're building Theo, the AI platform for R&D teams. By bringing together an organization's data, the world's research, and their choice of AI models and tools, we're creating a unified platform designed for verifiable s",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170191-member-of-technical-staff-engineering",
+   "url": "https://jobicy.com/jobs/170191-member-of-technical-staff-engineering"
+  },
+  {
+   "id": "sy-282dfc2447d19d0ab252",
+   "tags": [],
+   "title": "Digital Customer Success Manager, Corporate - AlphaSense",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-20",
+   "deadline": "",
+   "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 50",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170192-digital-customer-success-manager-corporate",
+   "url": "https://jobicy.com/jobs/170192-digital-customer-success-manager-corporate"
+  },
+  {
+   "id": "sy-7d93731269ebc9d65a84",
+   "tags": [
+    "it"
+   ],
+   "title": "Forward Deployed Engineer, East - Ent",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-20",
+   "deadline": "",
+   "summary": "Forward Deployed Engineer, East About Ent Ent is the intent-aware workspace security platform for securing human and AI-driven work. Built to protect productivity, the new attack surface, Ent understands not just what users and agents do but why, and intervenes at the moment of risk before incidents",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170193-forward-deployed-engineer-east",
+   "url": "https://jobicy.com/jobs/170193-forward-deployed-engineer-east"
+  },
+  {
+   "id": "sy-34de66a62131a743bf2d",
+   "tags": [
+    "construction"
+   ],
+   "title": "Brand Designer, Marketing (Contract) - Intro",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-20",
+   "deadline": "",
+   "summary": "Come join us at Intro Intro is growing our team of amazing people who are on a mission to give everyone access to anyone, empowering each other to create a better world. Intro started in 2022 by first building a tool for the world’s top founders and experts, enabling their audiences from all over th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170194-brand-designer-marketing-contract",
+   "url": "https://jobicy.com/jobs/170194-brand-designer-marketing-contract"
+  },
+  {
+   "id": "sy-28bc3fee9e47d02f06e3",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Engineering Manager - FirstPrinciples",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-20",
+   "deadline": "",
+   "summary": "About FirstPrinciples At FirstPrinciples, we're building Theo, the AI platform for R&D teams. By bringing together an organization's data, the world's research, and their choice of AI models and tools, we're creating a unified platform designed for verifiable scientific work. We're a small, ambitiou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
+   "url": "https://jobicy.com/jobs/170195-senior-engineering-manager-4"
+  },
   {
    "id": "sy-2ccfec00bcbb77012915",
    "tags": [],
@@ -30292,154 +30450,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/frameworx-startup-innovation-hub/business-development-innovation-manager-mittelstand-stuttgart-347342",
    "url": "https://www.arbeitnow.com/jobs/companies/frameworx-startup-innovation-hub/business-development-innovation-manager-mittelstand-stuttgart-347342"
-  },
-  {
-   "id": "sy-4933ffaf2cd609871363",
-   "tags": [],
-   "title": "Freelance Senior Drupal Back-end Lead (m/f/d), remote - B-works",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "The project B-works is a Swiss digital agency focused on Drupal, founded in 2016 and based in Cham. We build, migrate and operate websites for organisations in the public and private sector, among them Kantonsspital Baden. We are bidding for a multi-year contract with a public-sector client in the E",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-back-end-lead-remote-berlin-77577",
-   "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-back-end-lead-remote-berlin-77577"
-  },
-  {
-   "id": "sy-7603a853fb3e83817509",
-   "tags": [
-    "construction"
-   ],
-   "title": "Recruiter (m/f/d) - Nearshore & Contracting - 100% Remote within the EU - Hugo Schenk UG (haftungsbeschränkt)",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "About the client My client is a specialized recruitment agency based in Hamburg that connects companies with highly qualified international freelance talent. The company supports its clients in accessing international talent through nearshoring, building long-term partnerships with both clients and ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hugo-schenk-ug-haftungsbeschrankt/recruiter-nearshore-contracting-100-remote-within-the-eu-berlin-435900",
-   "url": "https://www.arbeitnow.com/jobs/companies/hugo-schenk-ug-haftungsbeschrankt/recruiter-nearshore-contracting-100-remote-within-the-eu-berlin-435900"
-  },
-  {
-   "id": "sy-251a4376197421100900",
-   "tags": [],
-   "title": "Senior Project Manager (m/w/d) - CBRE Global Workplace Solutions / Data Center Solutions",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "ÜBER CBRE DATA CENTER SOLUTIONS CBRE Data Center Solutions (DCS) ist Teil der CBRE-Gruppe mit über 155.000 Mitarbeiter*innen weltweit und der weltweit führende Dienstleister für vollständig integrierte Immobilien-, Anlagen- und Technologielösungen für Rechenzentrumsbetreiber auf der ganzen Welt. Als",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbre-global-workplace-solutions-data-center-solutions/senior-project-manager-frankfurt-am-main-378487",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbre-global-workplace-solutions-data-center-solutions/senior-project-manager-frankfurt-am-main-378487"
-  },
-  {
-   "id": "sy-2e568945004f720bb291",
-   "tags": [],
-   "title": "Senior Project Manager (m/f/d) - CBRE Global Workplace Solutions / Data Center Solutions",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "ABOUT CBRE DATA CENTER SOLUTIONS CBRE Data Center Solutions (DCS) is a part of the CBRE Group with over 155.000 employees worldwide and delivers fully integrated real estate, facilities and technology solutions for Data Center owners, occupiers and investors across the globe. As a dedicated business",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbre-global-workplace-solutions-data-center-solutions/senior-project-manager-frankfurt-am-main-355399",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbre-global-workplace-solutions-data-center-solutions/senior-project-manager-frankfurt-am-main-355399"
-  },
-  {
-   "id": "sy-ab12df9c3680db78fc21",
-   "tags": [],
-   "title": "Webentwickler (m/w/d) | PHP / Backend | Vibe Coding - dxm GmbH & Co. KG",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Bist Du ein Backend-Astronaut, der im Schatten agiert und Meisterwerke erschafft? Aufgaben Unsere Developer:innen sind spezialisiert auf die Umsetzung von Digitalisierungsaufgaben. Dabei sind unsere Kunden und damit auch die Projekte grundverschieden. Von der Umsetzung von einfachen oder komplexen W",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dxm-gmbh-co-kg/webentwickler-php-backend-vibe-coding-dusseldorf-153285",
-   "url": "https://www.arbeitnow.com/jobs/companies/dxm-gmbh-co-kg/webentwickler-php-backend-vibe-coding-dusseldorf-153285"
-  },
-  {
-   "id": "sy-665a948313c8f79c4051",
-   "tags": [],
-   "title": "Werkstudent (m/w/d) Grafikdesign - trolleymaker gmbh",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Über uns Die trolleymaker GmbH wurde 2019 mit dem Ziel gegründet, die Attraktivität von Innenstädten zu erhöhen und die lokale Wirtschaft zu stärken. Dafür haben wir die Simpli Citycard & App entwickelt: Eine digitale Komplettlösung für Städte und Regionen, die den lokalen Handel, Bürger, Touristen ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/trolleymaker-gmbh/werkstudent-grafikdesign-karlsruhe-400620",
-   "url": "https://www.arbeitnow.com/jobs/companies/trolleymaker-gmbh/werkstudent-grafikdesign-karlsruhe-400620"
-  },
-  {
-   "id": "sy-ab82c8c95891575acd6b",
-   "tags": [
-    "machinery",
-    "construction",
-    "energy"
-   ],
-   "title": "Brand and Communications Associate (m/f/d) - Planet A",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Six months internship, full-time (40 hrs/week), starting January 2027 Remote, based in Europe, with working hours that overlap with ours (CET ±2h) About Planet A Planet A is an early-stage VC backing European deeptech founders from first cheque to industrial scale. We take a scientific approach to i",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/planet-a/brand-and-communications-associate-berlin-9856",
-   "url": "https://www.arbeitnow.com/jobs/companies/planet-a/brand-and-communications-associate-berlin-9856"
-  },
-  {
-   "id": "sy-fcb32ac8fc9efb272ab9",
-   "tags": [],
-   "title": "Wiss. Mitarbeiter:in für Cybersicherheit und Wissenstransfer in den Mittelstand (m/w/d) - F&E GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Arbeitsort: Kiel, mit regelmäßigen Terminen in ganz Schleswig-Holstein Beginn: voraussichtlich im Frühjahr 2027 Befristung: für die Dauer des Projekts, voraussichtlich vier Jahre Arbeitszeit: Vollzeit (38,7 Stunden/Woche) Vergütung: TV-L E 13 Die Besetzung steht unter dem Vorbehalt der Mittelbewilli",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/fe-gmbh/wiss-mitarbeiterin-fur-cybersicherheit-und-wissenstransfer-in-den-mittelstand-kiel-281454",
-   "url": "https://www.arbeitnow.com/jobs/companies/fe-gmbh/wiss-mitarbeiterin-fur-cybersicherheit-und-wissenstransfer-in-den-mittelstand-kiel-281454"
-  },
-  {
-   "id": "sy-2d60a5400b38091e2f9e",
-   "tags": [],
-   "title": "SEO Growth Manager (m/w/d) - Better Sell Online GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Du möchtest dich als SEO-Manager weiterentwickeln und zum Experten in einem bestimmten Bereich werden? Als Teil einer der führenden Spezialagenturen und strategischer Wachstumspartner für Shopify SEO im deutschsprachigen Raum arbeitest du mit uns an namhaften Kundenprojekten aus der E-Commerce-Welt.",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/better-sell-online-gmbh/seo-growth-manager-hanover-295459",
-   "url": "https://www.arbeitnow.com/jobs/companies/better-sell-online-gmbh/seo-growth-manager-hanover-295459"
-  },
-  {
-   "id": "sy-d9ac97a290c8621d24a1",
-   "tags": [
-    "office"
-   ],
-   "title": "Procurement of Office furniture",
-   "entity": "Chemonics International, Inc.",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-16",
-   "deadline": "2026-12-30",
-   "summary": "Chemonics International, Inc. - Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Office furnitur",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/16f21f14-03c4-4704-8315-1b87ca44d69d",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/16f21f14-03c4-4704-8315-1b87ca44d69d"
   }
  ]
 }
