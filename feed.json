@@ -1,7 +1,33 @@
 {
- "generatedAt": "2026-12-20T03:41:49.722Z",
+ "generatedAt": "2026-12-20T04:41:07.639Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-afaccce040eec24b7f4c",
+   "title": "Strategic Account Executive - United Kingdom - ClickHouse",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-19",
+   "deadline": "",
+   "summary": "ClickHouse is on a mission to grow a vibrant global user community and accelerate our journey as a cloud first company . Weâre looking for a seasoned Account Executive to help expand our customer base and shape the future of ClickHouse adoption in the region. Our ideal candidate brings both busine",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-strategic-account-executive-united-kingdom-clickhouse-1139257",
+   "url": "https://remoteok.com/remote-jobs/remote-strategic-account-executive-united-kingdom-clickhouse-1139257"
+  },
+  {
+   "id": "sy-2c51abc2d41c4ad1d4d6",
+   "title": "Enterprise Account Executive - United Kingdom - ClickHouse",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-19",
+   "deadline": "",
+   "summary": "ClickHouse is on a mission to grow a vibrant global user community and accelerate our journey as a cloud first company . Weâre looking for a seasoned Account Executive to help expand our customer base and shape the future of ClickHouse adoption in the region. Our ideal candidate brings both busine",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-united-kingdom-clickhouse-1139258",
+   "url": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-united-kingdom-clickhouse-1139258"
+  },
   {
    "id": "sy-33e64aaa486bd783e9fc",
    "title": "Lifecycle Value Manager, Metca - Everpure",
@@ -25975,32 +26001,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cyber-insight-gmbh/working-student-ai-developer-berlin-277420",
    "url": "https://www.arbeitnow.com/jobs/companies/cyber-insight-gmbh/working-student-ai-developer-berlin-277420"
-  },
-  {
-   "id": "sy-15b09830ab469670f253",
-   "title": "Founder's Associate Intern: Growth & Sales (m/w/d) - Doctario GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "Du willst später selbst gründen, ein Unternehmen mit aufbauen oder im Business Verantwortung übernehmen? Fang jetzt damit an. Doctario baut die KI-Infrastruktur für medizinische Abrechnung. Unsere Technologie wird bereits von Arztpraxen, MVZ-Gruppen und Krankenhäusern eingesetzt. Wir wachsen und suc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/founders-associate-intern-growth-sales-munich-457611",
-   "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/founders-associate-intern-growth-sales-munich-457611"
-  },
-  {
-   "id": "sy-19fbeac8fddf775620ae",
-   "title": "Data Center Technician (m/f/d) - CBRE Global Workplace Solutions / Data Center Solutions",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-15",
-   "deadline": "",
-   "summary": "ÜBER CBRE DATA CENTER SOLUTIONS CBRE Data Center Solutions (DCS) ist Teil der CBRE-Gruppe mit über 155.000 Mitarbeiter*innen weltweit und der weltweit führende Dienstleister für vollständig integrierte Immobilien-, Anlagen- und Technologielösungen für Rechenzentrumsbetreiber auf der ganzen Welt. Als",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbre-global-workplace-solutions-data-center-solutions/data-center-technician-hanau-66150",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbre-global-workplace-solutions-data-center-solutions/data-center-technician-hanau-66150"
   }
  ]
 }
