@@ -1,7 +1,23 @@
 {
- "generatedAt": "2026-12-20T18:47:41.200Z",
+ "generatedAt": "2026-12-20T19:40:15.916Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-70f3ed4f229be46ae5c0",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Personalleiter (m/w/d) Personalentwicklung - EuBiA",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-20",
+   "deadline": "",
+   "summary": "Vollzeit oder Teilzeit · Düsseldorf · auch für Berufsrückkehrerinnen und Berufsrückkehrer Gute Leute zu finden ist schwer. Sie zu halten und besser zu machen, ist die eigentliche Aufgabe. Genau dafür suchen wir dich. Als Personalleiter mit Hands-on-Mentalität, der das Tagesgeschäft im Griff hat und ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/eubia/personalleiter-personalentwicklung-dusseldorf-90578",
+   "url": "https://www.arbeitnow.com/jobs/companies/eubia/personalleiter-personalentwicklung-dusseldorf-90578"
+  },
   {
    "id": "sy-ebf022496711fc06c1c1",
    "tags": [
@@ -30436,20 +30452,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ewerk-group/service-manager-leipzig-353394",
    "url": "https://www.arbeitnow.com/jobs/companies/ewerk-group/service-manager-leipzig-353394"
-  },
-  {
-   "id": "sy-cefb5c39be8aeb33c669",
-   "tags": [],
-   "title": "Business Development & Innovation Manager - Mittelstand - Frameworx Startup & Innovation Hub",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Über Frameworx Startup & Innovation Hub FRAMEWORX gestaltet Innovationsräume und vernetzt die Akteure, die Zukunft möglich machen. Als Startup- und Innovation Hub bringen wir Gründer, Startups, etablierte Unternehmen und Innovationspartner zusammen, um neue Ideen, Geschäftsmodelle und Kooperationen ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/frameworx-startup-innovation-hub/business-development-innovation-manager-mittelstand-stuttgart-347342",
-   "url": "https://www.arbeitnow.com/jobs/companies/frameworx-startup-innovation-hub/business-development-innovation-manager-mittelstand-stuttgart-347342"
   }
  ]
 }
