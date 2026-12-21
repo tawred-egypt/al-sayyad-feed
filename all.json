@@ -1,7 +1,805 @@
 {
- "generatedAt": "2026-12-21T12:58:10.615Z",
+ "generatedAt": "2026-12-21T14:02:10.574Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-53f2e5029407923e52ff",
+   "tags": [
+    "it"
+   ],
+   "title": "CA18816 - Wigan & Leigh College HR & Payroll Software",
+   "entity": "Wigan and Leigh College",
+   "country": "المملكة المتحدة",
+   "type": "tender",
+   "published": "2026-12-21",
+   "deadline": "2027-01-28",
+   "summary": "Wigan and Leigh College - HR & Payroll Software service requirement for Wigan & Leigh College. To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18816. Not registered: Visit https://suppliers.multiquote.com then register and quote CA18816 as",
+   "sourceName": "UK Contracts Finder",
+   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/9395a3a9-6c94-4ff6-acb5-b027701ec127",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/9395a3a9-6c94-4ff6-acb5-b027701ec127"
+  },
+  {
+   "id": "sy-4715caa7d48c7ba7cd23",
+   "tags": [
+    "construction"
+   ],
+   "title": "Staff Engineer / Tech Lead- HazardHub - Guidewire",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-20",
+   "deadline": "",
+   "summary": "Summary Guidewire is seeking a Staff Engineer / Tech Lead to own agency in the engineering behind HazardHub, the P&C insurance industryâs most comprehensive API for property risk data, casualty risk data, and hazard risk scoring. Youâll bring deep expertise in designing, architecting, building, ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
+   "url": "https://remoteok.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336"
+  },
+  {
+   "id": "sy-627178a2fb8edecf59d3",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Observability Architect | Germany | Remote - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170260-senior-observability-architect-germany-remote",
+   "url": "https://jobicy.com/jobs/170260-senior-observability-architect-germany-remote"
+  },
+  {
+   "id": "sy-a5e63fa338797d01861b",
+   "tags": [
+    "machinery",
+    "it"
+   ],
+   "title": "Principal Software Engineer, Data Lakes - Fivetran",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organization",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170261-principal-software-engineer-data-lakes-3",
+   "url": "https://jobicy.com/jobs/170261-principal-software-engineer-data-lakes-3"
+  },
+  {
+   "id": "sy-1c828581e09ab3485d5a",
+   "tags": [],
+   "title": "Business Development Manager (Greater Manchester, Cheshire & Staffordshire) - Ajax Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Ajax Systems is an international technological company and Europe's largest security system manufacturer. In addition, the company offers solutions for video surveillance, smart homes, fire detection, and flood prevention. The product portfolio includes 180 wireless and wired devices for security an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170262-business-development-manager-greater-manchester-cheshire-staffordshire",
+   "url": "https://jobicy.com/jobs/170262-business-development-manager-greater-manchester-cheshire-staffordshire"
+  },
+  {
+   "id": "sy-da774805034cd54c3ca0",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "LLM Engineer — Post-Training (Remote - Romania) - EverAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170263-llm-engineer-post-training-remote-romania",
+   "url": "https://jobicy.com/jobs/170263-llm-engineer-post-training-remote-romania"
+  },
+  {
+   "id": "sy-b1804fb888929fcb7433",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Observability Architect | Netherlands | Remote - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170264-senior-observability-architect-netherlands-remote",
+   "url": "https://jobicy.com/jobs/170264-senior-observability-architect-netherlands-remote"
+  },
+  {
+   "id": "sy-3c30cf42b8ed5478793f",
+   "tags": [],
+   "title": "Business Development Manager (West & South Yorkshire) - Ajax Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Ajax Systems is an international technological company and Europe's largest security system manufacturer. In addition, the company offers solutions for video surveillance, smart homes, fire detection, and flood prevention. The product portfolio includes 180 wireless and wired devices for security an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170265-business-development-manager-west-south-yorkshire",
+   "url": "https://jobicy.com/jobs/170265-business-development-manager-west-south-yorkshire"
+  },
+  {
+   "id": "sy-1cfa11c1e0a30d3a6dc8",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "LLM Engineer — Post-Training (Remote - Ireland) - EverAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland",
+   "url": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland"
+  },
+  {
+   "id": "sy-07192dd36da80235996f",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff AI Engineer, Grafana AI/ML | Germany | Remote - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170270-staff-ai-engineer-grafana-ai-ml-germany-remote-2",
+   "url": "https://jobicy.com/jobs/170270-staff-ai-engineer-grafana-ai-ml-germany-remote-2"
+  },
+  {
+   "id": "sy-12798da56d8f48a72d20",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "LLM Engineer — Post-Training (Remote - Serbia) - EverAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia",
+   "url": "https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia"
+  },
+  {
+   "id": "sy-14f4d31e8f051ff95474",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff AI Engineer, Grafana AI/ML | Ireland | Remote - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170272-staff-ai-engineer-grafana-ai-ml-ireland-remote-2",
+   "url": "https://jobicy.com/jobs/170272-staff-ai-engineer-grafana-ai-ml-ireland-remote-2"
+  },
+  {
+   "id": "sy-addd087c9c539e604870",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "LLM Engineer — Post-Training (Remote - Turkey) - EverAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey",
+   "url": "https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey"
+  },
+  {
+   "id": "sy-38219118ba8f538f44c4",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff AI Engineer, Grafana AI/ML | Spain | Remote - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170274-staff-ai-engineer-grafana-ai-ml-spain-remote-2",
+   "url": "https://jobicy.com/jobs/170274-staff-ai-engineer-grafana-ai-ml-spain-remote-2"
+  },
+  {
+   "id": "sy-ae51fdb9a065a53f3086",
+   "tags": [
+    "construction"
+   ],
+   "title": "Service Level Manager - Lingaro",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170275-service-level-manager",
+   "url": "https://jobicy.com/jobs/170275-service-level-manager"
+  },
+  {
+   "id": "sy-f8e6b142aaacdc0a98cf",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff AI Engineer, Grafana AI/ML | Sweden | Remote - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170276-staff-ai-engineer-grafana-ai-ml-sweden-remote-2",
+   "url": "https://jobicy.com/jobs/170276-staff-ai-engineer-grafana-ai-ml-sweden-remote-2"
+  },
+  {
+   "id": "sy-bd98d1ff728a6ed0176b",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff AI Engineer, Grafana AI/ML | United Kingdom | Remote - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170277-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-2",
+   "url": "https://jobicy.com/jobs/170277-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-2"
+  },
+  {
+   "id": "sy-d6727097c03c6078c01b",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Alpheratz Project - Swedish (Sweden) Translation Quality Rater - Welo Global",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "We are looking for experienced language professionals to support an ongoing project focused on reviewing and refining Swedish (Sweden) customer service content. This role involves improving machine-translated materials to ensure accuracy, natural language, and alignment with project guidelines. What",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170278-alpheratz-project-swedish-sweden-translation-quality-rater-2",
+   "url": "https://jobicy.com/jobs/170278-alpheratz-project-swedish-sweden-translation-quality-rater-2"
+  },
+  {
+   "id": "sy-3f9a2d8dcf525a1b5e22",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "English to Swedish Multimedia Content Reviewer (Apps & Games SME) - Welo Global",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computat",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170279-english-to-swedish-multimedia-content-reviewer-apps-games-sme",
+   "url": "https://jobicy.com/jobs/170279-english-to-swedish-multimedia-content-reviewer-apps-games-sme"
+  },
+  {
+   "id": "sy-be264e90bb96e3f4705d",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Engineer - Wallets - Rain",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "About the Company Rain is the global stablecoin payments platform for enterprises, neobanks, platforms, developers, and AI agents. Our technology allows partners to move, store, and use stablecoins instantly and compliantly through global payment cards, rewards, on/offramps, wallets, and cross-borde",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170281-software-engineer-wallets",
+   "url": "https://jobicy.com/jobs/170281-software-engineer-wallets"
+  },
+  {
+   "id": "sy-eb953f588048e20e578d",
+   "tags": [],
+   "title": "Director, ISV Partnerships - NetDocuments",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "NetDocuments is committed to providing an excellent candidate experience and will never ask you to engage in recruitment activity without phone, video, and in person meetings and communications from emails using the domain. If you have any concerns or questions about communications you have received",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170282-director-isv-partnerships",
+   "url": "https://jobicy.com/jobs/170282-director-isv-partnerships"
+  },
+  {
+   "id": "sy-b610c7766a005ac7c49e",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior/Staff Software Engineer, Frontier Research - Deepgram",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational voice AI on Deepgram ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170283-senior-staff-software-engineer-frontier-research",
+   "url": "https://jobicy.com/jobs/170283-senior-staff-software-engineer-frontier-research"
+  },
+  {
+   "id": "sy-1e338d1d188789c822fc",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Security Engineer - AppSec - Rain",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "About the Company Rain is the global stablecoin payments platform for enterprises, neobanks, platforms, developers, and AI agents. Our technology allows partners to move, store, and use stablecoins instantly and compliantly through global payment cards, rewards, on/offramps, wallets, and cross-borde",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170285-senior-security-engineer-appsec",
+   "url": "https://jobicy.com/jobs/170285-senior-security-engineer-appsec"
+  },
+  {
+   "id": "sy-b688c713fc543ededafa",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Software Engineer - M365 - NetDocuments",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "NetDocuments is committed to providing an excellent candidate experience and will never ask you to engage in recruitment activity without phone, video, and in person meetings and communications from emails using the domain. If you have any concerns or questions about communications you have received",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170286-staff-software-engineer-m365",
+   "url": "https://jobicy.com/jobs/170286-staff-software-engineer-m365"
+  },
+  {
+   "id": "sy-5ffdd9eda02652bc3ed1",
+   "tags": [
+    "construction"
+   ],
+   "title": "Federal Partner Director - Deepgram",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational voice AI on Deepgram ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170288-federal-partner-director",
+   "url": "https://jobicy.com/jobs/170288-federal-partner-director"
+  },
+  {
+   "id": "sy-5271cc436b1f1ef6a290",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Security Engineer - Rain",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "About the Company Rain is the global stablecoin payments platform for enterprises, neobanks, platforms, developers, and AI agents. Our technology allows partners to move, store, and use stablecoins instantly and compliantly through global payment cards, rewards, on/offramps, wallets, and cross-borde",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170289-senior-security-engineer-8",
+   "url": "https://jobicy.com/jobs/170289-senior-security-engineer-8"
+  },
+  {
+   "id": "sy-2890389f995d1e3f08ad",
+   "tags": [
+    "construction"
+   ],
+   "title": "SDET, Agentic AI (Desktop Apps) - Deepgram",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational voice AI on Deepgram ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170290-sdet-agentic-ai-desktop-apps",
+   "url": "https://jobicy.com/jobs/170290-sdet-agentic-ai-desktop-apps"
+  },
+  {
+   "id": "sy-44880f0cb830f59cb3b6",
+   "tags": [],
+   "title": "Program Coordinator - Rain",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "About the Company Rain is the global stablecoin payments platform for enterprises, neobanks, platforms, developers, and AI agents. Our technology allows partners to move, store, and use stablecoins instantly and compliantly through global payment cards, rewards, on/offramps, wallets, and cross-borde",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170291-program-coordinator",
+   "url": "https://jobicy.com/jobs/170291-program-coordinator"
+  },
+  {
+   "id": "sy-b676af6f1785f462daad",
+   "tags": [
+    "construction"
+   ],
+   "title": "People AI Operations Specialist - Deepgram",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational voice AI on Deepgram ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170293-people-ai-operations-specialist",
+   "url": "https://jobicy.com/jobs/170293-people-ai-operations-specialist"
+  },
+  {
+   "id": "sy-4d1c55682cd309f24947",
+   "tags": [],
+   "title": "Technical Product Manager - Solace",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "About Solace Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to m",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170294-technical-product-manager-7",
+   "url": "https://jobicy.com/jobs/170294-technical-product-manager-7"
+  },
+  {
+   "id": "sy-ca5d3b9d5c131eb72cba",
+   "tags": [],
+   "title": "Senior Revenue Ops - Alan",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Health can’t wait. Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170295-senior-revenue-ops-5",
+   "url": "https://jobicy.com/jobs/170295-senior-revenue-ops-5"
+  },
+  {
+   "id": "sy-1a13d43c30305e01cb0c",
+   "tags": [
+    "it"
+   ],
+   "title": "Sr. Customer Success Manager - Contentstack",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "What is Contentstack? Contentstack is redefining how modern digital experiences are built and managed. As the pioneer of the Agentic Experience Platform (AXP), Contentstack brings together structured content and brand governance (Content Cloud), real-time customer data, omnichannel personalization (",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170296-sr-customer-success-manager-13",
+   "url": "https://jobicy.com/jobs/170296-sr-customer-success-manager-13"
+  },
+  {
+   "id": "sy-d954a55b36dc6a07c31d",
+   "tags": [
+    "it"
+   ],
+   "title": "QA Automation Engineer, Oracle ERP - Discord",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and mor",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp",
+   "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp"
+  },
+  {
+   "id": "sy-063e25fc8ed8a5d15210",
+   "tags": [],
+   "title": "Senior Product Designer - Phantom",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Phantom is on a mission to connect the world to the freedom of open markets. Tens of millions of people all over the world use Phantom to access global markets that never close, including perpetuals, prediction markets, tokenized assets, stablecoins and memes. Phantom users are able to discover the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170298-senior-product-designer-26",
+   "url": "https://jobicy.com/jobs/170298-senior-product-designer-26"
+  },
+  {
+   "id": "sy-b5d9680f696014ee47ad",
+   "tags": [],
+   "title": "Product Counsel - Solace",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "About Solace Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to m",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170299-product-counsel-2",
+   "url": "https://jobicy.com/jobs/170299-product-counsel-2"
+  },
+  {
+   "id": "sy-9a2c156a4b92308e9989",
+   "tags": [
+    "it"
+   ],
+   "title": "Sr. Demand Generation Manager - Contentstack",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "What is Contentstack? Contentstack is redefining how modern digital experiences are built and managed. As the pioneer of the Agentic Experience Platform (AXP), Contentstack brings together structured content and brand governance (Content Cloud), real-time customer data, omnichannel personalization (",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170300-sr-demand-generation-manager",
+   "url": "https://jobicy.com/jobs/170300-sr-demand-generation-manager"
+  },
+  {
+   "id": "sy-36d8dc8dbe120d5ba958",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Software Engineer, Safety Foundations - Discord",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and mor",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170301-staff-software-engineer-safety-foundations",
+   "url": "https://jobicy.com/jobs/170301-staff-software-engineer-safety-foundations"
+  },
+  {
+   "id": "sy-457718c4836593d5b7ed",
+   "tags": [],
+   "title": "Data Engineer - Solace",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "About Solace Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to m",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170303-data-engineer-9",
+   "url": "https://jobicy.com/jobs/170303-data-engineer-9"
+  },
+  {
+   "id": "sy-4aa18b416642ba8cda77",
+   "tags": [],
+   "title": "Compliance Program Manager - Solace",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "About Solace Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to m",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170305-compliance-program-manager",
+   "url": "https://jobicy.com/jobs/170305-compliance-program-manager"
+  },
+  {
+   "id": "sy-4b59c300e89e8337f7f5",
+   "tags": [],
+   "title": "Privatkundenbetreuer (m/w/d) mit Entwicklungsperspektive - OPUS ONE Recruitment GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Unser Kunde ist eine regional verwurzelte Genossenschaftsbank im Großraum München. Sie betreut Privat- und Firmenkunden vor Ort und legt Wert auf persönliche Beratung und langfristige Kundenbeziehungen. Als Arbeitgeber bietet die Bank Ihnen einen sicheren Arbeitsplatz, ein kollegiales Umfeld und die",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/privatkundenbetreuer-mit-entwicklungsperspektive-munich-172490",
+   "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/privatkundenbetreuer-mit-entwicklungsperspektive-munich-172490"
+  },
+  {
+   "id": "sy-e77f122249951e4ee8f7",
+   "tags": [],
+   "title": "(Junior) Teamlead Support (m/w/d) - samedi GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Was machst du bei uns als... ... (Junior) Teamlead Support ? Du führst einerseits das Team und bist gleichzeitig mittendrin. Etwa die Hälfte deiner Zeit arbeitest du weiter aktiv im Tagesgeschäft mit, greifst zum Hörer und löst Tickets. Die andere Hälfte gehört dem Team: Du sorgst für Struktur, entw",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/junior-teamlead-support-berlin-140775",
+   "url": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/junior-teamlead-support-berlin-140775"
+  },
+  {
+   "id": "sy-364780145385655458ea",
+   "tags": [],
+   "title": "Spezialist Wertpapier Backoffice (m/w/d) - OPUS ONE Recruitment GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Unser Mandant ist ein Unternehmen aus dem Bereich der Vermögensverwaltung. Das Wertpapier-Backoffice verantwortet die operative Betreuung der Kundendepots – vom laufenden Ordergeschäft über die Abstimmung mit externen Depotbanken bis hin zum regelmäßigen Reporting. Dabei arbeitet das Team eng mit de",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/spezialist-wertpapier-backoffice-munich-274584",
+   "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/spezialist-wertpapier-backoffice-munich-274584"
+  },
+  {
+   "id": "sy-1bc2546078c5e99d4044",
+   "tags": [],
+   "title": "Finance Manager / Controller (m/w/d) - assemblean",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Über assemblean assemblean realisiert komplexe Fertigungslösungen. Als Bindeglied zwischen innovativer Technik und erstklassigem Kundenservice bieten wir unseren Kunden maßgeschneiderte Produktionsdienstleistungen an. Um unser Wachstum weiter voranzutreiben, suchen wir eine Finance-Person, die unser",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/assemblean/finance-manager-controller-paderborn-363042",
+   "url": "https://www.arbeitnow.com/jobs/companies/assemblean/finance-manager-controller-paderborn-363042"
+  },
+  {
+   "id": "sy-2832ed3769f1a645c60c",
+   "tags": [],
+   "title": "ProjektmanagerIn Messe & Eventpromotion REVO GmbH · Unit REVO/VIBE · - REVO GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Du kennst Messehallen nicht nur als BesucherIn und weißt, was auf einem Festivalgelände kurz vor der Eröffnung los sein kann? Auch wenn sich kurzfristig der Aufbauplan ändert, behältst du den Überblick? Bei REVO/VIBE verantwortest du Markenauftritte vom ersten Briefing bis zur letzten Abrechnung. Da",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/revo-gmbh/projektmanagerin-messe-eventpromotion-revo-gmbh-unit-revo-vibe-cologne-64022",
+   "url": "https://www.arbeitnow.com/jobs/companies/revo-gmbh/projektmanagerin-messe-eventpromotion-revo-gmbh-unit-revo-vibe-cologne-64022"
+  },
+  {
+   "id": "sy-afa3af7e8289863266f7",
+   "tags": [],
+   "title": "Berater / Consultant (m/w/d) Managementsysteme & IMS-Einführung (ISO) - QMH Consulting GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Bei QMH Consulting sind Beratungen lebendig, praxisnah und partnerschaftlich. Wir unterstützen Unternehmen aus Automotive, MedTech, Maschinenbau und regulierten Branchen beim Aufbau, der Optimierung und Integration von Managementsystemen. Zur Verstärkung unseres Teams suchen wir einen Berater / Cons",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/qmh-consulting-gmbh/berater-consultant-managementsysteme-ims-einfuhrung-iso-berlin-486500",
+   "url": "https://www.arbeitnow.com/jobs/companies/qmh-consulting-gmbh/berater-consultant-managementsysteme-ims-einfuhrung-iso-berlin-486500"
+  },
+  {
+   "id": "sy-06d6e5c92b761fb2e76c",
+   "tags": [],
+   "title": "Junior Product Manager (m/w/d) - Digitale & KI-Lösungen (LLM, LMM) - Ströer X GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Die Ströer X GmbH ist Teil der Ströer Gruppe und Spezialist für Dialog- und Direktmarketing. Wir sind in den Bereichen Multi-Channel- und Telemarketing sowie vertriebsorientierter Außendienst tätig. Für unsere Kunden entwickeln wir integrierte Komplettlösungen entlang der Marketing- und Vertriebswer",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/stroer-x-gmbh/junior-product-manager-digitale-ki-losungen-llm-lmm-hamburg-135956",
+   "url": "https://www.arbeitnow.com/jobs/companies/stroer-x-gmbh/junior-product-manager-digitale-ki-losungen-llm-lmm-hamburg-135956"
+  },
+  {
+   "id": "sy-7a6e3390300a37e02364",
+   "tags": [
+    "it"
+   ],
+   "title": "Lead Architekt & Platform Engineer (m/w/d) - ANGEHEUERT GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Lead Architekt & Platform Engineer Du suchst eine Architekturrolle, bei der du nicht in einem jahrzehntelang gewachsenen IT Umfeld nur bestehende Strukturen optimierst? Als Lead Architekt & Platform Engineer erhältst du die Möglichkeit, zentrale Teile einer modernen Cloud und Plattformarchitektur ne",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/lead-architekt-platform-engineer-frankfurt-am-main-151164",
+   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/lead-architekt-platform-engineer-frankfurt-am-main-151164"
+  },
+  {
+   "id": "sy-3c515019e381a036759c",
+   "tags": [],
+   "title": "Mitarbeiter*in Sozialhilfe / Hilfe zur Pflege (m/w/d) - Myosotis GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Myo ist eines der ersten Unternehmen, das es geschafft hat, Digitalisierung im Bereich der Altenpflege zu etablieren, und dabei Transparenz, Wertschätzung und Spaß an der Arbeit schafft. Wir arbeiten jeden Tag hart daran, das Leben von Mitarbeitenden in der Pflege zu verbessern, indem wir sie von un",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/myosotis-gmbh/mitarbeiterin-sozialhilfe-hilfe-zur-pflege-berlin-398598",
+   "url": "https://www.arbeitnow.com/jobs/companies/myosotis-gmbh/mitarbeiterin-sozialhilfe-hilfe-zur-pflege-berlin-398598"
+  },
+  {
+   "id": "sy-9148de531fba0002f796",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Infrastructure & Security Engineer (m/f/d) - eigenblue GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "eigenblue – We're building the future of engineering. A future where engineers build intelligent systems that solve complex problems, and work alongside those systems to bring their solutions into the real world. We solve complex, multidisciplinary engineering problems by combining deep human expert",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/eigenblue-gmbh/infrastructure-security-engineer-munich-393568",
+   "url": "https://www.arbeitnow.com/jobs/companies/eigenblue-gmbh/infrastructure-security-engineer-munich-393568"
+  },
+  {
+   "id": "sy-bbebdc58add2397933f3",
+   "tags": [],
+   "title": "Produktmanager (m/w/d) - GRÜNSPECHT Naturprodukte GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Über uns: Bei GRÜNSPECHT Naturprodukte steht Innovation und Qualität seit über 30 Jahren im Mittelpunkt. Unsere Wärme- und Babyprodukte sind marktweit bekannt und wir suchen nach engagierten Kollegen, die unsere Erfolgsgeschichte weiterschreiben möchten. Wir suchen eine Produktmanagerin oder einen P",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/grunspecht-naturprodukte-gmbh/produktmanager-karlskron-390630",
+   "url": "https://www.arbeitnow.com/jobs/companies/grunspecht-naturprodukte-gmbh/produktmanager-karlskron-390630"
+  },
+  {
+   "id": "sy-2429707a6c56cf7825e0",
+   "tags": [],
+   "title": "Senior Finance Manager Banking Domain (f/m/x) - Lemon Markets",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "About lemon.markets 🍋 We enable anyone to be an investor. Our mission is to grow investing opportunities for all European customers and businesses. By empowering FinTechs, banks, and wealth managers to offer investment products, we help create financial well-being for their customers. lemon.markets",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lemon-markets/senior-finance-manager-banking-domain-berlin-442855",
+   "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/senior-finance-manager-banking-domain-berlin-442855"
+  },
+  {
+   "id": "sy-fdda38db0df160717791",
+   "tags": [],
+   "title": "Senior Finance Manager FP&A (f/m/x) - Lemon Markets",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "About lemon.markets 🍋 We enable anyone to be an investor. Our mission is to grow investing opportunities for all European customers and businesses. By empowering FinTechs, banks, and wealth managers to offer investment products, we help create financial well-being for their customers. lemon.markets",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lemon-markets/senior-finance-manager-fpa-berlin-391690",
+   "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/senior-finance-manager-fpa-berlin-391690"
+  },
   {
    "id": "sy-f936bb3d31f03cf3bc37",
    "tags": [
@@ -29525,793 +30323,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/efficioconsulting/management-consultant-senior-consultant-germany-dusseldorf-429809",
    "url": "https://www.arbeitnow.com/jobs/companies/efficioconsulting/management-consultant-senior-consultant-germany-dusseldorf-429809"
-  },
-  {
-   "id": "sy-32f3446c50af1588e420",
-   "tags": [
-    "it"
-   ],
-   "title": "Data Engineer - Stuttgart - Agile Defense",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "About Us - Agile Defense is now Maximus. As of November 2026, Agile Defense brings its expertise in cybersecurity, digital engineering, and mission-focused innovation to Maximus, expanding what we can deliver for defense and national security customers. Our teams support critical missions around the",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/agile-defense/data-engineer-stuttgart-stuttgart-germany-39430",
-   "url": "https://www.arbeitnow.com/jobs/companies/agile-defense/data-engineer-stuttgart-stuttgart-germany-39430"
-  },
-  {
-   "id": "sy-edbee412ca48bd633bb0",
-   "tags": [],
-   "title": "Senior Mechanical Engineer - CesiumAstro",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "At CesiumAstro , we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne platforms. We take pride in our dynamic and cross-functional work environment, which allows us to learn, develop, and engage across our organiza",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-mechanical-engineer-munich-germany-130505",
-   "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-mechanical-engineer-munich-germany-130505"
-  },
-  {
-   "id": "sy-27e2b437244662467f28",
-   "tags": [],
-   "title": "Engineering Manager Gini Run (w/m/d) - Arsipa GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Du möchtest Engineering-Teams führen und weiterentwickeln, den stabilen Betrieb moderner Softwareplattformen sicherstellen und die technologische Weiterentwicklung im Arbeits- und Gesundheitsschutz aktiv vorantreiben? Dann suchen wir genau Dich zum nächstmöglichen Zeitpunkt als: Engineering Manager ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/engineering-manager-gini-run-berlin-87823",
-   "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/engineering-manager-gini-run-berlin-87823"
-  },
-  {
-   "id": "sy-aff1077c995c41571b45",
-   "tags": [],
-   "title": "Product Manager (w/m/d) - Fachmodule Arbeitsmedizin & Arbeitssicherheit - Arsipa GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Du möchtest digitale Produkte strategisch weiterentwickeln, innovative Softwarelösungen gestalten und die Digitalisierung im Arbeits- und Gesundheitsschutz aktiv vorantreiben? Dann suchen wir genau Dich zum nächstmöglichen Zeitpunkt als: Product Manager (w/m/d) - Fachmodule Arbeitsmedizin & Arbeitss",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/product-manager-fachmodule-arbeitsmedizin-arbeitssicherheit-berlin-317818",
-   "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/product-manager-fachmodule-arbeitsmedizin-arbeitssicherheit-berlin-317818"
-  },
-  {
-   "id": "sy-37526f81819d2f0dfb86",
-   "tags": [],
-   "title": "Data Product Owner (w/m/d) - hybrid in Berlin - Arsipa GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Du möchtest datenbasierte Entscheidungen vorantreiben, innovative Datenprodukte gestalten und die Weiterentwicklung unserer gruppenweiten Datenplattform aktiv mitgestalten? Dann suchen wir genau Dich zum nächstmöglichen Zeitpunkt als: Data Product Owner (w/m/d) – hybrid in Berlin Als Data Product Ow",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/data-product-owner-hybrid-in-berlin-460632",
-   "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/data-product-owner-hybrid-in-berlin-460632"
-  },
-  {
-   "id": "sy-919af5dd1858994baa25",
-   "tags": [],
-   "title": "Senior Data Engineer (w/m/d) - Berlin - Arsipa GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Du möchtest moderne Datenplattformen weiterentwickeln, zuverlässige Datenpipelines gestalten und KI gezielt für hochwertiges Engineering einsetzen? Dann suchen wir Dich zum nächstmöglichen Zeitpunkt als: Data Engineer (w/m/d) – Berlin Als Data Engineer (w/m/d) übernimmst Du eine zentrale Rolle bei d",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-data-engineer-berlin-449540",
-   "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-data-engineer-berlin-449540"
-  },
-  {
-   "id": "sy-c6cb490df9148c98da70",
-   "tags": [],
-   "title": "Techniker (m/w/d) Qualitätssicherung - Black Semiconductor GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Über uns Wir sehen die Halbleiterindustrie als Raum voller Möglichkeiten. Wir sehen Chancen. Und wir sehen das enorme Potenzial unserer Graphenlösungen, die Branche grundlegend zu verändern. Wir laden dich ein, diesen Wandel mitzugestalten und mit unserem konsequent menschenorientierten Ansatz kluge",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/techniker-qualitatssicherung-aachen-86821",
-   "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/techniker-qualitatssicherung-aachen-86821"
-  },
-  {
-   "id": "sy-615ba384335b1452aa2d",
-   "tags": [
-    "machinery",
-    "construction",
-    "it"
-   ],
-   "title": "Partner Manager – Cloud and AI Partners, EMEA - Litmus",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Who is Litmus Litmus is building the data foundation that powers industrial AI. AI doesn’t work without real-world, contextualized data - Litmus makes that data usable. As AI adoption accelerates, most industrial environments still can’t access or use their operational data. We solve that gap. We’re",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/litmus/partner-manager-cloud-and-ai-partners-emea-munchen-162944",
-   "url": "https://www.arbeitnow.com/jobs/companies/litmus/partner-manager-cloud-and-ai-partners-emea-munchen-162944"
-  },
-  {
-   "id": "sy-b4a9db79b85fce855369",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Working Student CEO Office (m/f/d) - Codesphere",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "About Codesphere Codesphere is a Virtual Cloud Provider from Germany building the future of sovereign cloud infrastructure. Our platform gives enterprises and governments full sovereignty without giving up modern cloud capability – a vision recently validated by a series of multi-million European go",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/codesphere/working-student-ceo-office-karlsruhe-444435",
-   "url": "https://www.arbeitnow.com/jobs/companies/codesphere/working-student-ceo-office-karlsruhe-444435"
-  },
-  {
-   "id": "sy-86e232241e455fa79658",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Lead Technical Product Manager, Rail Integrations (all genders) - Distribusion Technologies",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Distribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail, and ferry operators in 70+ countries with the bigg",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/lead-technical-product-manager-rail-integrations-all-genders-berlin-479753",
-   "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/lead-technical-product-manager-rail-integrations-all-genders-berlin-479753"
-  },
-  {
-   "id": "sy-356de595387edcd0275b",
-   "tags": [],
-   "title": "Service d’impression, de livraison et d’expédition de publications savantes",
-   "entity": "ACADEMIE INSCRIPTIONS BELLES-LETTRES",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-01",
-   "deadline": "2027-01-07",
-   "summary": "ACADEMIE INSCRIPTIONS BELLES-LETTRES - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-105693",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105693"
-  },
-  {
-   "id": "sy-e126aeb41bd6072b5980",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Product Designer (f/m/d) - NDI - Neue Deutsche Infrastruktur GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "NDI – Neue Deutsche Infrastruktur GmbH is a Berlin-based technology company building digital infrastructure for a resilient and sovereign Germany. We develop, integrate and operate software solutions that simplify access to administrative processes, automate them and connect them with one another. O",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/senior-product-designer-berlin-397680",
-   "url": "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/senior-product-designer-berlin-397680"
-  },
-  {
-   "id": "sy-70bf8b59b6597712f5f3",
-   "tags": [
-    "it"
-   ],
-   "title": "IT Systems Engineer (m/w/d) - ABALON Group",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Für unseren Kunden in Deutschland suchen wir einen IT Systems Engineer (m/w/d) für den Inhouse-IT-Betrieb. Sie verantworten den stabilen Betrieb einer vielseitigen IT-Infrastruktur und arbeiten in einem kleinen IT-Team mit hoher Eigenverantwortung. Die Stelle ist unbefristet in Vollzeit vor Ort zu b",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/abalon-group/it-systems-engineer-munich-357316",
-   "url": "https://www.arbeitnow.com/jobs/companies/abalon-group/it-systems-engineer-munich-357316"
-  },
-  {
-   "id": "sy-89ded6a0e523681b548d",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Softwareentwickler Angular Web-GUI (m/w/d) - ABALON Group",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Für unseren Kunden in Deutschland, einem mittelständischen Unternehmen im Projektgeschäft, suchen wir zum nächstmöglichen Zeitpunkt einen erfahrenen Frontend-Entwickler in Festanstellung und Vollzeit. Sie gestalten Webanwendungen für technisch anspruchsvolle Kundenprojekte im technisch-wissenschaftl",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/abalon-group/senior-softwareentwickler-angular-web-gui-munich-220410",
-   "url": "https://www.arbeitnow.com/jobs/companies/abalon-group/senior-softwareentwickler-angular-web-gui-munich-220410"
-  },
-  {
-   "id": "sy-ae52c0e75c55b45108f6",
-   "tags": [
-    "it"
-   ],
-   "title": "Lead Developer Fullstack (m/w/d) - ABALON Group",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Für unseren Kunden im Projektgeschäft suchen wir in Deutschland einen Lead Developer, der Projekte technisch aktiv mitgestaltet und ein Entwicklungsteam fachlich führt. Die Rolle verbindet Gesamtverantwortung für Kundenprojekte mit eigener Entwicklungsarbeit und ist ausdrücklich kein reines Projektm",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/abalon-group/lead-developer-fullstack-munich-272080",
-   "url": "https://www.arbeitnow.com/jobs/companies/abalon-group/lead-developer-fullstack-munich-272080"
-  },
-  {
-   "id": "sy-eb771bddf42fc36e8533",
-   "tags": [],
-   "title": "Projektmanager:in Marktkommunikation (d/w/m) - SpotmyEnergy GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Deine Mission Als Projektmanager:in Marktkommunikation bei SpotmyEnergy bist du Teil unseres Teams Marktkommunikation (MaKo) und berichtest direkt an die Head of MaKo. Unsere MaKo-Spezialist:innen sorgen dafür, dass Wechsel, Anmeldungen, Messwerte und Klärfälle mit Netzbetreibern und Marktpartnern r",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/spotmyenergy-gmbh/projektmanagerin-marktkommunikation-cologne-6489",
-   "url": "https://www.arbeitnow.com/jobs/companies/spotmyenergy-gmbh/projektmanagerin-marktkommunikation-cologne-6489"
-  },
-  {
-   "id": "sy-535d3d601677e8ff3fad",
-   "tags": [
-    "it"
-   ],
-   "title": "Technical Support Engineer / Technical Account Manager – Customer Success (m/w/d) - ABALON Group",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Für unseren Kunden, ein Produkt- bzw. Softwarehaus mit internationaler Kundschaft, suchen wir in Deutschland Verstärkung im Customer Success. Sie begleiten Kunden technisch bei Einführung und laufendem Betrieb der Software und sind deren verlässlicher Ansprechpartner. Ihre Aufgaben Technische Betreu",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/abalon-group/technical-support-engineer-technical-account-manager-customer-success-munich-480480",
-   "url": "https://www.arbeitnow.com/jobs/companies/abalon-group/technical-support-engineer-technical-account-manager-customer-success-munich-480480"
-  },
-  {
-   "id": "sy-2f097788910833b94b43",
-   "tags": [
-    "construction"
-   ],
-   "title": "Sustainability solutions consultant (french & german speaking) - Watershed",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "About Watershed Watershed is the enterprise sustainability platform. Companies like Airbnb, Carlyle Group, FedEx, Visa, and Dr. Martens use Watershed to manage climate and ESG data, produce audit-ready metrics for voluntary and regulatory reporting including CSRD, and drive real decarbonization. We ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/watershed/sustainability-solutions-consultant-french-german-speaking-london-or-berlin-209164",
-   "url": "https://www.arbeitnow.com/jobs/companies/watershed/sustainability-solutions-consultant-french-german-speaking-london-or-berlin-209164"
-  },
-  {
-   "id": "sy-9b10038cd2bf0633c3ab",
-   "tags": [],
-   "title": "Chief Technology Officer - Trading212",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Our Mission At Trading 212, our mission is to enable everyone to build wealth. We reinvent how trading and investing work by creating exceptional products people love. Fostering a culture of excellence and high velocity is the key to our success. Today, we serve over 5 million clients, with more tha",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/trading212/chief-technology-officer-berlin-75199",
-   "url": "https://www.arbeitnow.com/jobs/companies/trading212/chief-technology-officer-berlin-75199"
-  },
-  {
-   "id": "sy-5d661036c3c0e346e9ef",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Working Student AI Software Engineer, LangChain (all genders) - Thorit",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Thorit GmbH · Böblingen, Germany · Hybrid, mostly on-site · Working student (Werkstudent), 15 to 20 hours per week · Start as early as possible About the Role You'll build the agent stack an AI consultancy runs on. We use several LLMs across many internal tools, and today each one is wired up differ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/thorit/working-student-ai-software-engineer-langchain-all-genders-boblingen-370191",
-   "url": "https://www.arbeitnow.com/jobs/companies/thorit/working-student-ai-software-engineer-langchain-all-genders-boblingen-370191"
-  },
-  {
-   "id": "sy-d064c841d72e180d5c19",
-   "tags": [
-    "packaging"
-   ],
-   "title": "Data Engineer - Kayak",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "KAYAK, part of Booking Holdings (NASDAQ: BKNG), is the world's leading travel search engine. With billions of queries across our platforms, we help people find their perfect flight, stay, rental car and vacation package. We're also transforming business travel with a new corporate travel solution, K",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kayak/data-engineer-berlin-47325",
-   "url": "https://www.arbeitnow.com/jobs/companies/kayak/data-engineer-berlin-47325"
-  },
-  {
-   "id": "sy-dc679ded7e48857c5352",
-   "tags": [
-    "it"
-   ],
-   "title": "Team Lead Sales Development (SDR) DACH - SoSafe",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Who we are Imagine a world where the weakest link in cybersecurity becomes the strongest line of defence. That is what we build at SoSafe. Cybercrime costs the world more than $10 trillion a year, and it is growing by 15% every year. Most attacks start with a human, not a firewall. Our award-winning",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sosafe/team-lead-sales-development-sdr-dach-cologne-222158",
-   "url": "https://www.arbeitnow.com/jobs/companies/sosafe/team-lead-sales-development-sdr-dach-cologne-222158"
-  },
-  {
-   "id": "sy-957223817f3425069790",
-   "tags": [
-    "it"
-   ],
-   "title": "Head of Customer Marketing - SoSafe",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "SoSafe has the ambition to become the leading human risk management provider in Europe. Our award-winning awareness platform triggers behavioural change by providing effective and engaging training and simulations on cybersecurity and data protection. Cybercrime is predicted to cost the world $10.5 ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sosafe/head-of-customer-marketing-cologne-473688",
-   "url": "https://www.arbeitnow.com/jobs/companies/sosafe/head-of-customer-marketing-cologne-473688"
-  },
-  {
-   "id": "sy-2cdc707f15bf8eaaa229",
-   "tags": [],
-   "title": "Solutions Architect, CustomerLake - databricks",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "<p>Marketing teams are stuck between fragmented customer data and martech stacks that copy that data into proprietary silos while customers expect real-time, personalized experiences. Customer Lake, the agentic Customer Data Platform (CDP) built natively into Databricks, changes that equation. It un",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-customerlake-berlin-munich-388409",
-   "url": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-customerlake-berlin-munich-388409"
-  },
-  {
-   "id": "sy-4275db00c63b9b5a85d4",
-   "tags": [],
-   "title": "Senior Associate, Influencer Marketing (Factor US) (all genders) - hellofresh",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "<h2><strong>The role</strong></h2> <p>You will be a core member of the Influencer Marketing team for Factor US, supporting the execution of our influencer and content strategy set by the Influencer Manager and the Head of Factor US Influencers. This role reports to the Influencer Manager and sits in",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-associate-influencer-marketing-factor-us-all-genders-berlin-berlin-367555",
-   "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-associate-influencer-marketing-factor-us-all-genders-berlin-berlin-367555"
-  },
-  {
-   "id": "sy-eff3ae430b096d984d77",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Senior Manager - Global Product Ops Excellence (all genders) - hellofresh",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "<h2><strong>The role: What's in the box</strong></h2> <p style=\"text-align: justify;\">From day one you’ll enable international coordination and implementation of strategic product priorities by creating, standardising and optimising processes across central and local physical product teams and other",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-manager-global-product-ops-excellence-all-genders-berlin-berlin-31253",
-   "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-manager-global-product-ops-excellence-all-genders-berlin-berlin-31253"
-  },
-  {
-   "id": "sy-56f67fc06557b1858f0b",
-   "tags": [],
-   "title": "(Junior) AI Product Manager (m/w/d) - Artefact",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "<h3><strong>Mission</strong></h3> <p><em>Aus einer KI-Idee ein Produkt machen, das Menschen nutzen, und die erste Version bauen.</em></p> <p>Große Unternehmen entscheiden gerade jetzt, wie KI die Arbeitsweise ihrer Teams verändern wird. Als AI Product Manager bei Artefact machst du aus diesen Entsch",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/artefact/junior-ai-product-manager-berlin-berlin-hamburg-hamburg-munchen-bavaria-213270",
-   "url": "https://www.arbeitnow.com/jobs/companies/artefact/junior-ai-product-manager-berlin-berlin-hamburg-hamburg-munchen-bavaria-213270"
-  },
-  {
-   "id": "sy-37d1e07eef5a7a784b91",
-   "tags": [],
-   "title": "Junior Applied AI Engineer (m/w/d) - Artefact",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "<h3><strong>Mission</strong></h3> <p><em>Werde Teil der fortschrittlichsten Community von AI Makern.</em></p> <p>Du startest ab den ersten Wochen in echten Kundenprojekten und wächst in einem von drei Fokusbereichen: Applied (GenAI / ML) Engineer, Platform Engineer oder Context Engineer. Senior Engi",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/artefact/junior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-467438",
-   "url": "https://www.arbeitnow.com/jobs/companies/artefact/junior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-467438"
-  },
-  {
-   "id": "sy-114d9d8bcb903a67e48c",
-   "tags": [],
-   "title": "Senior Applied AI Engineer (m/w/d) - Artefact",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "<h3><strong>Mission</strong></h3> <p><em>Werde Teil der fortschrittlichsten Community von AI Makern.</em></p> <p>Du leitest die technische Arbeit in einem von drei Fokusbereichen: Applied (GenAI / ML) Engineer, Platform Engineer oder Context Engineer. Mission, Verantwortlichkeiten und Skills jedes F",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/artefact/senior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-451360",
-   "url": "https://www.arbeitnow.com/jobs/companies/artefact/senior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-451360"
-  },
-  {
-   "id": "sy-1536a7107e6a8ac8c320",
-   "tags": [],
-   "title": "Senior KI-Trainer:in & AI-Adoption-Consultant (m/w/d) - Artefact",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "<p><strong>Senior KI-Trainer:in &amp; AI-Adoption-Consultant (m/w/d)</strong></p> <p>Du brennst für Künstliche Intelligenz und möchtest dein Wissen teilen, Teams befähigen, selbst KI-Lösungen bauen und Unternehmen dabei begleiten, KI im Arbeitsalltag wirksam zu verankern? Dann bist du bei uns genau ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/artefact/senior-ki-trainerin-ai-adoption-consultant-berlin-berlin-hamburg-hamburg-munchen-bavaria-304136",
-   "url": "https://www.arbeitnow.com/jobs/companies/artefact/senior-ki-trainerin-ai-adoption-consultant-berlin-berlin-hamburg-hamburg-munchen-bavaria-304136"
-  },
-  {
-   "id": "sy-5eba2457dddf33294790",
-   "tags": [],
-   "title": "(Junior) AI Product Manager (m/w/d) - Artefactlinkedin",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "<h3>&nbsp;</h3> <h3><strong>Mission</strong></h3> <p><em>Aus einer KI-Idee ein Produkt machen, das Menschen nutzen, und die erste Version bauen.</em></p> <p>Große Unternehmen entscheiden gerade jetzt, wie KI die Arbeitsweise ihrer Teams verändern wird. Als AI Product Manager bei Artefact machst du a",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/junior-ai-product-manager-berlin-berlin-hamburg-hamburg-munchen-bavaria-119804",
-   "url": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/junior-ai-product-manager-berlin-berlin-hamburg-hamburg-munchen-bavaria-119804"
-  },
-  {
-   "id": "sy-12708bab53b0d3e6ebee",
-   "tags": [],
-   "title": "Junior Applied AI Engineer (m/w/d) - Artefactlinkedin",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "<h3><strong>Mission</strong></h3> <p><em>Werde Teil der fortschrittlichsten Community von AI Makern.</em></p> <p>Du startest ab den ersten Wochen in echten Kundenprojekten und wächst in einem von drei Fokusbereichen: Applied (GenAI / ML) Engineer, Platform Engineer oder Context Engineer. Senior Engi",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/junior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-29645",
-   "url": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/junior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-29645"
-  },
-  {
-   "id": "sy-395ff1d7bc92f74a13bd",
-   "tags": [],
-   "title": "Senior Applied AI Engineer (m/w/d) - Artefactlinkedin",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "<h3><strong>Mission</strong></h3> <p><em>Werde Teil der fortschrittlichsten Community von AI Makern.</em></p> <p>Du leitest die technische Arbeit in einem von drei Fokusbereichen: Applied (GenAI / ML) Engineer, Platform Engineer oder Context Engineer. Mission, Verantwortlichkeiten und Skills jedes F",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/senior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-498438",
-   "url": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/senior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-498438"
-  },
-  {
-   "id": "sy-ed452e2ce5c3bc129500",
-   "tags": [],
-   "title": "Senior KI-Trainer:in & AI-Adoption-Consultant (m/w/d) - Artefactlinkedin",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "<p><strong>Senior KI-Trainer:in &amp; AI-Adoption-Consultant (m/w/d)</strong></p> <p>Du brennst für Künstliche Intelligenz und möchtest dein Wissen teilen, Teams befähigen, selbst KI-Lösungen bauen und Unternehmen dabei begleiten, KI im Arbeitsalltag wirksam zu verankern? Dann bist du bei uns genau ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/senior-ki-trainerin-ai-adoption-consultant-berlin-berlin-hamburg-hamburg-munchen-bavaria-484838",
-   "url": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/senior-ki-trainerin-ai-adoption-consultant-berlin-berlin-hamburg-hamburg-munchen-bavaria-484838"
-  },
-  {
-   "id": "sy-cf41e59bf46837f3dd15",
-   "tags": [],
-   "title": "VCSO & Specialist SME Contracts Framework",
-   "entity": "NHS Essex Integrated Care Board",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-16",
-   "deadline": "2027-01-15",
-   "summary": "NHS Essex Integrated Care Board - NHS Essex Integrated Care Board (herein referred to as the Authority) seeks suitably qualified Providers for the establishment of this Framework Agreement for the provision of Voluntary Sector and Specialist SME Contracts in Essex (previously referred to as the Pseu",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/6945ce2a-9ad5-4b69-9bf0-ea5555201df9",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/6945ce2a-9ad5-4b69-9bf0-ea5555201df9"
-  },
-  {
-   "id": "sy-05e3166928fffb25cfc5",
-   "tags": [],
-   "title": "VCSO & Specialist SME Contracts Framework",
-   "entity": "NHS Essex Integrated Care Board",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-16",
-   "deadline": "2027-01-15",
-   "summary": "NHS Essex Integrated Care Board - NHS Essex Integrated Care Board (herein referred to as the Authority) seeks suitably qualified Providers for the establishment of this Framework Agreement for the provision of Voluntary Sector and Specialist SME Contracts in Essex (previously referred to as the Pseu",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/4181775c-b335-47f7-b6b4-5f32b0155f13",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/4181775c-b335-47f7-b6b4-5f32b0155f13"
-  },
-  {
-   "id": "sy-13fe51a460815365a47f",
-   "tags": [],
-   "title": "Head of Creator Management (m/w/d) - hubside - Die Recruitingwerkstatt",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "In dieser Rolle als Head of Creator Management (m/w/d) verantworten Sie den strategischen Aufbau und die Weiterentwicklung unserer Creator-Community als zentralen Wachstumstreiber. Sie entwickeln skalierbare Strategien und innovative Programme zur Aktivierung unserer Creator, optimieren Vergütungs- ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hubside-die-recruitingwerkstatt/head-of-creator-management-munich-304027",
-   "url": "https://www.arbeitnow.com/jobs/companies/hubside-die-recruitingwerkstatt/head-of-creator-management-munich-304027"
-  },
-  {
-   "id": "sy-1420de51157c306cae6c",
-   "tags": [],
-   "title": "Head of Creator Management (m/w/d) - hubside - Die Recruitingwerkstatt",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "In dieser Rolle als Head of Creator Management (m/w/d) verantworten Sie den strategischen Aufbau und die Weiterentwicklung unserer Creator-Community als zentralen Wachstumstreiber. Sie entwickeln skalierbare Strategien und innovative Programme zur Aktivierung unserer Creator, optimieren Vergütungs- ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hubside-die-recruitingwerkstatt/head-of-creator-management-berlin-251561",
-   "url": "https://www.arbeitnow.com/jobs/companies/hubside-die-recruitingwerkstatt/head-of-creator-management-berlin-251561"
-  },
-  {
-   "id": "sy-03981c380a25053f0ce6",
-   "tags": [],
-   "title": "Case Resolution Analyst - Attain Talent",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Attain Talent seeks a Case Resolution Analyst to support the review and resolution of passenger inquiries related to enrollment and vetting-related disqualifications, including the issuance of notifications and responses to requests for reconsideration. The Analyst will review case information, appl",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169485-case-resolution-analyst",
-   "url": "https://jobicy.com/jobs/169485-case-resolution-analyst"
-  },
-  {
-   "id": "sy-b3e21e9b58450419c49d",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Developer, Device Trust - 1Password",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive di",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169486-senior-developer-device-trust",
-   "url": "https://jobicy.com/jobs/169486-senior-developer-device-trust"
-  },
-  {
-   "id": "sy-50ee302b1eb76755793c",
-   "tags": [
-    "construction",
-    "medical"
-   ],
-   "title": "Physical Therapist (PT) - Adaptive Home Health",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Seeking Physical Therapists in the Home Health setting Per-Visit Rates: $75.00 per point $100,000-$130,000/annual Who We Are: Who We Are: Adaptive Home Health is building a higher-acuity, patient-centered, skilled home health model across Texas. Our mission is to dramatically improve patient access ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169487-physical-therapist-pt",
-   "url": "https://jobicy.com/jobs/169487-physical-therapist-pt"
-  },
-  {
-   "id": "sy-9cabea02d63c80043980",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Director, Enterprise and Strategic Implementation - Motive",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system. Combi",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169489-director-enterprise-and-strategic-implementation",
-   "url": "https://jobicy.com/jobs/169489-director-enterprise-and-strategic-implementation"
-  },
-  {
-   "id": "sy-613d641f5f5d7c65a877",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Client Experience Director - Attain Talent",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "The Client Experience Department is at the heart of our service delivery model. Acting as the command center for client engagement, event planning, and on-site execution, the team ensures that every project reflects standards of excellence. From initial consultation to post-event review, Client Expe",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169491-client-experience-director",
-   "url": "https://jobicy.com/jobs/169491-client-experience-director"
-  },
-  {
-   "id": "sy-27d596b69206b69dfc07",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Self-Serve Campaigns Manager - 1Password",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive di",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169492-senior-self-serve-campaigns-manager",
-   "url": "https://jobicy.com/jobs/169492-senior-self-serve-campaigns-manager"
-  },
-  {
-   "id": "sy-83f088b80ce5da4c69f9",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Enterprise Account Executive- Quebec - Motive",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system. Combi",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169494-enterprise-account-executive-quebec",
-   "url": "https://jobicy.com/jobs/169494-enterprise-account-executive-quebec"
-  },
-  {
-   "id": "sy-41154a12352dda1e2761",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Director, Product Security - 1Password",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive di",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169497-senior-director-product-security",
-   "url": "https://jobicy.com/jobs/169497-senior-director-product-security"
-  },
-  {
-   "id": "sy-e59093fc6541fc68abb4",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Enterprise Account Executive- Western Canada - Motive",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system. Combi",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169498-enterprise-account-executive-western-canada",
-   "url": "https://jobicy.com/jobs/169498-enterprise-account-executive-western-canada"
-  },
-  {
-   "id": "sy-16f5095c2854292dca4f",
-   "tags": [
-    "medical"
-   ],
-   "title": "Medicare Investigator II - Attain Talent",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Attain Talent seeks an Investigator to support investigative operations related to the Medicare Drug Price Negotiation Program, ensuring compliance with applicable program requirements and federal guidelines. This role is responsible for conducting complex investigations, evaluating complaints, anal",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169500-medicare-investigator-ii",
-   "url": "https://jobicy.com/jobs/169500-medicare-investigator-ii"
-  },
-  {
-   "id": "sy-74552e66c0de1774aef5",
-   "tags": [],
-   "title": "(ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus * - Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Du übersetzt fachliche Anforderungen in durchdachte Testfälle und dokumentierst Fehler so, dass Entwicklungsteams direkt damit arbeiten können. Dein Schwerpunkt liegt im fachlichen Systemtest von Webanwendungen . Der erste Einsatz ist in einem laufenden Projekt bei einem Energieversorger vorgesehen.",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
-   "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374"
-  },
-  {
-   "id": "sy-9c934b0ddbaaddaad3ee",
-   "tags": [],
-   "title": "Consultant – Innovation & Strategieberatung (m/w/d) - ekipa GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Wir sind ekipa Als Corporate Venturing Partner helfen wir Unternehmen und Organisationen Innovationen mit passenden Partnern und einer erprobten & etablierten Methodik zu realisieren. Dafür befähigen und begleiten wir entlang des ganzen Innovationsprozesses, von Explore bis Implement, und setzen dab",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ekipa-gmbh/consultant-innovation-strategieberatung-frankfurt-am-main-268396",
-   "url": "https://www.arbeitnow.com/jobs/companies/ekipa-gmbh/consultant-innovation-strategieberatung-frankfurt-am-main-268396"
-  },
-  {
-   "id": "sy-e64f9c8714a60da7641b",
-   "tags": [],
-   "title": "Werkstudent:in KI-Entwicklung und Automatisierung - Sinus - Büro für Kommunikation GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Stellenbeschreibung Wir entwickeln und führen als Kommunikationsagentur personalkommunikative Projekte in den Themenfeldern Prävention, Gesundheit, Bildung und Soziales durch, im Auftrag von Ministerien und Behörden. Insgesamt 55 Mitarbeitende in Köln, Berlin und Hamburg arbeiten dazu mit rund 250 f",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sinus-buro-fur-kommunikation-gmbh/werkstudentin-ki-entwicklung-und-automatisierung-cologne-455963",
-   "url": "https://www.arbeitnow.com/jobs/companies/sinus-buro-fur-kommunikation-gmbh/werkstudentin-ki-entwicklung-und-automatisierung-cologne-455963"
-  },
-  {
-   "id": "sy-7f63e8a51da76db2b41d",
-   "tags": [
-    "construction"
-   ],
-   "title": "Customer Success & Support Lead (m/w/d) - CUREosity GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "Über CUREosity CUREosity ist ein innovatives Med-Tech-Startup aus Düsseldorf, das die Gesundheitsbranche mit Virtual-Reality-Therapien revolutioniert. Unsere mehrfach ausgezeichneten Lösungen verbessern die Rehabilitation für Patient*innen weltweit. Damit unsere Lösungen im Therapiealltag ankommen u",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cureosity-gmbh/customer-success-support-lead-dusseldorf-481996",
-   "url": "https://www.arbeitnow.com/jobs/companies/cureosity-gmbh/customer-success-support-lead-dusseldorf-481996"
   }
  ]
 }
