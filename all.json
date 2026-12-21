@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-21T20:42:09.006Z",
+ "generatedAt": "2026-12-21T21:42:05.194Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-a86b9ee14c9e981cbce5",
+   "tags": [],
+   "title": "Anlagentechniker / Industriemeister / Prozessingenieur für Schmelztechnik / Metallurgie (m/w/d) - Remloy GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Seltene Erden sind unverzichtbar für zahlreiche Zukunftstechnologien – von Elektromobilität und Windkraft bis hin zu Robotik und industriellen Anwendungen. Mit innovativen Recyclingtechnologien tragen wir dazu bei, wertvolle Rohstoffe zurückzugewinnen, natürliche Ressourcen zu schonen und unabhängig",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/remloy-gmbh/anlagentechniker-industriemeister-prozessingenieur-fur-schmelztechnik-metallurgie-bitterfeld-wolfen-16984",
+   "url": "https://www.arbeitnow.com/jobs/companies/remloy-gmbh/anlagentechniker-industriemeister-prozessingenieur-fur-schmelztechnik-metallurgie-bitterfeld-wolfen-16984"
+  },
   {
    "id": "sy-5bd6fa1e6130c0c1ffc6",
    "tags": [
@@ -30316,22 +30330,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/rhoda-ai/solutions-engineer-munich-germany-313566",
    "url": "https://www.arbeitnow.com/jobs/companies/rhoda-ai/solutions-engineer-munich-germany-313566"
-  },
-  {
-   "id": "sy-4a198b5566784c4dc189",
-   "tags": [
-    "it"
-   ],
-   "title": "Working Student - Product (f/m/d) - Think Cell",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "<p><strong><span data-contrast=\"auto\">Working Student - Product </span></strong><strong><span data-contrast=\"auto\">- Join Our Innovative Team at think-cell Software</span></strong><span data-ccp-props=\"{}\">&nbsp;</span></p> <p><strong><span data-contrast=\"auto\">Our Story</span></strong>&nbsp;</p> <p",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/think-cell/working-student-product-396590",
-   "url": "https://www.arbeitnow.com/jobs/companies/think-cell/working-student-product-396590"
   }
  ]
 }
