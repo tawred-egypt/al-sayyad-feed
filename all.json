@@ -1,7 +1,53 @@
 {
- "generatedAt": "2026-12-22T19:51:16.044Z",
+ "generatedAt": "2026-12-22T20:45:05.952Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-7155dd81229aac692503",
+   "tags": [
+    "metals",
+    "construction",
+    "it"
+   ],
+   "title": "Manager, Customer Reliability Engineering - Vultr",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 coun",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-manager-customer-reliability-engineering-vultr-1139374",
+   "url": "https://remoteok.com/remote-jobs/remote-manager-customer-reliability-engineering-vultr-1139374"
+  },
+  {
+   "id": "sy-e3d468c22a3b81123089",
+   "tags": [],
+   "title": "GTM Data Lead - ClickHouse",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "ClickHouse is hiring a GTM Data Lead to build and lead the team that powers our go-to-market organization with data. In this role, you will set the direction for our GTM data system and the team behind it: the models, metrics, and tools that Sales and Revenue Operations run on every day. In this rol",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
+   "url": "https://remoteok.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375"
+  },
+  {
+   "id": "sy-7e5ce48ba26ff08ee0a4",
+   "tags": [],
+   "title": "Associate Client Manager - NielsenIQ",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Company Description Location: US-Remote R26_0028723 #LI-Remote Job Description At NIQ, we deliver the most complete and clear understanding of consumer buying behavior that reveals new pathways to growth.â¯We are looking for a Client Manager to add to our Industry Insights team.Â As an Associate Cl",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-associate-client-manager-nielseniq-1139376",
+   "url": "https://remoteok.com/remote-jobs/remote-associate-client-manager-nielseniq-1139376"
+  },
   {
    "id": "sy-da36393159658bb1a292",
    "tags": [
@@ -30294,52 +30340,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hsogroupbv/senior-power-platform-architect-bundesweit-494630",
    "url": "https://www.arbeitnow.com/jobs/companies/hsogroupbv/senior-power-platform-architect-bundesweit-494630"
-  },
-  {
-   "id": "sy-91c1a7a62493c1ebf2b0",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Software Engineer / AI Enabler (m/f/d) - leasingmarkt",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p><img style=\"max-width: 100%;\"><img style=\"max-width: 100%;\"><img style=\"max-width: 100%;\"></p></div><p><strong><span data-contrast=\"auto\">A career driven by you. </span></strong><span data-contrast=\"auto\">At LeasingMarkt.de, we bring customers and dealers together to ma",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/leasingmarkt/senior-software-engineer-ai-enabler-133320",
-   "url": "https://www.arbeitnow.com/jobs/companies/leasingmarkt/senior-software-engineer-ai-enabler-133320"
-  },
-  {
-   "id": "sy-6d409d192ff09d7393d7",
-   "tags": [
-    "it"
-   ],
-   "title": "Field Application Engineer - AI Software & Hardware - tenstorrent",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p>Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms,",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tenstorrent/field-application-engineer-ai-software-hardware-munich-391967",
-   "url": "https://www.arbeitnow.com/jobs/companies/tenstorrent/field-application-engineer-ai-software-hardware-munich-391967"
-  },
-  {
-   "id": "sy-a63137e55288767a669b",
-   "tags": [],
-   "title": "Regional Sales Director (m/w/d) – Vertriebsleitung Region Süd - caronsale",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "<p>Du willst kein Gebiet verwalten. Du willst ein Team bauen, das auch ohne dich verkauft. Als Regional Sales Director führst du acht Leute im Außendienst zwischen Ulm, Augsburg und München, mit KI-basierter Lead-Priorisierung, eigenem Forecast und Key-Account-Verhandlungen, die du selbst zum Abschl",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/caronsale/regional-sales-director-vertriebsleitung-region-sud-ulm-279586",
-   "url": "https://www.arbeitnow.com/jobs/companies/caronsale/regional-sales-director-vertriebsleitung-region-sud-ulm-279586"
   }
  ]
 }
