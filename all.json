@@ -1,7 +1,538 @@
 {
- "generatedAt": "2026-12-22T05:50:41.796Z",
+ "generatedAt": "2026-12-22T07:00:54.658Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-61f1308b56386bc01b0c",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Applied AI Engineer - Future PLC",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About Us: Future is building a personalized guidance system for lifelong health. We help people understand what to do next for their body, goals, and stage of life — then support them in turning those decisions into sustained behavior change. By combining AI, human expertise, personal health data, a",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156098-applied-ai-engineer-2",
+   "url": "https://jobicy.com/jobs/156098-applied-ai-engineer-2"
+  },
+  {
+   "id": "sy-f929d15e250933ce1a6f",
+   "tags": [
+    "it"
+   ],
+   "title": "Engineering Manager - Monzo",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156122-engineering-manager-10",
+   "url": "https://jobicy.com/jobs/156122-engineering-manager-10"
+  },
+  {
+   "id": "sy-49b14add47a3fa717fa4",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Product Security Engineer - AlphaSense",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 50",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156123-senior-product-security-engineer",
+   "url": "https://jobicy.com/jobs/156123-senior-product-security-engineer"
+  },
+  {
+   "id": "sy-8c0b48c4e56c0108f9f5",
+   "tags": [
+    "construction"
+   ],
+   "title": "Director, Text-to-Speech Synthesis Research - Deepgram",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Company Overview Deepgram is the leading platform underpinning the emerging trillion-dollar Voice AI economy, providing real-time APIs for speech-to-text (STT), text-to-speech (TTS), and building production-grade voice agents at scale. More than 200,000 developers and 1,300+ organizations build voic",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156157-director-text-to-speech-synthesis-research",
+   "url": "https://jobicy.com/jobs/156157-director-text-to-speech-synthesis-research"
+  },
+  {
+   "id": "sy-a149f604a3ab4772f270",
+   "tags": [
+    "it"
+   ],
+   "title": "Contract Staff Software Engineer - (Firefox) C++,Storage Encryption - Mozilla",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "The role You will help the Firefox DOM LWS team to implement tasks for Storage Encryption everywhere, helping to drive the in-progress project through to completion . Responsibilities Contributing to delivering Storage Encryption Everywhere in Gecko, which may include tasks such as migrating data be",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156176-contract-staff-software-engineer-firefox-cstorage-encryption",
+   "url": "https://jobicy.com/jobs/156176-contract-staff-software-engineer-firefox-cstorage-encryption"
+  },
+  {
+   "id": "sy-e30c553d303a5112aea6",
+   "tags": [],
+   "title": "Policy Communications Lead, Europe - Mozilla",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each mon",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156177-policy-communications-lead-europe",
+   "url": "https://jobicy.com/jobs/156177-policy-communications-lead-europe"
+  },
+  {
+   "id": "sy-21520a8969a5da549b95",
+   "tags": [],
+   "title": "Business Development Manager (Baden-Württemberg) - Ajax Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Ajax Systems ist ein internationales Technologieunternehmen und der größte Hersteller von Sicherheitssystemen in Europa mit über 4,5 Millionen Endnutzern und 330.000 PRO-Nutzern in mehr als 180 Ländern weltweit. Das Unternehmen bietet End-to-End-Lösungen zum Schutz von Wohn- und Geschäftsobjekten je",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/153646-business-development-manager-baden-wurttemberg",
+   "url": "https://jobicy.com/jobs/153646-business-development-manager-baden-wurttemberg"
+  },
+  {
+   "id": "sy-f63d61bd40787a2a142d",
+   "tags": [],
+   "title": "Global Financial Crime/Sanctions Legal Counsel - Binance",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/153656-global-financial-crime-sanctions-legal-counsel",
+   "url": "https://jobicy.com/jobs/153656-global-financial-crime-sanctions-legal-counsel"
+  },
+  {
+   "id": "sy-d0773a8f79481be03906",
+   "tags": [],
+   "title": "Graduate Customer Success Manager - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "The role of a Customer Success Manager at Canonical Customer success is a new and strategic department at Canonical, with the objective to reduce risk and churn, facilitate the adoption of new products or services and support expansion within existing accounts. Customer Success Managers (CSM) are re",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/153669-graduate-customer-success-manager",
+   "url": "https://jobicy.com/jobs/153669-graduate-customer-success-manager"
+  },
+  {
+   "id": "sy-a546e340c19b2e5c3a30",
+   "tags": [
+    "it"
+   ],
+   "title": "Customer Success Architect, Japan - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156195-customer-success-architect-japan",
+   "url": "https://jobicy.com/jobs/156195-customer-success-architect-japan"
+  },
+  {
+   "id": "sy-1f51b4b87e3e3843e7a8",
+   "tags": [
+    "it"
+   ],
+   "title": "Enterprise Account Executive - Singapore - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156198-enterprise-account-executive-singapore",
+   "url": "https://jobicy.com/jobs/156198-enterprise-account-executive-singapore"
+  },
+  {
+   "id": "sy-f98784a042cf93c75c08",
+   "tags": [
+    "plastics"
+   ],
+   "title": "Senior Product Designer II, Revenue Experimentation - Life360",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver re",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156212-senior-product-designer-ii-revenue-experimentation",
+   "url": "https://jobicy.com/jobs/156212-senior-product-designer-ii-revenue-experimentation"
+  },
+  {
+   "id": "sy-21d73ddfd4e28ccd9f52",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "Senior Enterprise Account Executive - Seattle - Harness",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding and is valued at $5.5B, backed by leading investors including Goldman Sachs, Menlo Ventures",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156219-senior-enterprise-account-executive-seattle",
+   "url": "https://jobicy.com/jobs/156219-senior-enterprise-account-executive-seattle"
+  },
+  {
+   "id": "sy-2684320b54edac3b1d1a",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "Senior Outbound Product Manager - Harness",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding and is valued at $5.5B, backed by leading investors including Goldman Sachs, Menlo Ventures",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156222-senior-outbound-product-manager",
+   "url": "https://jobicy.com/jobs/156222-senior-outbound-product-manager"
+  },
+  {
+   "id": "sy-c3d39b4063c9fb375b08",
+   "tags": [
+    "construction",
+    "medical"
+   ],
+   "title": "Senior Platform Engineer - US Remote - PerfectServe",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "What is PerfectServe? PerfectServe is a leading provider of clinical communication and physician scheduling solutions in the health IT space. The company was founded in 1997 and has grown steadily since then, with a notable jump after several major acquisitions were announced in 2019. PerfectServe n",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156231-senior-platform-engineer-us-remote",
+   "url": "https://jobicy.com/jobs/156231-senior-platform-engineer-us-remote"
+  },
+  {
+   "id": "sy-dc841ada4fa8d41486a3",
+   "tags": [],
+   "title": "Lead Data Scientist - Monzo",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156125-lead-data-scientist-3",
+   "url": "https://jobicy.com/jobs/156125-lead-data-scientist-3"
+  },
+  {
+   "id": "sy-7d3afd9deb125129a003",
+   "tags": [],
+   "title": "Creator Marketing Lead - Envato",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Creative work rarely moves in a straight line An idea might begin with an image, become a video, need a soundtrack, then turn into a whole campaign. That is what Envato is built for. Envato is an all in one creative toolkit that brings together AI tools and more than 29 million creative assets, from",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156128-creator-marketing-lead",
+   "url": "https://jobicy.com/jobs/156128-creator-marketing-lead"
+  },
+  {
+   "id": "sy-c5b2ffef7489d183cc32",
+   "tags": [
+    "energy"
+   ],
+   "title": "Localisation Project Manager - Smartling",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Overview Smartling is an AI-native translation platform that's redefining how the world's biggest brands go global — ranked #3 on Fast Company's Most Innovative Companies list. We're growing rapidly at scale and are backed by Battery Ventures, a global technology-focused investment firm. While most ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156175-localisation-project-manager",
+   "url": "https://jobicy.com/jobs/156175-localisation-project-manager"
+  },
+  {
+   "id": "sy-fc58a744cc27053434df",
+   "tags": [],
+   "title": "Senior Product Manager - Audiobooks Format Foundations - Spotify",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "We design Spotify’s consumer experience - end to end, moment to moment, across every screen, platform, and partner integration. Our mission is to make listening feel effortless, personal, and joyful for billions of users around the world. That means turning complexity into clarity across hundreds of",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156179-senior-product-manager-audiobooks-format-foundations",
+   "url": "https://jobicy.com/jobs/156179-senior-product-manager-audiobooks-format-foundations"
+  },
+  {
+   "id": "sy-f2698a80f6920f7364f6",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Enterprise Account Executive, DACH - Astronomer",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Astronomer empowers data teams to bring mission-critical software, analytics, and AI to life and is the company behind Astro, the industry-leading unified DataOps platform powered by Apache Airflow®. Astro accelerates building reliable data products that unlock insights, unleash AI value, and powers",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156180-enterprise-account-executive-dach-5",
+   "url": "https://jobicy.com/jobs/156180-enterprise-account-executive-dach-5"
+  },
+  {
+   "id": "sy-b4a61a8748a4834c5c0f",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Web Engineer - Subscriptions - Spotify",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "The Subscriptions Mission is shaping the future of how millions of people discover, purchase, and experience Spotify Premium. We build the platforms and tools that power Spotify's global subscription business, enabling new offers, pricing strategies, and commerce experiences that help our business m",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156186-senior-web-engineer-subscriptions",
+   "url": "https://jobicy.com/jobs/156186-senior-web-engineer-subscriptions"
+  },
+  {
+   "id": "sy-15cb8fae38c69bd36e2a",
+   "tags": [
+    "construction"
+   ],
+   "title": "Enterprise Account Executive, Commercial & Defense - Path Robotics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Build the Path Forward At Path Robotics, we’re building the future of embodied intelligence. Our AI-driven systems enable robots to adapt, learn, and perform in the real world closing the skilled labor gap and transforming industries. We go beyond traditional methods, combining perception, reasoning",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/163622-enterprise-account-executive-commercial-defense",
+   "url": "https://jobicy.com/jobs/163622-enterprise-account-executive-commercial-defense"
+  },
+  {
+   "id": "sy-bc3602d04e3b246c9327",
+   "tags": [],
+   "title": "Alignment Scientist/Engineer - AE Studio",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "AE Studio is a 160-person ML consultancy dedicated to solving the hardest problems in AI. We use our profits to fund research on the most important problems in AI Safety and Alignment. We partner with top researchers from both academia and industry, including Anthropic, Goodfire AI, Redwood, Princet",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/163624-alignment-scientist-engineer",
+   "url": "https://jobicy.com/jobs/163624-alignment-scientist-engineer"
+  },
+  {
+   "id": "sy-488f33e3fc729cdb9a05",
+   "tags": [
+    "it"
+   ],
+   "title": "GTM Engineer - Nash",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "THE ROLE Growth owns the systems that power our go-to-market motion: our CRM, connected to enrichment, sales engagement, outbound agents, lifecycle, routing, visitor intelligence and paid, with GTM OS, our internal platform, tying them together. We are hiring a GTM Engineer to run that motion and bu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/163626-gtm-engineer-6",
+   "url": "https://jobicy.com/jobs/163626-gtm-engineer-6"
+  },
+  {
+   "id": "sy-645b3c3de53fb5b0de6e",
+   "tags": [
+    "machinery",
+    "construction",
+    "it"
+   ],
+   "title": "Machine Learning Engineer, Perception - Path Robotics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Build the Path Forward At Path Robotics, we’re building the future of embodied intelligence. Our AI-driven systems enable robots to adapt, learn, and perform in the real world closing the skilled labor gap and transforming industries. We go beyond traditional methods, combining perception, reasoning",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/163627-machine-learning-engineer-perception",
+   "url": "https://jobicy.com/jobs/163627-machine-learning-engineer-perception"
+  },
+  {
+   "id": "sy-2e9b480a641dc24a169a",
+   "tags": [
+    "it"
+   ],
+   "title": "Strategic Account Executive - Brazil - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156238-strategic-account-executive-brazil-3",
+   "url": "https://jobicy.com/jobs/156238-strategic-account-executive-brazil-3"
+  },
+  {
+   "id": "sy-b19b2a0b046f5d0d9bbd",
+   "tags": [
+    "it"
+   ],
+   "title": "Strategic Account Executive, Financial Services - Brazil - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156239-strategic-account-executive-financial-services-brazil",
+   "url": "https://jobicy.com/jobs/156239-strategic-account-executive-financial-services-brazil"
+  },
+  {
+   "id": "sy-940e588583c87b66b912",
+   "tags": [
+    "construction",
+    "logistics"
+   ],
+   "title": "Enterprise Solutions Consultant, ANZ - Nash",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "ABOUT NASH Nash is last-mile delivery infrastructure. We help the world's largest retailers and commerce companies orchestrate, optimize, and manage their delivery operations. Founded in San Francisco in 2021, backed by Andreessen Horowitz and Y Combinator, Nash works with enterprise customers acros",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156246-enterprise-solutions-consultant-anz",
+   "url": "https://jobicy.com/jobs/156246-enterprise-solutions-consultant-anz"
+  },
+  {
+   "id": "sy-3736ed95a3768b7805bb",
+   "tags": [
+    "construction"
+   ],
+   "title": "Technical Account Manager - ClickUp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as par",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156247-technical-account-manager-7",
+   "url": "https://jobicy.com/jobs/156247-technical-account-manager-7"
+  },
+  {
+   "id": "sy-285ac0ef1fd7e9733803",
+   "tags": [],
+   "title": "Database Support Engineer (Japanese Speaking) - Supabase",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We’re lo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking",
+   "url": "https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking"
+  },
+  {
+   "id": "sy-7b36c5562c4ee889dfbd",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Inside Sales Representative - Enterprise - MaintainX",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 13,000 customers, including Duracell, McDonald's, Shell, DHL and Volvo, use MaintainX to cut unplanned downtime and run better operations, across 13.9 million managed assets and 79.5 million com",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/156258-inside-sales-representative-enterprise",
+   "url": "https://jobicy.com/jobs/156258-inside-sales-representative-enterprise"
+  },
+  {
+   "id": "sy-104fcb937daaea29d92f",
+   "tags": [],
+   "title": "Head of Product Success (North America, GTM) - Teamworks",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "We’re hiring a Head of Product Success (North America) to define what our Product Success function looks like at Teamworks going forward and build the operating model to prove it out at scale. Our Product Success org has grown faster than any team in the company, largely through acquisition, and the",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/163644-head-of-product-success-north-america-gtm",
+   "url": "https://jobicy.com/jobs/163644-head-of-product-success-north-america-gtm"
+  },
+  {
+   "id": "sy-ac372078b6642fd2f5c4",
+   "tags": [],
+   "title": "Director, Revenue Accounting - 6sense",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/163645-director-revenue-accounting",
+   "url": "https://jobicy.com/jobs/163645-director-revenue-accounting"
+  },
+  {
+   "id": "sy-88d974df2b1cb52cdcd5",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Account Executive Enterprise UKI - 1Password",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive di",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/163634-account-executive-enterprise-uki",
+   "url": "https://jobicy.com/jobs/163634-account-executive-enterprise-uki"
+  },
   {
    "id": "sy-52daaf180e373482a415",
    "tags": [
@@ -29823,514 +30354,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/it-administrator-mit-schwerpunkt-it-security-krefeld-6879",
    "url": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/it-administrator-mit-schwerpunkt-it-security-krefeld-6879"
-  },
-  {
-   "id": "sy-8601576ca4fe5e6005ce",
-   "tags": [],
-   "title": "Online-Marketing-Assistenz für Websitepflege und Content-Erstellung (m/w/d) - Convact",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Du hast schon einmal Inhalte auf einer Website oder in einem Onlineshop eingepflegt und schneidest gerne Videos? Bei CONVACT kannst du beides verbinden. Etwa die Hälfte deiner Zeit unterstützt du unser SEO-Team dabei, Texte auf den Websites und in den Shops unserer Kunden zu veröffentlichen. Die and",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/convact/online-marketing-assistenz-fur-websitepflege-und-content-erstellung-berlin-62655",
-   "url": "https://www.arbeitnow.com/jobs/companies/convact/online-marketing-assistenz-fur-websitepflege-und-content-erstellung-berlin-62655"
-  },
-  {
-   "id": "sy-a7927c8aa4c4e6efdd9a",
-   "tags": [
-    "logistics",
-    "medical",
-    "it"
-   ],
-   "title": "SAP EWM Berater:in (m/w/d) - NASS GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Über uns Die NASS GmbH ist ein inhabergeführtes Familienunternehmen und SAP®-Beratungshaus mit Schwerpunkt Lagerlogistik und Supply Chain und spezialisiert auf die Pharmaindustrie. Seit über 20 Jahren begleiten wir Unternehmen aus Pharma, Mode, Industrie und Handel bei der Einführung und Weiterentwi",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nass-gmbh/sap-ewm-beraterin-hanover-318356",
-   "url": "https://www.arbeitnow.com/jobs/companies/nass-gmbh/sap-ewm-beraterin-hanover-318356"
-  },
-  {
-   "id": "sy-e4beb395ea21e6be10d3",
-   "tags": [],
-   "title": "Praktikum Produktentwicklung (m/w/d) - SaleLab GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "SaleLab ist ein weltweit agierendes E-Commerce-Unternehmen aus Ravensburg. Wir vertreiben Produkte unserer eigenen Marken erfolgreich über verschiedene Marktplätze und eigene Onlineshops. Du brennst für Produkte und hast Lust, mit uns die E-Commerce-Welt zu erobern? Du suchst kein 0815-Praktikum, so",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/salelab-gmbh/praktikum-produktentwicklung-ravensburg-106349",
-   "url": "https://www.arbeitnow.com/jobs/companies/salelab-gmbh/praktikum-produktentwicklung-ravensburg-106349"
-  },
-  {
-   "id": "sy-41dff4db7ef874da688c",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Full-Stack Engineer (AI-Native) (m/f/d) - ZAUBAR",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "You could build entire products before ChatGPT existed. Today, you can build them ten times faster. We're looking for an exceptional software engineer who combines deep engineering fundamentals with an entirely AI-native way of working. Someone who understands what happens underneath the abstraction",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zaubar/senior-full-stack-engineer-ai-native-berlin-141111",
-   "url": "https://www.arbeitnow.com/jobs/companies/zaubar/senior-full-stack-engineer-ai-native-berlin-141111"
-  },
-  {
-   "id": "sy-d6d396f54d177691a3ae",
-   "tags": [],
-   "title": "Sachbearbeiter (m/w/d) für die Wertpapierabwicklung - Sparkasse Karlsruhe",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Mit einer Bilanzsumme von rund 12 Mrd. €, ca. 1.300 Mitarbeitenden und einer über 213-jährigen Unternehmensgeschichte sind wir eines der größten und das älteste selbstständige Finanzdienstleistungsinstitut unserer Region. Gemessen an der Bilanzsumme ist die Sparkasse Karlsruhe die fünftgrößte Sparka",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sparkasse-karlsruhe/sachbearbeiter-fur-die-wertpapierabwicklung-graben-neudorf-144162",
-   "url": "https://www.arbeitnow.com/jobs/companies/sparkasse-karlsruhe/sachbearbeiter-fur-die-wertpapierabwicklung-graben-neudorf-144162"
-  },
-  {
-   "id": "sy-df2b1bb9140213290aeb",
-   "tags": [],
-   "title": "Configuration Manager (m/w/d) - Large Space Structures GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Would you like to work on exciting space projects and be directly involved in the development of space reflectors for different missions? Are you driven by hands-on challenges and precision engineering? Do you want to be part of a diverse, dynamic team that shares your passion for space? Then LSS is",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/large-space-structures-gmbh/configuration-manager-garching-178330",
-   "url": "https://www.arbeitnow.com/jobs/companies/large-space-structures-gmbh/configuration-manager-garching-178330"
-  },
-  {
-   "id": "sy-1d8d2b9a5fc3c52e9a3c",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Field Marketing Manager - Sereact GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Field Marketing Manager Location: Stuttgart Employment Type: Full time Location Type: On-site Department: Marketing Who We Are We build the intelligence that lets robots sense, reason, and act in the real world, moving beyond the lab and into everyday industrial settings like warehouses and factorie",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/field-marketing-manager-stuttgart-334679",
-   "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/field-marketing-manager-stuttgart-334679"
-  },
-  {
-   "id": "sy-b723da7e356f2de8686e",
-   "tags": [],
-   "title": "Werkstudent Brand Communications DACH (all genders) - Tonies",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Über tonies: tonies ist die weltweit führende interaktive Audio-Plattform für Kinder mit über 12 Millionen verkauften Tonieboxen und 173 Millionen Tonies weltweit. Unser intuitives, bildschirmfreies System ermöglicht es Kindern, unabhängig, sicher und auf unterhaltsame Weise zu lernen und zu spielen",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tonies/werkstudent-brand-communications-dach-all-genders-dusseldorf-32576",
-   "url": "https://www.arbeitnow.com/jobs/companies/tonies/werkstudent-brand-communications-dach-all-genders-dusseldorf-32576"
-  },
-  {
-   "id": "sy-38d876fcde9479c5b762",
-   "tags": [],
-   "title": "Enterprise Account Executive | DACH - Telli",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "about us telli is an applied AI company that helps businesses build, deploy, and improve customer-facing agents. Every 10 minutes, 18 million conversations happen between businesses and consumers around the world. For decades, the consumer side of those conversations sucked: long queues, robotic men",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/telli/enterprise-account-executive-dach-berlin-422805",
-   "url": "https://www.arbeitnow.com/jobs/companies/telli/enterprise-account-executive-dach-berlin-422805"
-  },
-  {
-   "id": "sy-2eea8495e1c74a5b195e",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Creator in Residence (Intern) - Lyceum",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Your mission We’re building a European AI cloud, and there’s a lot happening here that never makes it onto the internet. You’ll help change that. You’ll work directly with Mahir on brand and growth, alongside our founders and engineers. The aim is to get more people to know Lyceum, understand what t",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lyceum/creator-in-residence-intern-berlin-443433",
-   "url": "https://www.arbeitnow.com/jobs/companies/lyceum/creator-in-residence-intern-berlin-443433"
-  },
-  {
-   "id": "sy-4e37b54c9acea16c48d9",
-   "tags": [],
-   "title": "Head of People Operations & Learning (all genders) - Sunday Natural",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Your role As Head of People Operations & Learning based in Berlin, you will be leading the team covering HR Business Partnering, Learning & Development and People Operations (incl. Payroll) and serve as a trusted anchor for leaders and employees. You bring a genuine feel for people, listen closely a",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sunday-natural/head-of-people-operations-learning-all-genders-berlin-335251",
-   "url": "https://www.arbeitnow.com/jobs/companies/sunday-natural/head-of-people-operations-learning-all-genders-berlin-335251"
-  },
-  {
-   "id": "sy-99c59c7a03fa31e3e83e",
-   "tags": [
-    "food",
-    "construction"
-   ],
-   "title": "(Junior) Research Scientist - food supplements (all genders) - Sunday Natural",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Your Mission At Sunday Natural, we bridge the gap between pure natural ingredients and modern nutritional science. As our (Junior) Research Scientist – Food Supplements , you will take ownership of our human nutrition studies from the initial spark of an idea to published findings and consumer-ready",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sunday-natural/junior-research-scientist-food-supplements-all-genders-berlin-196897",
-   "url": "https://www.arbeitnow.com/jobs/companies/sunday-natural/junior-research-scientist-food-supplements-all-genders-berlin-196897"
-  },
-  {
-   "id": "sy-ed252df255e6eee113fb",
-   "tags": [],
-   "title": "Partner Growth Manager - DACH + CEE - Monday.com",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "monday.com is the AI work platform powering the most ambitious teams. 250,000+ customers across departments use us to bring people, workflows, and AI agents together on one flexible platform where AI doesn't just assist, it executes. We move fast, build things that matter, and foster an ownership-dr",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mondaycom/partner-growth-manager-dach-cee-munich-69121",
-   "url": "https://www.arbeitnow.com/jobs/companies/mondaycom/partner-growth-manager-dach-cee-munich-69121"
-  },
-  {
-   "id": "sy-1cfaddc747d789aa3b67",
-   "tags": [],
-   "title": "Partner Sales Executive - DACH - Monday.com",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "monday.com is the AI work platform powering the most ambitious teams. 250,000+ customers across departments use us to bring people, workflows, and AI agents together on one flexible platform where AI doesn't just assist, it executes. We move fast, build things that matter, and foster an ownership-dr",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mondaycom/partner-sales-executive-dach-munich-341425",
-   "url": "https://www.arbeitnow.com/jobs/companies/mondaycom/partner-sales-executive-dach-munich-341425"
-  },
-  {
-   "id": "sy-7cbede415f408fbfccdd",
-   "tags": [],
-   "title": "Senior Buchhalter (m/w/x) - Rotzinger Group",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Zur Verstärkung unseres Finanzbereichs suchen wir Dich als erfahrenen Senior Buchhalter (m/w/d) , der nicht nur fachlich sicher im Rechnungswesen ist, sondern auch mit einer ausgeprägten Hands-on-Mentalität aktiv im Tagesgeschäft mitarbeitet. Du übernimmst von Anfang an Verantwortung in der operativ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/rotzinger-group/senior-buchhalter-waiblingen-410450",
-   "url": "https://www.arbeitnow.com/jobs/companies/rotzinger-group/senior-buchhalter-waiblingen-410450"
-  },
-  {
-   "id": "sy-2b8069e89e160c43c7ef",
-   "tags": [],
-   "title": "Senior Digital Manufacturing Engineer (m/f/d) - TYTAN Technologies GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything we do, and we're looking for people who",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-digital-manufacturing-engineer-munich-33493",
-   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-digital-manufacturing-engineer-munich-33493"
-  },
-  {
-   "id": "sy-1a4dd1614809f46650b4",
-   "tags": [],
-   "title": "Senior Field Support Manager - (m/f/d) - TYTAN Technologies GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything we do, and we're looking for people who",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-field-support-manager-munich-488610",
-   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-field-support-manager-munich-488610"
-  },
-  {
-   "id": "sy-ceb2785c4a848961c5a7",
-   "tags": [],
-   "title": "Senior Seeker Systems Engineer (EO/IR & Radar) (f/m/d) - TYTAN Technologies GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything we do, and we're looking for people who",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-seeker-systems-engineer-eo-ir-radar-munich-106718",
-   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-seeker-systems-engineer-eo-ir-radar-munich-106718"
-  },
-  {
-   "id": "sy-43870c17518d0e050272",
-   "tags": [
-    "medical"
-   ],
-   "title": "Architect SAP S/4HANA Integration (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/architect-sap-s-4hana-integration-heidelberg-7719",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/architect-sap-s-4hana-integration-heidelberg-7719"
-  },
-  {
-   "id": "sy-cf8ee8e7f24b306aecee",
-   "tags": [],
-   "title": "Enterprise Account Executive (DACH & European Markets) - Staffbase",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><h3><strong>About Staffbase</strong></h3> <p>We inspire people to achieve great things together. Our mission is to help organizations unlock the power of inspirational communication with the first <strong>AI-native Employee Experience Platform</strong>. Our<strong> industr",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/staffbase/enterprise-account-executive-dach-european-markets-berlin-chemnitz-sachsen-dresden-sachsen-koln-nordrhein-westfalen-munchen-bayern-96498",
-   "url": "https://www.arbeitnow.com/jobs/companies/staffbase/enterprise-account-executive-dach-european-markets-berlin-chemnitz-sachsen-dresden-sachsen-koln-nordrhein-westfalen-munchen-bayern-96498"
-  },
-  {
-   "id": "sy-513976e392fb22228631",
-   "tags": [],
-   "title": "Large Enterprise Account Executive - Staffbase",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><h3><strong>About Staffbase</strong></h3> <p>We inspire people to achieve great things together. Our mission is to help organizations unlock the power of inspirational communication with the first <strong>AI-native Employee Experience Platform</strong>. Our<strong> industr",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/staffbase/large-enterprise-account-executive-berlin-chemnitz-sachsen-dresden-sachsen-koln-nordrhein-westfalen-munchen-bayern-278209",
-   "url": "https://www.arbeitnow.com/jobs/companies/staffbase/large-enterprise-account-executive-berlin-chemnitz-sachsen-dresden-sachsen-koln-nordrhein-westfalen-munchen-bayern-278209"
-  },
-  {
-   "id": "sy-a7dbd42b3551c2f148f5",
-   "tags": [],
-   "title": "Staff Product Designer - Employee AI - Staffbase",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><h3><strong>About Staffbase</strong></h3> <p>We inspire people to achieve great things together. Our mission is to help organizations unlock the power of inspirational communication with the first <strong>AI-native Employee Experience Platform</strong>. Our<strong> industr",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/staffbase/staff-product-designer-employee-ai-berlin-chemnitz-sachsen-dresden-sachsen-33173",
-   "url": "https://www.arbeitnow.com/jobs/companies/staffbase/staff-product-designer-employee-ai-berlin-chemnitz-sachsen-dresden-sachsen-33173"
-  },
-  {
-   "id": "sy-4bfd71b49f7128669c1f",
-   "tags": [],
-   "title": "Manager, Solutions Architecture - FSI Solution Architect Manager - NVIDIA",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-16",
-   "deadline": "",
-   "summary": "NVIDIA supports financial institutions by providing AI-driven solutions across investment processes, payments, portfolio management, and other activities. Using advanced AI technology, NVIDIA enables financial firms to strategically leverage the power of computing in their daily business, decision-m",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-manager-solutions-architecture-fsi-solution-architect-manager-nvidia-1139053",
-   "url": "https://remoteok.com/remote-jobs/remote-manager-solutions-architecture-fsi-solution-architect-manager-nvidia-1139053"
-  },
-  {
-   "id": "sy-17120c1c4b951c1aa95e",
-   "tags": [
-    "it"
-   ],
-   "title": "IT-Systemelektroniker (m/w/d) - think about IT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Die thinkGROUP ist eine erfolgreiche Systemhausgruppe, die ständig nach Innovation strebt und großen Wert auf die kontinuierliche Optimierung unserer internen Prozesse legt. Die Nutzung modernster Technologien ist kein Selbstzweck, sondern die Ausprägung unseres Innovationsgeistes und gelebter Kunde",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/it-systemelektroniker-bochum-423731",
-   "url": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/it-systemelektroniker-bochum-423731"
-  },
-  {
-   "id": "sy-d5b37a7a2e615f7a9e55",
-   "tags": [
-    "food"
-   ],
-   "title": "Sachbearbeiter (m/w/d) Lieferantenmanagement China & Qualitätsmanagement - Frank Hoffmann Konserven GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Für unser Büro in Köln suchen wir einen Mitarbeiter (m/w/d) für die Bereiche Lieferantenmanagement China und Qualitätsmanagement . Wir sind ein mittelständisches Unternehmen mit über 50-jähriger Firmengeschichte im Lebensmittelimport mit den Schwerpunkten LEH, Food Service und Industrie. Als Familie",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/frank-hoffmann-konserven-gmbh/sachbearbeiter-lieferantenmanagement-china-qualitatsmanagement-cologne-185765",
-   "url": "https://www.arbeitnow.com/jobs/companies/frank-hoffmann-konserven-gmbh/sachbearbeiter-lieferantenmanagement-china-qualitatsmanagement-cologne-185765"
-  },
-  {
-   "id": "sy-73c49a5a981f690e4f8b",
-   "tags": [],
-   "title": "EHS-Ingenieur (m/w/d) – Schwerpunkt Tiefbau / Infrastruktur - Environeering Group GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Gestalten Sie die Zukunft nachhaltiger Umwelt- und Infrastrukturprojekte Die AQUASOIL INGENIEURE & GEOLOGEN GmbH wurde im Jahr 2001 von erfahrenen Ingenieuren gegründet. Seitdem unterstützen wir öffentliche und private Auftraggeber mit fundierter Fachkompetenz bei der Planung und Realisierung anspru",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/environeering-group-gmbh/ehs-ingenieur-schwerpunkt-tiefbau-infrastruktur-tiefenbach-37997",
-   "url": "https://www.arbeitnow.com/jobs/companies/environeering-group-gmbh/ehs-ingenieur-schwerpunkt-tiefbau-infrastruktur-tiefenbach-37997"
-  },
-  {
-   "id": "sy-5fc619f40da31255f398",
-   "tags": [
-    "it"
-   ],
-   "title": "IT-Administrator (m/w/d) - Bovensiepen Automobile GmbH + Co. KG",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Über Bovensiepen Automobile Was Burkard Bovensiepen 1965 in Kaufbeuren begründete, ist heute ein international anerkanntes Familienunternehmen: Die Bovensiepen Group, geführt von seinen Söhnen Andreas und Florian Bovensiepen, steht für automobilen Anspruch und handwerkliche Exzellenz. „Born and Made",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bovensiepen-automobile-gmbh-co-kg/it-administrator-buchloe-205693",
-   "url": "https://www.arbeitnow.com/jobs/companies/bovensiepen-automobile-gmbh-co-kg/it-administrator-buchloe-205693"
-  },
-  {
-   "id": "sy-58768b50ad99835d1619",
-   "tags": [],
-   "title": "CRM & Subscription Manager*in (m/w/d) - Hunderunde",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Wir sind Fabio und Luis, die Gründer von Hunderunde. Wir haben Hunderunde gestartet, weil wir überzeugt sind: Hunde verdienen natürliche Ernährung, die wirklich hilft. Unsere pflanzenbasierten Toppings unterstützen Verdauung, Haut & Fell und das allgemeine Wohlbefinden von Hunden, tierärztlich miten",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hunderunde/crm-subscription-managerin-cologne-239080",
-   "url": "https://www.arbeitnow.com/jobs/companies/hunderunde/crm-subscription-managerin-cologne-239080"
-  },
-  {
-   "id": "sy-039c75969dc23ec61e4e",
-   "tags": [],
-   "title": "Creative Strategist (m/w/d) - Hunderunde",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Vollzeit · Köln, hybrid · ab sofort Hunderunde ist eine Gesundheitsmarke für Hunde aus Köln. Wir machen pflanzliche Futtertoppings, veganes Alleinfutter und Snacks für konkrete Probleme wie Verdauung, Fell, Gelenke oder Zähne. Tierärztlich mitentwickelt, ehrliche Rezepturen, keine Versprechen ohne S",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hunderunde/creative-strategist-cologne-215250",
-   "url": "https://www.arbeitnow.com/jobs/companies/hunderunde/creative-strategist-cologne-215250"
-  },
-  {
-   "id": "sy-ba546fbd63117ca5eadb",
-   "tags": [
-    "it"
-   ],
-   "title": "📈 Senior Sales Excellence Manager (m|w|d) | Enablement & Coaching - ANGEHEUERT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Du brennst für Vertrieb, denkst strategisch & agierst operativ? Dann bau als erste:r Senior Sales Enablement Manager (m|w|d) die Strukturen für das wachsende Go-to-Market-Team auf. Der Arbeitgeber ist ein aufstrebendes SaaS ScaleUp, das die Parkinfrastruktur mit smarter Kennzeichenerkennung, cloudba",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-excellence-manager-mwd-enablement-coaching-garching-bei-munchen-147335",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-excellence-manager-mwd-enablement-coaching-garching-bei-munchen-147335"
-  },
-  {
-   "id": "sy-ae9f24731f27d5fdb41c",
-   "tags": [
-    "it"
-   ],
-   "title": "📈 Senior Sales Excellence Manager (m|w|d) 🧩 Enablement & Coaching - ANGEHEUERT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Du brennst für Vertrieb, denkst strategisch & agierst operativ? Dann bau als erste:r Senior Sales Enablement Manager (m|w|d) die Strukturen für das wachsende Go-to-Market-Team auf. Der Arbeitgeber ist ein aufstrebendes SaaS ScaleUp, das die Parkinfrastruktur mit smarter Kennzeichenerkennung, cloudba",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-excellence-manager-mwd-enablement-coaching-munchen-335205",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-excellence-manager-mwd-enablement-coaching-munchen-335205"
-  },
-  {
-   "id": "sy-adb277b9ec980d608663",
-   "tags": [
-    "it"
-   ],
-   "title": "📈 Senior Sales Excellence Manager (m|w|d) 🧩 Enablement & Coaching - ANGEHEUERT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Du brennst für Vertrieb, denkst strategisch & agierst operativ? Dann bau als erste:r Senior Sales Enablement Manager (m|w|d) die Strukturen für das wachsende Go-to-Market-Team auf. Der Arbeitgeber ist ein aufstrebendes SaaS ScaleUp, das die Parkinfrastruktur mit smarter Kennzeichenerkennung, cloudba",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-excellence-manager-mwd-enablement-coaching-unterhaching-345176",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-excellence-manager-mwd-enablement-coaching-unterhaching-345176"
-  },
-  {
-   "id": "sy-a299eb3bcf1b2d493234",
-   "tags": [
-    "it"
-   ],
-   "title": "📈 Senior Sales Enablement & Training Manager (m|w|d) 💪 B2B SaaS - ANGEHEUERT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Du brennst für Vertrieb, denkst strategisch & agierst operativ? Dann bau als erste:r Senior Sales Enablement Manager (m|w|d) die Strukturen für das wachsende Go-to-Market-Team auf. Der Arbeitgeber ist ein aufstrebendes SaaS ScaleUp, das die Parkinfrastruktur mit smarter Kennzeichenerkennung, cloudba",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-enablement-training-manager-mwd-b2b-saas-munchen-216341",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-enablement-training-manager-mwd-b2b-saas-munchen-216341"
-  },
-  {
-   "id": "sy-e3b94ad8462881e23ef9",
-   "tags": [
-    "it"
-   ],
-   "title": "📈 Senior Sales Enablement & Training Manager (m|w|d) 💪 B2B SaaS - ANGEHEUERT GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Du brennst für Vertrieb, denkst strategisch & agierst operativ? Dann bau als erste:r Senior Sales Enablement Manager (m|w|d) die Strukturen für das wachsende Go-to-Market-Team auf. Der Arbeitgeber ist ein aufstrebendes SaaS ScaleUp, das die Parkinfrastruktur mit smarter Kennzeichenerkennung, cloudba",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-enablement-training-manager-mwd-b2b-saas-rosenheim-271258",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-enablement-training-manager-mwd-b2b-saas-rosenheim-271258"
   }
  ]
 }
