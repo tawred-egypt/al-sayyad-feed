@@ -1,7 +1,563 @@
 {
- "generatedAt": "2026-12-22T09:51:37.337Z",
+ "generatedAt": "2026-12-22T10:49:56.624Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-3b21a5f3732fc4a3f091",
+   "tags": [],
+   "title": "Account Manager, Life Sciences - Domino Data Lab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Who we are At Domino, we build solutions that help the largest, highly regulated organizations adopt AI to accelerate mission-critical use cases. Our platform integrates a streamlined model and app development environment, advanced model, agent, and app hosting capabilities, and novel governance cap",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170350-account-manager-life-sciences-3",
+   "url": "https://jobicy.com/jobs/170350-account-manager-life-sciences-3"
+  },
+  {
+   "id": "sy-67400ada7216373eaa2b",
+   "tags": [
+    "textiles"
+   ],
+   "title": "Channel Sales Director, Farm & Fleet - BRUNT Workwear",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "We’re leading the way in redefining the workwear category. Our mission is to engineer better boots and apparel for our country’s tradesmen and women by working directly with real workers to learn what they actually need to execute their jobs. The BRUNT team is not only devoted to improving on the ol",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170351-channel-sales-director-farm-fleet",
+   "url": "https://jobicy.com/jobs/170351-channel-sales-director-farm-fleet"
+  },
+  {
+   "id": "sy-f1a911761b5a36a832d3",
+   "tags": [
+    "construction"
+   ],
+   "title": "Client Services Representative - Spark Advisors",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About Spark Advisors We're building healthcare tech for a system that desperately needs it. Each year, millions of Americans deal with confusing changes to their Medicare plans that impact their prescriptions, access to care, and pocketbooks. These aren’t just inconveniences – they are potentially l",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170352-client-services-representative",
+   "url": "https://jobicy.com/jobs/170352-client-services-representative"
+  },
+  {
+   "id": "sy-b5ed9d9bfb5961c5b182",
+   "tags": [],
+   "title": "Enterprise Account Executive - Valerie Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About the Company Valerie Health is the AI front office for independent provider groups. We are reimagining how independent practices operate by using AI to modernize patient/provider communication, enhance care, and drive industry-changing operational efficiencies. Why join us now? Team: We are led",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170353-enterprise-account-executive-58",
+   "url": "https://jobicy.com/jobs/170353-enterprise-account-executive-58"
+  },
+  {
+   "id": "sy-7304014b37d603375a5e",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "Application Integration Engineer 1 - Torc Robotics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "At Torc, we have always believed that autonomous vehicle technology will transform how we travel, move freight, and do business.A leader in autonomous driving since 2007, Torc has spent over a decade commercializing our solutions with experienced partners. Now a part of the Daimler family, we are fo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170358-application-integration-engineer-1",
+   "url": "https://jobicy.com/jobs/170358-application-integration-engineer-1"
+  },
+  {
+   "id": "sy-0a81a73c71e63bb34c9c",
+   "tags": [],
+   "title": "AI Solutions Engineer, Public Sector - Domino Data Lab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Who we are At Domino, we build solutions that help the largest, highly regulated organizations adopt AI to accelerate mission-critical use cases. Our platform integrates a streamlined model and app development environment, advanced model, agent, and app hosting capabilities, and novel governance cap",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170359-ai-solutions-engineer-public-sector-2",
+   "url": "https://jobicy.com/jobs/170359-ai-solutions-engineer-public-sector-2"
+  },
+  {
+   "id": "sy-9aaf772d11b04aa6bbc5",
+   "tags": [
+    "textiles"
+   ],
+   "title": "Channel Sales Director, Independents - BRUNT Workwear",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "We’re leading the way in redefining the workwear category. Our mission is to engineer better boots and apparel for our country’s tradesmen and women by working directly with real workers to learn what they actually need to execute their jobs. The BRUNT team is not only devoted to improving on the ol",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170360-channel-sales-director-independents",
+   "url": "https://jobicy.com/jobs/170360-channel-sales-director-independents"
+  },
+  {
+   "id": "sy-bcd18a51e295c74ae8e6",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Director, Software Engineering - Spark Advisors",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About Spark Advisors We're building healthcare tech for a system that desperately needs it. Each year, millions of Americans deal with confusing changes to their Medicare plans that impact their prescriptions, access to care, and pocketbooks. These aren’t just inconveniences – they are potentially l",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170361-director-software-engineering-2",
+   "url": "https://jobicy.com/jobs/170361-director-software-engineering-2"
+  },
+  {
+   "id": "sy-9437496a37881925ecaf",
+   "tags": [
+    "construction"
+   ],
+   "title": "Head of Technical Program Management - Motional",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About Motional: Motional is making driverless vehicles a safe, reliable, and accessible reality. Our team is driven by something more. What we’re building is bigger than just advanced technology. We are transforming how people move, working to eliminate accidents, and giving people their time back. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170362-head-of-technical-program-management",
+   "url": "https://jobicy.com/jobs/170362-head-of-technical-program-management"
+  },
+  {
+   "id": "sy-385a53a71d04246b076b",
+   "tags": [
+    "construction"
+   ],
+   "title": "Account Executive - OGC (South Florida) - Built Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Built's Mission: Connect and simplify doing business in real estate. Built is the AI-powered platform transforming the way real estate is financed, developed, and managed. Purpose-built for real estate and construction, Built began by fixing construction draw management for lenders and has grown int",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170363-account-executive-ogc-south-florida",
+   "url": "https://jobicy.com/jobs/170363-account-executive-ogc-south-florida"
+  },
+  {
+   "id": "sy-28ade7d811a0cac23171",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Territory Sales Representative - Roofr",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "At Roofr, we’re obsessed with our customers. We constantly gather feedback to shape, prioritize, and launch the products they truly need. That’s what makes Roofr’s CRM special. We started by building essential sales tools like aerial roof measurements and digital sales proposals. But when our custom",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170364-senior-territory-sales-representative",
+   "url": "https://jobicy.com/jobs/170364-senior-territory-sales-representative"
+  },
+  {
+   "id": "sy-98988f49932fa5677880",
+   "tags": [],
+   "title": "Behavioral Safety Manager - Torc Robotics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Meet the Team: This role is responsible for driving the execution framework that enables the safe, scalable deployment of autonomous capabilities across multiple platforms and operational domains. As autonomy systems increase in complexity, this position ensures that safety, systems engineering, val",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170365-behavioral-safety-manager",
+   "url": "https://jobicy.com/jobs/170365-behavioral-safety-manager"
+  },
+  {
+   "id": "sy-96cfb83ade69d59afd2b",
+   "tags": [],
+   "title": "Senior Director, Solutions Engineering - Domino Data Lab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Who we are At Domino, we build solutions that help the largest, highly regulated organizations adopt AI to accelerate mission-critical use cases. Our platform integrates a streamlined model and app development environment, advanced model, agent, and app hosting capabilities, and novel governance cap",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170366-senior-director-solutions-engineering-3",
+   "url": "https://jobicy.com/jobs/170366-senior-director-solutions-engineering-3"
+  },
+  {
+   "id": "sy-c4cfb937850e4f92656d",
+   "tags": [
+    "textiles"
+   ],
+   "title": "Channel Sales Director, Regional/Specialty Work - BRUNT Workwear",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "We’re leading the way in redefining the workwear category. Our mission is to engineer better boots and apparel for our country’s tradesmen and women by working directly with real workers to learn what they actually need to execute their jobs. The BRUNT team is not only devoted to improving on the ol",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170367-channel-sales-director-regional-specialty-work",
+   "url": "https://jobicy.com/jobs/170367-channel-sales-director-regional-specialty-work"
+  },
+  {
+   "id": "sy-b161cc17cadf624fd8be",
+   "tags": [
+    "construction"
+   ],
+   "title": "Manager / Sr. Manager, Technical Operations - Spark Advisors",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About Spark Advisors We're building healthcare tech for a system that desperately needs it. Each year, millions of Americans deal with confusing changes to their Medicare plans that impact their prescriptions, access to care, and pocketbooks. These aren’t just inconveniences – they are potentially l",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170368-manager-sr-manager-technical-operations",
+   "url": "https://jobicy.com/jobs/170368-manager-sr-manager-technical-operations"
+  },
+  {
+   "id": "sy-9b55a1ec4aff1780316c",
+   "tags": [
+    "machinery",
+    "construction",
+    "logistics"
+   ],
+   "title": "Principal Engineer, Autonomy Systems Engineering, ODD Definition & Risk - Motional",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Motional is a leading autonomous driving company on a mission to make driverless vehicles a safe, reliable, and accessible reality. Backed by Hyundai Motor Group, Motional is at the forefront of the physical AI revolution. Motional isn't just building first-of-its-kind technology; we are transformin",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170369-principal-engineer-autonomy-systems-engineering-odd-definition-risk",
+   "url": "https://jobicy.com/jobs/170369-principal-engineer-autonomy-systems-engineering-odd-definition-risk"
+  },
+  {
+   "id": "sy-38f25e8d1473fc1bc99c",
+   "tags": [
+    "construction"
+   ],
+   "title": "Director, Sales Engineering - Built Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Built's Mission: Connect and simplify doing business in real estate. Built is the AI-powered platform transforming the way real estate is financed, developed, and managed. Purpose-built for real estate and construction, Built began by fixing construction draw management for lenders and has grown int",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170370-director-sales-engineering-4",
+   "url": "https://jobicy.com/jobs/170370-director-sales-engineering-4"
+  },
+  {
+   "id": "sy-2ad179ac63a18f165075",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "Data Annotator I (Fixed Term) - Torc Robotics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About the Company At Torc, we have always believed that autonomous vehicle technology will transform how we travel, move freight, and do business.A leader in autonomous driving since 2007, Torc has spent over a decade commercializing our solutions with experienced partners. Now a part of the Daimler",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170371-data-annotator-i-fixed-term",
+   "url": "https://jobicy.com/jobs/170371-data-annotator-i-fixed-term"
+  },
+  {
+   "id": "sy-ad96916308248c6f48c5",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Software Engineer, Identity and Authorization - Domino Data Lab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Who we are At Domino, we build solutions that help the largest, highly regulated organizations adopt AI to accelerate mission-critical use cases. Our platform integrates a streamlined model and app development environment, advanced model, agent, and app hosting capabilities, and novel governance cap",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170372-staff-software-engineer-identity-and-authorization-2",
+   "url": "https://jobicy.com/jobs/170372-staff-software-engineer-identity-and-authorization-2"
+  },
+  {
+   "id": "sy-deff42da49011967532b",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Staff Software Engineer - Spark Advisors",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About Spark Advisors We're building healthcare tech for a system that desperately needs it. Each year, millions of Americans deal with confusing changes to their Medicare plans that impact their prescriptions, access to care, and pocketbooks. These aren’t just inconveniences – they are potentially l",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170373-staff-software-engineer-23",
+   "url": "https://jobicy.com/jobs/170373-staff-software-engineer-23"
+  },
+  {
+   "id": "sy-edc7548b074f242b4d91",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Principal Engineer Motion Planning - Motional",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Motional is seeking a technical expert for its Planning team to define motion planning and control systems for secure, effective, and comfortable fleet operation in complex environments. This role requires expertise in cutting-edge research, advanced algorithm development, and robust software buildi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170374-principal-engineer-motion-planning",
+   "url": "https://jobicy.com/jobs/170374-principal-engineer-motion-planning"
+  },
+  {
+   "id": "sy-3ddb4475f236b8bfe102",
+   "tags": [
+    "it"
+   ],
+   "title": "Engineer II - Systems and Software Quality - Torc Robotics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Meet the team: The Engineering Quality team plays a critical role in Torc’s product development lifecycle (PDLC) by helping ensure that systems and software are developed in accordance with defined quality processes, engineering standards, and applicable safety and regulatory expectations. The team ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170375-engineer-ii-systems-and-software-quality",
+   "url": "https://jobicy.com/jobs/170375-engineer-ii-systems-and-software-quality"
+  },
+  {
+   "id": "sy-fbc3b38fc44c3b997d40",
+   "tags": [],
+   "title": "Technical Program Manager - Domino Data Lab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Who we are At Domino, we build solutions that help the largest, highly regulated organizations adopt AI to accelerate mission-critical use cases. Our platform integrates a streamlined model and app development environment, advanced model, agent, and app hosting capabilities, and novel governance cap",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170376-technical-program-manager-9",
+   "url": "https://jobicy.com/jobs/170376-technical-program-manager-9"
+  },
+  {
+   "id": "sy-3d8f26efa8d55a45af12",
+   "tags": [
+    "machinery",
+    "construction"
+   ],
+   "title": "Principal Engineer Team Lead, Simulation Infrastructure - Motional",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Mission Summary: Motional is at the forefront of the driverless revolution. An autonomous driving company backed by Hyundai Motor Group, we are making autonomous vehicles a safe, reliable, and accessible reality. We are seeking a Principal Engineer Team Lead to join and lead our Simulation Infrastru",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170377-principal-engineer-team-lead-simulation-infrastructure",
+   "url": "https://jobicy.com/jobs/170377-principal-engineer-team-lead-simulation-infrastructure"
+  },
+  {
+   "id": "sy-21de110bee4db0312a82",
+   "tags": [
+    "machinery",
+    "logistics",
+    "it"
+   ],
+   "title": "Engineering Manager, Machine Learning – LiDAR Perception - Torc Robotics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About the Company At Torc, we have always believed that autonomous vehicle technology will transform how we travel, move freight, and do business. A leader in autonomous driving since 2007, Torc has spent over a decade commercializing our solutions with experienced partners. Now a part of the Daimle",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170378-engineering-manager-machine-learning-lidar-perception",
+   "url": "https://jobicy.com/jobs/170378-engineering-manager-machine-learning-lidar-perception"
+  },
+  {
+   "id": "sy-85f33114f92f02f34d91",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Principal Machine Learning Engineer, Data Mining - Motional",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Mission Summary: At Motional, we're transforming how autonomous vehicles discover critical intelligence hidden within petabytes of multimodal sensor data. Our next-generation autonomous driving stack depends on finding the rare edge cases, long-tail scenarios, and model errors that matter most. Omni",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170379-principal-machine-learning-engineer-data-mining",
+   "url": "https://jobicy.com/jobs/170379-principal-machine-learning-engineer-data-mining"
+  },
+  {
+   "id": "sy-1203fe568dc276b75657",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Technical Program Manager - Astronomer",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Astronomer empowers data teams to bring mission-critical software, analytics, and AI to life and is the company behind Astro, the industry-leading unified DataOps platform powered by Apache Airflow®. Astro accelerates building reliable data products that unlock insights, unleash AI value, and power ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170380-senior-technical-program-manager-2",
+   "url": "https://jobicy.com/jobs/170380-senior-technical-program-manager-2"
+  },
+  {
+   "id": "sy-2a5243ba578ecad25e06",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Senior Machine Learning Engineer, Pricing & Customization - Hopper",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About the Role As a Senior Machine Learning Engineer, you will own the models that decide how Hopper prices and surfaces travel inventory, tackling data and engineering challenges to improve product discoverability, optimize pricing accuracy and refine how we surface relevant content. You will be th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170381-senior-machine-learning-engineer-pricing-customization",
+   "url": "https://jobicy.com/jobs/170381-senior-machine-learning-engineer-pricing-customization"
+  },
+  {
+   "id": "sy-4dd6fd5c226c11088b74",
+   "tags": [
+    "construction"
+   ],
+   "title": "Solutions Engineer (ANZ) - infisical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, database credentials, cer",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170383-solutions-engineer-anz",
+   "url": "https://jobicy.com/jobs/170383-solutions-engineer-anz"
+  },
+  {
+   "id": "sy-805a8ebd8d8308df7680",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Security Solutions Engineer - Maze",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Summary of the Role Maze is building AI-native vulnerability management. Our agents investigate each finding the way a senior security engineer would, and give security teams a short, validated list of what's actually exploitable. We sell two products: Maze Cloud, for vulnerabilities across cloud in",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170385-security-solutions-engineer-3",
+   "url": "https://jobicy.com/jobs/170385-security-solutions-engineer-3"
+  },
+  {
+   "id": "sy-dda41852344409792374",
+   "tags": [
+    "construction"
+   ],
+   "title": "Solutions Engineer (DACH) - infisical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, database credentials, cer",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170386-solutions-engineer-dach",
+   "url": "https://jobicy.com/jobs/170386-solutions-engineer-dach"
+  },
+  {
+   "id": "sy-172fd3a14149fa7b1c3a",
+   "tags": [],
+   "title": "Binance Accelerator Program - Research Data Analyst - Binance",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170387-binance-accelerator-program-research-data-analyst",
+   "url": "https://jobicy.com/jobs/170387-binance-accelerator-program-research-data-analyst"
+  },
+  {
+   "id": "sy-771c803b36708274a534",
+   "tags": [
+    "it"
+   ],
+   "title": "Enterprise Account Executive, Sweden - Horizon3.ai",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organisations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170394-enterprise-account-executive-sweden",
+   "url": "https://jobicy.com/jobs/170394-enterprise-account-executive-sweden"
+  },
+  {
+   "id": "sy-6f0f15404755276183f6",
+   "tags": [],
+   "title": "Sales Business Analyst - Cision",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "At Cision, we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you'll thrive in an environment that champions curiosity, collaboration, and innovation, all",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170396-sales-business-analyst-2",
+   "url": "https://jobicy.com/jobs/170396-sales-business-analyst-2"
+  },
+  {
+   "id": "sy-a56d803fbef15381b326",
+   "tags": [
+    "it"
+   ],
+   "title": "Sales Development Representative, META - Horizon3.ai",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Get to Know Us Horizon3 is a fast-growing cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pente",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/170397-sales-development-representative-meta",
+   "url": "https://jobicy.com/jobs/170397-sales-development-representative-meta"
+  },
   {
    "id": "sy-3509c1bc41445a4f5f4c",
    "tags": [
@@ -29817,555 +30373,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/169593-associate-quality-analyst-generative-ai-data-quality",
    "url": "https://jobicy.com/jobs/169593-associate-quality-analyst-generative-ai-data-quality"
-  },
-  {
-   "id": "sy-44a72749cd5c46c486e8",
-   "tags": [
-    "machinery",
-    "it"
-   ],
-   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote - Grafana Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169594-staff-machine-learning-engineer-ai-models-grafana-ai-ml-uk-remote",
-   "url": "https://jobicy.com/jobs/169594-staff-machine-learning-engineer-ai-models-grafana-ai-ml-uk-remote"
-  },
-  {
-   "id": "sy-0b7f0c6bec531cc56b1e",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Bellatrix: English > Portuguese (BR) Lyric Translation Reviewer - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "About the Role: We are seeking bilingual language specialists to evaluate machine-translated song lyrics. The focus is on assessing the quality and accuracy of translations from English to Portuguese (BR). Project Details: Job Title: Lyric Translation Reviewer Pay Rate: $4/hrs. Location: Remote (Bra",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169595-bellatrix-english-portuguese-br-lyric-translation-reviewer",
-   "url": "https://jobicy.com/jobs/169595-bellatrix-english-portuguese-br-lyric-translation-reviewer"
-  },
-  {
-   "id": "sy-dbd4c73e796feeeedf11",
-   "tags": [
-    "it"
-   ],
-   "title": "Strategic Channel Manager | Asia Coverage | Singapore Based - Grafana Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169596-strategic-channel-manager-asia-coverage-singapore-based",
-   "url": "https://jobicy.com/jobs/169596-strategic-channel-manager-asia-coverage-singapore-based"
-  },
-  {
-   "id": "sy-40993c9682ceeba1bf99",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior Manager, Customer Expansion - Dandy",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach globall",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169597-senior-manager-customer-expansion-2",
-   "url": "https://jobicy.com/jobs/169597-senior-manager-customer-expansion-2"
-  },
-  {
-   "id": "sy-af408f73d669bf390e03",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Bellatrix: Korean > Spanish (MX) Lyric Translation Reviewer - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "About the Role: We are seeking bilingual language specialists to evaluate machine-translated song lyrics. The focus is on assessing the quality and accuracy of translations from Korean to Spanish (MX). Project Details: Job Title: Lyric Translation Reviewer Pay Rate: $7/hrs. Location: Remote (Argenti",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169598-bellatrix-korean-spanish-mx-lyric-translation-reviewer",
-   "url": "https://jobicy.com/jobs/169598-bellatrix-korean-spanish-mx-lyric-translation-reviewer"
-  },
-  {
-   "id": "sy-0f45b763d08b90026a9e",
-   "tags": [
-    "construction"
-   ],
-   "title": "Principal DevOps Engineer - Cision",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "At Cision, we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you'll thrive in an environment that champions curiosity, collaboration, and innovation, all",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169601-principal-devops-engineer-3",
-   "url": "https://jobicy.com/jobs/169601-principal-devops-engineer-3"
-  },
-  {
-   "id": "sy-bb281c799725dfa24ba1",
-   "tags": [
-    "it"
-   ],
-   "title": "GTM AI Systems, Revenue Ops - TRM Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169602-gtm-ai-systems-revenue-ops",
-   "url": "https://jobicy.com/jobs/169602-gtm-ai-systems-revenue-ops"
-  },
-  {
-   "id": "sy-8f6df5be1b0c94c51126",
-   "tags": [
-    "it"
-   ],
-   "title": "Web Automation Test Engineer - Caylent",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169603-web-automation-test-engineer-3",
-   "url": "https://jobicy.com/jobs/169603-web-automation-test-engineer-3"
-  },
-  {
-   "id": "sy-9db783ae77f40c7cda0b",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Bellatrix: Spanish > Portuguese (BR) Lyric Translation Reviewer - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "About the Role: We are seeking bilingual language specialists to evaluate machine-translated song lyrics. The focus is on assessing the quality and accuracy of translations from Spanish to Portuguese (BR). Project Details: Job Title: Lyric Translation Reviewer Pay Rate: $4/hrs. Location: Remote (Bra",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169604-bellatrix-spanish-portuguese-br-lyric-translation-reviewer",
-   "url": "https://jobicy.com/jobs/169604-bellatrix-spanish-portuguese-br-lyric-translation-reviewer"
-  },
-  {
-   "id": "sy-ce2e6cd2ce4646bfcbc2",
-   "tags": [],
-   "title": "Technical Project Manager - Newsweek",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms. Headquartered in New York C",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169605-technical-project-manager-5",
-   "url": "https://jobicy.com/jobs/169605-technical-project-manager-5"
-  },
-  {
-   "id": "sy-edf6304151c9205dbe45",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Brazilian Subject Matter Expert in Sports - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computat",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169606-brazilian-subject-matter-expert-in-sports",
-   "url": "https://jobicy.com/jobs/169606-brazilian-subject-matter-expert-in-sports"
-  },
-  {
-   "id": "sy-ce90981ae9e759ec2c5d",
-   "tags": [
-    "it"
-   ],
-   "title": "Korean to Spanish (Mexico) Lyrics Evaluator/Annotator - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation services in translation, localization, and adaptation for over 2",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169607-korean-to-spanish-mexico-lyrics-evaluator-annotator",
-   "url": "https://jobicy.com/jobs/169607-korean-to-spanish-mexico-lyrics-evaluator-annotator"
-  },
-  {
-   "id": "sy-ec20759edade5eb8f35b",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Technical Recruiter, Data Center Infrastructure - Gimlet Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "About us Gimlet is building the first multi-silicon neocloud designed for fast, efficient AI inference. We combine large-scale compute infrastructure with an execution platform that partitions AI workloads and maps each stage to the hardware best suited to run it. We work with foundation labs, hyper",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169608-senior-technical-recruiter-data-center-infrastructure",
-   "url": "https://jobicy.com/jobs/169608-senior-technical-recruiter-data-center-infrastructure"
-  },
-  {
-   "id": "sy-83b2a3e4ca8eadd5abb2",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Staff Software Engineer, Provider - Headway.co",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone can access. We started by solving the biggest barrier to car",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169609-staff-software-engineer-provider",
-   "url": "https://jobicy.com/jobs/169609-staff-software-engineer-provider"
-  },
-  {
-   "id": "sy-7be4a34e747805621bf1",
-   "tags": [
-    "construction"
-   ],
-   "title": "Integrated Marketing Manager, Policy & Reputation (Contract) - GreenLight Workforce Solutions Inc",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "About the Team The OpenAI Brand & Reputation team builds positive perceptions of the company by making AI’s benefits and OpenAI’s contribution clear. Our work brings together positive-impact storytelling, community programs and visible company action to give people a reason to believe in what we’re ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169610-integrated-marketing-manager-policy-reputation-contract",
-   "url": "https://jobicy.com/jobs/169610-integrated-marketing-manager-policy-reputation-contract"
-  },
-  {
-   "id": "sy-6d7f1152e31d26254727",
-   "tags": [],
-   "title": "Freelance Architectural Designer - HUSH",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Who we are: We are a team of Proactive, Respectful, Communicative, Candid, Diverse, Equitable and Curious leaders seeking new team members who share our values. We are world-class experience designers, technologists, strategic thinkers and creators assembled to develop global design projects for adv",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169611-freelance-architectural-designer",
-   "url": "https://jobicy.com/jobs/169611-freelance-architectural-designer"
-  },
-  {
-   "id": "sy-2f0aa7065127fc6acdf7",
-   "tags": [
-    "machinery",
-    "construction"
-   ],
-   "title": "Senior Data Analyst, RevOps (GTM) - Keyfactor, Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "About Keyfactor Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world's largest enterprises and government agencies take control of the cryptographic identities that safeguard every digital inter",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169613-senior-data-analyst-revops-gtm",
-   "url": "https://jobicy.com/jobs/169613-senior-data-analyst-revops-gtm"
-  },
-  {
-   "id": "sy-9ca96db6e06e4babaa93",
-   "tags": [
-    "medical"
-   ],
-   "title": "Florida-Licensed Child & Adolescent Therapist (Virtual, School-Based, Part-Time) - Hazel Health",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Help students get the mental health care they deserve. At Hazel Health, we're transforming access to pediatric mental health care by partnering with schools to bring high-quality virtual therapy directly to students. We've also entered an exciting new chapter. Hazel Health recently joined forces wit",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169614-florida-licensed-child-adolescent-therapist-virtual-school-based-part-time",
-   "url": "https://jobicy.com/jobs/169614-florida-licensed-child-adolescent-therapist-virtual-school-based-part-time"
-  },
-  {
-   "id": "sy-9e596466eff50a3d81fe",
-   "tags": [
-    "construction"
-   ],
-   "title": "Director, Consumer Comms & Social Media - Headway.co",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone can access. We started by solving the biggest barrier to car",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169616-director-consumer-comms-social-media",
-   "url": "https://jobicy.com/jobs/169616-director-consumer-comms-social-media"
-  },
-  {
-   "id": "sy-9d1992d19b46f1e4824f",
-   "tags": [
-    "construction"
-   ],
-   "title": "Program Manager, Brand Programs (Contract) - GreenLight Workforce Solutions Inc",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "About the Team The OpenAI Brand & Reputation team builds positive perceptions of the company by making AI’s benefits and OpenAI’s contribution clear. Our work brings together positive-impact storytelling, community programs and visible company action to give people a reason to believe in what we’re ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169617-program-manager-brand-programs-contract",
-   "url": "https://jobicy.com/jobs/169617-program-manager-brand-programs-contract"
-  },
-  {
-   "id": "sy-856f32f3f814e9b49bdf",
-   "tags": [],
-   "title": "Freelance Art Director - HUSH",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Who we are: We are a team of Proactive, Respectful, Communicative, Candid, Diverse, Equitable and Curious leaders seeking new team members who share our values. We are world-class experience designers, technologists, strategic thinkers and creators assembled to develop global design projects for adv",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169618-freelance-art-director",
-   "url": "https://jobicy.com/jobs/169618-freelance-art-director"
-  },
-  {
-   "id": "sy-f03b7a79f52c7907fc63",
-   "tags": [
-    "it"
-   ],
-   "title": "Account Executive, Commercial ( West) - Samsara",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169619-account-executive-commercial-west-3",
-   "url": "https://jobicy.com/jobs/169619-account-executive-commercial-west-3"
-  },
-  {
-   "id": "sy-693fa97f4227030084ed",
-   "tags": [
-    "construction",
-    "logistics",
-    "it"
-   ],
-   "title": "Sr. Software Engineer - Felix Health",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "About Felix Founded in 2019, Felix is a digital healthcare company that puts the patient in control of their own health and well-being. We’re passionate about building technology and beautiful customer experiences to make healthcare more accessible (and more enjoyable) for all Canadians. Felix is Ca",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169620-sr-software-engineer-7",
-   "url": "https://jobicy.com/jobs/169620-sr-software-engineer-7"
-  },
-  {
-   "id": "sy-60d080de53322e7aa741",
-   "tags": [
-    "it"
-   ],
-   "title": "Account Executive, LATAM ( English and Portuguese/Spanish speaking) - EDB",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world.",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169621-account-executive-latam-english-and-portuguese-spanish-speaking",
-   "url": "https://jobicy.com/jobs/169621-account-executive-latam-english-and-portuguese-spanish-speaking"
-  },
-  {
-   "id": "sy-e8bccbe0c1e713d559e2",
-   "tags": [],
-   "title": "Bilingual Strategic Cuisines Inside Account Executive (Mandarin) - Toast",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "This is a fully remote bilingual Mandarin inside sales opportunity based out of a personal home office. Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. As a Stra",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169622-bilingual-strategic-cuisines-inside-account-executive-mandarin-3",
-   "url": "https://jobicy.com/jobs/169622-bilingual-strategic-cuisines-inside-account-executive-mandarin-3"
-  },
-  {
-   "id": "sy-b6bcb35a1ee37b322d42",
-   "tags": [
-    "plastics"
-   ],
-   "title": "Creator and Community Manager - Grove Collaborative",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Grove Collaborative is a sustainability-focused consumer products company creating household and personal care essentials that are effective, beautifully designed, and healthier for people and the planet. We are a certified B Corp, plastic-neutral, and on a mission to transform the CPG industry for ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169623-creator-and-community-manager",
-   "url": "https://jobicy.com/jobs/169623-creator-and-community-manager"
-  },
-  {
-   "id": "sy-6ea3d69401cf2ab980dc",
-   "tags": [
-    "construction"
-   ],
-   "title": "Client Success Operations Manager - Maven Clinic",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169624-client-success-operations-manager",
-   "url": "https://jobicy.com/jobs/169624-client-success-operations-manager"
-  },
-  {
-   "id": "sy-57f1343a0016f81bd4ef",
-   "tags": [],
-   "title": "Senior People Operations Specialist - Peerspace",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Peerspace invites people to find, share, and book the most magical spaces in the world. Since 2014, our community has been opening the door to thousands of spaces - from lofts and mansions to storefronts and studios - helping people to create one-of-a-kind experiences that would not be possible else",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169625-senior-people-operations-specialist-2",
-   "url": "https://jobicy.com/jobs/169625-senior-people-operations-specialist-2"
-  },
-  {
-   "id": "sy-242e8e4bf7257e1611f5",
-   "tags": [
-    "construction",
-    "logistics"
-   ],
-   "title": "Senior Manager, Growth Marketing - Felix Health",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "About Felix Founded in 2019, Felix is a digital healthcare company that puts the patient in control of their own health and wellbeing. We’re passionate about building technology and beautiful customer experiences to make healthcare more accessible (and more enjoyable) for all Canadians. Felix is Can",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169627-senior-manager-growth-marketing",
-   "url": "https://jobicy.com/jobs/169627-senior-manager-growth-marketing"
-  },
-  {
-   "id": "sy-193e16a0c3641ce0af6d",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior IT Infrastructure Architect - EDB",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world.",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169628-senior-it-infrastructure-architect",
-   "url": "https://jobicy.com/jobs/169628-senior-it-infrastructure-architect"
-  },
-  {
-   "id": "sy-50575dfef5b30f03e28d",
-   "tags": [],
-   "title": "Customer Care Tax Expert - Toast",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. The Care Tax Expert will be responsible for conversing directly with customers in all communication channels cont",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169629-customer-care-tax-expert-2",
-   "url": "https://jobicy.com/jobs/169629-customer-care-tax-expert-2"
-  },
-  {
-   "id": "sy-04f742dca53c188ae035",
-   "tags": [],
-   "title": "Senior Product Manager, Shopping - Babylist",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "What the Role Is Babylist guides nearly a million expectant parents every year through a major life change: adding a baby to their home. They need to make hundreds of decisions about the gear they will or won’t need and how it fits into their lives and Babylist is there each step of the way.&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169626-senior-product-manager-shopping-2",
-   "url": "https://jobicy.com/jobs/169626-senior-product-manager-shopping-2"
-  },
-  {
-   "id": "sy-e45ee44565311c4137fa",
-   "tags": [],
-   "title": "Senior Manager Customer Service & Process Excellence | B2C | KVP (m/w/d) - Saleshead Recruiting",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Region Rhein Main | 40 % Homeoffice | Unbefristete Festanstellung Was wäre, wenn Kundenbeschwerden nicht das Ende eines schlechten Prozesses wären, sondern der Anfang eines besseren? Wenn täglich Tausende Kunden mit einem Unternehmen in Kontakt treten, entsteht eine enorme Menge an Wissen. Über fehl",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/saleshead-recruiting/senior-manager-customer-service-process-excellence-b2c-kvp-montabaur-312447",
-   "url": "https://www.arbeitnow.com/jobs/companies/saleshead-recruiting/senior-manager-customer-service-process-excellence-b2c-kvp-montabaur-312447"
-  },
-  {
-   "id": "sy-ad36b2167215a4a3d733",
-   "tags": [],
-   "title": "Junior Produktmanager (m/w/d) - Klapp Cosmetics GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Über Klapp Cosmetics Erfolg hat viele Gesichter – Schönheit lebt von Individualität! Als traditionsreiches Unternehmen mit über 45 Jahren Expertise in hochqualitativen Schönheitsprodukten ist Klapp Cosmetics auf Expansionskurs und gehört zu den führenden Kosmetikinstitutsmarken. Ihre Aufgaben Eigens",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/klapp-cosmetics-gmbh/junior-produktmanager-hessisch-lichtenau-71689",
-   "url": "https://www.arbeitnow.com/jobs/companies/klapp-cosmetics-gmbh/junior-produktmanager-hessisch-lichtenau-71689"
-  },
-  {
-   "id": "sy-fd480ca03c16ff78ff26",
-   "tags": [],
-   "title": "AI Engineer (m/w/d) - Presales Unleashed GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Remote in Deutschland · 3 bis 5 Tage pro Woche · Start: so bald wie möglich Montagmorgen. Eine Solution Engineerin bei einem großen Softwarehaus öffnet unsere Plattform und sieht auf einen Blick, wo sie steht, welche Session sie buchen sollte und welches KI-Rollenspiel als Nächstes dran ist. Diese E",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-253487",
-   "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-253487"
   }
  ]
 }
