@@ -1,7 +1,82 @@
 {
- "generatedAt": "2026-12-22T21:38:45.805Z",
+ "generatedAt": "2026-12-22T22:41:38.851Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-8387411ff812261371a8",
+   "tags": [],
+   "title": "Principal Analyst, Actuarial Services - Reveleer",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Principal Analyst, Actuarial Services Remote Opportunity About Reveleer Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health plans and provider organizations navigating the complexity of value-based care. Trusted ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-principal-analyst-actuarial-services-reveleer-1139379",
+   "url": "https://remoteok.com/remote-jobs/remote-principal-analyst-actuarial-services-reveleer-1139379"
+  },
+  {
+   "id": "sy-820a25fc92cb8840a993",
+   "tags": [],
+   "title": "Pega Developer (Remote Opportunity) - Mind Computing",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Mind Computing is seeking a fulltime, 100% remote Pega Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience with Pega PRPC, Java development, business process management, and enterprise application integrations. The Pega Deve",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
+   "url": "https://remoteok.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380"
+  },
+  {
+   "id": "sy-2ecd8f066b2e99daf496",
+   "tags": [
+    "it"
+   ],
+   "title": "AWS Developer (Remote Opportunity) - Mind Computing",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Mind Computing is seeking a fulltime, 100% remote AWS Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have hands on experience designing, developing, and implementing scalable, secure, and high-performance cloud-based applications using Amazon We",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
+   "url": "https://remoteok.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381"
+  },
+  {
+   "id": "sy-c6e3faf20fbb63a2dc00",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "DevOps Engineer (Remote Opportunity) - Mind Computing",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Mind Computing is seeking a fulltime, 100% remote DevOps Engineer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will design, implement, and manage scalable, secure, and reliable cloud infrastructure within Amazon Web Services (AWS). This role will focus on in",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
+   "url": "https://remoteok.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382"
+  },
+  {
+   "id": "sy-fe058f16c70154482be6",
+   "tags": [],
+   "title": "Senior Business Operations Manager - all genders - ADBAKER",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "join the team Du hast gern zwei Schritte Vorsprung? Du siehst einen vollen Posteingang und weißt sofort, was wichtig ist, was dringend ist und was gar nicht erst beim CEO landen muss? Dann bist du bei uns genau richtig! Als Senior Business Operations Manager bist du die rechte Hand unseres CEO. Du d",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/adbaker/senior-business-operations-manager-all-genders-cologne-291098",
+   "url": "https://www.arbeitnow.com/jobs/companies/adbaker/senior-business-operations-manager-all-genders-cologne-291098"
+  },
   {
    "id": "sy-9c86a4efd4247c0af375",
    "tags": [
@@ -30269,82 +30344,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/162746-principal-key-accounts",
    "url": "https://jobicy.com/jobs/162746-principal-key-accounts"
-  },
-  {
-   "id": "sy-a0f2284479a632b7c091",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Regulatory Affairs Specialist - Alimentiv",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Responsible for the day-to-day activities and delivery of Global Regulatory Affairs support services. Role will include management of clinical trial applications to Competent Authorities, Ethics Committees and Regulatory Agencies, and the research, review and reporting on applicable global regulatio",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162773-regulatory-affairs-specialist",
-   "url": "https://jobicy.com/jobs/162773-regulatory-affairs-specialist"
-  },
-  {
-   "id": "sy-5230548eeb65dd977fe1",
-   "tags": [
-    "it"
-   ],
-   "title": "Product Manager, Technical - Rithum",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Rithum™ is the world’s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers, enabling them to accelerate growth, optimise operations across channels, scale ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162774-product-manager-technical-2",
-   "url": "https://jobicy.com/jobs/162774-product-manager-technical-2"
-  },
-  {
-   "id": "sy-198829c398515bd874e2",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Data Scientist II, Marketing - Thumbtack",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Thumbtack helps millions of people confidently care for their homes. Thumbtack is the one app you need to take care of and improve your home — from personalized guidance to AI tools and a best-in-class hiring experience. Every day in every county of the U.S., people turn to Thumbtack to complete urg",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162751-data-scientist-ii-marketing",
-   "url": "https://jobicy.com/jobs/162751-data-scientist-ii-marketing"
-  },
-  {
-   "id": "sy-271cd583ef007319a26f",
-   "tags": [],
-   "title": "Customer Success Manager (m/w/d) - EnerGuide - Enerithm Technology GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Dein Einstieg in die Zukunft der Immobilienwirtschaft – direkt an der Seite der Gründer und des Head of Growth & Revenue Enerithm ist die digitale Antwort auf die drängendsten Fragen der modernen Immobilienwirtschaft. Mit unserer KI-gestützten SaaS-Plattform transformieren wir die klassische Energie",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enerithm-technology-gmbh/customer-success-manager-energuide-dresden-323244",
-   "url": "https://www.arbeitnow.com/jobs/companies/enerithm-technology-gmbh/customer-success-manager-energuide-dresden-323244"
-  },
-  {
-   "id": "sy-9d1493cd75a385a3e3a1",
-   "tags": [],
-   "title": "Strategic Account Executive - Germany - ElevenLabs",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/elevenlabs/strategic-account-executive-germany-201096",
-   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/strategic-account-executive-germany-201096"
   }
  ]
 }
