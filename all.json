@@ -1,7 +1,508 @@
 {
- "generatedAt": "2026-12-22T16:50:56.284Z",
+ "generatedAt": "2026-12-22T17:45:38.532Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-bf18b3bc88b70a5a2c34",
+   "tags": [
+    "construction"
+   ],
+   "title": "Frontend Engineer - Airalo",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people acro",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+   "url": "https://remoteok.com/remote-jobs/remote-frontend-engineer-airalo-1139369"
+  },
+  {
+   "id": "sy-fe9853f1836e609a40ba",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Artist Manager / Influencer Manager (m/w/d) - Lionflence",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Was wir Dir bieten: Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software Systeme) Perfekt abgestimmte selbst entwickelte Softwaresysteme für dich als Artistma",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-232062",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-232062"
+  },
+  {
+   "id": "sy-332f5a5aa32a8c19f94b",
+   "tags": [
+    "it"
+   ],
+   "title": "Artist Manager / Influencer Manager (m/w/d) - Lionflence",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Was wir Dir bieten: Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software Systeme) Perfekt abgestimmte selbst entwickelte Softwaresysteme für dich als Artistma",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-186352",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-186352"
+  },
+  {
+   "id": "sy-cc085f4070816877b83a",
+   "tags": [
+    "it"
+   ],
+   "title": "Junior Artist Manager / Influencer Manager (m/w/d) - Lionflence",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Was wir Dir bieten: Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software Systeme) Perfekt abgestimmte selbst entwickelte Softwaresysteme für dich als Artistma",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-156777",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-156777"
+  },
+  {
+   "id": "sy-1069192f699761f89f2c",
+   "tags": [
+    "it"
+   ],
+   "title": "Artist Manager / Influencer Manager (m/w/d) - Lionflence",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Was wir Dir bieten: Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software Systeme) Perfekt abgestimmte selbst entwickelte Softwaresysteme für dich als Artistma",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-40866",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-40866"
+  },
+  {
+   "id": "sy-a9732ba4edefe0391da9",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Artist Manager / Influencer Manager (m/w/d) - Lionflence",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Was wir Dir bieten: Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software Systeme) Perfekt abgestimmte selbst entwickelte Softwaresysteme für dich als Artistma",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-389572",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-389572"
+  },
+  {
+   "id": "sy-6b0e8fdf2078371cf801",
+   "tags": [],
+   "title": "Werkstudent Customer Success (m/w/d) - Machineseeker Group GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Du bist kommunikativ & hast Lust auf eine Werkstudententätigkeit, die dich optimal auf einen Berufseinstieg im Bereich Customer Service vorbereitet? Um Maschinensucher noch erfolgreicher zu machen, suchen wir genau Dich! Die Machineseeker Group betreibt mit den Online-Marktplätzen Maschinensucher, M",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/machineseeker-group-gmbh/werkstudent-customer-success-essen-178586",
+   "url": "https://www.arbeitnow.com/jobs/companies/machineseeker-group-gmbh/werkstudent-customer-success-essen-178586"
+  },
+  {
+   "id": "sy-a257b9b26a9bad1fdbaa",
+   "tags": [],
+   "title": "Werkstudent Controlling (m/w/d) - ADVITOS GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Du möchtest dein Wissen aus dem Studium endlich in die Praxis umsetzen und wertvolle Berufserfahrung im Controlling sammeln? Dein Impact: Du unterstützt bei der Erstellung aussagekräftige Reports, die unsere Geschäftsführung direkt dabei helfen, lebenswichtige Innovationen voranzutreiben. Wir bei AD",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/advitos-gmbh/werkstudent-controlling-munich-384210",
+   "url": "https://www.arbeitnow.com/jobs/companies/advitos-gmbh/werkstudent-controlling-munich-384210"
+  },
+  {
+   "id": "sy-138e18415c241c552df9",
+   "tags": [],
+   "title": "Deployment Strategist | Remote | Europe - N8N",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/n8n/deployment-strategist-remote-europe-berlin-359024",
+   "url": "https://www.arbeitnow.com/jobs/companies/n8n/deployment-strategist-remote-europe-berlin-359024"
+  },
+  {
+   "id": "sy-327ebdd5c798c09cfba4",
+   "tags": [
+    "machinery",
+    "construction",
+    "logistics",
+    "agriculture"
+   ],
+   "title": "Senior People Business Partner - EMEA - Applied",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital infrastructure needed to bring intelligence to every moving machine on the planet. Applied Intuition services the automotive, defense, truc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/applied/senior-people-business-partner-emea-munchen-153431",
+   "url": "https://www.arbeitnow.com/jobs/companies/applied/senior-people-business-partner-emea-munchen-153431"
+  },
+  {
+   "id": "sy-793a5ccd72f1bfc3b51e",
+   "tags": [],
+   "title": "Analytics Engineer - Product (m/f/d) - Voize",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Why voize? Because we're more than just a job! voize is the voice-based agentic operating system for care. Nurses speak, and voize documents, plans and takes work off their plate, so they get time back for the people they care for . More than 200,000 nurses already use voize across Germany, the US, ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/voize/analytics-engineer-product-berlin-109253",
+   "url": "https://www.arbeitnow.com/jobs/companies/voize/analytics-engineer-product-berlin-109253"
+  },
+  {
+   "id": "sy-babd7b29b5d3a0ba3e1e",
+   "tags": [
+    "construction"
+   ],
+   "title": "Sales Consultant France - Pergolux",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "As a Sales Consultant France (m/w/d), you will drive revenue growth across the French market, independently managing sales opportunities from discovery through close while building lasting customer relationships. You will apply consultative selling and sound judgment to progress deals, balancing dea",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pergolux/sales-consultant-france-berlin-328260",
+   "url": "https://www.arbeitnow.com/jobs/companies/pergolux/sales-consultant-france-berlin-328260"
+  },
+  {
+   "id": "sy-0ac1d014b97994829afc",
+   "tags": [],
+   "title": "Content Marketing Intern France - Pergolux",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "As a Content Marketing Intern for the French market, you will support organic social as an always-on channel, helping translate our global content and brand strategy into engaging, culturally relevant local content. You will assist in managing our French community and act as a native-speaking suppor",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pergolux/content-marketing-intern-france-berlin-390513",
+   "url": "https://www.arbeitnow.com/jobs/companies/pergolux/content-marketing-intern-france-berlin-390513"
+  },
+  {
+   "id": "sy-bb49f72d34091feeb56d",
+   "tags": [],
+   "title": "HANNOVER - Fahrzeugaufbereiter (m/w/d) - Roadsurfer",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Warum roadsurfer? TEAMSPIRIT & TEAMEVENTS : Freu dich auf eine kollegiale Atmosphäre mit flachen Hierarchien, jede Menge Spaß und großartigem Teamspirit sowie regelmäßige Teamevents wie gemeinsame Sportsessions, Grillabende oder einfach nur ein Feierabenddrink an deiner Station. CAMPER BUDGET : Du b",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hannover-fahrzeugaufbereiter-38630",
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hannover-fahrzeugaufbereiter-38630"
+  },
+  {
+   "id": "sy-312218574fc596e0b0e4",
+   "tags": [],
+   "title": "HANNOVER - Car Cleaner Tourism Industry (m/f/d) - Roadsurfer",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Warum roadsurfer? TEAMSPIRIT & TEAMEVENTS : Freu dich auf eine kollegiale Atmosphäre mit flachen Hierarchien, jede Menge Spaß und großartigem Teamspirit sowie regelmäßige Teamevents wie gemeinsame Sportsessions, Grillabende oder einfach nur ein Feierabenddrink an deiner Station. CAMPER BUDGET : Du b",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hannover-car-cleaner-tourism-industry-411670",
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hannover-car-cleaner-tourism-industry-411670"
+  },
+  {
+   "id": "sy-27142502c4a184ca7a7d",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior iOS Developer (f/m/d) - adjoe",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "adjoe builds the technologies behind mobile apps growth and monetization. Powered by advanced AI, first-party data, and world-class engineering, we connect app developers to over 600 million users worldwide. From our global leadership in rewarded advertising with Playtime to breaking ground in progr",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/adjoe/senior-ios-developer-hamburg-143328",
+   "url": "https://www.arbeitnow.com/jobs/companies/adjoe/senior-ios-developer-hamburg-143328"
+  },
+  {
+   "id": "sy-8e507bfb7f5d2543017c",
+   "tags": [],
+   "title": "Technical Product Owner (f/m/d) - adjoe",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "adjoe is redefining the future of mobile ads. Powered by advanced AI, first-party data and world-class engineers, we've perfected the offerwall experience for monetizing and scaling app publishers with solutions like Playtime and Arcade. It is now the fastest growing rewarded advertising channel glo",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/adjoe/technical-product-owner-hamburg-65921",
+   "url": "https://www.arbeitnow.com/jobs/companies/adjoe/technical-product-owner-hamburg-65921"
+  },
+  {
+   "id": "sy-5596a88c758ca750e0fe",
+   "tags": [],
+   "title": "Sales Development Representative Praktikant - Deutschsprachig (f/m/d) - Hive.app",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "OTE: €28,920 - €40,800 (70/30 base-variable split) Die Position Bereit, deine Sales-Karriere bei einem der spannendsten Start-ups Europas zu starten? Bei Hive bauen wir die Zukunft des E-Commerce auf und suchen ambitionierte, motivierte Talente, die mit uns wachsen wollen. Als Sales Intern für die D",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hiveapp/sales-development-representative-praktikant-deutschsprachig-berlin-258376",
+   "url": "https://www.arbeitnow.com/jobs/companies/hiveapp/sales-development-representative-praktikant-deutschsprachig-berlin-258376"
+  },
+  {
+   "id": "sy-a8adc798764e9320ff50",
+   "tags": [
+    "it"
+   ],
+   "title": "Site Lead – Berlin Fulfillment Center (BER3) (f/m/d) - Hive.app",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Total Compensation Range: €72,930 - €104,550 The Position BER3 is our Berlin flagship - and the site where we pilot the processes, tools, and automation that later scale across the whole Hive network. We're looking for a Site Lead to own it end-to-end: its people, its performance, its P&L, and its s",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hiveapp/site-lead-berlin-fulfillment-center-ber3-199452",
+   "url": "https://www.arbeitnow.com/jobs/companies/hiveapp/site-lead-berlin-fulfillment-center-ber3-199452"
+  },
+  {
+   "id": "sy-ca6b1959feb59662a5dd",
+   "tags": [],
+   "title": "Account Executive Germany (f/m/d) - start date April 2027 - Hive.app",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Total Compensation Range: €61,000 - €79,800 (base + bonus) The position Your mission is to spearhead new logos in all commerce industry verticals, and contribute to the team’s strategy and thought leadership. You will be responsible for managing lower funnel sales cycles within innovative commerce b",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hiveapp/account-executive-germany-start-date-april-2027-berlin-441428",
+   "url": "https://www.arbeitnow.com/jobs/companies/hiveapp/account-executive-germany-start-date-april-2027-berlin-441428"
+  },
+  {
+   "id": "sy-43809be1338dd79441f5",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "IT Support Engineer - Nsc Global",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "IT Support Engineer Overview NSC Global is seeking an IT Support Engineer to provide dedicated on-site support within a GMP (Good Manufacturing Practice) manufacturing environment. This role is responsible for supporting manufacturing and business users by ensuring the availability and performance o",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nsc-global/it-support-engineer-penzberg-269007",
+   "url": "https://www.arbeitnow.com/jobs/companies/nsc-global/it-support-engineer-penzberg-269007"
+  },
+  {
+   "id": "sy-fbdfc30d2f448230dfdf",
+   "tags": [
+    "machinery",
+    "construction",
+    "logistics",
+    "medical",
+    "it"
+   ],
+   "title": "Lab IT and Equipment Support Specialist - Nsc Global",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Overview NSC Global is seeking a Lab IT & Equipment Support Specialist to manage, maintain, and support laboratory IT infrastructure and analytical instruments. This role requires 100% on-site presence within clean-room and controlled laboratory environments to perform instrument connectivity setups",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nsc-global/lab-it-and-equipment-support-specialist-penzberg-263973",
+   "url": "https://www.arbeitnow.com/jobs/companies/nsc-global/lab-it-and-equipment-support-specialist-penzberg-263973"
+  },
+  {
+   "id": "sy-d96b5ec246a8ac6953b9",
+   "tags": [
+    "machinery",
+    "construction",
+    "logistics",
+    "it"
+   ],
+   "title": "OT Infrastructure Specialist - Nsc Global",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "OT Infrastructure Specialist Overview NSC Global is seeking an OT Infrastructure Specialist to manage and support operational technology (OT) computing hardware, server platforms, and industrial networking environments. This position requires 100% on-site presence across manufacturing facilities, co",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nsc-global/ot-infrastructure-specialist-penzberg-103147",
+   "url": "https://www.arbeitnow.com/jobs/companies/nsc-global/ot-infrastructure-specialist-penzberg-103147"
+  },
+  {
+   "id": "sy-7258fed2925ddfb95f05",
+   "tags": [],
+   "title": "Customer Operations Executive (3-month FTC) - Moneybox",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About Moneybox At Moneybox, our mission is to give everyone the means to get more out of life. We're guided by our belief that wealth isn't about the money, it's about the means to more - more freedom, opportunities, possibilities, and peace of mind. Moneybox is an award-winning wealth management pl",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/moneybox/remote-customer-operations-executive-3-month-ftc-352771",
+   "url": "https://www.arbeitnow.com/jobs/companies/moneybox/remote-customer-operations-executive-3-month-ftc-352771"
+  },
+  {
+   "id": "sy-2c785f78a3246da93a16",
+   "tags": [],
+   "title": "Account Manager - Ria Money Transfer",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "We open ways for a better everyday life. That’s the purpose that drives everything we do at Ria. For people around the world, sending money is about far more than a transaction. It’s about supporting family, creating opportunities, and helping the people who matter most. At Ria Money Transfer, we’re",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ria-money-transfer/account-manager-berlin-230748",
+   "url": "https://www.arbeitnow.com/jobs/companies/ria-money-transfer/account-manager-berlin-230748"
+  },
+  {
+   "id": "sy-b59188070816db2732c9",
+   "tags": [],
+   "title": "Account Manager - Ria Money Transfer",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "We open ways for a better everyday life. That’s the purpose that drives everything we do at Ria. For people around the world, sending money is about far more than a transaction. It’s about supporting family, creating opportunities, and helping the people who matter most. At Ria Money Transfer, we’re",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ria-money-transfer/account-manager-nurnberg-328061",
+   "url": "https://www.arbeitnow.com/jobs/companies/ria-money-transfer/account-manager-nurnberg-328061"
+  },
+  {
+   "id": "sy-14700b9b48e957be12cc",
+   "tags": [],
+   "title": "Cashier - Ria Money Transfer",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "We open ways for a better everyday life. That’s the purpose that drives everything we do at Ria. For people around the world, sending money is about far more than a transaction. It’s about supporting family, creating opportunities, and helping the people who matter most. At Ria Money Transfer, we’re",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ria-money-transfer/cashier-frankfurt-352278",
+   "url": "https://www.arbeitnow.com/jobs/companies/ria-money-transfer/cashier-frankfurt-352278"
+  },
+  {
+   "id": "sy-60e5cca0ed66f30d5e9e",
+   "tags": [],
+   "title": "Senior Decision Scientist (Sales & RevOps) - Getyourguide",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Change the way the world travels Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it’s all powered by our commitment to make every single journey extraordinary - including yours. Read",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/getyourguide/senior-decision-scientist-sales-revops-berlin-469632",
+   "url": "https://www.arbeitnow.com/jobs/companies/getyourguide/senior-decision-scientist-sales-revops-berlin-469632"
+  },
+  {
+   "id": "sy-5f1a7674001c0af60b5c",
+   "tags": [
+    "construction"
+   ],
+   "title": "Member of Technical Staff – Research (Efficiency) - Black Forest Labs",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "About Black Forest Labs We’re the team building frontier unified intelligence: multimodal models trained jointly on language, images, video, audio, and action to see, generate, and understand the world. Our founding team pioneered latent diffusion and Stable Diffusion, the breakthroughs that made ge",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/black-forest-labs/member-of-technical-staff-research-efficiency-freiburg-14620",
+   "url": "https://www.arbeitnow.com/jobs/companies/black-forest-labs/member-of-technical-staff-research-efficiency-freiburg-14620"
+  },
+  {
+   "id": "sy-de392204b813f4a30b3e",
+   "tags": [],
+   "title": "Senior Solutions Architect - Elastic",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p>Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/elastic/senior-solutions-architect-333468",
+   "url": "https://www.arbeitnow.com/jobs/companies/elastic/senior-solutions-architect-333468"
+  },
+  {
+   "id": "sy-fb2e0073ec73ab54a9de",
+   "tags": [],
+   "title": "Strategic Account Executive, New Logo - Jfrog",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "<p class=\"p1\"><strong>Residency in Germany is required. This role is currently fully remote.</strong></p> <p>At JFrog, we’re reinventing DevOps, DevSecOps and governance for the age of AI, helping the world’s greatest companies innovate, and we want you along for the ride. Thousands of customers, in",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/jfrog/strategic-account-executive-new-logo-422086",
+   "url": "https://www.arbeitnow.com/jobs/companies/jfrog/strategic-account-executive-new-logo-422086"
+  },
+  {
+   "id": "sy-323f25d1afdcadeeec8d",
+   "tags": [],
+   "title": "(Associate) Manager(m/w/d) - Amberger Consulting GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Beratung für das Gesundheits- und Sozialwesen Die Amberger Consulting GmbH ist eine spezialisierte Unternehmensberatung mit Fokus auf die Pflegebranche, das Gesundheitswesen und soziale Einrichtungen. Unternehmen und Investoren erhalten Unterstützung in allen unternehmerischen Fragestellungen – von ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/amberger-consulting-gmbh/associate-manager-dusseldorf-433591",
+   "url": "https://www.arbeitnow.com/jobs/companies/amberger-consulting-gmbh/associate-manager-dusseldorf-433591"
+  },
+  {
+   "id": "sy-14cac71439b5fb61b0d7",
+   "tags": [],
+   "title": "Senior Forward Deployed AI Engineer - Sphere",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "Senior Forward Deployed AI Engineer, 100% (m/w/d) Location: Munich / Zurich ABOUT THE COMPANY Sphere is a young, dynamic and technology-driven company, committed to developing targeted AI-driven solutions that revolutionize physical product development. Our mission is to fundamentally change how eng",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sphere/senior-forward-deployed-ai-engineer-munich-49762",
+   "url": "https://www.arbeitnow.com/jobs/companies/sphere/senior-forward-deployed-ai-engineer-munich-49762"
+  },
   {
    "id": "sy-7991f50c5026d4ddaf84",
    "tags": [
@@ -29867,521 +30368,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/169698-mid-market-platform-partner",
    "url": "https://jobicy.com/jobs/169698-mid-market-platform-partner"
-  },
-  {
-   "id": "sy-173e3a96f15b580a58df",
-   "tags": [],
-   "title": "Senior Frontend Engineer (React - FinStrat Management",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients wi",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
-   "url": "https://remoteok.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081"
-  },
-  {
-   "id": "sy-1ac11d73b2a3f7bec4c0",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Software Engineer (UI/UX) - FinStrat Management",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients wi",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
-   "url": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082"
-  },
-  {
-   "id": "sy-6a0716a5a0f70ebe5ea0",
-   "tags": [
-    "it"
-   ],
-   "title": "Service Operations Lead - Valsoft Corporation",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "About VocantasÂ Vocantas helps healthcare and manufacturing organizations across Canada and the US fill critical shifts and keep their teams informed. Our Communicateâ¢ platform connects organizations with the right people when timing matters, supporting the staffing and safety communications they ",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
-   "url": "https://remoteok.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083"
-  },
-  {
-   "id": "sy-d829409325435cca77f5",
-   "tags": [
-    "it"
-   ],
-   "title": "Account Executive, UK Public Sector - Axon",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diver",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162782-account-executive-uk-public-sector",
-   "url": "https://jobicy.com/jobs/162782-account-executive-uk-public-sector"
-  },
-  {
-   "id": "sy-48a74c92ebeb73ec7081",
-   "tags": [
-    "it"
-   ],
-   "title": "Field Deployment Engineer, Northern Europe - Axon",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diver",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162787-field-deployment-engineer-northern-europe",
-   "url": "https://jobicy.com/jobs/162787-field-deployment-engineer-northern-europe"
-  },
-  {
-   "id": "sy-5e0149c07249f888d6f6",
-   "tags": [],
-   "title": "SDR Manager International - Tremendous",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Tremendous is the global platform built for businesses to send thousands of payouts to anyone, anywhere, for free. We're trusted by 20,000 organizations like Atlassian, MIT, and United Way to deliver gift cards and money to millions of recipients worldwide. Our customers (researchers, marketers, HR ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162794-sdr-manager-international",
-   "url": "https://jobicy.com/jobs/162794-sdr-manager-international"
-  },
-  {
-   "id": "sy-908b56c3bb234ecf5364",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior / Staff Solutions Engineer - UK - Quantum Metric",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Our Culture Quantum Metric's number one objective is happy people, diverse and inclusive culture. We’re passionate about empowering our people to become the best version of themselves, offering coaching and training programs designed to accelerate their career in whatever direction they choose. As a",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162795-senior-staff-solutions-engineer-uk",
-   "url": "https://jobicy.com/jobs/162795-senior-staff-solutions-engineer-uk"
-  },
-  {
-   "id": "sy-22764bdcc1082fb1b804",
-   "tags": [],
-   "title": "Director, Product - Teamworks",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "At Teamworks, we build the operating system for elite sports organizations, from D1 college football programs to professional franchises across the NFL, NBA, MLB, and NHL. Our Coaching and Personnel products sit at the heart of how teams identify, develop, and manage talent, and right now we're at a",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162953-director-product",
-   "url": "https://jobicy.com/jobs/162953-director-product"
-  },
-  {
-   "id": "sy-36e7ce1e832ac1523586",
-   "tags": [],
-   "title": "Business Development Representative (BDR/SDR), Automotive - Conversica",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Conversica is seeking a proactive, results-driven Business Development Representative (BDR/SDR) to help drive new business growth in the automotive market. This fully remote, U.S.-based role offers the opportunity to identify and engage prospective customers, connect with key decision-makers at auto",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162954-business-development-representative-bdr-sdr-automotive",
-   "url": "https://jobicy.com/jobs/162954-business-development-representative-bdr-sdr-automotive"
-  },
-  {
-   "id": "sy-be448fc86ee71ec62290",
-   "tags": [
-    "textiles",
-    "logistics",
-    "it"
-   ],
-   "title": "Senior Remote Sensing OPIR Engineer - #896 - Allen Integrated Solutions",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Senior Remote Sensing OPIR Engineer - #896 Clearance Required: TS/SCI Minimum Years’ Experience: 12 years of experience in EO/IR systems engineering, OPIR analysis, remote sensing, or related mission areas Dayton, Ohio - 100% onsite Overall Assignment Description: *]:pointer-events-auto R6Vx5W_threa",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162958-senior-remote-sensing-opir-engineer-896",
-   "url": "https://jobicy.com/jobs/162958-senior-remote-sensing-opir-engineer-896"
-  },
-  {
-   "id": "sy-0c0cbe40d48cd0346205",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Software Engineer - Lead Platform - A Place For Mom",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "The Position: We are seeking a proactive and highly skilled Senior Software Engineer to join our high-impact Lead Platform engineering team. This team designs and scales the mission-critical systems responsible for lead capture, intelligent routing, and real-time tracking. These solutions directly e",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162947-senior-software-engineer-lead-platform",
-   "url": "https://jobicy.com/jobs/162947-senior-software-engineer-lead-platform"
-  },
-  {
-   "id": "sy-83717b41755d53275979",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Strategic Finance Analyst - 15 Month Contract - 1Password",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive di",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162949-strategic-finance-analyst-15-month-contract",
-   "url": "https://jobicy.com/jobs/162949-strategic-finance-analyst-15-month-contract"
-  },
-  {
-   "id": "sy-5ed7a77b93bf78233fd0",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Security Engineer - Vultr",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 coun",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162952-senior-security-engineer-5",
-   "url": "https://jobicy.com/jobs/162952-senior-security-engineer-5"
-  },
-  {
-   "id": "sy-9afc61df1e7d21066e22",
-   "tags": [
-    "it"
-   ],
-   "title": "Engineering Manager, Ranking Platform - Reddit",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162970-engineering-manager-ranking-platform",
-   "url": "https://jobicy.com/jobs/162970-engineering-manager-ranking-platform"
-  },
-  {
-   "id": "sy-4eeeeb25f711f228b10a",
-   "tags": [],
-   "title": "Associate Director / Director of Product Management, Signatera Hematologic Oncology (Heme) - Natera",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Position Summary: Natera is a global leader in cell-free DNA testing, focused on changing the management of disease in reproductive health, oncology, and organ transplantation. Signatera is a personalized, tumor-informed test for molecular residual disease (MRD) assessment and surveillance monitorin",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162975-associate-director-director-of-product-management-signatera-hematologic-oncology-heme",
-   "url": "https://jobicy.com/jobs/162975-associate-director-director-of-product-management-signatera-hematologic-oncology-heme"
-  },
-  {
-   "id": "sy-f624375b04c1ab0b522b",
-   "tags": [
-    "machinery",
-    "it"
-   ],
-   "title": "Software Integration Engineer - PlusAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "PlusAI is a Physical AI company pioneering AI-based virtual driver software for factory-built autonomous trucks. Headquartered in Silicon Valley with operations in the United States and Europe, Plus was named by Fast Company as one of the World’s Most Innovative Companies. Partners including TRATON ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162959-software-integration-engineer",
-   "url": "https://jobicy.com/jobs/162959-software-integration-engineer"
-  },
-  {
-   "id": "sy-f27c9a72d78eb7875221",
-   "tags": [
-    "machinery",
-    "it"
-   ],
-   "title": "Staff Machine Learning Engineer, Ads Foundational Representations - Reddit",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162990-staff-machine-learning-engineer-ads-foundational-representations-2",
-   "url": "https://jobicy.com/jobs/162990-staff-machine-learning-engineer-ads-foundational-representations-2"
-  },
-  {
-   "id": "sy-16a0f1fbdd2cf44e339e",
-   "tags": [],
-   "title": "Dev Experiences and Community Lead (SF) - Supabase",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role Supabase",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162976-dev-experiences-and-community-lead-sf",
-   "url": "https://jobicy.com/jobs/162976-dev-experiences-and-community-lead-sf"
-  },
-  {
-   "id": "sy-d3413c9ef43f8245ed69",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Principal Software Engineer, Infrastructure - Reddit",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162977-principal-software-engineer-infrastructure",
-   "url": "https://jobicy.com/jobs/162977-principal-software-engineer-infrastructure"
-  },
-  {
-   "id": "sy-f56c9c2b868ee4334925",
-   "tags": [
-    "construction"
-   ],
-   "title": "Platform Engineer - Compute - Supabase",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "About the Role We are seeking a platform engineer to join our Compute team. This team owns the critical systems that power project provisioning, scaling, and the compute that our users rely on every day. You’ll work on the core platform that ensures Supabase can seamlessly scaleacross multiple regio",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162979-platform-engineer-compute",
-   "url": "https://jobicy.com/jobs/162979-platform-engineer-compute"
-  },
-  {
-   "id": "sy-2a4f1c0dcc4e39519496",
-   "tags": [],
-   "title": "Mid-Market Customer Success Manager - EMEA (German speaking) - Ashby",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "About this Role Hi, Denise here and I am the Head of Mid-Market Customer Success at Ashby . Our team is passionate about shaping and scaling an exceptional high-touch customer experience across the mid-market segment. As we continue expanding we are thrilled to be hiring our next CSM in EMEA to help",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162981-mid-market-customer-success-manager-emea-german-speaking",
-   "url": "https://jobicy.com/jobs/162981-mid-market-customer-success-manager-emea-german-speaking"
-  },
-  {
-   "id": "sy-d7ec14c68ababd39242f",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "Product Engineer - Inato",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Who We Are Inato is a Tech for Good company striving to bring clinical research to each and every patient, regardless of who they are or where they live. To do this, we’ve built an AI-powered platform that changes how pharmaceutical companies and doctors around the world collaborate to bring medical",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162983-product-engineer-2",
-   "url": "https://jobicy.com/jobs/162983-product-engineer-2"
-  },
-  {
-   "id": "sy-29e657cef408cb6e4a69",
-   "tags": [
-    "medical"
-   ],
-   "title": "Senior AI Engineer - Inato",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Who We Are Inato is a Tech for Good company striving to bring clinical research to each and every patient, regardless of who they are or where they live. To do this, we’ve built an AI-powered platform that changes how pharmaceutical companies and doctors around the world collaborate to bring medical",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162984-senior-ai-engineer-10",
-   "url": "https://jobicy.com/jobs/162984-senior-ai-engineer-10"
-  },
-  {
-   "id": "sy-7e1f6130b9bce2397b85",
-   "tags": [
-    "construction"
-   ],
-   "title": "Corporate & Integration Operations Associate - 3Y Health",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Remote role based in Athens, covering mostly US East Coast hours (afternoons and evenings in Athens). Independent contractor engagement at $3,500–$4,500 per month (USD), depending on experience. As a contractor, you’ll invoice us monthly and handle your own taxes and social security contributions. A",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162988-corporate-integration-operations-associate",
-   "url": "https://jobicy.com/jobs/162988-corporate-integration-operations-associate"
-  },
-  {
-   "id": "sy-b2b3636273a40ff8f571",
-   "tags": [
-    "medical"
-   ],
-   "title": "Nurse Practitioner - Dreem Health",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "About Dreem Health, by Sunrise Dreem Health is America’s leading digital sleep clinic. Powered by Sunrise’s technology, Dreem Health makes sleep care simple — replacing long waits and in-lab sleep studies with home-based testing, expert telehealth visits, and personalized treatment plans that are ea",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163010-nurse-practitioner",
-   "url": "https://jobicy.com/jobs/163010-nurse-practitioner"
-  },
-  {
-   "id": "sy-403412fee3d9f9517227",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Principal Consultant (DevOps) - Xebia",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Xebia is a pioneering Software Engineering and IT consultancy company, transforming and executing at the intersection of Domain and Technology to create digital leaders for our people, clients, partners, and communities. With over 20 years of experience, we help the world’s top 250 companies and cat",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162995-principal-consultant-devops",
-   "url": "https://jobicy.com/jobs/162995-principal-consultant-devops"
-  },
-  {
-   "id": "sy-41f5bd1ffb94aa04d81a",
-   "tags": [
-    "it"
-   ],
-   "title": "Engineering Manager II, Cloud Security - Qualia",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "At Qualia, we've built the leading B2B real estate technology that transforms the home buying and selling experience into a simple, secure, and enjoyable process. Our SMB and Enterprise products bring together users from across the real estate ecosystem—homebuyers and sellers, lenders, title and esc",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162996-engineering-manager-ii-cloud-security",
-   "url": "https://jobicy.com/jobs/162996-engineering-manager-ii-cloud-security"
-  },
-  {
-   "id": "sy-5ebeeaa3be5a8d243ae3",
-   "tags": [],
-   "title": "Senior Tax Accountant - Articulate",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "The Senior Tax Accountant will play a key role in coordinating and managing the company's tax compliance and planning activities. The position is responsible for supporting partnership and S corporation tax filings, partner and shareholder reporting, state and local tax compliance, and various tax-r",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162997-senior-tax-accountant-2",
-   "url": "https://jobicy.com/jobs/162997-senior-tax-accountant-2"
-  },
-  {
-   "id": "sy-a2cb4b333fa79a62cdb9",
-   "tags": [],
-   "title": "Enterprise Architect (Pre-Sales) - Zip",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "About Zip Zip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world’s most i",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162998-enterprise-architect-pre-sales",
-   "url": "https://jobicy.com/jobs/162998-enterprise-architect-pre-sales"
-  },
-  {
-   "id": "sy-eec4cb1acfcb520eb2d3",
-   "tags": [],
-   "title": "Growth Marketing Manager - Maze",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Summary of the Role: Maze is a well-funded Series A startup using AI agents to fix vulnerability management for enterprise security teams. We're hiring a Growth Marketing Manager to own the campaigns that make Maze a name security teams know. It's a demand gen role at heart, but the job is bigger th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/162999-growth-marketing-manager-7",
-   "url": "https://jobicy.com/jobs/162999-growth-marketing-manager-7"
-  },
-  {
-   "id": "sy-97ea44c2c27ba2aef5a3",
-   "tags": [
-    "it"
-   ],
-   "title": "Enterprise Account Director, West - Yubico",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Meet Yubico Yubico is a global leader in identity security and creator of the YubiKey, the original hardware-backed passkey. We are publicly traded on Nasdaq Stockholm; our global footprint includes headquarters in Stockholm, Sweden, Silicon Valley, California; and Singapore. Why Join Our Mission? A",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163004-enterprise-account-director-west-2",
-   "url": "https://jobicy.com/jobs/163004-enterprise-account-director-west-2"
-  },
-  {
-   "id": "sy-d920d8dfe60f0a7e2ebb",
-   "tags": [
-    "it"
-   ],
-   "title": "Security Advocate - Maze",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Summary of the Role: Maze is a well-funded Series A startup using AI agents to fix vulnerability management for enterprise security teams. Our research team finds things worth talking about every week: how real vulnerabilities get exploited, which ones matter, and why most of the noise doesn't. We'r",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163007-security-advocate",
-   "url": "https://jobicy.com/jobs/163007-security-advocate"
-  },
-  {
-   "id": "sy-c648b8463d92f8cd26ef",
-   "tags": [],
-   "title": "Hydrus - Voice Contributor - Spanish (Mexico) - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "About the Project Project Hydrus is a scripted and conversational audio data collection project. We're looking for native-level speakers who can deliver natural, everyday-sounding speech — recordings that hold up whether you're reading a script or speaking spontaneously. Please note: the recordings ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163043-hydrus-voice-contributor-spanish-mexico",
-   "url": "https://jobicy.com/jobs/163043-hydrus-voice-contributor-spanish-mexico"
   }
  ]
 }
