@@ -1,7 +1,20 @@
 {
- "generatedAt": "2026-12-22T02:00:48.765Z",
+ "generatedAt": "2026-12-22T02:53:14.437Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-5a304f3cd2aee9603940",
+   "title": "Product Specialist - Thomson Reuters",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "Job Description In the role of Product Specialist, you will serve as a customer-facing legal-tech enablement expert, training and supporting customers on CoCounsel, Practical Law, and Westlawâespecially AI prompting and legal/risk use cases. You will deliver live trainings, workshops, webinars, of",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-product-specialist-thomson-reuters-1139351",
+   "url": "https://remoteok.com/remote-jobs/remote-product-specialist-thomson-reuters-1139351"
+  },
   {
    "id": "sy-ac4655139634d66848f3",
    "title": "Senior UX Designer, Marketing - GitLab",
@@ -25988,19 +26001,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/holidu/senior-data-scientist-rankings-recommendations-all-genders-munich-224471",
    "url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-data-scientist-rankings-recommendations-all-genders-munich-224471"
-  },
-  {
-   "id": "sy-cf5ecf75e25ff6b5b5c7",
-   "title": "Head of Vehicle Engineering & Safety - Europe (m/w/d) - Navflex",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "About Navflex At Navflex, we're pioneering the future of logistics automation through cutting-edge AI and robotics. Our autonomous mobile robots (AMRs) are transforming the way goods are loaded and unloaded, enabling plug-and-play solutions that streamline operations and enhance efficiency across th",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/navflex/head-of-vehicle-engineering-safety-europe-munich-142065",
-   "url": "https://www.arbeitnow.com/jobs/companies/navflex/head-of-vehicle-engineering-safety-europe-munich-142065"
   }
  ]
 }
