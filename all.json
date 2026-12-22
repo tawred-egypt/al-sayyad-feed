@@ -1,7 +1,56 @@
 {
- "generatedAt": "2026-12-22T02:53:14.437Z",
+ "generatedAt": "2026-12-22T03:51:10.036Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-e083dd7bf34a2241fc08",
+   "tags": [
+    "it"
+   ],
+   "title": "Sr. Director, Technical Program Management - AI Systems (Remote) - CrowdStrike",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352",
+   "url": "https://remoteok.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352"
+  },
+  {
+   "id": "sy-a0c7210636d81396020d",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "Account Manager, Healthcare - MedTech - NVIDIA",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "NVIDIA is seeking an Account Manager to grow our Digital Devices business within General Accounts, with a focus on MedTech. In this full-time role, youâll work with medical device manufacturers and independent software vendors (ISVs) developing AI-guided ultrasound, real-time surgical video analys",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-account-manager-healthcare-medtech-nvidia-1139353",
+   "url": "https://remoteok.com/remote-jobs/remote-account-manager-healthcare-medtech-nvidia-1139353"
+  },
+  {
+   "id": "sy-6c1a4c8be14039a336f6",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Cybersecurity Engineer, Incident Commander - NVIDIA",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-21",
+   "deadline": "",
+   "summary": "NVIDIA is seeking a senior technical leader to command complex, high-impact security incidents across corporate, cloud, product, and AI environments. As part of the Cyber Defense & Response team, you will align responders and partner teams, guide evidence-based decisions, and drive response from esc",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354"
+  },
   {
    "id": "sy-5a304f3cd2aee9603940",
    "tags": [],
@@ -30258,53 +30307,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/alephalpha/ai-rd-engineer-model-training-heidelberg-425517",
    "url": "https://www.arbeitnow.com/jobs/companies/alephalpha/ai-rd-engineer-model-training-heidelberg-425517"
-  },
-  {
-   "id": "sy-ec078aba9e2b64162812",
-   "tags": [
-    "machinery",
-    "construction"
-   ],
-   "title": "Senior Data Science - Dynamic Pricing & Revenue Management - Holidu",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "We're building Holidu's Dynamic Pricing & Revenue Management team from the ground up, and we're looking for a skilled and driven founding Senior Data Scientist. You'll define the machine learning models and data science strategy behind how we price tens of thousands of holiday homes — working within",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/holidu/senior-data-science-dynamic-pricing-revenue-management-munich-322358",
-   "url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-data-science-dynamic-pricing-revenue-management-munich-322358"
-  },
-  {
-   "id": "sy-b6cc547b188e1cf1f99a",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Data Scientist – Mid-level/Senior - Holidu",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Your future team You'll join our Data Science team within the Business Intelligence department — a group of skilled, passionate data scientists who own Holidu's machine learning and advanced analytics use cases . We'll match you to one of the most impactful ML problem areas in the company — rankings",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/holidu/data-scientist-mid-level-senior-munich-254380",
-   "url": "https://www.arbeitnow.com/jobs/companies/holidu/data-scientist-mid-level-senior-munich-254380"
-  },
-  {
-   "id": "sy-498393f6b694fc55fde0",
-   "tags": [],
-   "title": "Senior Data Scientist - Rankings & Recommendations (all genders) - Holidu",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-17",
-   "deadline": "",
-   "summary": "Your future team You'll join Search Intelligence , the team behind Holidu's ranking and recommendation systems. With over 8 million vacation rental properties on the platform, your models will determine which of them our 70+ million annual users discover first — directly shaping search conversion an",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/holidu/senior-data-scientist-rankings-recommendations-all-genders-munich-224471",
-   "url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-data-scientist-rankings-recommendations-all-genders-munich-224471"
   }
  ]
 }
