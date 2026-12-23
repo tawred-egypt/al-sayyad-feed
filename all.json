@@ -1,7 +1,221 @@
 {
- "generatedAt": "2026-12-23T01:00:17.922Z",
+ "generatedAt": "2026-12-23T02:00:34.745Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-6d39e521d8f084a54dc0",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Software Engineer - Procurement Integrations - agiloft",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the found",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+   "url": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391"
+  },
+  {
+   "id": "sy-8280a0f40d40d4d46bfc",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-22",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
+   "url": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392"
+  },
+  {
+   "id": "sy-5d1e12d40035bea2790a",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Sales FM Director Germany - Ircagroup",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "Who we are: IRCA Group, an Advent portfolio company, was founded in Italy in 1919, and it is a leading international B2B provider of high-quality semi-finished ingredients such as chocolate, decorations, creams, inclusions, nuts and pistachios, pastry mixes, gelato ingredients, and other essential s",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ircagroup/sales-fm-director-germany-35663",
+   "url": "https://www.arbeitnow.com/jobs/companies/ircagroup/sales-fm-director-germany-35663"
+  },
+  {
+   "id": "sy-be42869bc07d3c377a47",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Werkstudent (m/w/d) für den Bereich Engineering - Ircagroup",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "IRCA ist ein führender internationaler Anbieter von Halbfertigprodukten für den Bäckerei-, Konditorei- und Eiscrememarkt und bedient sowohl unabhängige Produzenten als auch große Lebensmittelhersteller (z.B. CPG). Zu den Kernprodukten gehören Schokolade, Schokoladendekorationen, Cremes, Teigmischung",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ircagroup/werkstudent-fur-den-bereich-engineering-hochheim-am-main-germany-214629",
+   "url": "https://www.arbeitnow.com/jobs/companies/ircagroup/werkstudent-fur-den-bereich-engineering-hochheim-am-main-germany-214629"
+  },
+  {
+   "id": "sy-6b4007c8c73dec210dde",
+   "tags": [
+    "it"
+   ],
+   "title": "Partner Business Director - 11956 - Coupa",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across a global network of 10M+ buyers and suppliers. We empower you wit",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/coupa/partner-business-director-11956-germany-120465",
+   "url": "https://www.arbeitnow.com/jobs/companies/coupa/partner-business-director-11956-germany-120465"
+  },
+  {
+   "id": "sy-b6200ffb1a04dd26d1b6",
+   "tags": [],
+   "title": "Business Development Intern to the Senior Growth Leadership (m/w/d) - FINN",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "Your Role Join FINN’s Growth department in Munich as a Business Development Intern (m/w/d). You will be matched into one of two high-impact tracks based on your strengths and interests: the CGO Office (working alongside our CGO, Jan Hansen) or our B2B Sales Unit (working alongside our VP of Sales, J",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/finn/business-development-intern-to-the-senior-growth-leadership-munich-283475",
+   "url": "https://www.arbeitnow.com/jobs/companies/finn/business-development-intern-to-the-senior-growth-leadership-munich-283475"
+  },
+  {
+   "id": "sy-3e86a475875b8374797a",
+   "tags": [],
+   "title": "Intern – CTO Office (m/f/x) - FINN",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "Your Role As an Intern to the CTO Office, you will report to Henriette, our Chief of Staff to the CTO, and support our CTO Andi on day-to-day operations and strategic projects. You'll gain hands-on experience driving initiatives, shaping processes, and collaborating with senior leaders to build our ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/finn/intern-cto-office-munich-213858",
+   "url": "https://www.arbeitnow.com/jobs/companies/finn/intern-cto-office-munich-213858"
+  },
+  {
+   "id": "sy-c610d9b795244c4d3370",
+   "tags": [],
+   "title": "Senior Customer Success Manager - Walkme",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "Industry leader? Well, how about an industry creator?! WalkMe, an SAP company, pioneered the world's leading Digital Adoption Platform, helping organizations navigate change across any application or system. Today it is the platform that drives AI adoption across the enterprise. Enterprise work stay",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/walkme/senior-customer-success-manager-berlin-294529",
+   "url": "https://www.arbeitnow.com/jobs/companies/walkme/senior-customer-success-manager-berlin-294529"
+  },
+  {
+   "id": "sy-18e01aa85029eadd6f77",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Manufacturing Lead (f/m/d) - Quantumdiamonds",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "The role You’ll build QD’s manufacturing from the ground up. As we move from complex systems built by experts to repeatable series production, you set up a lean, takt-based assembly line in our new Munich production facility and build the team that runs it. You own output, build quality and assembly",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/manufacturing-lead-munich-185657",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/manufacturing-lead-munich-185657"
+  },
+  {
+   "id": "sy-5abba617061fce0f1bca",
+   "tags": [
+    "it"
+   ],
+   "title": "Working Student - Media Design (f/m/d) - Zeal Network",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "ZEAL Network SE is an international group shaping the future of digital lotteries and dream-driven experiences. As Germany’s leading online lottery provider through LOTTO24 and Tipp24, and a partner of Spain’s ONCE, ZEAL combines innovation, technology, and entertainment to inspire millions of custo",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zeal-network/working-student-media-design-hamburg-218637",
+   "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/working-student-media-design-hamburg-218637"
+  },
+  {
+   "id": "sy-2fbfc625541da25f8b74",
+   "tags": [],
+   "title": "Praktikum Product Marketing (x/f/m) - Doctolib",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "Gemeinsam gestalten wir die Gesundheitsversorgung der Zukunft Doctolib sucht Dich zum nächstmöglichen Zeitpunkt als Praktikant:in im Bereich Product Marketing für unseren Standort in Berlin . Als Teil des Product Marketing Teams bei Doctolib trägst du dazu bei, innovative Lösungen für das Gesundheit",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/doctolib/praktikum-product-marketing-berlin-441640",
+   "url": "https://www.arbeitnow.com/jobs/companies/doctolib/praktikum-product-marketing-berlin-441640"
+  },
+  {
+   "id": "sy-bcb57dcb362cdfb63192",
+   "tags": [
+    "construction"
+   ],
+   "title": "Associate Director, Customer Success - Spring Health",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "Our mission: eliminating every barrier to mental health. Spring Health is a global mental health company on a mission to eliminate every barrier to mental health. We're building a world where getting support is simple, personal, and built around the person, so care can continue through every job, mo",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/spring-health/remote-associate-director-customer-success-109196",
+   "url": "https://www.arbeitnow.com/jobs/companies/spring-health/remote-associate-director-customer-success-109196"
+  },
+  {
+   "id": "sy-a25c914c7e667c793de5",
+   "tags": [
+    "agriculture"
+   ],
+   "title": "Technical Support Engineer (APAC) - Lovable",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "TL;DR This role is for an experienced support professional who wants to work closer to product, customers and AI. Our AI agent already handles the first line. Your job is to make known issues smaller, ideally until they disappear, through better documentation, smarter workflows, product fixes and tr",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152",
+   "url": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152"
+  },
+  {
+   "id": "sy-b1c642d97e9191d5caf8",
+   "tags": [],
+   "title": "Enterprise Account Executive – Banking (DACH) - nCino, Inc.",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p><strong>Curious Minds. Bold Ideas. Extraordinary Impact</strong>.<br><br>We're transforming financial services through bold innovation and relentless execution. You bring the ideas and drive. We'll build what's next — together.</p></div><p></p> <p>As Enterprise Account ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ncino-inc/enterprise-account-executive-banking-dach-341023",
+   "url": "https://www.arbeitnow.com/jobs/companies/ncino-inc/enterprise-account-executive-banking-dach-341023"
+  },
   {
    "id": "sy-0a9ccc82b3b0a2a06697",
    "tags": [],
@@ -30145,207 +30359,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-integration-engineering-intern-april-2027-september-2027-berlin-407593",
    "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-integration-engineering-intern-april-2027-september-2027-berlin-407593"
-  },
-  {
-   "id": "sy-2ffe292c77572fa61d6e",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Software Engineering Intern – Build & Developer Infrastructure (April - September 2027) - Rivianvw.tech",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "About Us Rivian and Volkswagen Group Technologies is a joint venture between two industry leaders with a clear vision for automotive’s next chapter. From operating systems to zonal controllers to cloud and connectivity solutions, we’re addressing the challenges of electric vehicles through technolog",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-engineering-intern-build-developer-infrastructure-april-september-2027-berlin-114120",
-   "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-engineering-intern-build-developer-infrastructure-april-september-2027-berlin-114120"
-  },
-  {
-   "id": "sy-dc53829551108967bff0",
-   "tags": [],
-   "title": "Junior Partner Operations Specialist (w/m/d) - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/junior-partner-operations-specialist-berlin-83142",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/junior-partner-operations-specialist-berlin-83142"
-  },
-  {
-   "id": "sy-49f3f79baeff8739b09f",
-   "tags": [],
-   "title": "Junior Operations Specialist (w/m/d) - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/junior-operations-specialist-berlin-440454",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/junior-operations-specialist-berlin-440454"
-  },
-  {
-   "id": "sy-e4f020d1f869b42c0c4a",
-   "tags": [],
-   "title": "SEA Performance Marketing Lead (w/m/d) - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/sea-performance-marketing-lead-berlin-112297",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/sea-performance-marketing-lead-berlin-112297"
-  },
-  {
-   "id": "sy-2ee0e809d7db45d619a7",
-   "tags": [],
-   "title": "PPC Manager:in (w/m/d) - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/ppc-managerin-berlin-386743",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/ppc-managerin-berlin-386743"
-  },
-  {
-   "id": "sy-575d0a649a993930f77d",
-   "tags": [],
-   "title": "Paid Advertising Manager:in (w/m/d) - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/paid-advertising-managerin-berlin-442613",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/paid-advertising-managerin-berlin-442613"
-  },
-  {
-   "id": "sy-0afef1c6a29cc8f05663",
-   "tags": [],
-   "title": "Sales Manager:in (w/m/d) - Energielösungen - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/sales-managerin-energielosungen-berlin-191200",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/sales-managerin-energielosungen-berlin-191200"
-  },
-  {
-   "id": "sy-8aa27824c0233ff8a3a4",
-   "tags": [],
-   "title": "Talent Acquisition Manager (w/m/d) - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/talent-acquisition-manager-berlin-11511",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/talent-acquisition-manager-berlin-11511"
-  },
-  {
-   "id": "sy-7826e3189df1eb775ef2",
-   "tags": [],
-   "title": "People Analytics Manager (m/f/d) - raisin",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p class=\"sc-gEkIjz cjtSrT MuiTypography-root MuiTypography-body1 sc-hoLEA\">Raisin is the world’s leading platform for savings and investment products. Founded in 2012, the&nbsp;<strong>FinTech</strong> connects consumers with banks in the EU, the UK and the US. This gives",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/raisin/people-analytics-manager-berlin-berlin-416702",
-   "url": "https://www.arbeitnow.com/jobs/companies/raisin/people-analytics-manager-berlin-berlin-416702"
-  },
-  {
-   "id": "sy-6e27226aaeafd001c0d2",
-   "tags": [],
-   "title": "Senior Affiliates Manager (m/f/d) - raisin",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p class=\"sc-gEkIjz cjtSrT MuiTypography-root MuiTypography-body1 sc-hoLEA\">Raisin is the world’s leading platform for savings and investment products. Founded in 2012, the&nbsp;<strong>FinTech</strong> connects consumers with banks in the EU, the UK and the US. This gives",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/raisin/senior-affiliates-manager-berlin-berlin-270565",
-   "url": "https://www.arbeitnow.com/jobs/companies/raisin/senior-affiliates-manager-berlin-berlin-270565"
-  },
-  {
-   "id": "sy-db7a23b315d5dc011fdf",
-   "tags": [],
-   "title": "(Senior) Credit Risk Manager (m/f/d) - raisin",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p class=\"sc-gEkIjz cjtSrT MuiTypography-root MuiTypography-body1 sc-hoLEA\">Raisin is the world’s leading platform for savings and investment products. Founded in 2012, the&nbsp;<strong>FinTech</strong> connects consumers with banks in the EU, the UK and the US. This gives",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/raisin/senior-credit-risk-manager-berlin-berlin-307495",
-   "url": "https://www.arbeitnow.com/jobs/companies/raisin/senior-credit-risk-manager-berlin-berlin-307495"
-  },
-  {
-   "id": "sy-ded170951679a3a4e3f9",
-   "tags": [],
-   "title": "Senior Partnership Manager (m/f/d) - raisin",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p class=\"sc-gEkIjz cjtSrT MuiTypography-root MuiTypography-body1 sc-hoLEA\">Raisin is the world’s leading platform for savings and investment products. Founded in 2012, the&nbsp;<strong>FinTech</strong> connects consumers with banks in the EU, the UK and the US. This gives",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/raisin/senior-partnership-manager-berlin-berlin-189564",
-   "url": "https://www.arbeitnow.com/jobs/companies/raisin/senior-partnership-manager-berlin-berlin-189564"
-  },
-  {
-   "id": "sy-e994f88ed9963be4c395",
-   "tags": [
-    "it"
-   ],
-   "title": "Robotics Test Automation Engineer (m/f/d) - Agilerobotsse",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "<p>&nbsp;</p> <h4><span data-teams=\"true\">About the Role</span></h4> <p>You will develop software for system and regression testing of our robots, including test scripts, test tools, and automation solutions. Your core output will be high-quality, reusable test software that helps the team improve t",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/robotics-test-automation-engineer-munich-bavaria-475607",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/robotics-test-automation-engineer-munich-bavaria-475607"
-  },
-  {
-   "id": "sy-da6d749b4ec77a421778",
-   "tags": [],
-   "title": "Senior IP Manager/ IP Professional (m/f/d) - Agilerobotsse",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "<div> <p class=\"x_MsoNormal\"><span data-olk-copy-source=\"MessageBody\">You will be responsible for managing the Agile Robots Group’s patent, trademark and design portfolio. Based in Munich, you will work across a group with production sites in Europe, the Americas and Asia.</span></p> </div> <div> <p",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-ip-manager-ip-professional-munich-bavaria-14519",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-ip-manager-ip-professional-munich-bavaria-14519"
   }
  ]
 }
