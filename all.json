@@ -1,7 +1,214 @@
 {
- "generatedAt": "2026-12-24T05:51:51.633Z",
+ "generatedAt": "2026-12-24T07:01:17.584Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-6cd557814caa316ed581",
+   "tags": [
+    "it"
+   ],
+   "title": "System Software Integration and CI Engineer - NVIDIA",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "NVIDIAâs impact on computer graphics, personal computer gaming, and high-performance computing has been evolving for over 25 years. Itâs a distinctive heritage of innovation thatâs motivated by great technologyâand remarkable people. Currently, weâre harnessing the boundless possibilities ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
+   "url": "https://remoteok.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457"
+  },
+  {
+   "id": "sy-89acf7819fb4334dcd56",
+   "tags": [
+    "machinery",
+    "it"
+   ],
+   "title": "Senior AI Platform Developer - MaintainX",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers, including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171017-senior-ai-platform-developer",
+   "url": "https://jobicy.com/jobs/171017-senior-ai-platform-developer"
+  },
+  {
+   "id": "sy-a91ee46ac77e89e45a98",
+   "tags": [
+    "medical"
+   ],
+   "title": "Clinical Specialist - TAVR - Anteris Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Anteris® Technologies is a global structural heart company dedicated to revolutionizing cardiac care. With offices in Minneapolis, MN, US; Geneva, Switzerland; and Brisbane and Perth, Australia, we have a growing and inclusive team. Our mission is to forge new frontiers in cardiac care by pioneering",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171018-clinical-specialist-tavr",
+   "url": "https://jobicy.com/jobs/171018-clinical-specialist-tavr"
+  },
+  {
+   "id": "sy-5082197925729b803f13",
+   "tags": [
+    "construction",
+    "energy"
+   ],
+   "title": "Field Journeyman Site Acceptance Technician - Crusoe",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Crusoe is on a mission to accelerate the abundance of energy and intelligence. As the only vertically integrated AI infrastructure company built from the ground up, we own and operate each layer of the stack — from electrons to tokens — to power the world's most ambitious AI workloads. When you join",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171019-field-journeyman-site-acceptance-technician",
+   "url": "https://jobicy.com/jobs/171019-field-journeyman-site-acceptance-technician"
+  },
+  {
+   "id": "sy-8c0d9ea36616c87d3ca8",
+   "tags": [],
+   "title": "Enterprise Solution Engineer (Pre-Sales) - Zip",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Zip Zip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world’s most i",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171020-enterprise-solution-engineer-pre-sales-2",
+   "url": "https://jobicy.com/jobs/171020-enterprise-solution-engineer-pre-sales-2"
+  },
+  {
+   "id": "sy-7f90d93f887800d5adbc",
+   "tags": [
+    "medical"
+   ],
+   "title": "Clinical Specialist - TAVR - AU - Anteris Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Anteris® Technologies is a global structural heart company dedicated to revolutionizing cardiac care. With offices in Minneapolis, MN, US; Geneva, Switzerland; and Brisbane and Perth, Australia, we have a growing and inclusive team. Our mission is to forge new frontiers in cardiac care by pioneering",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171022-clinical-specialist-tavr-au",
+   "url": "https://jobicy.com/jobs/171022-clinical-specialist-tavr-au"
+  },
+  {
+   "id": "sy-2890a5094330f80275a4",
+   "tags": [
+    "construction",
+    "energy"
+   ],
+   "title": "Field Master Electrician - Crusoe",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Crusoe is on a mission to accelerate the abundance of energy and intelligence. As the only vertically integrated AI infrastructure company built from the ground up, we own and operate each layer of the stack — from electrons to tokens — to power the world's most ambitious AI workloads. When you join",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171023-field-master-electrician",
+   "url": "https://jobicy.com/jobs/171023-field-master-electrician"
+  },
+  {
+   "id": "sy-cc350ed245304475a8ba",
+   "tags": [],
+   "title": "Enterprise Account Executive - Central - Zip",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Zip Zip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world’s most i",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171024-enterprise-account-executive-central-5",
+   "url": "https://jobicy.com/jobs/171024-enterprise-account-executive-central-5"
+  },
+  {
+   "id": "sy-26b8ccd6e02a979d9fe4",
+   "tags": [
+    "plastics"
+   ],
+   "title": "Manager, Corporate Strategy - Life360",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver re",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171025-manager-corporate-strategy",
+   "url": "https://jobicy.com/jobs/171025-manager-corporate-strategy"
+  },
+  {
+   "id": "sy-d874ec4d3dec0b5b1b78",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Senior Project and Program Manager, Marketing Brand Creative - MaintainX",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers, including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171026-senior-project-and-program-manager-marketing-brand-creative-2",
+   "url": "https://jobicy.com/jobs/171026-senior-project-and-program-manager-marketing-brand-creative-2"
+  },
+  {
+   "id": "sy-d37138f9fb57ae9aebc2",
+   "tags": [
+    "medical"
+   ],
+   "title": "Senior Clinical Research Associate - Medical Devices - Anteris Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Anteris® Technologies is a global structural heart company dedicated to revolutionizing cardiac care. With offices in Minneapolis, MN, US; Geneva, Switzerland; and Brisbane and Perth, Australia, we have a growing and inclusive team. Our mission is to forge new frontiers in cardiac care by pioneering",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171027-senior-clinical-research-associate-medical-devices",
+   "url": "https://jobicy.com/jobs/171027-senior-clinical-research-associate-medical-devices"
+  },
+  {
+   "id": "sy-efef962d038a38f67557",
+   "tags": [
+    "construction"
+   ],
+   "title": "Staff Product Manager, Billing, Identity & Marketplace - Deepgram",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational voice AI on Deepgram ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171029-staff-product-manager-billing-identity-marketplace",
+   "url": "https://jobicy.com/jobs/171029-staff-product-manager-billing-identity-marketplace"
+  },
+  {
+   "id": "sy-78cce9db64799541680d",
+   "tags": [
+    "medical"
+   ],
+   "title": "Alaska | Full Time Mental Health Therapist | Telehealth - Affect",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Telehealth Full Time Mental Health Therapist – Remote Please note: This is a state-specific application. If you are not currently licensed in Alaska, we encourage you to visit www.affect.com to view our active openings by state. If you do not see a current opportunity in your state, we still welcome",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171030-alaska-full-time-mental-health-therapist-telehealth",
+   "url": "https://jobicy.com/jobs/171030-alaska-full-time-mental-health-therapist-telehealth"
+  },
   {
    "id": "sy-78954cedc26326b7c458",
    "tags": [
@@ -30324,204 +30531,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/170029-sr-sales-systems-engineer",
    "url": "https://jobicy.com/jobs/170029-sr-sales-systems-engineer"
-  },
-  {
-   "id": "sy-d30851ee7f9425b75f22",
-   "tags": [],
-   "title": "Events Manager Growth (UK Based - Kyra",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Ins",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170030-events-manager-growth-uk-based",
-   "url": "https://jobicy.com/jobs/170030-events-manager-growth-uk-based"
-  },
-  {
-   "id": "sy-b072bf7b4776d3379928",
-   "tags": [],
-   "title": "Product Marketing Manager - LATAM - Binance",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170032-product-marketing-manager-latam",
-   "url": "https://jobicy.com/jobs/170032-product-marketing-manager-latam"
-  },
-  {
-   "id": "sy-30e8b63f39b7c5759f4e",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Full Stack Engineer III - Infrastructure team (Remote) - CrowdStrike",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We ",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
-   "url": "https://remoteok.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237"
-  },
-  {
-   "id": "sy-17bb564c7e3700b15632",
-   "tags": [],
-   "title": "Geschäftsführung - Naturschule Deutschland e.V.",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "Über die Naturschule Deutschland e.V. Die Naturschule Deutschland e. V. ist ein gemeinnütziger Verein mit Hauptsitz in Freiburg und als Bildungsinstitut deutschlandweit und darüber hinaus aktiv. Seit 38 Jahren wirken hier Menschen in ihrem gemeinsamen Anliegen: Sie möchten ihre Verbundenheit mit der",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/naturschule-deutschland-ev/geschaftsfuhrung-berlin-336233",
-   "url": "https://www.arbeitnow.com/jobs/companies/naturschule-deutschland-ev/geschaftsfuhrung-berlin-336233"
-  },
-  {
-   "id": "sy-efccb76465bca4aec083",
-   "tags": [],
-   "title": "Testingenieur (m/w/d) Vibration Testing - encontec GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "Testingenieur (m/w/d) Vibration Testing Willkommen in der faszinierenden Welt der Luft- und Raumfahrtbranche ! Komm in unser Team und profitiere von unseren zahlreichen Benefits! Dein zukünftiger Tätigkeitsbereich Durchführung von Schwingungsprüfungen jeglicher Art an Prüflingen mit den elektrodynam",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/encontec-gmbh/testingenieur-vibration-testing-backnang-361627",
-   "url": "https://www.arbeitnow.com/jobs/companies/encontec-gmbh/testingenieur-vibration-testing-backnang-361627"
-  },
-  {
-   "id": "sy-421c04f5b01240ed73bd",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Cloud Engineer Azure (m/w/d) - HyPlus Technology GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "Über uns: Die HyPlus ist Dein Wegbegleiter im digitalen Wandel. Gemeinsam mit unseren Kund:innen entwickeln wir strukturiert, partnerschaftlich und mit klarem Fokus auf nachhaltigen Mehrwert, deren digitale DNA. Wir begleiten Unternehmen von der Anforderungsanalyse über Architektur, Softwareentwickl",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-cloud-engineer-azure-ratingen-60083",
-   "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-cloud-engineer-azure-ratingen-60083"
-  },
-  {
-   "id": "sy-3f2e833c9bc09e9dd4f6",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Performance Marketing Manager (f/m/d) - Zeal Network",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "ZEAL Network SE is a dynamic, international group of companies that has been creating exciting and innovative lottery experiences for over 20 years. As Germany’s largest provider of online lotteries through our brands LOTTO24 and Tipp24, and a trusted partner of Spain’s ONCE, the second-largest nati",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-performance-marketing-manager-hamburg-367764",
-   "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-performance-marketing-manager-hamburg-367764"
-  },
-  {
-   "id": "sy-9c936aeda6ddb3625f52",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Product Manager – Back Office (f/m/d) - Zeal Network",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "ZEAL Network SE is an international group shaping the future of digital lotteries and dream-driven experiences. As Germany’s leading online lottery provider through LOTTO24 and Tipp24, and a partner of Spain’s ONCE, ZEAL combines innovation, technology, and entertainment to inspire millions of custo",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-product-manager-back-office-hamburg-265040",
-   "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-product-manager-back-office-hamburg-265040"
-  },
-  {
-   "id": "sy-fac6d4a3d4f3fe1efe59",
-   "tags": [],
-   "title": "API Consultant - Technical Sales (m/f/d) - Statista",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "At Statista , we’re all about facts and data, for we are the world's leading business data platform. By providing reliable and easy-to-use data as well as various data analytics products and services, we empower people worldwide to make fact-based decisions. Founded in Hamburg in 2007, we have quick",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/statista/api-consultant-technical-sales-hamburg-or-berlin-185330",
-   "url": "https://www.arbeitnow.com/jobs/companies/statista/api-consultant-technical-sales-hamburg-or-berlin-185330"
-  },
-  {
-   "id": "sy-3ca70ec4f55c935be9eb",
-   "tags": [
-    "textiles"
-   ],
-   "title": "Senior Data Scientist, Supply - Vinteden",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><h2><strong>Brief info about Vinted&nbsp;</strong></h2> <p data-renderer-start-pos=\"1796\">Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vinteden/senior-data-scientist-supply-berlin-222659",
-   "url": "https://www.arbeitnow.com/jobs/companies/vinteden/senior-data-scientist-supply-berlin-222659"
-  },
-  {
-   "id": "sy-9a58c3f80aeea878887d",
-   "tags": [],
-   "title": "Senior Marketing Manager - Maternity Cover - Sharkninjaoperatingllc",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p><strong><span data-contrast=\"auto\">About Us</span></strong><span data-ccp-props=\"{\"134233117\":false,\"134233118\":false,\"335559738\":0,\"335559739\":280}\">&nbsp;</span></p> <p>SharkNinja&nbsp;is a global product design and technology company, with a diversified portfolio of ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sharkninjaoperatingllc/senior-marketing-manager-maternity-cover-frankfurt-am-main-391298",
-   "url": "https://www.arbeitnow.com/jobs/companies/sharkninjaoperatingllc/senior-marketing-manager-maternity-cover-frankfurt-am-main-391298"
-  },
-  {
-   "id": "sy-3602ad62edb3ce224502",
-   "tags": [
-    "construction"
-   ],
-   "title": "Strategist, Customer Advocacy Programs - Zoom",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "What You Can Expect As Strategist, Customer Advocacy Programs, you will lead Zoom's end-to-end customer reviews strategy across Gartner Peer Insights, TrustRadius, and G2, building a sustainable, always-on program that transforms customer evidence into a strategic engine for market proof and competi",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-strategist-customer-advocacy-programs-zoom-1139235",
-   "url": "https://remoteok.com/remote-jobs/remote-strategist-customer-advocacy-programs-zoom-1139235"
-  },
-  {
-   "id": "sy-5e53e1bd9fc97c215289",
-   "tags": [
-    "textiles",
-    "it"
-   ],
-   "title": "Senior Full Stack Software Engineer (C#/.NET and Angular) - Motorola Solutions",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
-   "url": "https://remoteok.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236"
   }
  ]
 }
