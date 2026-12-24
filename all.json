@@ -1,7 +1,215 @@
 {
- "generatedAt": "2026-12-24T20:41:37.800Z",
+ "generatedAt": "2026-12-24T21:38:56.702Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-636ea791a4d8f74da309",
+   "tags": [],
+   "title": "Senior Employee Relations Partner - Guidewire",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "Summary The Global People Relations team at Guidewire is seeking a senior Employee Relations practitioner to support our business and colleagues across AMER with critical employee lifecycle interventions. The key aim of Guidewire's Global Employee Relations team is to promote a safe, fair and truste",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-employee-relations-partner-guidewire-1139483",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-employee-relations-partner-guidewire-1139483"
+  },
+  {
+   "id": "sy-8c8067d5a06fb8dd64a9",
+   "tags": [],
+   "title": "Senior Linux Security Engineer - eBay",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "At eBay, we're more than a global ecommerce leader â weâre changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. Weâre committed to pushing boundaries and leaving our mark as we reinvent the future of ecommer",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484"
+  },
+  {
+   "id": "sy-9e8660771697a781cf78",
+   "tags": [
+    "construction"
+   ],
+   "title": "Implementation Consultant - UpGuard",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who are we? At UpGuard, we are replacing manual security bottlenecks with AI-driven precision. Fresh off a US$75M Series C, we are scaling our infrastructure to process around 10 billion risk signals daily. This isn’t just growth; it’s a total reimagining of how the world manages cyber risk. We buil",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171243-implementation-consultant-7",
+   "url": "https://jobicy.com/jobs/171243-implementation-consultant-7"
+  },
+  {
+   "id": "sy-7169df66925336b4092d",
+   "tags": [
+    "medical"
+   ],
+   "title": "Regional Business Director, Northwest - Xenon Pharmaceuticals Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171245-regional-business-director-northwest",
+   "url": "https://jobicy.com/jobs/171245-regional-business-director-northwest"
+  },
+  {
+   "id": "sy-3586c4b7da81ef1527a4",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "DAT Tutor - Inspira Education",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Inspira Education Inspira Education Group is one of the fastest-growing edtech startups in the US. We started with a simple mission to democratize access to high-quality coaching so that every student in the world has an equal opportunity to access the best opportunities. As the world’s leadin",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171246-dat-tutor",
+   "url": "https://jobicy.com/jobs/171246-dat-tutor"
+  },
+  {
+   "id": "sy-be1c0c91c29a98e1c1b7",
+   "tags": [
+    "construction"
+   ],
+   "title": "Databricks Sales Director - Xebia",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About the Role We're hiring a Sales Director to win new Databricks-centered data and AI services business across the US. The role is focused on building pipeline from direct prospecting into new logos and co-selling with Databricks field sellers. Our Databricks Alliance Lead owns the partnership its",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171247-databricks-sales-director",
+   "url": "https://jobicy.com/jobs/171247-databricks-sales-director"
+  },
+  {
+   "id": "sy-301ca26d23ab63db8358",
+   "tags": [
+    "medical"
+   ],
+   "title": "Regional Business Director, Northeast - Xenon Pharmaceuticals Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171249-regional-business-director-northeast",
+   "url": "https://jobicy.com/jobs/171249-regional-business-director-northeast"
+  },
+  {
+   "id": "sy-6ffe76b7b223fc5eaeaa",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "SAT Tutor - Inspira Education",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Inspira Education Inspira Education Group is one of the fastest-growing edtech startups in the US. We started with a simple mission to democratize access to high-quality coaching so that every student in the world has an equal opportunity to access the best opportunities. As the world’s leadin",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171250-sat-tutor",
+   "url": "https://jobicy.com/jobs/171250-sat-tutor"
+  },
+  {
+   "id": "sy-233744b422b10d3a68e0",
+   "tags": [
+    "medical"
+   ],
+   "title": "Regional Business Director, Great Lakes - Xenon Pharmaceuticals Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171252-regional-business-director-great-lakes",
+   "url": "https://jobicy.com/jobs/171252-regional-business-director-great-lakes"
+  },
+  {
+   "id": "sy-6951291aa612b20e813c",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "Senior Academic Advisor - Inspira Education",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Inspira Education Inspira Education Group is one of the fastest-growing edtech startups in the US. We started with a simple mission to democratize access to high-quality coaching so that every student in the world has an equal opportunity to access the best opportunities. As the world’s leadin",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171253-senior-academic-advisor-2",
+   "url": "https://jobicy.com/jobs/171253-senior-academic-advisor-2"
+  },
+  {
+   "id": "sy-2cd2986a1e771771e6b0",
+   "tags": [
+    "medical"
+   ],
+   "title": "Regional Business Director, Gulf Coast - Xenon Pharmaceuticals Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171255-regional-business-director-gulf-coast",
+   "url": "https://jobicy.com/jobs/171255-regional-business-director-gulf-coast"
+  },
+  {
+   "id": "sy-04d6cd1fa84e91a44142",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "Senior College Admissions Consultant - Inspira Education",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Inspira Education Inspira Education Group is one of the fastest-growing edtech startups in the US. We started with a simple mission to democratize access to high-quality coaching so that every student in the world has an equal opportunity to access the best opportunities. As the world’s leadin",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171256-senior-college-admissions-consultant",
+   "url": "https://jobicy.com/jobs/171256-senior-college-admissions-consultant"
+  },
+  {
+   "id": "sy-2dba71afd364ca06ed9e",
+   "tags": [
+    "medical"
+   ],
+   "title": "Regional Business Director, Mid-Atlantic North - Xenon Pharmaceuticals Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171258-regional-business-director-mid-atlantic-north",
+   "url": "https://jobicy.com/jobs/171258-regional-business-director-mid-atlantic-north"
+  },
   {
    "id": "sy-bec98a2593231fb48de2",
    "tags": [
@@ -30303,212 +30511,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/170073-inbound-call-specialist",
    "url": "https://jobicy.com/jobs/170073-inbound-call-specialist"
-  },
-  {
-   "id": "sy-8c899d1dd5271921d6de",
-   "tags": [
-    "energy",
-    "it"
-   ],
-   "title": "Account Executive & Growth - Utilities - Nira Energy",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About Nira Energy Nira's mission is to help convert the US power grid to be 100% fossil-free. We are profitable! Nira is a software platform that helps renewable energy developers find the cheapest points on the grid to connect. We focus on estimating the cost to interconnect with the electrical gri",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170074-account-executive-growth-utilities",
-   "url": "https://jobicy.com/jobs/170074-account-executive-growth-utilities"
-  },
-  {
-   "id": "sy-5e84a7d601f5080051e6",
-   "tags": [],
-   "title": "Product Manager - Pika",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About the Role We're looking for a Product Manager to help drive the next creative leap at Pika. In this high-impact, hands-on role, you'll help shape the core experience of our generative AI platform, empowering millions of creators to bring bold ideas to life with powerful, intuitive tools. If you",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170076-product-manager-21",
-   "url": "https://jobicy.com/jobs/170076-product-manager-21"
-  },
-  {
-   "id": "sy-04185fc37a32b05dc969",
-   "tags": [],
-   "title": "Director, Performance Marketing - StackAdapt",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable resul",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170077-director-performance-marketing-2",
-   "url": "https://jobicy.com/jobs/170077-director-performance-marketing-2"
-  },
-  {
-   "id": "sy-7abdcc4a544f0cd3f3e1",
-   "tags": [
-    "construction",
-    "medical"
-   ],
-   "title": "Patient Enrollment Specialist - Contractor - Aviary Health",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "Job Title: Patient Enrollment Specialist Classification: Full Time/1099 Contractor Hours/Schedule: Mon-Fri; 10am-6pm ET OR 11am-7pm ET Work Structure: Fully Remote Team: Clinical Operations Reporting to: Manager, Enrollment Operations Location: United States Compensation: $20-$22 per hour + potentia",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170083-patient-enrollment-specialist-contractor",
-   "url": "https://jobicy.com/jobs/170083-patient-enrollment-specialist-contractor"
-  },
-  {
-   "id": "sy-8fdc6deca05377b76809",
-   "tags": [
-    "energy",
-    "it"
-   ],
-   "title": "Product Manager - Nira Energy",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About Nira Energy Nira's mission is to help convert the US power grid to be 100% fossil-free. We are profitable! Nira is a software platform that helps renewable energy developers find the cheapest points on the grid to connect. We focus on estimating the cost to interconnect with the electrical gri",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170084-product-manager-22",
-   "url": "https://jobicy.com/jobs/170084-product-manager-22"
-  },
-  {
-   "id": "sy-5699ac058d62d0d33473",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Principal Software Engineer, Product - Pika",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About Pika At Pika, we’re building the next generation of AI creative tools to empower human creativity. Our mission is to make video creation seamless, intuitive, and accessible to everyone, leveraging the power of advanced AI. We believe that AI should amplify creative expression—enabling everyone",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170085-principal-software-engineer-product",
-   "url": "https://jobicy.com/jobs/170085-principal-software-engineer-product"
-  },
-  {
-   "id": "sy-52b02795996b3369d13c",
-   "tags": [],
-   "title": "Director, Revenue Operations - StackAdapt",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable resul",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170086-director-revenue-operations-3",
-   "url": "https://jobicy.com/jobs/170086-director-revenue-operations-3"
-  },
-  {
-   "id": "sy-f567ea534e766316c996",
-   "tags": [
-    "machinery",
-    "construction",
-    "it"
-   ],
-   "title": "Field Service Engineer - OpenAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About the Team OpenAI's infrastructure teams design, build, activate, and operate the critical systems that support large-scale AI compute. Field Service Engineering partners across design, construction, commissioning, site operations, hardware operations, and equipment providers to turn complex inf",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170088-field-service-engineer-2",
-   "url": "https://jobicy.com/jobs/170088-field-service-engineer-2"
-  },
-  {
-   "id": "sy-b14e72bba84b67f46c0a",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Account Executive, Japan - Filigran",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "The Company Founded in 2022, Filigran is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action. Filigran stands out in the cybersecurity ecosystem through its open-source, AI-powered and threat-informe",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170090-senior-account-executive-japan",
-   "url": "https://jobicy.com/jobs/170090-senior-account-executive-japan"
-  },
-  {
-   "id": "sy-e09943b9a653f3ae6d52",
-   "tags": [
-    "construction",
-    "medical"
-   ],
-   "title": "Patient Enrollment Specialist - Contractor (Evening Shift) - Aviary Health",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "Job Title: Patient Enrollment Specialist Classification: Full Time/1099 Contractor Hours/Schedule: Mon-Fri; 2-10 PM ET or 3 PM-11 PM ET Work Structure: Fully Remote Team: Clinical Operations Reporting to: Manager, Enrollment Operations Location: United States Compensation: $22 per hour + potential f",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170092-patient-enrollment-specialist-contractor-evening-shift",
-   "url": "https://jobicy.com/jobs/170092-patient-enrollment-specialist-contractor-evening-shift"
-  },
-  {
-   "id": "sy-371c57d0297ee6707651",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Head of Engineer, Product - Pika",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About Pika At Pika, we’re building the next generation of AI creative tools to empower human creativity. Our mission is to make video creation seamless, intuitive, and accessible to everyone, leveraging the power of advanced AI. We believe that AI should amplify creative expression—enabling everyone",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170094-head-of-engineer-product",
-   "url": "https://jobicy.com/jobs/170094-head-of-engineer-product"
-  },
-  {
-   "id": "sy-2eb534f1aed816d7d911",
-   "tags": [],
-   "title": "Enterprise Account Director, Fintech - StackAdapt",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable resul",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170095-enterprise-account-director-fintech",
-   "url": "https://jobicy.com/jobs/170095-enterprise-account-director-fintech"
-  },
-  {
-   "id": "sy-f1ad206da5286e561f65",
-   "tags": [],
-   "title": "Senior Data Engineer - Mom&#8217;s Meals",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "The Senior Data Engineer is responsible for complex design, development, deployment, operational support, technical communication, mentoring, and continuous improvement across Mom’s Meals data and integration platforms. This role works independently on complex assignments and provides guidance to ju",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170096-senior-data-engineer-14",
-   "url": "https://jobicy.com/jobs/170096-senior-data-engineer-14"
   }
  ]
 }
