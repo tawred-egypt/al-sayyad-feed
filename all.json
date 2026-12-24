@@ -1,7 +1,209 @@
 {
- "generatedAt": "2026-12-24T14:51:41.842Z",
+ "generatedAt": "2026-12-24T15:49:23.634Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-1260ac12eb15ab17da56",
+   "tags": [
+    "construction"
+   ],
+   "title": "Head of CX Sales, APAC - Zoom",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "What you can expect As Head of CX Sales, APAC, you will shape regional growth for Zoomâs customer experience portfolio by building a focused sales strategy and turning it into measurable market impact. You will hire, develop, and lead a team of CX Sales Specialists while partnering with customers,",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-head-of-cx-sales-apac-zoom-1139462",
+   "url": "https://remoteok.com/remote-jobs/remote-head-of-cx-sales-apac-zoom-1139462"
+  },
+  {
+   "id": "sy-96407e5983f38a1eb412",
+   "tags": [],
+   "title": "Corporate Account Executive - Red Hat",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "About the job:Â The Red Hat Sales team is looking for a Sales Account Manager to join us in the GA/FL area. In this role, you will be assigned specific accounts and customers within a territory and work to gain a better understanding of the challenges facing some of our biggest customers. You'll col",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-corporate-account-executive-red-hat-1139464",
+   "url": "https://remoteok.com/remote-jobs/remote-corporate-account-executive-red-hat-1139464"
+  },
+  {
+   "id": "sy-a92264636524a81265af",
+   "tags": [],
+   "title": "Associate Product Manager - AVIDA",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Avida helps fitness coaches build thriving online businesses — and we’re hiring a Product Manager to strengthen our product execution, documentation, and cross-team alignment. You’ll support our engineering, design, and operations teams by driving clear prioritization, writing crisp product specs, a",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171152-associate-product-manager",
+   "url": "https://jobicy.com/jobs/171152-associate-product-manager"
+  },
+  {
+   "id": "sy-a5db73282ec85f202a14",
+   "tags": [
+    "construction"
+   ],
+   "title": "Administrative & Support Agent - Gopuff",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Gopuff Portugal Unipessoal Lda (\"Gopuff Portugal\") is looking for independent professionals in Portugal to provide administrative and support services remotely, on the days and at the times they choose. Clients are currently based in the United Kingdom. Engagement Terms: Engagement: independent cont",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171153-administrative-support-agent",
+   "url": "https://jobicy.com/jobs/171153-administrative-support-agent"
+  },
+  {
+   "id": "sy-45615d8ad1711401900b",
+   "tags": [
+    "it"
+   ],
+   "title": "Principal Engineer, Enterprise Scalability - Klaviyo",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job requirement",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171154-principal-engineer-enterprise-scalability",
+   "url": "https://jobicy.com/jobs/171154-principal-engineer-enterprise-scalability"
+  },
+  {
+   "id": "sy-1c7f619543e9f4ae1531",
+   "tags": [
+    "plastics"
+   ],
+   "title": "Lead, Owned Brands - Grove Collaborative",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Grove Collaborative is a sustainability-focused consumer products company creating household and personal care essentials that are effective, beautifully designed, and healthier for people and the planet. We are a certified B Corp, plastic-neutral, and on a mission to transform the CPG industry for ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171155-lead-owned-brands-2",
+   "url": "https://jobicy.com/jobs/171155-lead-owned-brands-2"
+  },
+  {
+   "id": "sy-69a373cac694799c26d6",
+   "tags": [
+    "construction"
+   ],
+   "title": "Data-driven Digital Consultant (mid to senior level) - UK - Laminar Projects",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Want to join a company that works on real world problems that make a difference to people’s lives? We are focused on changing how we build what’s around us, helping people to design and construct buildings and infrastructure more efficiently. Do you have experience of large capital projects in the b",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171156-data-driven-digital-consultant-mid-to-senior-level-uk-2",
+   "url": "https://jobicy.com/jobs/171156-data-driven-digital-consultant-mid-to-senior-level-uk-2"
+  },
+  {
+   "id": "sy-8c99d79da81a3fa79fd0",
+   "tags": [],
+   "title": "Associate, Configuration Process Improvement - Oscar",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Oscar Health is hiring an Associate, Configuration Process Improvement to join our Claims T&O team. About the role: This role is responsible for designing, optimizing and implementing processes and improvements for configuring Oscar's technology stack. This role identifies, scopes, builds, tests and",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171157-associate-configuration-process-improvement",
+   "url": "https://jobicy.com/jobs/171157-associate-configuration-process-improvement"
+  },
+  {
+   "id": "sy-8c629dc83ee10a5a6ce4",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Sales Engineer, Financial Services - ExtraHop",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "At ExtraHop, we’re on a mission to protect and empower the connected enterprise. We reveal what is happening in the very infrastructure that sustains businesses, lives, and communities, and ensure the integrity of networks, data, systems, and processes. Organizations rely on ExtraHop to provide visi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171158-senior-sales-engineer-financial-services-2",
+   "url": "https://jobicy.com/jobs/171158-senior-sales-engineer-financial-services-2"
+  },
+  {
+   "id": "sy-cf9ca0cefc256977dfb1",
+   "tags": [],
+   "title": "Business Development Representative - Kinsta",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Kinsta is one of the top-managed WordPress hosting companies, with a growing club of 230,000+ businesses including startups, universities and Fortune 500 firms. We're motivated by excellent quality, and proud to have received a 97% satisfaction rating from our customers. That's because, to us, each ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171160-business-development-representative-24",
+   "url": "https://jobicy.com/jobs/171160-business-development-representative-24"
+  },
+  {
+   "id": "sy-fcd6d9dc5860bd87505f",
+   "tags": [
+    "medical"
+   ],
+   "title": "Personal Trainer - AVIDA",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Avida At Avida (avida.life), our vision is to bring fitness coaching to everyone. We give leading fitness creators and coaches a fully integrated technology and business platform so they can coach thousands of clients online. We are a San Francisco-based company backed by prominent Silicon Val",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171161-personal-trainer",
+   "url": "https://jobicy.com/jobs/171161-personal-trainer"
+  },
+  {
+   "id": "sy-0a5a22cc42523699a366",
+   "tags": [
+    "plastics"
+   ],
+   "title": "Organic Content Manager - Grove Collaborative",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Grove Collaborative is a sustainability-focused consumer products company creating household and personal care essentials that are effective, beautifully designed, and healthier for people and the planet. We are a certified B Corp, plastic-neutral, and on a mission to transform the CPG industry for ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171162-organic-content-manager",
+   "url": "https://jobicy.com/jobs/171162-organic-content-manager"
+  },
+  {
+   "id": "sy-a4fc5f740a0fd0a21256",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Software Engineer | Framework - ExtraHop",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "At ExtraHop, we’re on a mission to protect and empower the connected enterprise. We reveal what is happening in the very infrastructure that sustains businesses, lives, and communities, and ensure the integrity of networks, data, systems, and processes. Organizations rely on ExtraHop to provide visi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171164-senior-software-engineer-framework",
+   "url": "https://jobicy.com/jobs/171164-senior-software-engineer-framework"
+  },
   {
    "id": "sy-3d4d4d6b029b836be765",
    "tags": [
@@ -30317,209 +30519,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-mobile-berlin-81130",
    "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-mobile-berlin-81130"
-  },
-  {
-   "id": "sy-033fab22c1c22ed8903a",
-   "tags": [],
-   "title": "(Senior) Java Test Automation Engineer (m/f/d) - ecosio",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "<p>ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX).<br><br>Our brand",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
-   "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679"
-  },
-  {
-   "id": "sy-d124b03498c55e960228",
-   "tags": [
-    "it"
-   ],
-   "title": "Hardware Test Engineer (m/f/d) - Agilerobotsse",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "<p></p> <h4>About the Role</h4> <p>We are looking for a Hardware Test Engineer to support product safety and EMC testing. You will help prepare and maintain the test environment, carry out tests, investigate issues, and document results.</p> <h4>Your Responsibilities</h4> <ul> <li>Conduct product sa",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/hardware-test-engineer-munich-bavaria-330523",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/hardware-test-engineer-munich-bavaria-330523"
-  },
-  {
-   "id": "sy-6f4fadb7688e3aa042a2",
-   "tags": [],
-   "title": "Senior Manager, Technical Accounting - NielsenIQ",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "Company Description Location: US-Remote, must be based in US at time of application R26_0030153 #LI-Remote Job Description NielsenIQ is a global measurement and data analytics company that provides the most complete and trusted view of consumers and markets worldwide. We provide accurate, actionable",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-manager-technical-accounting-nielseniq-1139263",
-   "url": "https://remoteok.com/remote-jobs/remote-senior-manager-technical-accounting-nielseniq-1139263"
-  },
-  {
-   "id": "sy-a9025f64823a780fda05",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Java Developer - MKS2 Technologies",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163255-senior-java-developer",
-   "url": "https://jobicy.com/jobs/163255-senior-java-developer"
-  },
-  {
-   "id": "sy-4baf753f1fabb87db91e",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Software Engineer, Production Support - Fieldguide",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About the Role We are building a new engineering-led production support function, and as a Senior Software Engineer, Production Support, you will operate at the intersection of support, product, and engineering. Your primary focus will be to debug complex product issues, ship fixes, and improve over",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163277-senior-software-engineer-production-support",
-   "url": "https://jobicy.com/jobs/163277-senior-software-engineer-production-support"
-  },
-  {
-   "id": "sy-07e30380bbc3407f8f53",
-   "tags": [
-    "machinery",
-    "logistics"
-   ],
-   "title": "Legal Counsel - Masabi",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket machine, or even by tap",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163262-legal-counsel-4",
-   "url": "https://jobicy.com/jobs/163262-legal-counsel-4"
-  },
-  {
-   "id": "sy-7829d585274bc428a0b9",
-   "tags": [
-    "it"
-   ],
-   "title": "iOS Developer - AI Finance Agent - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163264-ios-developer-ai-finance-agent",
-   "url": "https://jobicy.com/jobs/163264-ios-developer-ai-finance-agent"
-  },
-  {
-   "id": "sy-fce26cf51c5f209f2025",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Staff GTM Engineer - 1Password",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive di",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163269-staff-gtm-engineer",
-   "url": "https://jobicy.com/jobs/163269-staff-gtm-engineer"
-  },
-  {
-   "id": "sy-b99a5bc91f339cb6575b",
-   "tags": [],
-   "title": "Senior Solutions Consultant - Payoneer",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About Payoneer Founded in 2005, Payoneer is the global financial platform that removes friction from doing business across borders, with a mission to connect the world’s underserved businesses to a rising global economy. We’re a community with over 2,500 colleagues all over the world, working to ser",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163270-senior-solutions-consultant-4",
-   "url": "https://jobicy.com/jobs/163270-senior-solutions-consultant-4"
-  },
-  {
-   "id": "sy-6ad613041ebfa2cb9bf0",
-   "tags": [],
-   "title": "Customer Success Manager - Ping Identity",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a c",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163271-customer-success-manager-62",
-   "url": "https://jobicy.com/jobs/163271-customer-success-manager-62"
-  },
-  {
-   "id": "sy-cb7c6bdcd9c9474f58ea",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Senior Global Tax Specialist - Thumbtack",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "Thumbtack helps millions of people confidently care for their homes. Thumbtack is the one app you need to take care of and improve your home — from personalized guidance to AI tools and a best-in-class hiring experience. Every day in every county of the U.S., people turn to Thumbtack to complete urg",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163281-senior-global-tax-specialist",
-   "url": "https://jobicy.com/jobs/163281-senior-global-tax-specialist"
-  },
-  {
-   "id": "sy-37da6b1aa944631231eb",
-   "tags": [
-    "it"
-   ],
-   "title": "Customer Success Architect, Australia - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163284-customer-success-architect-australia",
-   "url": "https://jobicy.com/jobs/163284-customer-success-architect-australia"
-  },
-  {
-   "id": "sy-52d0ea7dd74561fb6032",
-   "tags": [
-    "it"
-   ],
-   "title": "Strategic Enterprise Account Executive (Sydney or Melbourne) - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163288-strategic-enterprise-account-executive-sydney-or-melbourne",
-   "url": "https://jobicy.com/jobs/163288-strategic-enterprise-account-executive-sydney-or-melbourne"
   }
  ]
 }
