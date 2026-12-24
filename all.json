@@ -1,7 +1,331 @@
 {
- "generatedAt": "2026-12-24T16:48:50.161Z",
+ "generatedAt": "2026-12-24T17:43:08.670Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-dd9afc2aeb3c8f205cc2",
+   "tags": [],
+   "title": "Sr. Product Marketing Manager - Zoom",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "What You Can Expect As the Senior Product Marketing Manager for Zoom Revenue Accelerator, you will own the ICPs, narrative, and messaging frameworks that guide how Zoom's AI-powered revenue intelligence portfolio goes to market, spanning conversation intelligence, forecasting, coaching, deal inspect",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-sr-product-marketing-manager-zoom-1139471",
+   "url": "https://remoteok.com/remote-jobs/remote-sr-product-marketing-manager-zoom-1139471"
+  },
+  {
+   "id": "sy-bae1c6d50f71cc575462",
+   "tags": [],
+   "title": "Market Unit Leader - Insurance - WNS Global Services",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "Company Description About Capgemini Intelligent Business Operations (IBO) Transforming Business Operations. Powered by AI. Driven by Innovation. Capgemini's Intelligent Business Operations (IBO) is a newly established Global Business Line that brings together the complementary strengths of Capgemini",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-market-unit-leader-insurance-wns-global-services-1139472",
+   "url": "https://remoteok.com/remote-jobs/remote-market-unit-leader-insurance-wns-global-services-1139472"
+  },
+  {
+   "id": "sy-3a7be98243dc2d6d4c46",
+   "tags": [],
+   "title": "Sr. Sales Commission Analyst - SailPoint",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-23",
+   "deadline": "",
+   "summary": "Senior Sales Commission Analyst SailPoint is seeking a highly motivated Senior Sales Commission Analyst to take a lead role in managing our sales commission plans, calculation cycles, and global audit accuracy. Reporting to the Sr. Manager, Sales Commissions, this role collaborates cross-functionall",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-sr-sales-commission-analyst-sailpoint-1139473",
+   "url": "https://remoteok.com/remote-jobs/remote-sr-sales-commission-analyst-sailpoint-1139473"
+  },
+  {
+   "id": "sy-daab950cbc78402bdecc",
+   "tags": [
+    "it"
+   ],
+   "title": "Head of Security Engineering - BetterHelp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who are we and why should you join us? BetterHelp is on a mission to remove the traditional barriers to therapy and make mental health care more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy across the glob",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171190-head-of-security-engineering-3",
+   "url": "https://jobicy.com/jobs/171190-head-of-security-engineering-3"
+  },
+  {
+   "id": "sy-9cd50b12403760c3f825",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Enterprise Account Executive - Healthcare Providers (Central) - Qualtrics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients glo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171192-enterprise-account-executive-healthcare-providers-central-2",
+   "url": "https://jobicy.com/jobs/171192-enterprise-account-executive-healthcare-providers-central-2"
+  },
+  {
+   "id": "sy-76b37da77a057c5b793a",
+   "tags": [
+    "construction",
+    "medical"
+   ],
+   "title": "Pulmonary Rehab Therapist *(Pulmonary Rehab Experience Required) - Aviary Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Job Title: Remote Pulmonary Rehab Therapist *(Pulmonary Rehab Experience Required) Classification: 1099 Contractor Work Structure: Fully Remote Schedule/Shift: Part-Time; Mon-Fri; 15-20 hours per week; schedules available between 8am and 10pm ET Team: Pulmonary Rehabilitation Reporting to: Head of C",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171193-pulmonary-rehab-therapist-pulmonary-rehab-experience-required",
+   "url": "https://jobicy.com/jobs/171193-pulmonary-rehab-therapist-pulmonary-rehab-experience-required"
+  },
+  {
+   "id": "sy-aa0f32a15610203a6dd6",
+   "tags": [
+    "food"
+   ],
+   "title": "Learner, Media - Chomps",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who We Are Chomps is America’s fastest-growing meat snack brand, redefining convenient snacking with a commitment to real ingredients and bold, satisfying flavors. Crafted from 100% grass-fed, grass-finished beef and venison, along with antibiotic-free turkey and chicken, each Chomps meat stick deli",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171194-learner-media",
+   "url": "https://jobicy.com/jobs/171194-learner-media"
+  },
+  {
+   "id": "sy-e4d742f7b01491728dd5",
+   "tags": [
+    "it"
+   ],
+   "title": "Principal Product Manager, Network Economics - BetterHelp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who are we and why should you join us? BetterHelp is on a mission to remove the traditional barriers to therapy and make mental health care more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy across the glob",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171197-principal-product-manager-network-economics-2",
+   "url": "https://jobicy.com/jobs/171197-principal-product-manager-network-economics-2"
+  },
+  {
+   "id": "sy-3252e97ed305dcaaf72d",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Enterprise Account Executive - Healthcare Providers (East) - Qualtrics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients glo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171198-enterprise-account-executive-healthcare-providers-east-2",
+   "url": "https://jobicy.com/jobs/171198-enterprise-account-executive-healthcare-providers-east-2"
+  },
+  {
+   "id": "sy-0030e79552e3788b3707",
+   "tags": [
+    "food"
+   ],
+   "title": "Senior Manager, AR Accounting - Chomps",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who We Are Chomps is America’s fastest-growing meat snack brand, redefining convenient snacking with a commitment to real ingredients and bold, satisfying flavors. Crafted from 100% grass-fed, grass-finished beef and venison, along with antibiotic-free turkey and chicken, each Chomps meat stick deli",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171199-senior-manager-ar-accounting",
+   "url": "https://jobicy.com/jobs/171199-senior-manager-ar-accounting"
+  },
+  {
+   "id": "sy-141afb2cd6acc4156a7b",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Cloud Security Engineer - BetterHelp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who are we and why should you join us? BetterHelp is on a mission to remove the traditional barriers to therapy and make mental health care more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy across the glob",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171200-senior-cloud-security-engineer-2",
+   "url": "https://jobicy.com/jobs/171200-senior-cloud-security-engineer-2"
+  },
+  {
+   "id": "sy-d5788ea7f60c390c04e1",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Enterprise Account Executive - Healthcare Providers (West) - Qualtrics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients glo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171201-enterprise-account-executive-healthcare-providers-west-2",
+   "url": "https://jobicy.com/jobs/171201-enterprise-account-executive-healthcare-providers-west-2"
+  },
+  {
+   "id": "sy-2397051419f810b04166",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior DevOps Engineering Manager - BetterHelp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who are we and why should you join us? BetterHelp is on a mission to remove the traditional barriers to therapy and make mental health care more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy across the glob",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171202-senior-devops-engineering-manager",
+   "url": "https://jobicy.com/jobs/171202-senior-devops-engineering-manager"
+  },
+  {
+   "id": "sy-b55eb5d7d192be83d6e8",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Enterprise Account Executive - K-12 - Qualtrics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients glo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171203-enterprise-account-executive-k-12",
+   "url": "https://jobicy.com/jobs/171203-enterprise-account-executive-k-12"
+  },
+  {
+   "id": "sy-b6b017e0be3ccfcd0c54",
+   "tags": [
+    "construction"
+   ],
+   "title": "Product Marketing Manager (m/f/d) - Berlitz",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "We're building a new global Berlitz, and this is your opportunity to help shape it. Nearly 150 years of expertise, meeting the ambition and technology to power a new era of learning. If you are the kind of person who thrives in a fast-paced environment, isn’t afraid of a blank page, and is excited t",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/berlitz/product-marketing-manager-berlin-358913",
+   "url": "https://www.arbeitnow.com/jobs/companies/berlitz/product-marketing-manager-berlin-358913"
+  },
+  {
+   "id": "sy-993727516a418553230f",
+   "tags": [],
+   "title": "Senior Applied AI Engineer - Resonance",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward senior engineers to be part of our early team at Resonance in Berlin. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy and rebuild businesses for ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/resonance/senior-applied-ai-engineer-berlin-79583",
+   "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-applied-ai-engineer-berlin-79583"
+  },
+  {
+   "id": "sy-221928cf19e50329b3fa",
+   "tags": [],
+   "title": "AI Transformation Lead - Resonance",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward transformation leads to be part of our early team at Resonance in Berlin. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy and rebuild businesses ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/resonance/ai-transformation-lead-berlin-445361",
+   "url": "https://www.arbeitnow.com/jobs/companies/resonance/ai-transformation-lead-berlin-445361"
+  },
+  {
+   "id": "sy-1668b96c3e0638ea3b76",
+   "tags": [],
+   "title": "Senior AI Transformation Lead - Resonance",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward transformation leads to be part of our early team at Resonance in Berlin. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy and rebuild businesses ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/resonance/senior-ai-transformation-lead-berlin-410310",
+   "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-ai-transformation-lead-berlin-410310"
+  },
+  {
+   "id": "sy-c3569589d390e969d76d",
+   "tags": [],
+   "title": "Graduate Applied AI Engineer - Resonance",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward graduates to join the first graduate cohort at Resonance in Berlin as Applied AI Engineers. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy and r",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-applied-ai-engineer-berlin-74945",
+   "url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-applied-ai-engineer-berlin-74945"
+  },
+  {
+   "id": "sy-e3878da9a6f121538aa4",
+   "tags": [],
+   "title": "Graduate AI Transformation Lead - Resonance",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward graduates to join the first graduate cohort at Resonance in Berlin as AI Transformation Leads. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy an",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-ai-transformation-lead-berlin-433792",
+   "url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-ai-transformation-lead-berlin-433792"
+  },
+  {
+   "id": "sy-172cc2492e7b7b004185",
+   "tags": [],
+   "title": "Applied AI Engineer - Resonance",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward engineers to be part of our early team at Resonance in Berlin. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy and rebuild businesses for the AI ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/resonance/applied-ai-engineer-berlin-5119",
+   "url": "https://www.arbeitnow.com/jobs/companies/resonance/applied-ai-engineer-berlin-5119"
+  },
   {
    "id": "sy-0cb53f4e9031e678ea25",
    "tags": [
@@ -30199,329 +30523,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/163219-product-marketing-manager-7",
    "url": "https://jobicy.com/jobs/163219-product-marketing-manager-7"
-  },
-  {
-   "id": "sy-d779cf569caa8497b27e",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff Software Engineer - DataGrail",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "The Opportunity: Data privacy has become one of the most strategic challenges facing modern enterprises — sitting at the intersection of AI governance, data operations, and customer trust. As companies adopt AI at scale, they need new ways to automate privacy and manage risk without slowing innovati",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163221-staff-software-engineer-16",
-   "url": "https://jobicy.com/jobs/163221-staff-software-engineer-16"
-  },
-  {
-   "id": "sy-d2cd4d20ca4a2813eecf",
-   "tags": [
-    "it"
-   ],
-   "title": "Go-To-Market Engineer - Automox",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "Are you ready to own something big? Automox is turning IT admins into IT heroes by replacing traditional tools with our award winning cloud-native endpoint management platform. Our product works autonomously and so do our teams. We value a ‘one team’ mentality where everyone’s unique skills contribu",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163223-go-to-market-engineer",
-   "url": "https://jobicy.com/jobs/163223-go-to-market-engineer"
-  },
-  {
-   "id": "sy-ec67009328a52ae8b915",
-   "tags": [
-    "construction"
-   ],
-   "title": "Director, GTM Operations & Architecture - Maven Clinic",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163208-director-gtm-operations-architecture",
-   "url": "https://jobicy.com/jobs/163208-director-gtm-operations-architecture"
-  },
-  {
-   "id": "sy-0b1ccacc3d564abdc017",
-   "tags": [],
-   "title": "Google Ads Specialist - LevelUp",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "Company Overview LevelUp is a specialized BPO company that partners with technology companies across the US, UK, Europe, and Canada to provide tailored outsourcing solutions. For over seven years, we have built a reputation for delivering high-quality operational and back-office support, helping our",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163209-google-ads-specialist",
-   "url": "https://jobicy.com/jobs/163209-google-ads-specialist"
-  },
-  {
-   "id": "sy-e395d8fb9f8bbd406ea9",
-   "tags": [],
-   "title": "Talent Management Specialist - Orion Innovation",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, and maturity. We work ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163211-talent-management-specialist",
-   "url": "https://jobicy.com/jobs/163211-talent-management-specialist"
-  },
-  {
-   "id": "sy-535663f17e3000f844d5",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Enterprise Solution Engineer - Mid-Atlantic - Sigma Computing",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "Location: Remote – Mid-Atlantic Region (must reside in VA, DC, MD, DE, PA, or NJ) Sigma’s vision is to create an insight-driven world where people, organizations, and, ultimately, humanity are transformed for the better by data. At Sigma, we are building a cloud-native business intelligence platform",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163215-enterprise-solution-engineer-mid-atlantic",
-   "url": "https://jobicy.com/jobs/163215-enterprise-solution-engineer-mid-atlantic"
-  },
-  {
-   "id": "sy-b0a4171d4d0e664de684",
-   "tags": [],
-   "title": "UI Designer - AI Neobank App - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163237-ui-designer-ai-neobank-app",
-   "url": "https://jobicy.com/jobs/163237-ui-designer-ai-neobank-app"
-  },
-  {
-   "id": "sy-d98f16bd85fccdcdbf47",
-   "tags": [
-    "it"
-   ],
-   "title": "Android Developer - AI Finance Agent - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163238-android-developer-ai-finance-agent",
-   "url": "https://jobicy.com/jobs/163238-android-developer-ai-finance-agent"
-  },
-  {
-   "id": "sy-0c2af4236975b46bcfd6",
-   "tags": [
-    "it"
-   ],
-   "title": "Mobile Application Developer - AI Finance Agent - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163239-mobile-application-developer-ai-finance-agent",
-   "url": "https://jobicy.com/jobs/163239-mobile-application-developer-ai-finance-agent"
-  },
-  {
-   "id": "sy-edf380ff48d32de52eaf",
-   "tags": [],
-   "title": "Head of Product, PAYO Digital Bank - Stablecoin - Payoneer",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About Payoneer Founded in 2005, Payoneer is the global financial platform that removes friction from doing business across borders, with a mission to connect the world’s underserved businesses to a rising global economy. We’re a community with over 2,500 colleagues all over the world, working to ser",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163225-head-of-product-payo-digital-bank-stablecoin",
-   "url": "https://jobicy.com/jobs/163225-head-of-product-payo-digital-bank-stablecoin"
-  },
-  {
-   "id": "sy-65c1abc11a75de50f0f1",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Security Analyst, Third-Party Ecosystem Risk Management - Plaid",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163227-security-analyst-third-party-ecosystem-risk-management",
-   "url": "https://jobicy.com/jobs/163227-security-analyst-third-party-ecosystem-risk-management"
-  },
-  {
-   "id": "sy-5808509acdaf611683e0",
-   "tags": [
-    "it"
-   ],
-   "title": "Full Stack Software Engineer - AI Finance Agent - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163230-full-stack-software-engineer-ai-finance-agent",
-   "url": "https://jobicy.com/jobs/163230-full-stack-software-engineer-ai-finance-agent"
-  },
-  {
-   "id": "sy-7b83154b7c736933cae2",
-   "tags": [],
-   "title": "Paid Media & Performance Marketing Manager (B2B) - 4 Day Week + Remote - Laminar Projects",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "If you're the kind of marketer who'd rather be in Google Ads than in a meeting about Google Ads, read on. We have a full production team: content, design, web, video, product marketing. We have a sales team that wants more meetings and an SDR team that follows up fast. We have budget, and it's&helli",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163232-paid-media-performance-marketing-manager-b2b-4-day-week-remote",
-   "url": "https://jobicy.com/jobs/163232-paid-media-performance-marketing-manager-b2b-4-day-week-remote"
-  },
-  {
-   "id": "sy-dc37163adeff5236b1c6",
-   "tags": [
-    "it"
-   ],
-   "title": "Android Software Engineer - AI Finance Agent - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163234-android-software-engineer-ai-finance-agent",
-   "url": "https://jobicy.com/jobs/163234-android-software-engineer-ai-finance-agent"
-  },
-  {
-   "id": "sy-7c14eab88ed4d46b5fae",
-   "tags": [],
-   "title": "Savvy Commercial and Operations Senior Manager - UK/Poland - Laminar Projects",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "This is not a back-office role. As a senior member of our globally distributed team, you’ll own the commercial and operational decisions that shape how Laminar wins work, delivers it and grows. We're looking for a Commercial and Operations Senior Manager to strengthen the foundations of the business",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163235-savvy-commercial-and-operations-senior-manager-uk-poland",
-   "url": "https://jobicy.com/jobs/163235-savvy-commercial-and-operations-senior-manager-uk-poland"
-  },
-  {
-   "id": "sy-5d51adc360549e9392dd",
-   "tags": [
-    "it"
-   ],
-   "title": "Applied AI Engineer - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163236-applied-ai-engineer-4",
-   "url": "https://jobicy.com/jobs/163236-applied-ai-engineer-4"
-  },
-  {
-   "id": "sy-3a38767ef91d7aa497a5",
-   "tags": [
-    "it"
-   ],
-   "title": "Backend Software Engineer - AI Finance Agent - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163259-backend-software-engineer-ai-finance-agent",
-   "url": "https://jobicy.com/jobs/163259-backend-software-engineer-ai-finance-agent"
-  },
-  {
-   "id": "sy-2e6ceaf3ca6e5f48ee65",
-   "tags": [],
-   "title": "Sr. Global Compensation Analyst, - Cision",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "At Cision, we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you'll thrive in an environment that champions curiosity, collaboration, and innovation, all",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163243-sr-global-compensation-analyst",
-   "url": "https://jobicy.com/jobs/163243-sr-global-compensation-analyst"
-  },
-  {
-   "id": "sy-25e03097e2d7b093b6fa",
-   "tags": [],
-   "title": "Mid-Market Account Executive - Employ",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "Employ is transforming how hiring gets done. With our three ATS solutions - Jobvite, Lever, and JazzHR - plus cutting-edge AI Companions, we free recruiters from admin work and give them more time for what matters: connecting with people. More than 26,000 global customers rely on Employ to make mill",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163248-mid-market-account-executive-13",
-   "url": "https://jobicy.com/jobs/163248-mid-market-account-executive-13"
-  },
-  {
-   "id": "sy-fdec5ee63b744ceab1ef",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Founding Staff Software Engineer • Python/FastAPI - Neuroscale AI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About Neuroscale Neuroscale is building the AI recruiting operating system, one unified platform for your entire talent organization, from first touch to hired. Arbi eliminates fragmented workflows, integrates directly with your ATS, and orchestrates AI agents for sourcing, outreach, screening, and ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163249-founding-staff-software-engineer-python-fastapi",
-   "url": "https://jobicy.com/jobs/163249-founding-staff-software-engineer-python-fastapi"
-  },
-  {
-   "id": "sy-39d69252676eebc761d3",
-   "tags": [
-    "construction"
-   ],
-   "title": "Founding Performance Marketing Lead - Neuroscale AI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About Neuroscale Neuroscale AI is building an AI Recruiting Operating System - one unified platform for the talent organization, from first touch through evaluation and hire. Our flagship platform, Arbi, helps companies discover, engage, screen, and evaluate talent at scale using AI-native intellige",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163253-founding-performance-marketing-lead",
-   "url": "https://jobicy.com/jobs/163253-founding-performance-marketing-lead"
   }
  ]
 }
