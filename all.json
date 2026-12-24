@@ -1,7 +1,174 @@
 {
- "generatedAt": "2026-12-24T08:09:57.869Z",
+ "generatedAt": "2026-12-24T09:52:56.074Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-99bfb6bce5a17ac1b023",
+   "tags": [
+    "machinery",
+    "medical"
+   ],
+   "title": "Computational Biologist - Proxima",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Proxima Proxima (formerly VantAI) is advancing an AI-native approach to drug discovery by making protein interactions programmable. Our platform brings together foundation-model machine learning, a scalable data generation engine, and a partnership track record exceeding $5B in collaborations ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171055-computational-biologist",
+   "url": "https://jobicy.com/jobs/171055-computational-biologist"
+  },
+  {
+   "id": "sy-6d2fc998b1fc2743013a",
+   "tags": [],
+   "title": "Growth Marketing Specialist (100% Remote - Chicago Area Preferred) - WIN Home Inspection",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Job Description for Growth Marketing Specialist (100% Remote – Chicago Area Preferred): We’re hiring a Growth Marketing Specialist to build and optimize campaigns that drive our growth. In this role, you’ll design high-performing email campaigns, landing pages, and digital content to help attract ne",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171059-growth-marketing-specialist-100-remote-chicago-area-preferred-2",
+   "url": "https://jobicy.com/jobs/171059-growth-marketing-specialist-100-remote-chicago-area-preferred-2"
+  },
+  {
+   "id": "sy-c294d28d5a6372fb0ded",
+   "tags": [],
+   "title": "GTM Engineer - Legalist",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Company Overview Legalist is a tech-enabled, multi-strategy investment platform investing at the intersection of law, finance, and technology. Pairing proprietary sourcing technology with rigorous legal underwriting, Legalist invests in legal assets across a range of strategies, including litigation",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171060-gtm-engineer-9",
+   "url": "https://jobicy.com/jobs/171060-gtm-engineer-9"
+  },
+  {
+   "id": "sy-33e41380a6c0e3b53722",
+   "tags": [
+    "machinery",
+    "medical"
+   ],
+   "title": "AI Scientist - Proxima",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Proxima Proxima (formerly VantAI) is advancing an AI-native approach to drug discovery by making protein interactions programmable. Our platform brings together foundation-model machine learning, a scalable data generation engine, and a partnership track record exceeding $5B in collaborations ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171061-ai-scientist",
+   "url": "https://jobicy.com/jobs/171061-ai-scientist"
+  },
+  {
+   "id": "sy-ef7dbfc05aedc3e477af",
+   "tags": [],
+   "title": "Head of Legal and Privacy (Corporate Counsel) - Osano",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Head of Legal and Privacy (Corporate Counsel) Location: US Only, ideally CT or ET time zone About Osano Osano is an innovative Certified B-Corporation built around a simple belief: privacy is a fundamental right. Since day one, we've been focused on giving modern enterprises the ability to innovate ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171062-head-of-legal-and-privacy-corporate-counsel",
+   "url": "https://jobicy.com/jobs/171062-head-of-legal-and-privacy-corporate-counsel"
+  },
+  {
+   "id": "sy-38665f80300b719e7759",
+   "tags": [
+    "construction"
+   ],
+   "title": "Account Executive Product - Fraud & Risk - Stripe",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171063-account-executive-product-fraud-risk-3",
+   "url": "https://jobicy.com/jobs/171063-account-executive-product-fraud-risk-3"
+  },
+  {
+   "id": "sy-d1cb9bad0543eb8c66ec",
+   "tags": [],
+   "title": "Managing Director, Originations - Litigation Finance - Legalist",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Company Overview Legalist is a tech-enabled, multi-strategy investment platform investing at the intersection of law, finance, and technology. Pairing proprietary sourcing technology with rigorous legal underwriting, Legalist invests in legal assets across a range of strategies, including litigation",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171065-managing-director-originations-litigation-finance",
+   "url": "https://jobicy.com/jobs/171065-managing-director-originations-litigation-finance"
+  },
+  {
+   "id": "sy-243bc780600a1cffb494",
+   "tags": [
+    "construction"
+   ],
+   "title": "Account Executive, Product Sales (Terminal), Enterprise - Stripe",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who we are Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the i",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171068-account-executive-product-sales-terminal-enterprise",
+   "url": "https://jobicy.com/jobs/171068-account-executive-product-sales-terminal-enterprise"
+  },
+  {
+   "id": "sy-df3d0528889d1c0b6dae",
+   "tags": [],
+   "title": "Performance Marketing Specialist (100% Remote - Chicago Area Preferred) - WIN Home Inspection",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Job Description for Performance Marketing Specialist (100% Remote – Chicago Area Preferred): We’re hiring a Performance Marketing Specialist to create and optimize campaigns that deliver measurable results. This role is focused on high-conversion email campaigns, landing pages, and digital content t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171069-performance-marketing-specialist-100-remote-chicago-area-preferred-2",
+   "url": "https://jobicy.com/jobs/171069-performance-marketing-specialist-100-remote-chicago-area-preferred-2"
+  },
+  {
+   "id": "sy-2e283fb83d4c15c524be",
+   "tags": [],
+   "title": "Manager Growth & Strategy - WIN Home Inspection",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "ABOUT THE MANAGER GROWTH AND STRATEGY ROLE: WIN is looking for a Manager - Growth & Strategy to join our growing team in India. This is a high-ownership, cross-functional role focused on connecting the dots across the business, identifying gaps, driving alignment, and ensuring strategic priorities m",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171067-manager-growth-strategy",
+   "url": "https://jobicy.com/jobs/171067-manager-growth-strategy"
+  },
+  {
+   "id": "sy-08b92768610fda05b371",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "Senior Product Engineer (m/f/x) - Makersite GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Senior Product Engineer (m/f/x) Location: EU/UK (Remote) EUR 70,000 – EUR 100,000 Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle intelligence platform, we empower companies to m",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/senior-product-engineer-germany-58450",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/senior-product-engineer-germany-58450"
+  },
   {
    "id": "sy-9e4e70f0cc3cf3c2e2f5",
    "tags": [
@@ -30358,178 +30525,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/170036-senior-software-engineer-education",
    "url": "https://jobicy.com/jobs/170036-senior-software-engineer-education"
-  },
-  {
-   "id": "sy-aba0bd68e0ae5de8efea",
-   "tags": [
-    "construction"
-   ],
-   "title": "Customer Care Specialist - MG Properties",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "With over 30 years of experience in the acquisition, development, rehabilitation, and management of apartment communities across the Western United States, we are a trusted partner in the real estate investment and property management industry. At MG Properties, we focus on enriching lives – physica",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170037-customer-care-specialist-3",
-   "url": "https://jobicy.com/jobs/170037-customer-care-specialist-3"
-  },
-  {
-   "id": "sy-85d7557185c3bbedf24a",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Cost Manager - Lambda",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers. Lambda's mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligen",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170038-cost-manager",
-   "url": "https://jobicy.com/jobs/170038-cost-manager"
-  },
-  {
-   "id": "sy-c1b654caf72bcb16a836",
-   "tags": [],
-   "title": "Payroll Manager (UKG) - livingHR",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "ABOUT THE COMPANY This organization is a fast-growing portfolio company that owns and operates a collection of businesses across 40 states in the United States. Intentionally multi-brand and multi-location, each business maintains its own identity and local market focus — supported by centralized op",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170039-payroll-manager-ukg",
-   "url": "https://jobicy.com/jobs/170039-payroll-manager-ukg"
-  },
-  {
-   "id": "sy-121b28a5fad3341dff39",
-   "tags": [
-    "construction"
-   ],
-   "title": "Financial Manager, Adaptive Planning - Collibra",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "EMPLOYER: Collibra Inc. TITLE: Financial Manager, Adaptive Planning LOCATION: New York, NY (Option to work remotely from any location in the U.S.) DUTIES: Develop, manage, and administer master financial model within Adaptive Planning as the primary tool for annual budgeting and financial planning. ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170040-financial-manager-adaptive-planning",
-   "url": "https://jobicy.com/jobs/170040-financial-manager-adaptive-planning"
-  },
-  {
-   "id": "sy-ddbf1e161e3f2f64a3e4",
-   "tags": [
-    "construction",
-    "medical"
-   ],
-   "title": "Bilingual Coach (English/Spanish, PST/MST) - Twin Health",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "Twin Health At Twin Health, we empower people to improve and prevent chronic metabolic diseases, like type 2 diabetes and obesity, with a new standard of care. Twin Health is the only company applying AI Digital Twin technology exclusively toward metabolic health. We start by building a dynamic mode",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170041-bilingual-coach-english-spanish-pst-mst",
-   "url": "https://jobicy.com/jobs/170041-bilingual-coach-english-spanish-pst-mst"
-  },
-  {
-   "id": "sy-cf4c96aa64977a3a3c08",
-   "tags": [
-    "construction"
-   ],
-   "title": "Associate Director of Agency Partnerships, Telephonic - Spark Advisors",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "About Spark Advisors We're building healthcare tech for a system that desperately needs it. Each year, millions of Americans deal with confusing changes to their Medicare plans that impact their prescriptions, access to care, and pocketbooks. These aren’t just inconveniences – they are potentially l",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170042-associate-director-of-agency-partnerships-telephonic",
-   "url": "https://jobicy.com/jobs/170042-associate-director-of-agency-partnerships-telephonic"
-  },
-  {
-   "id": "sy-2bb0566fbbd9e3364119",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Software Engineer (Mobile) - CentralReach",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "CentralReach is a leading provider of autism and IDD care software for Applied Behavior Analysis (ABA), multidisciplinary therapy, and special education. Trusted by more than 200,000 users, we enable therapy providers, educators, and employers to scale the way they deliver ABA and related therapies ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170043-senior-software-engineer-mobile",
-   "url": "https://jobicy.com/jobs/170043-senior-software-engineer-mobile"
-  },
-  {
-   "id": "sy-c60f18979449f6dfd504",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Digital Marketing Specialist - Appfire",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "At Appfire, we believe that great work happens when people get to choose how they work. After 20 years of creating software that empowers teams to break silos and collaborate seamlessly, we've learned that one size does not fit all. We’re a team of 700+ employees, working remotely across 28 countrie",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170035-senior-digital-marketing-specialist",
-   "url": "https://jobicy.com/jobs/170035-senior-digital-marketing-specialist"
-  },
-  {
-   "id": "sy-0690d3e0f122c5257465",
-   "tags": [],
-   "title": "Enterprise Account Executive - Zoom",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-18",
-   "deadline": "",
-   "summary": "Job Profile Purpose This job drives revenue growth through consultative selling and strategic engagement with sophisticated upmarket technology customers. It develops comprehensive account strategies while mentoring junior sales staff in complex solution-selling methodologies. Overall, the job orche",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241",
-   "url": "https://remoteok.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241"
-  },
-  {
-   "id": "sy-b52751cb6027cbf722ba",
-   "tags": [
-    "plastics"
-   ],
-   "title": "Senior Client Partner, Programmatic - Chicago/LA - Life360",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app,Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver rep",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169986-senior-client-partner-programmatic-chicago-la",
-   "url": "https://jobicy.com/jobs/169986-senior-client-partner-programmatic-chicago-la"
-  },
-  {
-   "id": "sy-c3c1acdaada9a7fd4aef",
-   "tags": [],
-   "title": "Staff/Senior Analytics Engineer, Data Science & Analytics (DSA) - Simbe Robotics",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-19",
-   "deadline": "",
-   "summary": "Simbe Robotics is a leading retail robotics company providing in-store intelligence solutions that help retailers optimize operations, improve shelf execution, and deliver valuable data insights. Our autonomous robots and multi-modal data collection systems are transforming how retailers manage inve",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/169987-staff-senior-analytics-engineer-data-science-analytics-dsa",
-   "url": "https://jobicy.com/jobs/169987-staff-senior-analytics-engineer-data-science-analytics-dsa"
   }
  ]
 }
