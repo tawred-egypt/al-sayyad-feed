@@ -1,7 +1,206 @@
 {
- "generatedAt": "2026-12-25T18:47:19.710Z",
+ "generatedAt": "2026-12-25T19:43:54.009Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-00c1d34e674af561bf0a",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Engineering Manager - Monzo",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171575-senior-engineering-manager-5",
+   "url": "https://jobicy.com/jobs/171575-senior-engineering-manager-5"
+  },
+  {
+   "id": "sy-936f85ed0df1c6bac522",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Editorial Partnerships Lead - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171576-editorial-partnerships-lead",
+   "url": "https://jobicy.com/jobs/171576-editorial-partnerships-lead"
+  },
+  {
+   "id": "sy-44e3c51876b860c2b5fc",
+   "tags": [],
+   "title": "Senior Financial Control Analyst - Monzo",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171578-senior-financial-control-analyst-2",
+   "url": "https://jobicy.com/jobs/171578-senior-financial-control-analyst-2"
+  },
+  {
+   "id": "sy-aabd8aeccaf1c18de4f7",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Network Engineer - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171579-network-engineer-4",
+   "url": "https://jobicy.com/jobs/171579-network-engineer-4"
+  },
+  {
+   "id": "sy-c24b38c680ae07b1cd19",
+   "tags": [],
+   "title": "Senior Financial Crime Investigator, EU (Spanish Speaking) - Monzo",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171580-senior-financial-crime-investigator-eu-spanish-speaking",
+   "url": "https://jobicy.com/jobs/171580-senior-financial-crime-investigator-eu-spanish-speaking"
+  },
+  {
+   "id": "sy-2b95e77dd365e67b9053",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Network Security Engineer - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171581-network-security-engineer-3",
+   "url": "https://jobicy.com/jobs/171581-network-security-engineer-3"
+  },
+  {
+   "id": "sy-7bf00283c71439463cf8",
+   "tags": [],
+   "title": "Senior Manager, Supplier Performance - Monzo",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171582-senior-manager-supplier-performance",
+   "url": "https://jobicy.com/jobs/171582-senior-manager-supplier-performance"
+  },
+  {
+   "id": "sy-9a7a40bdd022fdcebe88",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Offensive Security Engineer - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171583-offensive-security-engineer-4",
+   "url": "https://jobicy.com/jobs/171583-offensive-security-engineer-4"
+  },
+  {
+   "id": "sy-99e662ebb80594e13ee3",
+   "tags": [],
+   "title": "Senior Manager, Supplier Performance, FinCrime, Fraud & Disputes - Monzo",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171584-senior-manager-supplier-performance-fincrime-fraud-disputes-2",
+   "url": "https://jobicy.com/jobs/171584-senior-manager-supplier-performance-fincrime-fraud-disputes-2"
+  },
+  {
+   "id": "sy-8f517f68b5bd707e89d9",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Regional Operational Excellence Manager EMEA - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171585-regional-operational-excellence-manager-emea",
+   "url": "https://jobicy.com/jobs/171585-regional-operational-excellence-manager-emea"
+  },
+  {
+   "id": "sy-3720506e7bba03fe44db",
+   "tags": [],
+   "title": "Senior Third Party Risk Manager - Monzo",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171586-senior-third-party-risk-manager-2",
+   "url": "https://jobicy.com/jobs/171586-senior-third-party-risk-manager-2"
+  },
+  {
+   "id": "sy-f4ff69ad23b483c64b03",
+   "tags": [],
+   "title": "HSE Manager (m/w/d) - MY Humancapital GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Für unser Partnerunternehmen im Münchner Süden suchen wir Sie zum nächstmöglichen Zeitpunkt in Direktvermittlung als HSE Manager (m/w/d) . Sie erwartet ein engagiertes Team, das gemeinsam an einer sichereren und nachhaltigeren Arbeitswelt arbeitet. Aufgaben Als HSE Manager (m/w/d) verantworten Sie d",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/hse-manager-munich-77135",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/hse-manager-munich-77135"
+  },
+  {
+   "id": "sy-474ec4a8caac1315ca5e",
+   "tags": [],
+   "title": "Customer Service Specialist (m/w/d) - MY Humancapital GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt als Customer Service Specialist (m/w/d) . Es erwartet Sie ein engagiertes Team, das sich freut, Sie willkommen zu heißen. Aufgaben Als Customer Service Specialist (m/w/d) betreuen Sie Kunden per Telefon und beantwor",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/customer-service-specialist-munich-315147",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/customer-service-specialist-munich-315147"
+  },
   {
    "id": "sy-2220e9d20080fd223a72",
    "tags": [
@@ -30437,200 +30636,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/michael-thiess-management-consultants/fuhrungspersonlichkeit-im-sozial-und-gesundheitswesen-munich-204673",
    "url": "https://www.arbeitnow.com/jobs/companies/michael-thiess-management-consultants/fuhrungspersonlichkeit-im-sozial-und-gesundheitswesen-munich-204673"
-  },
-  {
-   "id": "sy-be053864c4dad6dd6852",
-   "tags": [],
-   "title": "Process & Solutions Manager (m/w/d) - Pixida Group",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Du liebst es, komplexe Prozesse zu durchdenken, Dinge einfacher zu machen und mit smarten Tools echte Lösungen zu schaffen? Dann sollten wir uns kennenlernen! Manche sehen einen komplizierten Prozess. Du siehst Zusammenhänge, erkennst Verbesserungspotenziale und hast schon die ersten Ideen im Kopf, ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pixida-group/process-solutions-manager-munich-178645",
-   "url": "https://www.arbeitnow.com/jobs/companies/pixida-group/process-solutions-manager-munich-178645"
-  },
-  {
-   "id": "sy-1b846860c201617890d0",
-   "tags": [],
-   "title": "(Senior) Business Consultant (m/w/d) - twomynds",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Du willst technische Verantwortung übernehmen und sehen, wie deine Arbeit in echten Use Cases Mehrwert schafft – bei Unternehmen, die du aus dem Alltag kennst? Willkommen bei twomynds. Wir sind eine dedizierte Data-&-AI-Beratung sowie ein Service Provider mit End-to-End-Umsetzung und begleiten Unter",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/twomynds/senior-business-consultant-cologne-234675",
-   "url": "https://www.arbeitnow.com/jobs/companies/twomynds/senior-business-consultant-cologne-234675"
-  },
-  {
-   "id": "sy-a851f5217ad5b178229e",
-   "tags": [
-    "logistics"
-   ],
-   "title": "CA18866 - TECs Tender specification for employer-led intelligence and response service",
-   "entity": "BMet College",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-21",
-   "deadline": "2027-01-08",
-   "summary": "BMet College - The three Regional Technical Excellence Colleges (TECs) are seeking to commission an employer-led intelligence and response service to strengthen the employer business to business service of the TEC's through Skills West Midlands and Warwickshire. The purpose of the service is to stre",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/ab874e3d-8108-4d21-b8ab-27e14840fbdc",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/ab874e3d-8108-4d21-b8ab-27e14840fbdc"
-  },
-  {
-   "id": "sy-a83c35f3afc5488d5675",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Nexthink Experience Delivery Lead - Unisys",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "What success looks like in this role: â¢ Overall accountability of a success of delivering experience as a service. Monitor automation progress, identify issues and risks, and create mitigation plans with clear actions and ownership. Implement and drive XLAs towards the outcomes and experiences tha",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-nexthink-experience-delivery-lead-unisys-1139326",
-   "url": "https://remoteok.com/remote-jobs/remote-nexthink-experience-delivery-lead-unisys-1139326"
-  },
-  {
-   "id": "sy-df240d10e2993981656d",
-   "tags": [
-    "construction"
-   ],
-   "title": "Founders Associate (m/f/d) - Stackgini GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "About Stackgini How do you govern 20,000 applications when nobody in the building still knows which of them do the same thing? How do you get faster to market and leaner at the same time, when business units ship AI prototypes in days and the regulatory load grows every quarter? Stackgini is the AI ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/stackgini-gmbh/founders-associate-berlin-258096",
-   "url": "https://www.arbeitnow.com/jobs/companies/stackgini-gmbh/founders-associate-berlin-258096"
-  },
-  {
-   "id": "sy-834086b062472c4f9ed4",
-   "tags": [],
-   "title": "Head of Finance (m/w/d) - assemblean",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "assemblean Wir suchen die Person, die assemblean's Finance-Funktion von Grund auf aufbaut – so, wie Finance immer hätte gebaut werden sollen: automatisiert, AI-first und nah am Geschäft. Du kommst in ein Series-A-Unternehmen, das CAD-Dateien in fertige Teile und Baugruppen verwandelt, genau in dem M",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/assemblean/head-of-finance-paderborn-126136",
-   "url": "https://www.arbeitnow.com/jobs/companies/assemblean/head-of-finance-paderborn-126136"
-  },
-  {
-   "id": "sy-382cabf70e885d4be640",
-   "tags": [
-    "construction"
-   ],
-   "title": "Finance & Operations Manager - GENUINE Beauty GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Your mission You will be the architect of our financial engine. Your goal is to ensure that as our GMV (Gross Merchandise Value) is strongly growing, our margins remain healthy and our cash flow stays liquid. You will bridge the gap between TikTok’s backend data, our payouts, and our internal profit",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/genuine-beauty-gmbh/finance-operations-manager-cologne-59891",
-   "url": "https://www.arbeitnow.com/jobs/companies/genuine-beauty-gmbh/finance-operations-manager-cologne-59891"
-  },
-  {
-   "id": "sy-d65b1ae2f4df89c1cfa7",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Technical Consultant – Software Architektur & Entwicklung (w/m/d) - Tiffinger & Thiel GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "€ pro Jahr Deine Aufgaben: Du bist erste Ansprechperson für unsere Kunden und begleitest sie von der Anforderungsaufnahme bis zum Go-live Du berätst unsere Kunden fachlich und technisch zu Architektur, Modernisierung und Weiterentwicklung ihrer Software und zur Digitalisierung ihres Unternehmens Du ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tiffinger-thiel-gmbh/senior-technical-consultant-software-architektur-entwicklung-landshut-424723",
-   "url": "https://www.arbeitnow.com/jobs/companies/tiffinger-thiel-gmbh/senior-technical-consultant-software-architektur-entwicklung-landshut-424723"
-  },
-  {
-   "id": "sy-9e1cc0d9ff95ad2771fd",
-   "tags": [],
-   "title": "(Junior) Retail Strategy & Analytics Manager (m/w/d) - Dorothee Schumacher",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Dorothee Schumacher steht für Contemporary Luxury mit einer unverwechselbaren Handschrift: feminin, selbstbewusst und mit einem klaren Gespür für Details. Unsere Kollektionen werden weltweit getragen und erzählen von Frauen, die ihren eigenen Stil leben. Für unser Team am Standort Mannheim suchen wi",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dorothee-schumacher/junior-retail-strategy-analytics-manager-mannheim-81708",
-   "url": "https://www.arbeitnow.com/jobs/companies/dorothee-schumacher/junior-retail-strategy-analytics-manager-mannheim-81708"
-  },
-  {
-   "id": "sy-457f52adc6c134c9efd9",
-   "tags": [],
-   "title": "Werkstudent (m/w/d) - IT Consulting & KI - MGRP",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "MGRP ist eine Management-Beratungsboutique für IT-Strategie und Sourcing auf stabilem Wachstumskurs – erfolgreiche Projekte und Kundenzufriedenheit bestätigen MGRP seit über 10 Jahren. Aufgaben Einblick in reale Digitalisierungs- und AI-Projekte sowie Mitarbeit an innovativen Themen wie Agentic AI u",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mgrp/werkstudent-it-consulting-ki-frankfurt-am-main-115394",
-   "url": "https://www.arbeitnow.com/jobs/companies/mgrp/werkstudent-it-consulting-ki-frankfurt-am-main-115394"
-  },
-  {
-   "id": "sy-80b52a5de259f718534b",
-   "tags": [
-    "it"
-   ],
-   "title": "Werkstudent IT, Cloud & Automatisierung (m/w/d) - twomynds",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Du willst sehen, wie deine Arbeit direkt Management-Entscheidungen beeinflusst und in echten Use Cases Mehrwert schafft – bei Unternehmen, die du aus dem Alltag kennst? Willkommen bei twomynds. Wir sind eine dedizierte Data-&-AI-Beratung sowie ein Service Provider mit End-to-End-Umsetzung und beglei",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/twomynds/werkstudent-it-cloud-automatisierung-cologne-53976",
-   "url": "https://www.arbeitnow.com/jobs/companies/twomynds/werkstudent-it-cloud-automatisierung-cologne-53976"
-  },
-  {
-   "id": "sy-2cd6986d52af7fda3cde",
-   "tags": [],
-   "title": "Working Student - Finance & Operations (m/w/d, remote in DACH) - Weflow",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Remote in Germany · Working student · 15-20 hours/week · Start: as soon as possible About Weflow Weflow builds a Revenue AI Platform that automates Salesforce data capture and provides full visibility into deal, pipeline, and forecast health. Over 320+ fast-growing companies such as BenchSci, IDnow,",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603",
-   "url": "https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603"
-  },
-  {
-   "id": "sy-70cffca8571cfb928fb6",
-   "tags": [],
-   "title": "Senior Netzplaner Strom (m/w/d) - GDMcom Planung GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Wir suchen: Senior Netzplaner Strom (m/w/d) Vollzeit | ab sofort | in Zeulenroda Die GDMcom Planung GmbH ist ein Ingenieurbüro mit rund 30 Mitarbeitenden an den Standorten Zeulenroda-Triebes und Berlin. Von der ersten Idee über die Planung und Vermessung bis zur baulichen Umsetzung und Dokumentation",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gdmcom-planung-gmbh/senior-netzplaner-strom-zeulenroda-triebes-169001",
-   "url": "https://www.arbeitnow.com/jobs/companies/gdmcom-planung-gmbh/senior-netzplaner-strom-zeulenroda-triebes-169001"
   }
  ]
 }
