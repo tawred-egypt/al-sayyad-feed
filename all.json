@@ -1,7 +1,280 @@
 {
- "generatedAt": "2026-12-24T23:39:55.368Z",
+ "generatedAt": "2026-12-25T00:59:10.581Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-94f0d71d6552d814023f",
+   "tags": [],
+   "title": "Fourniture, mise en œuvre et exploitation d'une solution de gestion des interactions écrites, de gestion de la connaissance, de self-service et de satisfaction client",
+   "entity": "Centre National d'Enseignement à Distance (Cned)",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-15",
+   "deadline": "2026-12-29",
+   "summary": "Centre National d'Enseignement à Distance (Cned) - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110674",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110674"
+  },
+  {
+   "id": "sy-c2951deef66057769f20",
+   "tags": [],
+   "title": "A compléter",
+   "entity": "SAEM VENDEE - Vendée Globe",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-15",
+   "deadline": "2027-01-04",
+   "summary": "SAEM VENDEE - Vendée Globe - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110336",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110336"
+  },
+  {
+   "id": "sy-ebec3eb2d0a58758f620",
+   "tags": [],
+   "title": "Fourniture, la livraison, l’installation et la mise en service d’un système de convoyage destiné à l’atelier menuiserie ATIGIP RIEP de Toul (54).",
+   "entity": "ATIGIP SEP RIEP",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-15",
+   "deadline": "2027-01-11",
+   "summary": "ATIGIP SEP RIEP - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110490",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110490"
+  },
+  {
+   "id": "sy-f2cde87577983f9debce",
+   "tags": [],
+   "title": "Mission d'assistance à maitrise d'ouvrage pour l'accompagnement, l'animation et la mise en oeuvre du 6e Programme Local de l'Habitat en élaboration",
+   "entity": "Eurométropole de Strasbourg",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-15",
+   "deadline": "2027-01-05",
+   "summary": "Eurométropole de Strasbourg - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110514",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110514"
+  },
+  {
+   "id": "sy-e4796eeaee8b4c89f8c0",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Prestation de transport de corps intra et extra muros, conservation de corps, inhumation",
+   "entity": "GHT DE LA GUADELOUPE, Direction des achats (Cellule des marchés)",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-15",
+   "deadline": "2027-01-08",
+   "summary": "GHT DE LA GUADELOUPE, Direction des achats (Cellule des marchés) - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110616",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110616"
+  },
+  {
+   "id": "sy-adcd5ab414f894e4567f",
+   "tags": [],
+   "title": "Solution Architect - US - Stardog",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Stardog, the leading Enterprise Knowledge Graph platform, turns data into knowledge to power more effective digital transformations. Industry leaders including Bosch, NASA, and Raytheon use Stardog to create a flexible data layer that can support countless applications. One ofÂ Fast Company 's prest",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-solution-architect-us-stardog-1139488",
+   "url": "https://remoteok.com/remote-jobs/remote-solution-architect-us-stardog-1139488"
+  },
+  {
+   "id": "sy-19aa713aaf7ed731436a",
+   "tags": [
+    "construction",
+    "textiles",
+    "logistics",
+    "it"
+   ],
+   "title": "Senior Security Engineer - Think Ahead",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. Â AtÂ AHEAD, we prioritize creating a culture of belonging,Â where all perspective",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489"
+  },
+  {
+   "id": "sy-2dd6cbb1dd09f870a479",
+   "tags": [
+    "it"
+   ],
+   "title": "Director, Demand Generation - Submittable",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "At Submittable, we are transforming how organizations create social impact. Our platform empowers thousands of mission-driven organizations, from nonprofits to government entities, to make a difference in their communities and beyond. In 2024, our innovative software helped organizations worldwide r",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171283-director-demand-generation-3",
+   "url": "https://jobicy.com/jobs/171283-director-demand-generation-3"
+  },
+  {
+   "id": "sy-b113780d97433d8198eb",
+   "tags": [],
+   "title": "Applied Scientist Intern - Upstart",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171284-applied-scientist-intern-3",
+   "url": "https://jobicy.com/jobs/171284-applied-scientist-intern-3"
+  },
+  {
+   "id": "sy-4272ab49eef721fad0ef",
+   "tags": [],
+   "title": "Trust & Safety Lead, Education - Playlab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Playlab Playlab is a tech non-profit dedicated to helping educators and students become critical consumers and creators of AI. We believe that an open-source, community-driven approach is key to harnessing the potential of AI in education. We equip educators & students to build custom AI apps ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171285-trust-safety-lead-education",
+   "url": "https://jobicy.com/jobs/171285-trust-safety-lead-education"
+  },
+  {
+   "id": "sy-e522be0e025848321bec",
+   "tags": [
+    "it"
+   ],
+   "title": "Sales Operations Manager- Renewals, Up Sell and Cancellations - Tekion",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Tekion: Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171286-sales-operations-manager-renewals-up-sell-and-cancellations",
+   "url": "https://jobicy.com/jobs/171286-sales-operations-manager-renewals-up-sell-and-cancellations"
+  },
+  {
+   "id": "sy-bfc881bd69c37ffdac6e",
+   "tags": [
+    "it"
+   ],
+   "title": "Director of Engineering - Newsweek",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms. Headquartered in New York C",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171287-director-of-engineering",
+   "url": "https://jobicy.com/jobs/171287-director-of-engineering"
+  },
+  {
+   "id": "sy-99d0af150afdd3eea704",
+   "tags": [
+    "it"
+   ],
+   "title": "Architect - Twilio",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171288-architect-2",
+   "url": "https://jobicy.com/jobs/171288-architect-2"
+  },
+  {
+   "id": "sy-98d736e1a825c162b865",
+   "tags": [
+    "medical"
+   ],
+   "title": "llinois | Addiction Counselor | Telehealth - Affect",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Telehealth Substance Use Disorder Counselor – Remote Please note: This is a state-specific application. If you are not currently licensed in Illinois, we encourage you to visit www.affect.com to view our active openings by state. If you do not see a current opportunity in your state, we still welcom",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171289-llinois-addiction-counselor-telehealth",
+   "url": "https://jobicy.com/jobs/171289-llinois-addiction-counselor-telehealth"
+  },
+  {
+   "id": "sy-90555eb0ef7163a905ae",
+   "tags": [
+    "it"
+   ],
+   "title": "Director, Technical Program Management - Submittable",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "At Submittable, we are transforming how organizations create social impact. Our platform empowers thousands of mission-driven organizations, from nonprofits to government entities, to make a difference in their communities and beyond. In 2024, our innovative software helped organizations worldwide r",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171290-director-technical-program-management",
+   "url": "https://jobicy.com/jobs/171290-director-technical-program-management"
+  },
+  {
+   "id": "sy-9c1e87299077eaae98ab",
+   "tags": [],
+   "title": "Capital Management & Stress Testing Manager - Upstart",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171291-capital-management-stress-testing-manager",
+   "url": "https://jobicy.com/jobs/171291-capital-management-stress-testing-manager"
+  },
+  {
+   "id": "sy-f87b95d4fb0c5933be19",
+   "tags": [],
+   "title": "Product Operations Manager - Playlab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Playlab Playlab is a tech non-profit dedicated to helping educators and students become critical consumers and creators of AI. We believe that an open-source, community-driven approach is key to harnessing the potential of AI in education. We equip educators & students to build custom AI apps ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171292-product-operations-manager-3",
+   "url": "https://jobicy.com/jobs/171292-product-operations-manager-3"
+  },
+  {
+   "id": "sy-997a9cd1164b54552973",
+   "tags": [
+    "it"
+   ],
+   "title": "Customer Value Architect (Retail And Analytics) - Tekion",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "About Tekion: Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171293-customer-value-architect-retail-and-analytics",
+   "url": "https://jobicy.com/jobs/171293-customer-value-architect-retail-and-analytics"
+  },
   {
    "id": "sy-0a429823e78d57697a7c",
    "tags": [
@@ -3214,22 +3487,6 @@
    "sourceName": "World Bank Procurement",
    "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479721",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479721"
-  },
-  {
-   "id": "sy-e854092bd1214765c4d2",
-   "tags": [
-    "construction"
-   ],
-   "title": "Invitation for Bids: Construction of the First Landfill Cell – a stand-alone design-build contract using the FIDIC Yellow Book.",
-   "entity": "Egyptian Environmental Affairs Agency",
-   "country": "مصر",
-   "type": "tender",
-   "published": "2026-11-24",
-   "deadline": "2026-12-24",
-   "summary": "Egyptian Environmental Affairs Agency | Greater Cairo Air Pollution Management and Climate Change Project | Works | آخر موعد",
-   "sourceName": "World Bank Procurement",
-   "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477299",
-   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477299"
   },
   {
    "id": "sy-43aed8d90124c28a8169",
@@ -6478,20 +6735,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110357",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110357"
-  },
-  {
-   "id": "sy-81587dc0369f19b2d49a",
-   "tags": [],
-   "title": "Travaux de restructuration du collège Rosa Parks à Amiens (partie collège définitif)",
-   "entity": "Conseil Départemental de la Somme",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-15",
-   "deadline": "2026-12-24",
-   "summary": "Conseil Départemental de la Somme - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110782",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110782"
   },
   {
    "id": "sy-8fe03186563d79d3b243",
@@ -30257,256 +30500,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/170154-lead-full-stack-engineer",
    "url": "https://jobicy.com/jobs/170154-lead-full-stack-engineer"
-  },
-  {
-   "id": "sy-7648fc6fd819e0aa627b",
-   "tags": [],
-   "title": "Channel Account Manager, EMEA - NetBox Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "NetBox Labs is seeking a Channel Account Manager (CAM) to play a key role in the growth and expansion of our partner business. You will report to the VP of Partnerships. Your mandate is simple to state and demanding to execute: drive NetBox Labs revenue by making our partners a force multiplier for ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170155-channel-account-manager-emea",
-   "url": "https://jobicy.com/jobs/170155-channel-account-manager-emea"
-  },
-  {
-   "id": "sy-3bfeac5128786d605406",
-   "tags": [],
-   "title": "Actuary, UK - Lemonade",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "We’re looking for a technically savvy Pricing Actuary to join the UK team and support pricing adequacy, accuracy, and competitiveness of our European products. You will contribute your actuarial expertise as part of an interdisciplinary team that includes data scientists, insurance Product and Under",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170156-actuary-uk-8",
-   "url": "https://jobicy.com/jobs/170156-actuary-uk-8"
-  },
-  {
-   "id": "sy-3290831b74573b740ff1",
-   "tags": [
-    "it"
-   ],
-   "title": "Renewals Manager - Benelux - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170157-renewals-manager-benelux",
-   "url": "https://jobicy.com/jobs/170157-renewals-manager-benelux"
-  },
-  {
-   "id": "sy-173729e241204aae6322",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Manager, Global Talent Acquisition - Cloudbeds",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170158-manager-global-talent-acquisition-2",
-   "url": "https://jobicy.com/jobs/170158-manager-global-talent-acquisition-2"
-  },
-  {
-   "id": "sy-30d855a00c815af6e608",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff Security Vulnerability Management Engineer - Mozilla",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each mon",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170159-staff-security-vulnerability-management-engineer",
-   "url": "https://jobicy.com/jobs/170159-staff-security-vulnerability-management-engineer"
-  },
-  {
-   "id": "sy-b2b74b702ae388f0a905",
-   "tags": [
-    "it"
-   ],
-   "title": "Full-Stack Engineer - Creative Agents - Elevenlabs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170160-full-stack-engineer-creative-agents-2",
-   "url": "https://jobicy.com/jobs/170160-full-stack-engineer-creative-agents-2"
-  },
-  {
-   "id": "sy-27a5ea6061e62d2b836e",
-   "tags": [
-    "it"
-   ],
-   "title": "Renewals Manager - DACH - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170163-renewals-manager-dach",
-   "url": "https://jobicy.com/jobs/170163-renewals-manager-dach"
-  },
-  {
-   "id": "sy-7a9720c2a9e7b9701b7f",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Manager, HRBP - Cloudbeds",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170164-manager-hrbp",
-   "url": "https://jobicy.com/jobs/170164-manager-hrbp"
-  },
-  {
-   "id": "sy-2b14e9acbc895a66d103",
-   "tags": [],
-   "title": "Product Marketing - Agents - Elevenlabs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170165-product-marketing-agents-3",
-   "url": "https://jobicy.com/jobs/170165-product-marketing-agents-3"
-  },
-  {
-   "id": "sy-ddb7b0b4eb0750172a1c",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Solutions Architect (Japan) - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170167-senior-solutions-architect-japan-2",
-   "url": "https://jobicy.com/jobs/170167-senior-solutions-architect-japan-2"
-  },
-  {
-   "id": "sy-3216e964fa3de7e98375",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Accounting Specialist, Onboarding - Cloudbeds",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170168-senior-accounting-specialist-onboarding",
-   "url": "https://jobicy.com/jobs/170168-senior-accounting-specialist-onboarding"
-  },
-  {
-   "id": "sy-82921a65a4f24467678c",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Data Scientist / ML Engineer - Cloudbeds",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170170-senior-data-scientist-ml-engineer",
-   "url": "https://jobicy.com/jobs/170170-senior-data-scientist-ml-engineer"
-  },
-  {
-   "id": "sy-8f89c5036782d79e6448",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Solutions Architect (South Korea) - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170171-senior-solutions-architect-south-korea",
-   "url": "https://jobicy.com/jobs/170171-senior-solutions-architect-south-korea"
-  },
-  {
-   "id": "sy-4e59717d472968eba8a3",
-   "tags": [
-    "it"
-   ],
-   "title": "Solutions Architect - ESP - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170172-solutions-architect-esp",
-   "url": "https://jobicy.com/jobs/170172-solutions-architect-esp"
-  },
-  {
-   "id": "sy-8a51f3b2f65fc38eb2da",
-   "tags": [],
-   "title": "Teamleiter (m/w/d) im Finanzvertrieb (German Speaking) - Andreas Plumari, Büro für Deutsche Vermögensberatung",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "Du bist eine Führungspersönlichkeit, die Verlässlichkeit, klare Strukturen und Teamgeist lebt? Übernimm Verantwortung, optimiere Prozesse und führe dein Team zu Höchstleistungen. Begeistere unsere Kunden mit ehrlicher Beratung und nachhaltigen Konzepten und wachse mit uns in einem Umfeld mit klaren ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/andreas-plumari-buro-fur-deutsche-vermogensberatung/teamleiter-im-finanzvertrieb-german-speaking-donaueschingen-193826",
-   "url": "https://www.arbeitnow.com/jobs/companies/andreas-plumari-buro-fur-deutsche-vermogensberatung/teamleiter-im-finanzvertrieb-german-speaking-donaueschingen-193826"
-  },
-  {
-   "id": "sy-aa00e910ec7a14c7f38f",
-   "tags": [],
-   "title": "Senior UX Researcher (Mensch) - Taikonauten GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "Wir suchen eine:n Senior UX Researcher mit Teamverantwortung (m/w/d) für eine Festanstellung in Vollzeit, vor Ort in Berlin-Wedding und ab sofort. Du übernimmst bei den Taikonauten Verantwortung für den Aufbau unseres Research Teams, führst es fachlich und menschlich und verantwortest Research-Proje",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/taikonauten-gmbh/senior-ux-researcher-mensch-berlin-25608",
-   "url": "https://www.arbeitnow.com/jobs/companies/taikonauten-gmbh/senior-ux-researcher-mensch-berlin-25608"
   }
  ]
 }
