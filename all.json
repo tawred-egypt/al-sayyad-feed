@@ -1,7 +1,166 @@
 {
- "generatedAt": "2026-12-25T13:54:09.183Z",
+ "generatedAt": "2026-12-25T14:46:47.145Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-959e36598400684779a5",
+   "tags": [
+    "medical"
+   ],
+   "title": "Principal Biostatistician - Biomarker - Anywhere in Europe - Syneos Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-24",
+   "deadline": "",
+   "summary": "Principal Biostatistician - Biomarker - Anywhere in Europe Syneos HealthÂ® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization continuum, helping them navig",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-principal-biostatistician-biomarker-anywhere-in-europe-syneos-health-1139514",
+   "url": "https://remoteok.com/remote-jobs/remote-principal-biostatistician-biomarker-anywhere-in-europe-syneos-health-1139514"
+  },
+  {
+   "id": "sy-4b9d59cb65238337b9a5",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Backend Engineer - ClickUp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as par",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171483-senior-backend-engineer-22",
+   "url": "https://jobicy.com/jobs/171483-senior-backend-engineer-22"
+  },
+  {
+   "id": "sy-ebfc7d82aab047cbdf4d",
+   "tags": [
+    "it"
+   ],
+   "title": "Principal AI Security Specialist, BeNeLux & Nordics - Zscaler",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171484-principal-ai-security-specialist-benelux-nordics-2",
+   "url": "https://jobicy.com/jobs/171484-principal-ai-security-specialist-benelux-nordics-2"
+  },
+  {
+   "id": "sy-e28614887838b35b6e68",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Technical Account Manager - Strategic Services (EMEA) - ClickUp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as par",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171485-senior-technical-account-manager-strategic-services-emea-2",
+   "url": "https://jobicy.com/jobs/171485-senior-technical-account-manager-strategic-services-emea-2"
+  },
+  {
+   "id": "sy-3a31fb7d7c772a1b876e",
+   "tags": [],
+   "title": "Regional Sales Director, Data Security - EMEA & APJ - Zscaler",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171486-regional-sales-director-data-security-emea-apj",
+   "url": "https://jobicy.com/jobs/171486-regional-sales-director-data-security-emea-apj"
+  },
+  {
+   "id": "sy-34424c705d5a19f43683",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Backend Engineer, Cloud Platform - ClickUp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as par",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171487-senior-backend-engineer-cloud-platform-2",
+   "url": "https://jobicy.com/jobs/171487-senior-backend-engineer-cloud-platform-2"
+  },
+  {
+   "id": "sy-0359db47dd2230786e43",
+   "tags": [],
+   "title": "Senior Sales Engineer - Perth - Zscaler",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171490-senior-sales-engineer-perth-2",
+   "url": "https://jobicy.com/jobs/171490-senior-sales-engineer-perth-2"
+  },
+  {
+   "id": "sy-35fd9826f8bd2641695e",
+   "tags": [],
+   "title": "Sr. Product Manager - Model N",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Build What Matters at Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who like practical problem solving, cross-functional work, and seeing the impact of what ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171491-sr-product-manager-4",
+   "url": "https://jobicy.com/jobs/171491-sr-product-manager-4"
+  },
+  {
+   "id": "sy-0110005f1bc6d96611b4",
+   "tags": [
+    "machinery",
+    "construction",
+    "logistics",
+    "it"
+   ],
+   "title": "Software Engineer (Remote - Contractor) - Masabi",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket machine, or even by tap",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171493-software-engineer-remote-contractor-3",
+   "url": "https://jobicy.com/jobs/171493-software-engineer-remote-contractor-3"
+  },
+  {
+   "id": "sy-105e7acfbbed555d8b6a",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Technical Program Manager - Playson",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About the role We're looking for someone who owns delivery - not tracks it, not reports it, owns it. You'll be responsible for a specific area: games, features, or platform work. From the first conversation about a requirement through to production - you're on the hook for the whole thing. This isn’",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171496-technical-program-manager-10",
+   "url": "https://jobicy.com/jobs/171496-technical-program-manager-10"
+  },
   {
    "id": "sy-1479e6f68e00b8df41ee",
    "tags": [
@@ -30442,155 +30601,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/163437-clinical-applications-trainer-federal-health-it",
    "url": "https://jobicy.com/jobs/163437-clinical-applications-trainer-federal-health-it"
-  },
-  {
-   "id": "sy-301e43beaa8f03252598",
-   "tags": [],
-   "title": "SAR Image Annotation Consultant - ICEYE",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Location: Remote | EUDepartment: ISR AnalyticsReports to: VP of AnalyticsEmployment Type: Consultant (4 months; potential to extend) Why this role mattersAs a SAR Image Annotation Consultant at ICEYE, you will support our mission to deliver actionable intelligence from space by providing high-qualit",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163438-sar-image-annotation-consultant",
-   "url": "https://jobicy.com/jobs/163438-sar-image-annotation-consultant"
-  },
-  {
-   "id": "sy-fe69fb843df3cd355e6d",
-   "tags": [],
-   "title": "Customer Service Agent: Korean (00:00 am- 8:00am) - Fever",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. E",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163441-customer-service-agent-korean-0000-am-800am",
-   "url": "https://jobicy.com/jobs/163441-customer-service-agent-korean-0000-am-800am"
-  },
-  {
-   "id": "sy-a2cfdd87d4703df1055b",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Senior Counsel, Privacy & AI (EU/UK) - hims &#038; hers",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163442-senior-counsel-privacy-ai-eu-uk",
-   "url": "https://jobicy.com/jobs/163442-senior-counsel-privacy-ai-eu-uk"
-  },
-  {
-   "id": "sy-651f1092a9313278cd35",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior Product Manager - dscout",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "At Dscout, we’re building the most flexible and powerful UX research platform on the market—trusted by the world’s top brands in finance (JP Morgan Chase, Intuit, Charles Schwab, PayPal), healthcare (Aya, Headspace), consumer goods (Keen, Verizon, Target, Northface), and tech (Google, Amazon, Facebo",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163480-senior-product-manager-19",
-   "url": "https://jobicy.com/jobs/163480-senior-product-manager-19"
-  },
-  {
-   "id": "sy-f607dfcf61eb7e98f9b6",
-   "tags": [],
-   "title": "Enterprise Implementation Engineer - Freshpaint",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "About Freshpaint: Healthcare is a $4+ trillion industry in the U.S. alone, and it’s undergoing a rapid digital transformation. Hospitals, digital health companies, and life sciences organizations rely on analytics and advertising tools to reach patients, measure performance, and grow. But those tool",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163481-enterprise-implementation-engineer",
-   "url": "https://jobicy.com/jobs/163481-enterprise-implementation-engineer"
-  },
-  {
-   "id": "sy-45e355233d7b8de7449d",
-   "tags": [],
-   "title": "Performance Marketing Manager - Osano",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "About Osano Osano is an innovative B-Corporation built around a simple belief: privacy is a fundamental right. Since day one, we’ve been focused on giving modern enterprises the ability to innovate quickly, stay competitive, and earn customer trust by respecting data privacy and complying with conse",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163483-performance-marketing-manager-2",
-   "url": "https://jobicy.com/jobs/163483-performance-marketing-manager-2"
-  },
-  {
-   "id": "sy-30f7a5be6e70cb642a00",
-   "tags": [],
-   "title": "Director, Paid Search - Wpromote",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "The Role We’re looking for a Director to join the rapidly expanding team that is the backbone of our company. You’ll directly manage a team of paid search experts that run search engine marketing (SEM) campaigns across both Google Ads and Microsoft Ads. Your complex portfolio of clients will be fast",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163484-director-paid-search-2",
-   "url": "https://jobicy.com/jobs/163484-director-paid-search-2"
-  },
-  {
-   "id": "sy-e2890f406373b8dc108c",
-   "tags": [],
-   "title": "Regional Vice President of Sales, Providers - Freshpaint",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "About Freshpaint: Healthcare is a $4+ trillion industry in the U.S. alone, and it’s undergoing a rapid digital transformation. Hospitals, digital health companies, and life sciences organizations rely on analytics and advertising tools to reach patients, measure performance, and grow. But those tool",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163486-regional-vice-president-of-sales-providers",
-   "url": "https://jobicy.com/jobs/163486-regional-vice-president-of-sales-providers"
-  },
-  {
-   "id": "sy-dde50c5d819f41c4fb4c",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Sales Executive, Strategic Banking - YipitData",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of alternative data points to uncover actionable insights across ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163466-senior-sales-executive-strategic-banking",
-   "url": "https://jobicy.com/jobs/163466-senior-sales-executive-strategic-banking"
-  },
-  {
-   "id": "sy-06c7b1eae57160643ea0",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Frontend Engineer, Foundations - NetBox Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "NetBox Labs is seeking a Frontend/UI Engineer to join our rapidly expanding engineering team. We have multiple positions at different seniority levels open across several teams. About NetBox Labs NetBox Labs builds the next generation of network automation tools for modern infrastructure teams. Our ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163468-senior-frontend-engineer-foundations",
-   "url": "https://jobicy.com/jobs/163468-senior-frontend-engineer-foundations"
   }
  ]
 }
