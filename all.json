@@ -1,7 +1,281 @@
 {
- "generatedAt": "2026-12-25T10:45:45.919Z",
+ "generatedAt": "2026-12-25T11:41:17.297Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-078c669cf13ef3365b19",
+   "tags": [],
+   "title": "Founding Customer Success Manager - APAC - Ashby",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About this Role Our Customer Success team is passionate about shaping and scaling an exceptional enterprise customer experience globally. As we continue to grow in APAC, we are excited to hire our first Customer Success Manager in region to support our Strategic and High Touch customers in the regio",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171448-founding-customer-success-manager-apac-2",
+   "url": "https://jobicy.com/jobs/171448-founding-customer-success-manager-apac-2"
+  },
+  {
+   "id": "sy-99ef92853a12b50a005c",
+   "tags": [
+    "construction"
+   ],
+   "title": "EMEA Account Executive - Deepgram",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational voice AI on Deepgram ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171450-emea-account-executive-2",
+   "url": "https://jobicy.com/jobs/171450-emea-account-executive-2"
+  },
+  {
+   "id": "sy-aa42e64c64139623aa42",
+   "tags": [
+    "construction"
+   ],
+   "title": "Inside Sales - HomeLight",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "***** This is a permanent work from home role from Tijuana, Mexico. Work schedule from Sunday to Thursday, 8-5 Arizona Time ***** Who We Are We’re building the future of real estate — today. HomeLight is the real estate technology platform powering innovative transactions for top agents, lenders, an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171451-inside-sales-2",
+   "url": "https://jobicy.com/jobs/171451-inside-sales-2"
+  },
+  {
+   "id": "sy-4941cd725f9efed6ad72",
+   "tags": [
+    "it"
+   ],
+   "title": "Engineering Manager- Ceph & Distributed Storage - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171452-engineering-manager-ceph-distributed-storage-3",
+   "url": "https://jobicy.com/jobs/171452-engineering-manager-ceph-distributed-storage-3"
+  },
+  {
+   "id": "sy-6f96b6cc0aa26b28aa43",
+   "tags": [],
+   "title": "Product Readiness Manager (Remote eligible in Bulgaria) - Smartsheet",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171453-product-readiness-manager-remote-eligible-in-bulgaria-2",
+   "url": "https://jobicy.com/jobs/171453-product-readiness-manager-remote-eligible-in-bulgaria-2"
+  },
+  {
+   "id": "sy-a61882f7541e061aaa0c",
+   "tags": [
+    "it"
+   ],
+   "title": "Engineering Manager, Commercial Systems - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open-source software and operating systems for global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171454-engineering-manager-commercial-systems-2",
+   "url": "https://jobicy.com/jobs/171454-engineering-manager-commercial-systems-2"
+  },
+  {
+   "id": "sy-4770591cd906180cdc74",
+   "tags": [
+    "it"
+   ],
+   "title": "Engineering Manager - Distributed Systems, Python / Go - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171455-engineering-manager-distributed-systems-python-go-2",
+   "url": "https://jobicy.com/jobs/171455-engineering-manager-distributed-systems-python-go-2"
+  },
+  {
+   "id": "sy-b5642c109d5308d3ed02",
+   "tags": [
+    "it"
+   ],
+   "title": "OEM Alliance Director - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171457-oem-alliance-director-2",
+   "url": "https://jobicy.com/jobs/171457-oem-alliance-director-2"
+  },
+  {
+   "id": "sy-2f6e861a6469a73267a8",
+   "tags": [],
+   "title": "Senior Recruitment Analyst - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "We are hiring a Senior Recruitment Analyst, known to us as a Talent Scientist, to enable our business to make the best decisions when selecting talent. You will monitor selection methods, design process efficiency automations, and run deep analysis to examine our hiring outcomes. Location: EMEA (ful",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171459-senior-recruitment-analyst",
+   "url": "https://jobicy.com/jobs/171459-senior-recruitment-analyst"
+  },
+  {
+   "id": "sy-d8d343a6cabb4bdea4c5",
+   "tags": [
+    "machinery",
+    "construction",
+    "logistics",
+    "it"
+   ],
+   "title": "Senior Site Reliability Engineer - Public Cloud - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "We are looking for an experienced Site Reliability Engineer (SRE) to join Canonical’s public cloud team and drive the reliability and resilience of Canonical’s public cloud image delivery system and public cloud archive mirrors. Ubuntu is the most widely used operating system in the public cloud. Ev",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud",
+   "url": "https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud"
+  },
+  {
+   "id": "sy-82d5046ece6e956f1907",
+   "tags": [
+    "medical"
+   ],
+   "title": "(Senior) Business Consultant (m/w/d) Management Accounting & Global Steering - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-business-consultant-management-accounting-global-steering-heidelberg-440117",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-business-consultant-management-accounting-global-steering-heidelberg-440117"
+  },
+  {
+   "id": "sy-4f1dafa74d9f2f7ce949",
+   "tags": [
+    "logistics"
+   ],
+   "title": "GTM Engineering Intern | Revenue Operations (d/f/m) - Luminovo GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "In a nutshell: 4 to 6-month internship in our RevOps team at our Munich headquarters (hybrid), starting between February and April 2027, with the opportunity to move into a full-time role straight afterwards. About this role at Luminovo Luminovo builds the B2B SaaS platform that powers the electroni",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/gtm-engineering-intern-revenue-operations-munich-488117",
+   "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/gtm-engineering-intern-revenue-operations-munich-488117"
+  },
+  {
+   "id": "sy-5cfefafd9c9cbe00fb3e",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Software Engineer, North Foundation - Cohere",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe tha",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cohere/senior-software-engineer-north-foundation-berlin-345171",
+   "url": "https://www.arbeitnow.com/jobs/companies/cohere/senior-software-engineer-north-foundation-berlin-345171"
+  },
+  {
+   "id": "sy-6aea679b1ccb07e3946b",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Field Marketing Manager, EMEA & UK - Cohere",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe tha",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cohere/senior-field-marketing-manager-emea-uk-germany-30585",
+   "url": "https://www.arbeitnow.com/jobs/companies/cohere/senior-field-marketing-manager-emea-uk-germany-30585"
+  },
+  {
+   "id": "sy-856f36796eff08adad96",
+   "tags": [
+    "construction",
+    "logistics",
+    "energy"
+   ],
+   "title": "Procurement & Supply Chain Engineer - Focused",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About Focused Energy & SourceLight Focused Energy is building the future of clean energy through laser-driven inertial fusion. As a spin-out of Focused Energy, SourceLight is turning breakthrough laser-driven radiation source technology into practical solutions for some of the world's most demanding",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/focused/procurement-supply-chain-engineer-darmstadt-310326",
+   "url": "https://www.arbeitnow.com/jobs/companies/focused/procurement-supply-chain-engineer-darmstadt-310326"
+  },
+  {
+   "id": "sy-5fa9542101647ec630f5",
+   "tags": [
+    "construction",
+    "energy"
+   ],
+   "title": "Mechanical Engineering Director (f/m/d) - Focused",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About Focused Energy Focused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A - the largest fully secured Series A in the global fusion industry we are scaling rapidly across multiple geographies. Based in Germany and the US, we have br",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/focused/mechanical-engineering-director-darmstadt-289004",
+   "url": "https://www.arbeitnow.com/jobs/companies/focused/mechanical-engineering-director-darmstadt-289004"
+  },
+  {
+   "id": "sy-3bdf3ed48326340af9ee",
+   "tags": [
+    "construction",
+    "energy"
+   ],
+   "title": "Director of Engineering Operations (f/m/d) - Focused",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About Focused Energy Focused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A - the largest fully secured Series A in the global fusion industry we are scaling rapidly across multiple geographies. Based in Germany and the US, we have br",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/focused/director-of-engineering-operations-darmstadt-79016",
+   "url": "https://www.arbeitnow.com/jobs/companies/focused/director-of-engineering-operations-darmstadt-79016"
+  },
   {
    "id": "sy-9d32f9212cfbc5cb9067",
    "tags": [
@@ -30289,263 +30563,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/163564-field-hardware-engineer",
    "url": "https://jobicy.com/jobs/163564-field-hardware-engineer"
-  },
-  {
-   "id": "sy-4438e96d0eb17dabc9ae",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff Software Engineer, eCommerce - Liftoff",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Liftoff is a leading AI-powered performance marketing platform for the mobile app economy. Our end-to-end technology stack helps app marketers acquire and retain high-value users, while enabling publishers to maximize revenue across programmatic and direct demand. Liftoff’s solutions, including Acce",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163570-staff-software-engineer-ecommerce",
-   "url": "https://jobicy.com/jobs/163570-staff-software-engineer-ecommerce"
-  },
-  {
-   "id": "sy-7ed8fcf0bf47fa1b465a",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Head of MyG Core Workflows - Geotab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our communities. Geotab is advan",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163571-head-of-myg-core-workflows",
-   "url": "https://jobicy.com/jobs/163571-head-of-myg-core-workflows"
-  },
-  {
-   "id": "sy-a302a9043d01092f4799",
-   "tags": [
-    "construction"
-   ],
-   "title": "Staff Site Reliability Engineer (Remote in Brazil) - KnowBe4, Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "KnowBe4 empowers the modern workforce to make smarter security decisions every day. Trusted by more than 70,000 organizations worldwide, KnowBe4 is the pioneer of digital workforce security, securing both AI agents and humans. The KnowBe4 Platform provides attack simulation and training, collaborati",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163574-staff-site-reliability-engineer-remote-in-brazil",
-   "url": "https://jobicy.com/jobs/163574-staff-site-reliability-engineer-remote-in-brazil"
-  },
-  {
-   "id": "sy-3ce2eaddb977f618caae",
-   "tags": [
-    "packaging",
-    "it"
-   ],
-   "title": "Engineering Manager - Developer Tools (Starcraft) - Canonical",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "We are hiring a software engineering manager with a passion for developer experience and build tooling to have a positive impact on the day-to-day workflow of thousands of snap and charm publishers. To be successful on this team you'll need to be interested in packaging formats, build systems and au",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163575-engineering-manager-developer-tools-starcraft",
-   "url": "https://jobicy.com/jobs/163575-engineering-manager-developer-tools-starcraft"
-  },
-  {
-   "id": "sy-6bb94a4cbbb1fd65d632",
-   "tags": [
-    "logistics",
-    "it"
-   ],
-   "title": "Outbound Sales Development Representative - Fleetio",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "A little about us…Fleetio is a modern software platform that helps thousands of organizations worldwide manage their fleet operations. Transportation technology is a hot market, and we’re leading the charge with raving fans and new customers signing up every day. We raised $450M in our Series D fund",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163555-outbound-sales-development-representative-2",
-   "url": "https://jobicy.com/jobs/163555-outbound-sales-development-representative-2"
-  },
-  {
-   "id": "sy-c6bb7f5daa8d35659d89",
-   "tags": [],
-   "title": "Manager, Business Risk and AI Automation - Reddit",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163556-manager-business-risk-and-ai-automation",
-   "url": "https://jobicy.com/jobs/163556-manager-business-risk-and-ai-automation"
-  },
-  {
-   "id": "sy-0602440b3ae75ceae76f",
-   "tags": [
-    "it"
-   ],
-   "title": "Enterprise Account Executive, NYC - Horizon3.ai",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomo",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163557-enterprise-account-executive-nyc-2",
-   "url": "https://jobicy.com/jobs/163557-enterprise-account-executive-nyc-2"
-  },
-  {
-   "id": "sy-71aabcf2b1abc6347f1d",
-   "tags": [],
-   "title": "External Wholesaler (Life and Annuity Distribution) - National Life Insurance Company",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Come join one of America’s fastest-growing insurance companies. Since 1848, National Life Group has aimed to keep our promises, providing families with stability in good times and in bad. Throughout that history, we have provided peace of mind to those families as they plan their futures. Our missio",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163595-external-wholesaler-life-and-annuity-distribution",
-   "url": "https://jobicy.com/jobs/163595-external-wholesaler-life-and-annuity-distribution"
-  },
-  {
-   "id": "sy-cf62bad0e58f5c2ff0c6",
-   "tags": [],
-   "title": "External Wholesaler, Life and Annuity Distribution - Mandarin Speaking - National Life Insurance Company",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Come join one of America’s fastest-growing insurance companies. Since 1848, National Life Group has aimed to keep our promises, providing families with stability in good times and in bad. Throughout that history, we have provided peace of mind to those families as they plan their futures. Our missio",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163599-external-wholesaler-life-and-annuity-distribution-mandarin-speaking",
-   "url": "https://jobicy.com/jobs/163599-external-wholesaler-life-and-annuity-distribution-mandarin-speaking"
-  },
-  {
-   "id": "sy-642bb2f665afcbf4b93f",
-   "tags": [],
-   "title": "B2B & Brand Social Media Senior Manager (US) - Wellhub",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquarte",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163602-b2b-brand-social-media-senior-manager-us",
-   "url": "https://jobicy.com/jobs/163602-b2b-brand-social-media-senior-manager-us"
-  },
-  {
-   "id": "sy-307f4af735068ba54bc6",
-   "tags": [],
-   "title": "External Wholesaler, Life and Annuity Distribution - West Coast Spanish Speaking - National Life Insurance Company",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Come join one of America’s fastest-growing insurance companies. Since 1848, National Life Group has aimed to keep our promises, providing families with stability in good times and in bad. Throughout that history, we have provided peace of mind to those families as they plan their futures. Our missio",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163604-external-wholesaler-life-and-annuity-distribution-west-coast-spanish-speaking",
-   "url": "https://jobicy.com/jobs/163604-external-wholesaler-life-and-annuity-distribution-west-coast-spanish-speaking"
-  },
-  {
-   "id": "sy-2c87eba350874ed67f58",
-   "tags": [],
-   "title": "Channel Account Manager - Cobalt",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "About Cobalt At Cobalt, we believe everyone deserves to live and work in a safer, more secure world. Founded in 2013 on the belief that penetration testing could – and should – be better, we set out to challenge the status quo and transform how organizations approach offensive security. Today, we’re",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163585-channel-account-manager-5",
-   "url": "https://jobicy.com/jobs/163585-channel-account-manager-5"
-  },
-  {
-   "id": "sy-82d5f7fbf7ea29dfabfd",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Software Engineer (Go) - Paddle",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "What do we do? Paddle offers digital product companies a completely different approach to their payment infrastructure. Instead of assembling and maintaining a complex stack of payments-related apps and services, we’re a Merchant of Record for our customers. That means we take away 100% of the pain ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163586-software-engineer-go-2",
-   "url": "https://jobicy.com/jobs/163586-software-engineer-go-2"
-  },
-  {
-   "id": "sy-b05443abed530e5e1500",
-   "tags": [],
-   "title": "Ads Quality Rater - Lithuanian (Lithuania) - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater, you will review and grade internet advertisements to help shape how ads are delivered to the end users. In other words, ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163588-ads-quality-rater-lithuanian-lithuania-2",
-   "url": "https://jobicy.com/jobs/163588-ads-quality-rater-lithuanian-lithuania-2"
-  },
-  {
-   "id": "sy-1c75f090008798498893",
-   "tags": [],
-   "title": "Alpheratz Project - Catalan (Spain) Translation Quality Rater - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Description Are you detail-oriented and passionate about language quality? We are looking for translators to join an ongoing project, helping ensure accuracy, consistency, and high standards of translated customer-facing content. This role involves intermittent work, with tasks assigned on an ad hoc",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163589-alpheratz-project-catalan-spain-translation-quality-rater",
-   "url": "https://jobicy.com/jobs/163589-alpheratz-project-catalan-spain-translation-quality-rater"
-  },
-  {
-   "id": "sy-ad519837c57e54ce240e",
-   "tags": [],
-   "title": "Alpheratz Project - Galician (Spain) Translation Quality Rater - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Description Are you detail-oriented and passionate about language quality? We are looking for translators to join an ongoing project, helping ensure accuracy, consistency, and high standards of translated customer-facing content. This role involves intermittent work, with tasks assigned on an ad hoc",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163590-alpheratz-project-galician-spain-translation-quality-rater",
-   "url": "https://jobicy.com/jobs/163590-alpheratz-project-galician-spain-translation-quality-rater"
-  },
-  {
-   "id": "sy-9ecdba9cc20f43ffc6f0",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Alpheratz Project - Polish (Poland) Translation Quality Rater - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "We are looking for experienced language professionals to support an ongoing project focused on reviewing and refining Polish (Poland) customer service content. This role involves improving machine-translated materials to ensure accuracy, natural language, and alignment with project guidelines. What ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163591-alpheratz-project-polish-poland-translation-quality-rater",
-   "url": "https://jobicy.com/jobs/163591-alpheratz-project-polish-poland-translation-quality-rater"
   }
  ]
 }
