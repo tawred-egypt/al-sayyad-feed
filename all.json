@@ -1,7 +1,203 @@
 {
- "generatedAt": "2026-12-25T17:39:23.123Z",
+ "generatedAt": "2026-12-25T18:47:19.710Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-2220e9d20080fd223a72",
+   "tags": [
+    "it"
+   ],
+   "title": "Project Manager II - Tines",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 ente",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171548-project-manager-ii-2",
+   "url": "https://jobicy.com/jobs/171548-project-manager-ii-2"
+  },
+  {
+   "id": "sy-755aa649342cec483946",
+   "tags": [],
+   "title": "Senior Design Systems Designer - Advertising - Truelogic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their dig",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171549-senior-design-systems-designer-advertising",
+   "url": "https://jobicy.com/jobs/171549-senior-design-systems-designer-advertising"
+  },
+  {
+   "id": "sy-bfc818ef51b31296e066",
+   "tags": [],
+   "title": "Senior Production Designer - Advertising - Truelogic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their dig",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171550-senior-production-designer-advertising-2",
+   "url": "https://jobicy.com/jobs/171550-senior-production-designer-advertising-2"
+  },
+  {
+   "id": "sy-a2f0733c35ad3134899e",
+   "tags": [
+    "it"
+   ],
+   "title": "Technical Account Manager - Axon",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diver",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171563-technical-account-manager-18",
+   "url": "https://jobicy.com/jobs/171563-technical-account-manager-18"
+  },
+  {
+   "id": "sy-5f57040b9ef8a623b337",
+   "tags": [
+    "it"
+   ],
+   "title": "Technical Account Manager - C-UAS - Axon",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diver",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171564-technical-account-manager-c-uas-2",
+   "url": "https://jobicy.com/jobs/171564-technical-account-manager-c-uas-2"
+  },
+  {
+   "id": "sy-415a4434ea5f2f40e027",
+   "tags": [
+    "it"
+   ],
+   "title": "AI Engineer - ShopFully",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "We are the platform turning browsing into shopping. We connect 200 million shoppers with deals they love while boosting local sales for hundreds of top retailers and brands. We help consumers save time and money while making smart shopping decisions, and we support retailers and brands in engaging c",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171566-ai-engineer-9",
+   "url": "https://jobicy.com/jobs/171566-ai-engineer-9"
+  },
+  {
+   "id": "sy-eb960ed71e7aee948ce7",
+   "tags": [],
+   "title": "Senior Account Manager - Veriff",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About the team Veriff's Go-to-Market division drives our growth and global brand presence, with a customer-first approach to helping businesses build trust online. The Account Management team owns the growth, retention and long-term success of Veriff's existing customers. We work closely with Soluti",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171567-senior-account-manager-5",
+   "url": "https://jobicy.com/jobs/171567-senior-account-manager-5"
+  },
+  {
+   "id": "sy-9fd13bab380551a3d388",
+   "tags": [
+    "energy",
+    "it"
+   ],
+   "title": "Forward Deployed Engineer - Enode",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "About Enode The grid was built for predictable, centralised power. Today it's absorbing intermittent supply from grid scale solar and wind, alongside dynamic demand from EVs, heat pumps, and home batteries. The missing piece is software that can connect and orchestrate these devices at scale. We’re ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171568-forward-deployed-engineer-22",
+   "url": "https://jobicy.com/jobs/171568-forward-deployed-engineer-22"
+  },
+  {
+   "id": "sy-d2e7392a64de1d3513d4",
+   "tags": [],
+   "title": "Account Executive, Influencer Marketing - Acceleration Partners",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Position: Account SpecialistThe Account Specialist position is a remote, work-from-home role, as are all positions at Acceleration Partners (a structure central to our culture and vision to change the work/life paradigm). Some travel may be required for client meetings, internal meetings, conference",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171569-account-executive-influencer-marketing-2",
+   "url": "https://jobicy.com/jobs/171569-account-executive-influencer-marketing-2"
+  },
+  {
+   "id": "sy-a1dce072745a8961a622",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Staff Security Engineer - OpenSea",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "OpenSea is building the gateway to the onchain economy - a rich world of communities, assets & creative expression uniquely possible with native digital ownership. Our products support millions of users and have helped shape onchain markets that exist today—and we're just getting started. Our goal i",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171570-staff-security-engineer-6",
+   "url": "https://jobicy.com/jobs/171570-staff-security-engineer-6"
+  },
+  {
+   "id": "sy-34fa44a95d86fa0a4741",
+   "tags": [],
+   "title": "Affiliate Marketing Manager (LATAM) - Acceleration Partners",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "LOCATION:The Affiliate Marketing Manager (LATAM) is a remote, work from home position, as are all positions at Acceleration Partners (a structure central to our culture and our vision to change the work/life paradigm). Candidates must reside in the Mexico City, Mexico. Some travel is required, for c",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171572-affiliate-marketing-manager-latam",
+   "url": "https://jobicy.com/jobs/171572-affiliate-marketing-manager-latam"
+  },
+  {
+   "id": "sy-9c7013f27e9652bba493",
+   "tags": [],
+   "title": "Senior Paid Social Manager – Meta Ads (m/w/d) - frisk Media GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "frisk Media · 100 % Remote (Deutschland) · Vollzeit · 60.000 – 70.000 € brutto/Jahr · ab sofort Du kannst Meta. Und du kannst es erklären. Accounts optimieren können viele. Unsere Kund:innen brauchen jemanden, der versteht, was im Account passiert, die Potenziale erkennt und das so erklärt, dass sie",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/frisk-media-gmbh/senior-paid-social-manager-meta-ads-berlin-133294",
+   "url": "https://www.arbeitnow.com/jobs/companies/frisk-media-gmbh/senior-paid-social-manager-meta-ads-berlin-133294"
+  },
+  {
+   "id": "sy-42cf4a82402bb761d0b3",
+   "tags": [],
+   "title": "Founder Associate (m/w/d) – rechte Hand des Gründers - EuBiA",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Vollzeit · [Düsseldorf] · direkt an der Seite des geschäftsführenden Gesellschafters Ein Unternehmen von innen kennenlernen, an der Seite des Gründers, mit eigenen Projekten vom ersten Tag an. Genau das ist diese Stelle. Als Founder Associate arbeitest du unmittelbar mit unserem Gründer und geschäft",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/eubia/founder-associate-rechte-hand-des-grunders-dusseldorf-2532",
+   "url": "https://www.arbeitnow.com/jobs/companies/eubia/founder-associate-rechte-hand-des-grunders-dusseldorf-2532"
+  },
   {
    "id": "sy-9ad90675fc2386a849fc",
    "tags": [
@@ -30435,194 +30631,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gdmcom-planung-gmbh/senior-netzplaner-strom-zeulenroda-triebes-169001",
    "url": "https://www.arbeitnow.com/jobs/companies/gdmcom-planung-gmbh/senior-netzplaner-strom-zeulenroda-triebes-169001"
-  },
-  {
-   "id": "sy-d947b68116ef66d53d8c",
-   "tags": [],
-   "title": "Verkaufsberater:in im Aussendienst – Krantechnik & Materialumschlag - e-selection AG",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Bewegen Sie Grosses Unsere Auftraggeberin ist ein innovatives und etabliertes Unternehmen im Bereich hochwertiger Baumaschinen, das für seine aussergewöhnlichen, leistungsstarken Lösungen im Einsatz auf anspruchsvollen Baustellen bekannt ist. Mit einem starken Fokus auf Qualität, Zuverlässigkeit und",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/e-selection-ag/verkaufsberaterin-im-aussendienst-krantechnik-materialumschlag-berlin-280508",
-   "url": "https://www.arbeitnow.com/jobs/companies/e-selection-ag/verkaufsberaterin-im-aussendienst-krantechnik-materialumschlag-berlin-280508"
-  },
-  {
-   "id": "sy-b0467d6a11eb07091cc9",
-   "tags": [],
-   "title": "Ärztin / Arzt in Weiterbildung für Allgemeinmedizin (m/w/d) - PraxisEins",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "IHR START BEI PRAXISEINS Sie suchen eine strukturierte Weiterbildung mit persönlichem Mentoring, tiefgehenden Patientenbeziehungen und der ganzen Breite der Allgemeinmedizin zu geregelten Arbeitszeiten? Bei PraxisEins ist das möglich. Bei uns absolvieren Sie Ihre Weiterbildung zum Facharzt für Allge",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/praxiseins/arztin-arzt-in-weiterbildung-fur-allgemeinmedizin-koln-231653",
-   "url": "https://www.arbeitnow.com/jobs/companies/praxiseins/arztin-arzt-in-weiterbildung-fur-allgemeinmedizin-koln-231653"
-  },
-  {
-   "id": "sy-3b0bc93ce767d8208a13",
-   "tags": [],
-   "title": "Founding Account Executive (DACH) - Condukt",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "About Us Condukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity. Always-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable insights into business verification - u",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-39509",
-   "url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-39509"
-  },
-  {
-   "id": "sy-f6b1a40019b691230d8a",
-   "tags": [
-    "machinery"
-   ],
-   "title": "1114EVEBS - Audio and Visual Equipment for City Hall and Wider Estate",
-   "entity": "Leicester City Council",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-21",
-   "deadline": "2027-01-27",
-   "summary": "Leicester City Council - Leicester City Council is seeking to appoint supplier(s) for the provision of audio-visual (AV) equipment across meeting and conference facilities within City Hall and the Council's wider operational estate. The procurement has been structured into two separate lots, with Lo",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/0d298e2d-caf3-4860-84b1-6070a4e49fa1",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/0d298e2d-caf3-4860-84b1-6070a4e49fa1"
-  },
-  {
-   "id": "sy-de122c26de91d7b78197",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Procurement Excellence and AI Lead - Zoom",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "What You Can Expect As the Procurement Excellence and AI Enablement Lead for Strategic Sourcing and Procurement, reporting to the Head of Strategic Sourcing and Procurement, you will own the design and delivery of the department's transformation roadmap and establish the Center of Excellence (COE) t",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321",
-   "url": "https://remoteok.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321"
-  },
-  {
-   "id": "sy-04b38f43e5d7a6b1167a",
-   "tags": [],
-   "title": "AI Product Manager - Kundenprojekte - Lucid Labs",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Wir begleiten den deutschen Mittelstand bei der erfolgreichen KI-Transformation und sorgen dafür, dass unsere Kunden mit der gleichen Mannschaft deutlich mehr schaffen und sich zukunftsfähig aufstellen. Uns treibt der Moment an, in dem ein Agent im Alltag läuft und ein Team plötzlich Zeit für die Ar",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lucid-labs/ai-product-manager-kundenprojekte-berlin-274017",
-   "url": "https://www.arbeitnow.com/jobs/companies/lucid-labs/ai-product-manager-kundenprojekte-berlin-274017"
-  },
-  {
-   "id": "sy-5e96a58e7c360526a0ef",
-   "tags": [
-    "it"
-   ],
-   "title": "IT-Systemadministrator Infrastruktur - Armaturenfabrik Franz Schneider GmbH + Co. KG.",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Über AS-Schneider Mit rund 400 Mitarbeitenden zählt das Familienunternehmen Armaturenfabrik Franz Schneider GmbH + Co. KG mit Sitz in Nordheim im Landkreis Heilbronn zu den weltweit führenden Herstellern von Industriearmaturen für die Mess- und Regeltechnik sowie Double Block & Bleed Kugelhähnen. Im",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/armaturenfabrik-franz-schneider-gmbh-co-kg/it-systemadministrator-infrastruktur-nordheim-58504",
-   "url": "https://www.arbeitnow.com/jobs/companies/armaturenfabrik-franz-schneider-gmbh-co-kg/it-systemadministrator-infrastruktur-nordheim-58504"
-  },
-  {
-   "id": "sy-7c8353eb82c9878188d7",
-   "tags": [],
-   "title": "Pflichtpraktikum im Bereich Grafikdesign (m/w/d) - eFLY Marketplace Services GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Wir suchen dich für ein spannendes Praktikum im Grafikdesign , um unser Team bei der Entwicklung kreativer und ansprechender Designs für unsere Kunden zu unterstützen. Du wirst visuelle Konzepte für verschiedene Kanäle gestalten und dafür sorgen, dass die Marken unserer Kunden auf Plattformen wie Am",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/pflichtpraktikum-im-bereich-grafikdesign-stuttgart-258783",
-   "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/pflichtpraktikum-im-bereich-grafikdesign-stuttgart-258783"
-  },
-  {
-   "id": "sy-c3cfabc372fdcb8149c2",
-   "tags": [],
-   "title": "Pflichtpraktikum Online Marketing Manager (m/w/d) - eFLY Marketplace Services GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "In der Rolle des Online Marketing Managers (m/w/d) kalkulierst und steuerst du die Werbebudgets unserer Kunden. Ziel ist es die bestmögliche Sichtbarkeit mit einem vorgegebenen Budget zu erreichen. Um die Fortschritte der Arbeit auch dem Kunden zu übermitteln, werden regelmäßig Auswertungen erstellt",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/pflichtpraktikum-online-marketing-manager-stuttgart-422118",
-   "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/pflichtpraktikum-online-marketing-manager-stuttgart-422118"
-  },
-  {
-   "id": "sy-a3e87e3098fb26120bdd",
-   "tags": [],
-   "title": "Junior Google Performance & Analytics Manager (m/w/d) - eFLY Marketplace Services GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "In dieser Position bist du für die operative Umsetzung unseres Google-Marketings zuständig. Während die Strategie und das technische Setup vorgegeben werden, verantwortest du das fehlerfreie Einbuchen, die tägliche Pflege und das exakte Monitoring unserer Google-Ads-Kampagnen. Du hältst dem Team im ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/junior-google-performance-analytics-manager-stuttgart-402183",
-   "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/junior-google-performance-analytics-manager-stuttgart-402183"
-  },
-  {
-   "id": "sy-fdb5a2ac91fb19aca41f",
-   "tags": [],
-   "title": "E-Commerce Marketplace Manager (m/w/d) - eFLY Marketplace Services GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Du liebst das dynamische E-Commerce-Game und brennst für Plattformen wie Walmart, Bol, Otto, eBay und Kaufland? Dann passt du perfekt zu uns. Wir suchen jemanden, der Marktplätze nicht nur versteht, sondern sie aktiv steuert, optimiert und skaliert. Als Marketplace Manager (m/w/d) übernimmst du die ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/e-commerce-marketplace-manager-stuttgart-80091",
-   "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/e-commerce-marketplace-manager-stuttgart-80091"
-  },
-  {
-   "id": "sy-6972b7b3fda2f686bdbb",
-   "tags": [],
-   "title": "Backoffice Manager (auch Quereinstieg) (m/w/d) - eFLY Marketplace Services GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Wir suchen dich als Backoffice Manager , um unser Team bei der effizienten Verwaltung interner Prozesse zu unterstützen. Du bist verantwortlich für die Organisation und Optimierung von Abläufen, koordinierst administrative Aufgaben und sorgst dafür, dass die Kommunikation zwischen den Abteilungen re",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/backoffice-manager-auch-quereinstieg-stuttgart-412920",
-   "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/backoffice-manager-auch-quereinstieg-stuttgart-412920"
-  },
-  {
-   "id": "sy-d98e6a1634e8c236ba75",
-   "tags": [],
-   "title": "EVENT MANAGER (w/m/d) - REPUBLIC Marketing & Media Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Deine Karriere bei REPUBLIC Die REPUBLIC Marketing & Media Solutions GmbH ist als gemeinsames Unternehmen von Frankfurter Allgemeiner und Süddeutscher Zeitung spezialisiert auf die Vermarktung hochwertiger Medienumfelder. Mit Engagement und Leidenschaft entwickelt das REPUBLIC-Team für die crossmedi",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/republic-marketing-media-solutions-gmbh/event-manager-frankfurt-am-main-182705",
-   "url": "https://www.arbeitnow.com/jobs/companies/republic-marketing-media-solutions-gmbh/event-manager-frankfurt-am-main-182705"
   }
  ]
 }
