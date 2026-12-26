@@ -1,7 +1,201 @@
 {
- "generatedAt": "2026-12-26T19:37:34.258Z",
+ "generatedAt": "2026-12-26T20:36:36.421Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-df6b29fdc094dfcaebc1",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Senior Machine Learning Engineer, Ads - Quora - Quora",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "[Quora is a privately held, \"remote-first\" company. This position can be performed remotely from multiple countries around the world. Please visit careers.quora.com/eligible-countries for details regarding employment eligibility by country.] About Quora: Quora’s mission is to grow the world's collec",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171887-senior-machine-learning-engineer-ads-quora-2",
+   "url": "https://jobicy.com/jobs/171887-senior-machine-learning-engineer-ads-quora-2"
+  },
+  {
+   "id": "sy-1f700402e972dbedc33c",
+   "tags": [],
+   "title": "Enterprise Account Executive - Algolia",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top industr",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171888-enterprise-account-executive-61",
+   "url": "https://jobicy.com/jobs/171888-enterprise-account-executive-61"
+  },
+  {
+   "id": "sy-834073a5ad3cd6fee677",
+   "tags": [],
+   "title": "Product Owner, Technical - AI Investing - BJAK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171889-product-owner-technical-ai-investing-2",
+   "url": "https://jobicy.com/jobs/171889-product-owner-technical-ai-investing-2"
+  },
+  {
+   "id": "sy-d83d686bd65eb1b5d9d2",
+   "tags": [],
+   "title": "Solutions Architect - Algolia",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top industr",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171892-solutions-architect-10",
+   "url": "https://jobicy.com/jobs/171892-solutions-architect-10"
+  },
+  {
+   "id": "sy-c552452a053c614729d8",
+   "tags": [],
+   "title": "Product Engineer - AI Stockbroking - BJAK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171893-product-engineer-ai-stockbroking-2",
+   "url": "https://jobicy.com/jobs/171893-product-engineer-ai-stockbroking-2"
+  },
+  {
+   "id": "sy-a5a669a3583c738b99e9",
+   "tags": [],
+   "title": "Product Owner, Technical - AI Stockbroking - BJAK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171894-product-owner-technical-ai-stockbroking-2",
+   "url": "https://jobicy.com/jobs/171894-product-owner-technical-ai-stockbroking-2"
+  },
+  {
+   "id": "sy-228ca00a939b6da7c13f",
+   "tags": [],
+   "title": "Product Manager - AI Finance - BJAK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171895-product-manager-ai-finance-2",
+   "url": "https://jobicy.com/jobs/171895-product-manager-ai-finance-2"
+  },
+  {
+   "id": "sy-a336083254146f9edeb0",
+   "tags": [
+    "it"
+   ],
+   "title": "Technical Lead - BJAK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171897-technical-lead-2",
+   "url": "https://jobicy.com/jobs/171897-technical-lead-2"
+  },
+  {
+   "id": "sy-8592a53d77b0b0d2cfdc",
+   "tags": [
+    "it"
+   ],
+   "title": "Smart Manufacturing Consultant (Hands-on IT/OT + Cloud) - Lingaro",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Compensation Additional Information",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171898-smart-manufacturing-consultant-hands-on-it-ot-cloud",
+   "url": "https://jobicy.com/jobs/171898-smart-manufacturing-consultant-hands-on-it-ot-cloud"
+  },
+  {
+   "id": "sy-dd7cf7a732ec7b2c9341",
+   "tags": [],
+   "title": "Product Manager - AI Stockbroking - BJAK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171899-product-manager-ai-stockbroking",
+   "url": "https://jobicy.com/jobs/171899-product-manager-ai-stockbroking"
+  },
+  {
+   "id": "sy-8a55b1a73d82d4fb6986",
+   "tags": [
+    "construction"
+   ],
+   "title": "AI & Automation Lead (f/m/x) - Lemon Markets",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About lemon.markets 🍋 We grow investing opportunities for all European customers and businesses, providing seamless access to capital markets. We enable everyone to be an investor. lemon.markets builds infrastructure for financial services and technology companies powering the next generation of in",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lemon-markets/ai-automation-lead-berlin-32766",
+   "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/ai-automation-lead-berlin-32766"
+  },
+  {
+   "id": "sy-0fc04b785b71e15ebd49",
+   "tags": [
+    "construction"
+   ],
+   "title": "Director Sales (all genders) - Lio",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "We're building a sales team that wins, and we're looking for the leaders who'll make it happen. As Director Sales at Lio, you're a true player-coach. You build, coach and lead a team of 6–8 Account Executives, and when a big deal is on the line, you're right there in the room helping close it. You d",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lio/director-sales-all-genders-munich-59322",
+   "url": "https://www.arbeitnow.com/jobs/companies/lio/director-sales-all-genders-munich-59322"
+  },
+  {
+   "id": "sy-3d8b73de0845eeb0750e",
+   "tags": [
+    "construction"
+   ],
+   "title": "First Line Manager (all genders) - Lio",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "We're building a sales team that wins, and we're looking for the leaders who'll make it happen. As a First Line Manager at Lio, you're a true player-coach. You build, coach and lead a team of 6–8 Account Executives, and when a big deal is on the line, you're right there in the room helping close it.",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lio/first-line-manager-all-genders-munich-338661",
+   "url": "https://www.arbeitnow.com/jobs/companies/lio/first-line-manager-all-genders-munich-338661"
+  },
   {
    "id": "sy-248d286585d92206817f",
    "tags": [],
@@ -30408,207 +30602,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/156123-senior-product-security-engineer",
    "url": "https://jobicy.com/jobs/156123-senior-product-security-engineer"
-  },
-  {
-   "id": "sy-8c0b48c4e56c0108f9f5",
-   "tags": [
-    "construction"
-   ],
-   "title": "Director, Text-to-Speech Synthesis Research - Deepgram",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Company Overview Deepgram is the leading platform underpinning the emerging trillion-dollar Voice AI economy, providing real-time APIs for speech-to-text (STT), text-to-speech (TTS), and building production-grade voice agents at scale. More than 200,000 developers and 1,300+ organizations build voic",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/156157-director-text-to-speech-synthesis-research",
-   "url": "https://jobicy.com/jobs/156157-director-text-to-speech-synthesis-research"
-  },
-  {
-   "id": "sy-a149f604a3ab4772f270",
-   "tags": [
-    "it"
-   ],
-   "title": "Contract Staff Software Engineer - (Firefox) C++,Storage Encryption - Mozilla",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "The role You will help the Firefox DOM LWS team to implement tasks for Storage Encryption everywhere, helping to drive the in-progress project through to completion . Responsibilities Contributing to delivering Storage Encryption Everywhere in Gecko, which may include tasks such as migrating data be",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/156176-contract-staff-software-engineer-firefox-cstorage-encryption",
-   "url": "https://jobicy.com/jobs/156176-contract-staff-software-engineer-firefox-cstorage-encryption"
-  },
-  {
-   "id": "sy-e30c553d303a5112aea6",
-   "tags": [],
-   "title": "Policy Communications Lead, Europe - Mozilla",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Why Mozilla? Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each mon",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/156177-policy-communications-lead-europe",
-   "url": "https://jobicy.com/jobs/156177-policy-communications-lead-europe"
-  },
-  {
-   "id": "sy-21520a8969a5da549b95",
-   "tags": [],
-   "title": "Business Development Manager (Baden-Württemberg) - Ajax Systems",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Ajax Systems ist ein internationales Technologieunternehmen und der größte Hersteller von Sicherheitssystemen in Europa mit über 4,5 Millionen Endnutzern und 330.000 PRO-Nutzern in mehr als 180 Ländern weltweit. Das Unternehmen bietet End-to-End-Lösungen zum Schutz von Wohn- und Geschäftsobjekten je",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/153646-business-development-manager-baden-wurttemberg",
-   "url": "https://jobicy.com/jobs/153646-business-development-manager-baden-wurttemberg"
-  },
-  {
-   "id": "sy-f63d61bd40787a2a142d",
-   "tags": [],
-   "title": "Global Financial Crime/Sanctions Legal Counsel - Binance",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/153656-global-financial-crime-sanctions-legal-counsel",
-   "url": "https://jobicy.com/jobs/153656-global-financial-crime-sanctions-legal-counsel"
-  },
-  {
-   "id": "sy-d0773a8f79481be03906",
-   "tags": [],
-   "title": "Graduate Customer Success Manager - Canonical",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "The role of a Customer Success Manager at Canonical Customer success is a new and strategic department at Canonical, with the objective to reduce risk and churn, facilitate the adoption of new products or services and support expansion within existing accounts. Customer Success Managers (CSM) are re",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/153669-graduate-customer-success-manager",
-   "url": "https://jobicy.com/jobs/153669-graduate-customer-success-manager"
-  },
-  {
-   "id": "sy-a546e340c19b2e5c3a30",
-   "tags": [
-    "it"
-   ],
-   "title": "Customer Success Architect, Japan - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/156195-customer-success-architect-japan",
-   "url": "https://jobicy.com/jobs/156195-customer-success-architect-japan"
-  },
-  {
-   "id": "sy-1f51b4b87e3e3843e7a8",
-   "tags": [
-    "it"
-   ],
-   "title": "Enterprise Account Executive - Singapore - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/156198-enterprise-account-executive-singapore",
-   "url": "https://jobicy.com/jobs/156198-enterprise-account-executive-singapore"
-  },
-  {
-   "id": "sy-f98784a042cf93c75c08",
-   "tags": [
-    "plastics"
-   ],
-   "title": "Senior Product Designer II, Revenue Experimentation - Life360",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver re",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/156212-senior-product-designer-ii-revenue-experimentation",
-   "url": "https://jobicy.com/jobs/156212-senior-product-designer-ii-revenue-experimentation"
-  },
-  {
-   "id": "sy-21d73ddfd4e28ccd9f52",
-   "tags": [
-    "logistics",
-    "it"
-   ],
-   "title": "Senior Enterprise Account Executive - Seattle - Harness",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding and is valued at $5.5B, backed by leading investors including Goldman Sachs, Menlo Ventures",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/156219-senior-enterprise-account-executive-seattle",
-   "url": "https://jobicy.com/jobs/156219-senior-enterprise-account-executive-seattle"
-  },
-  {
-   "id": "sy-2684320b54edac3b1d1a",
-   "tags": [
-    "logistics",
-    "it"
-   ],
-   "title": "Senior Outbound Product Manager - Harness",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding and is valued at $5.5B, backed by leading investors including Goldman Sachs, Menlo Ventures",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/156222-senior-outbound-product-manager",
-   "url": "https://jobicy.com/jobs/156222-senior-outbound-product-manager"
-  },
-  {
-   "id": "sy-c3d39b4063c9fb375b08",
-   "tags": [
-    "construction",
-    "medical"
-   ],
-   "title": "Senior Platform Engineer - US Remote - PerfectServe",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "What is PerfectServe? PerfectServe is a leading provider of clinical communication and physician scheduling solutions in the health IT space. The company was founded in 1997 and has grown steadily since then, with a notable jump after several major acquisitions were announced in 2019. PerfectServe n",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/156231-senior-platform-engineer-us-remote",
-   "url": "https://jobicy.com/jobs/156231-senior-platform-engineer-us-remote"
-  },
-  {
-   "id": "sy-dc841ada4fa8d41486a3",
-   "tags": [],
-   "title": "Lead Data Scientist - Monzo",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/156125-lead-data-scientist-3",
-   "url": "https://jobicy.com/jobs/156125-lead-data-scientist-3"
   }
  ]
 }
