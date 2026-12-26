@@ -1,7 +1,295 @@
 {
- "generatedAt": "2026-12-26T20:36:36.421Z",
+ "generatedAt": "2026-12-26T21:34:42.939Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-7762422dd56790575be1",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Software Engineer (Internal Developer Platform team) - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171904-senior-software-engineer-internal-developer-platform-team",
+   "url": "https://jobicy.com/jobs/171904-senior-software-engineer-internal-developer-platform-team"
+  },
+  {
+   "id": "sy-64760a3995a476931e44",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Software Engineer (Repository team) - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171905-senior-software-engineer-repository-team",
+   "url": "https://jobicy.com/jobs/171905-senior-software-engineer-repository-team"
+  },
+  {
+   "id": "sy-83600c2b8bf2762ea0ea",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior/Staff Site Reliability Engineer (Server Infrastructure) - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171906-senior-staff-site-reliability-engineer-server-infrastructure-2",
+   "url": "https://jobicy.com/jobs/171906-senior-staff-site-reliability-engineer-server-infrastructure-2"
+  },
+  {
+   "id": "sy-9bb15a7f49b1efd9d78e",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior System Engineer (Virtual Private Cloud Team) - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171908-senior-system-engineer-virtual-private-cloud-team-3",
+   "url": "https://jobicy.com/jobs/171908-senior-system-engineer-virtual-private-cloud-team-3"
+  },
+  {
+   "id": "sy-261280f1eaa3df08b70a",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Technical Project Manager (Base Infra) - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171909-senior-technical-project-manager-base-infra-2",
+   "url": "https://jobicy.com/jobs/171909-senior-technical-project-manager-base-infra-2"
+  },
+  {
+   "id": "sy-94563161bc4bf03e78f8",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Technical Project Manager - Token Factory - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171910-senior-technical-project-manager-token-factory-3",
+   "url": "https://jobicy.com/jobs/171910-senior-technical-project-manager-token-factory-3"
+  },
+  {
+   "id": "sy-3f390cdc791736091ee7",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Technical Project Manager - VPC - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171911-senior-technical-project-manager-vpc-3",
+   "url": "https://jobicy.com/jobs/171911-senior-technical-project-manager-vpc-3"
+  },
+  {
+   "id": "sy-18bbe3b75745c1bf3da4",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Service Desk Technician Tier 1 - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171912-service-desk-technician-tier-1",
+   "url": "https://jobicy.com/jobs/171912-service-desk-technician-tier-1"
+  },
+  {
+   "id": "sy-0a64bdd68af05f89d761",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171913-site-reliability-engineer-gpu-cluster-qualification-performance",
+   "url": "https://jobicy.com/jobs/171913-site-reliability-engineer-gpu-cluster-qualification-performance"
+  },
+  {
+   "id": "sy-6e6b34cf5d8e4ba772ae",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Site Reliability Engineer in Network Infrastructure - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171914-site-reliability-engineer-in-network-infrastructure-3",
+   "url": "https://jobicy.com/jobs/171914-site-reliability-engineer-in-network-infrastructure-3"
+  },
+  {
+   "id": "sy-7de6a8cef9fa3ea10668",
+   "tags": [],
+   "title": "Client Sales Enterprise Account Executive - Wellhub",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquarte",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171915-client-sales-enterprise-account-executive-2",
+   "url": "https://jobicy.com/jobs/171915-client-sales-enterprise-account-executive-2"
+  },
+  {
+   "id": "sy-e246e41de0b4ef864759",
+   "tags": [],
+   "title": "Clinical Compliance Intern - Athena",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "AthenaPsych is a New York State mental health-approved provider of community mental health services for children, adults, and families with behavioral and emotional challenges. We specialize in individual and group psychotherapy for clients with a focus on trauma-informed care. We are dedicated to i",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171919-clinical-compliance-intern",
+   "url": "https://jobicy.com/jobs/171919-clinical-compliance-intern"
+  },
+  {
+   "id": "sy-ac807831d9640985102e",
+   "tags": [
+    "medical"
+   ],
+   "title": "Evening Part-Time Psychotherapist (5-9pm) - Athena",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "AthenaPsych is a New York State mental health-approved provider of community mental health services for children, adults, and families with behavioral and emotional challenges. We specialize in individual and group psychotherapy for clients with a focus on trauma-informed care. We are dedicated to i",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171923-evening-part-time-psychotherapist-5-9pm-2",
+   "url": "https://jobicy.com/jobs/171923-evening-part-time-psychotherapist-5-9pm-2"
+  },
+  {
+   "id": "sy-18bf38e4e5cc45d080bf",
+   "tags": [],
+   "title": "Senior SMB & Mid-Market Account Executive - Wellhub",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquarte",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171924-senior-smb-mid-market-account-executive",
+   "url": "https://jobicy.com/jobs/171924-senior-smb-mid-market-account-executive"
+  },
+  {
+   "id": "sy-b3134bbc89330baa4b80",
+   "tags": [
+    "medical"
+   ],
+   "title": "Part-Time Psychotherapist (Saturday & Sunday) - Athena",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "AthenaPsych is a New York State mental health-approved provider of community mental health services for children, adults, and families with behavioral and emotional challenges. We specialize in individual and group psychotherapy for clients with a focus on trauma-informed care. We are dedicated to i",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171926-part-time-psychotherapist-saturday-sunday-2",
+   "url": "https://jobicy.com/jobs/171926-part-time-psychotherapist-saturday-sunday-2"
+  },
+  {
+   "id": "sy-19e9a5e1e3c3a324680e",
+   "tags": [],
+   "title": "Sr. Director of Global Tax Reporting & Compliance - Wellhub",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquarte",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171927-sr-director-of-global-tax-reporting-compliance",
+   "url": "https://jobicy.com/jobs/171927-sr-director-of-global-tax-reporting-compliance"
+  },
+  {
+   "id": "sy-a0ea5f6d8fffc6ed5fd4",
+   "tags": [
+    "medical"
+   ],
+   "title": "Psychotherapist - Athena",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "AthenaPsych is a New York State mental health-approved provider of community mental health services for children, adults, and families with behavioral and emotional challenges. We specialize in individual and group psychotherapy for clients with a focus on trauma-informed care. We are dedicated to i",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171929-psychotherapist-2",
+   "url": "https://jobicy.com/jobs/171929-psychotherapist-2"
+  },
+  {
+   "id": "sy-5261d16b4e67133927a5",
+   "tags": [],
+   "title": "Associate, Strategic Finance - Oscar",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Hi, we're Oscar. We're hiring an Associate, Strategic Finance to join our FP&A team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we wou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171930-associate-strategic-finance",
+   "url": "https://jobicy.com/jobs/171930-associate-strategic-finance"
+  },
   {
    "id": "sy-df6b29fdc094dfcaebc1",
    "tags": [
@@ -30313,295 +30601,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/170330-compliance-analyst-5",
    "url": "https://jobicy.com/jobs/170330-compliance-analyst-5"
-  },
-  {
-   "id": "sy-2c5ad96feca93518ddc2",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Lead Pro Success Specialist, Pro Tools - Thumbtack",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Thumbtack helps millions of people confidently care for their homes. Thumbtack is the one app you need to take care of and improve your home — from personalized guidance to AI tools and a best-in-class hiring experience. Every day in every county of the U.S., people turn to Thumbtack to complete urg",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170331-lead-pro-success-specialist-pro-tools",
-   "url": "https://jobicy.com/jobs/170331-lead-pro-success-specialist-pro-tools"
-  },
-  {
-   "id": "sy-fe5acf524f3b167a2946",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Software Engineer - Two Six Technologies",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "At Two Six Technologies, we build, deploy, and implement innovative products that solve the world’s most complex challenges today. Through unrivaled collaboration and unwavering trust, we push the boundaries of what’s possible to empower our team and support our customers in building a safer global ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170333-senior-software-engineer-41",
-   "url": "https://jobicy.com/jobs/170333-senior-software-engineer-41"
-  },
-  {
-   "id": "sy-57f396b6ed06e7ac73ed",
-   "tags": [],
-   "title": "Product Strategy & Development Lead, New Verticals - Clipboard",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Clipboard Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces that need amazing workers. This enables hundreds of thousands of people to achieve financial stability for themselves and ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170335-product-strategy-development-lead-new-verticals",
-   "url": "https://jobicy.com/jobs/170335-product-strategy-development-lead-new-verticals"
-  },
-  {
-   "id": "sy-a382a91de7e14586d477",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Manager, Commercial Strategy (Partnership Operations) - Thumbtack",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Thumbtack helps millions of people confidently care for their homes. Thumbtack is the one app you need to take care of and improve your home — from personalized guidance to AI tools and a best-in-class hiring experience. Every day in every county of the U.S., people turn to Thumbtack to complete urg",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170336-manager-commercial-strategy-partnership-operations",
-   "url": "https://jobicy.com/jobs/170336-manager-commercial-strategy-partnership-operations"
-  },
-  {
-   "id": "sy-9affa6cd45dbfc097d57",
-   "tags": [
-    "medical"
-   ],
-   "title": "Nurse Investigator - Clipboard",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Clipboard Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces that need amazing workers. This enables hundreds of thousands of people to achieve financial stability for themselves and ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170338-nurse-investigator",
-   "url": "https://jobicy.com/jobs/170338-nurse-investigator"
-  },
-  {
-   "id": "sy-32469c911872b77c290b",
-   "tags": [
-    "machinery",
-    "it"
-   ],
-   "title": "Senior Full Stack Engineer, People Products - Thumbtack",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Thumbtack helps millions of people confidently care for their homes. Thumbtack is the one app you need to take care of and improve your home — from personalized guidance to AI tools and a best-in-class hiring experience. Every day in every county of the U.S., people turn to Thumbtack to complete urg",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170339-senior-full-stack-engineer-people-products",
-   "url": "https://jobicy.com/jobs/170339-senior-full-stack-engineer-people-products"
-  },
-  {
-   "id": "sy-e8f1dd265d8b1221e623",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Director, Sales Strategy & Operations - Thumbtack",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Thumbtack helps millions of people confidently care for their homes. Thumbtack is the one app you need to take care of and improve your home — from personalized guidance to AI tools and a best-in-class hiring experience. Every day in every county of the U.S., people turn to Thumbtack to complete urg",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170341-director-sales-strategy-operations",
-   "url": "https://jobicy.com/jobs/170341-director-sales-strategy-operations"
-  },
-  {
-   "id": "sy-d6f93ab352a3d15aa696",
-   "tags": [
-    "machinery",
-    "it"
-   ],
-   "title": "Senior Software Engineer, Design Systems - Thumbtack",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Thumbtack helps millions of people confidently care for their homes. Thumbtack is the one app you need to take care of and improve your home — from personalized guidance to AI tools and a best-in-class hiring experience. Every day in every county of the U.S., people turn to Thumbtack to complete urg",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170343-senior-software-engineer-design-systems",
-   "url": "https://jobicy.com/jobs/170343-senior-software-engineer-design-systems"
-  },
-  {
-   "id": "sy-07b8b005a0a4b78abfa0",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Programmatic Media Lead - Thumbtack",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Thumbtack helps millions of people confidently care for their homes. Thumbtack is the one app you need to take care of and improve your home — from personalized guidance to AI tools and a best-in-class hiring experience. Every day in every county of the U.S., people turn to Thumbtack to complete urg",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170345-programmatic-media-lead",
-   "url": "https://jobicy.com/jobs/170345-programmatic-media-lead"
-  },
-  {
-   "id": "sy-b99d31d2213b322e2f22",
-   "tags": [],
-   "title": "Consultant Datenschutz und/oder IT-Sicherheit (w/m/d) - STARHEAD GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Deine Aufgaben ­Betreuung und Beratung unserer Kunden zu Fragen im Bereich Datenschutz und/oder IT-Sicherheit ­Beratung zur Umsetzung und Einhaltung gesetzlicher und regulatorischer Sicherheits- und Datenschutzanforderungen ­Realisierung von Datenschutz- und Informationssicherheits-Managementsysteme",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/starhead-gmbh/consultant-datenschutz-und-oder-it-sicherheit-geretsried-330337",
-   "url": "https://www.arbeitnow.com/jobs/companies/starhead-gmbh/consultant-datenschutz-und-oder-it-sicherheit-geretsried-330337"
-  },
-  {
-   "id": "sy-8ee1ebf9753a50ddd35f",
-   "tags": [],
-   "title": "Teamleiter Maschinenreinigung (m/w/d) Minijob Samstag und Sonntag - Tabel GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Teamleiter Maschinenreinigung (m/w/d) – Sauberkeit, die den Unterschied macht Du möchtest Teil eines etablierten Produktionsbetriebs werden und sorgst gern für Ordnung und Hygiene? Dann bist du bei uns genau richtig! Wir suchen einen engagierten Teamleiter Maschinenreinigung (m/w/d), der mit Sorgfal",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tabel-gmbh/teamleiter-maschinenreinigung-minijob-samstag-und-sonntag-oranienbaum-21773",
-   "url": "https://www.arbeitnow.com/jobs/companies/tabel-gmbh/teamleiter-maschinenreinigung-minijob-samstag-und-sonntag-oranienbaum-21773"
-  },
-  {
-   "id": "sy-ee9c9893d981c239ee1d",
-   "tags": [
-    "machinery",
-    "construction"
-   ],
-   "title": "Field Engineer - AIM",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About us AIM builds autonomous heavy equipment that performs real work in the real world - moving earth with 30-ton machines operating in unpredictable environments across mining, construction, and large-scale infrastructure sites. Our customers depend on us not for demos but for daily operational p",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/aim/remote-field-engineer-386654",
-   "url": "https://www.arbeitnow.com/jobs/companies/aim/remote-field-engineer-386654"
-  },
-  {
-   "id": "sy-999826189067fe3a569c",
-   "tags": [
-    "logistics",
-    "it"
-   ],
-   "title": "Account Director GSI, (Kyndryl) - purestorage",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hy",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/purestorage/remote-account-director-gsi-kyndryl-54826",
-   "url": "https://www.arbeitnow.com/jobs/companies/purestorage/remote-account-director-gsi-kyndryl-54826"
-  },
-  {
-   "id": "sy-c4c63feff9b6abe4147c",
-   "tags": [
-    "it"
-   ],
-   "title": "Software Engineer in Test (f/m/d) - thinkcellsoftware",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "<p><strong>What you will do</strong>&nbsp;</p> <p><span data-contrast=\"auto\">thinkcell provides graphics software that performs most of the painstaking work of creating data-driven slides for professional Excel and PowerPoint users. As a Test Automation Engineer, you will continue developing our int",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/thinkcellsoftware/software-engineer-in-test-302545",
-   "url": "https://www.arbeitnow.com/jobs/companies/thinkcellsoftware/software-engineer-in-test-302545"
-  },
-  {
-   "id": "sy-689f479f914441f2a635",
-   "tags": [
-    "construction",
-    "energy"
-   ],
-   "title": "Senior Electrical Engineer (m/f/d), Ground Systems - isaraerospace",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "<p><strong>Mission Brief</strong></p> <p><span class=\"TextRun SCXW8684711 BCX0\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW8684711 BCX0\">As our Senior Electrical Engineer (m/f/d), you own the electrical systems behind the infrastructure that puts Spectrum on the pad — from our in-house test",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-electrical-engineer-ground-systems-parsdorf-bavaria-311230",
-   "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-electrical-engineer-ground-systems-parsdorf-bavaria-311230"
-  },
-  {
-   "id": "sy-61f1308b56386bc01b0c",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Applied AI Engineer - Future PLC",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Us: Future is building a personalized guidance system for lifelong health. We help people understand what to do next for their body, goals, and stage of life — then support them in turning those decisions into sustained behavior change. By combining AI, human expertise, personal health data, a",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/156098-applied-ai-engineer-2",
-   "url": "https://jobicy.com/jobs/156098-applied-ai-engineer-2"
-  },
-  {
-   "id": "sy-f929d15e250933ce1a6f",
-   "tags": [
-    "it"
-   ],
-   "title": "Engineering Manager - Monzo",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/156122-engineering-manager-10",
-   "url": "https://jobicy.com/jobs/156122-engineering-manager-10"
-  },
-  {
-   "id": "sy-49b14add47a3fa717fa4",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Product Security Engineer - AlphaSense",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 50",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/156123-senior-product-security-engineer",
-   "url": "https://jobicy.com/jobs/156123-senior-product-security-engineer"
   }
  ]
 }
