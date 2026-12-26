@@ -1,7 +1,191 @@
 {
- "generatedAt": "2026-12-26T12:48:00.068Z",
+ "generatedAt": "2026-12-26T13:45:02.071Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-208e6e26a4e334f8b624",
+   "tags": [
+    "construction"
+   ],
+   "title": "Enterprise Account Executive - infisical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, database credentials, cer",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171803-enterprise-account-executive-60",
+   "url": "https://jobicy.com/jobs/171803-enterprise-account-executive-60"
+  },
+  {
+   "id": "sy-e2d6a22fc8cfa5c9aebb",
+   "tags": [
+    "it"
+   ],
+   "title": "Backend Engineer - Drivetrain",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Drivetrain is on a mission to empower businesses to make better decisions. Our financial planning & decision-making platform helps companies scale and achieve their targets predictably. Drivetrain is a remote-first company headquartered in the San Francisco Bay Area. Founded in 2021 by a couple of e",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171804-backend-engineer-6",
+   "url": "https://jobicy.com/jobs/171804-backend-engineer-6"
+  },
+  {
+   "id": "sy-5cbb6c3be20c2c7405bf",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Cloud Security Engineer - Wellth",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Wellth is a pioneering digital health company. Wellth is a fast-growing, growth-stage digital health company headquartered in Los Angeles. Our mission is to motivate people living with chronic conditions to make healthier choices, every single day. We use behavioral economics, habit science and tech",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171805-senior-cloud-security-engineer-3",
+   "url": "https://jobicy.com/jobs/171805-senior-cloud-security-engineer-3"
+  },
+  {
+   "id": "sy-e4b26cc71f68f5eef48b",
+   "tags": [
+    "medical"
+   ],
+   "title": "Associate Director, Regional Access - Central Region - Mirum Pharmaceuticals",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "MISSION Mirum Pharmaceuticals is a biopharmaceutical company dedicated to transforming the treatment of rare diseases. We are passionate about advancing scientific discoveries to become important medicines for rare disease patients. We are collaborative, creative, and experienced professionals and w",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171806-associate-director-regional-access-central-region",
+   "url": "https://jobicy.com/jobs/171806-associate-director-regional-access-central-region"
+  },
+  {
+   "id": "sy-3e342bed5336ae4312bf",
+   "tags": [],
+   "title": "Data Engineering Intern - Wurl",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Wurl, LLC. At Wurl, our mission is to create innovative technologies and services that help accelerate the shift to streaming. At our core, we are innovators focused on driving the streaming industry forward with technologies that help connect viewers to the right content and ads. Our technolo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171807-data-engineering-intern-3",
+   "url": "https://jobicy.com/jobs/171807-data-engineering-intern-3"
+  },
+  {
+   "id": "sy-e15205b2200c747c3b75",
+   "tags": [
+    "construction"
+   ],
+   "title": "Strategic Account Executive - Growth - Kasada",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Kasada Join us in stopping bad bots, for good! Kasada protects millions of online users everyday. Founded to stop automated bot attacks, we believe the internet should be a safe place for everyone. Bad bots are highly destructive. They take over accounts, steal content, overload systems and in",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171808-strategic-account-executive-growth",
+   "url": "https://jobicy.com/jobs/171808-strategic-account-executive-growth"
+  },
+  {
+   "id": "sy-dc4d4c3233565a923464",
+   "tags": [],
+   "title": "Senior Product Analyst - Tiki Solitaire Tripeaks - Scopely",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Scopely is looking for a Senior Product Analyst to join the Tiki Solitaire TriPeaks team, working remotely from Canada. At Scopely, we care deeply about what we do and want to inspire play every day. We are a global team of game lovers developing, publishing, and innovating in mobile games, connecti",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171809-senior-product-analyst-tiki-solitaire-tripeaks",
+   "url": "https://jobicy.com/jobs/171809-senior-product-analyst-tiki-solitaire-tripeaks"
+  },
+  {
+   "id": "sy-025de35439c0fde1b569",
+   "tags": [],
+   "title": "Financial Analyst - CertiK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About CertiKBorn from groundbreaking research at Columbia and Yale, CertiK has grown to become the largest Web3 security platform, combining proprietary models with comprehensive security solutions and end-to-end toolkits to support the full lifecycle of Web3 development. Founded in 2017 and headqua",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171810-financial-analyst-4",
+   "url": "https://jobicy.com/jobs/171810-financial-analyst-4"
+  },
+  {
+   "id": "sy-c60ddaed9316cd99c493",
+   "tags": [],
+   "title": "Lead Product Owner, Finance Applications - Harvey",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is a rare chance to help build a generation",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171811-lead-product-owner-finance-applications",
+   "url": "https://jobicy.com/jobs/171811-lead-product-owner-finance-applications"
+  },
+  {
+   "id": "sy-62019371deaaa11ff7a9",
+   "tags": [
+    "construction"
+   ],
+   "title": "Solutions Engineer - infisical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, database credentials, cer",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171812-solutions-engineer-9",
+   "url": "https://jobicy.com/jobs/171812-solutions-engineer-9"
+  },
+  {
+   "id": "sy-80da6dba116ca6cd59b4",
+   "tags": [
+    "it"
+   ],
+   "title": "Engineering Intern – Gen AI for FP&A Platform - Drivetrain",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Drivetrain is on a mission to empower businesses to make better decisions. Our financial planning & decision-making platform helps companies scale and achieve their targets predictably. Drivetrain is a remote-first company headquartered in the San Francisco Bay Area. Founded in 2021 by a couple of e",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171813-engineering-intern-gen-ai-for-fp-a-platform",
+   "url": "https://jobicy.com/jobs/171813-engineering-intern-gen-ai-for-fp-a-platform"
+  },
+  {
+   "id": "sy-21e2bfd5c44fb6be7be5",
+   "tags": [
+    "construction"
+   ],
+   "title": "Head of Capital Formation, Platform & Community (m/w/d) - P3A",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "P3A is a multi-platform operating and investment group building the infrastructure of tomorrow. Entrepreneurial at its core, P3A builds, owns, and backs the companies behind the assets the modern world depends on, bringing long-term capital and deep operational expertise to how critical infrastructu",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/p3a/head-of-capital-formation-platform-community-berlin-171230",
+   "url": "https://www.arbeitnow.com/jobs/companies/p3a/head-of-capital-formation-platform-community-berlin-171230"
+  },
   {
    "id": "sy-c64ffc0e213d9410e2f3",
    "tags": [
@@ -30425,189 +30609,6 @@
    "sourceName": "RemoteOK",
    "sourceUrl": "https://remoteok.com/remote-jobs/remote-account-manager-healthcare-medtech-nvidia-1139353",
    "url": "https://remoteok.com/remote-jobs/remote-account-manager-healthcare-medtech-nvidia-1139353"
-  },
-  {
-   "id": "sy-6c1a4c8be14039a336f6",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Cybersecurity Engineer, Incident Commander - NVIDIA",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "NVIDIA is seeking a senior technical leader to command complex, high-impact security incidents across corporate, cloud, product, and AI environments. As part of the Cyber Defense & Response team, you will align responders and partner teams, guide evidence-based decisions, and drive response from esc",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354",
-   "url": "https://remoteok.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354"
-  },
-  {
-   "id": "sy-5a304f3cd2aee9603940",
-   "tags": [],
-   "title": "Product Specialist - Thomson Reuters",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Job Description In the role of Product Specialist, you will serve as a customer-facing legal-tech enablement expert, training and supporting customers on CoCounsel, Practical Law, and Westlawâespecially AI prompting and legal/risk use cases. You will deliver live trainings, workshops, webinars, of",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-product-specialist-thomson-reuters-1139351",
-   "url": "https://remoteok.com/remote-jobs/remote-product-specialist-thomson-reuters-1139351"
-  },
-  {
-   "id": "sy-ac4655139634d66848f3",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior UX Designer, Marketing - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-ux-designer-marketing-gitlab-1139348",
-   "url": "https://remoteok.com/remote-jobs/remote-senior-ux-designer-marketing-gitlab-1139348"
-  },
-  {
-   "id": "sy-f538c90c716fb022b399",
-   "tags": [],
-   "title": "Digital Marketing Manager (w/m/d) - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/digital-marketing-manager-berlin-369237",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/digital-marketing-manager-berlin-369237"
-  },
-  {
-   "id": "sy-5b5055ffd46962f2e564",
-   "tags": [],
-   "title": "Marketing Technology Manager (w/m/d) - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/marketing-technology-manager-berlin-229577",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/marketing-technology-manager-berlin-229577"
-  },
-  {
-   "id": "sy-797ceefbf8466096d850",
-   "tags": [],
-   "title": "Praktikant:in (w/m/d) - für Integration und Deutschsprachlehre - Enpal",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamtlösung für dezentrale Energie – von Solaranlage und Batteriespeicher über Wallbox, Smart Meter bis zur Wärmepumpe. Herzstück ist unsere KI-g",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/praktikantin-fur-integration-und-deutschsprachlehre-berlin-44205",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/praktikantin-fur-integration-und-deutschsprachlehre-berlin-44205"
-  },
-  {
-   "id": "sy-4bb68b6e64bd306294ca",
-   "tags": [
-    "construction",
-    "logistics"
-   ],
-   "title": "Back Office Team Assistant - Tax and Accounting (f/m/d) - bunch",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "bunch is building the backbone of private markets. We are enabling next-gen fund operations with one integrated system that combines secure data infrastructure, AI-powered workflows and expert fund services. If you value ownership, growth through real responsibility, and working with a thoughtful, a",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bunch/back-office-team-assistant-tax-and-accounting-berlin-405579",
-   "url": "https://www.arbeitnow.com/jobs/companies/bunch/back-office-team-assistant-tax-and-accounting-berlin-405579"
-  },
-  {
-   "id": "sy-99c1ea2ee0c68eea5530",
-   "tags": [
-    "construction",
-    "logistics"
-   ],
-   "title": "Back Office Team Assistant - Tax and Accounting (f/m/d) - bunch",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "bunch is building the backbone of private markets. We are enabling next-gen fund operations with one integrated system that combines secure data infrastructure, AI-powered workflows and expert fund services. If you value ownership, growth through real responsibility, and working with a thoughtful, a",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bunch/back-office-team-assistant-tax-and-accounting-berlin-498134",
-   "url": "https://www.arbeitnow.com/jobs/companies/bunch/back-office-team-assistant-tax-and-accounting-berlin-498134"
-  },
-  {
-   "id": "sy-28f19a5abc442fe92136",
-   "tags": [
-    "packaging",
-    "it"
-   ],
-   "title": "Finance Process Architect (m/w/d) - Hsogroupbv",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "<p class=\"container mx-auto\">&nbsp;</p> <div class=\"max-w-[var(--max-w-content)] mx-auto\"> <div class=\"rte\"> <p><strong>FINANCE VERSTEHEN. PROZESSE GESTALTEN. AI NUTZEN.</strong></p> <p>Bei HSO bekommst Du die Chance, eine aktive Gestalterrolle bei der digitalen Transformation von Finanzprozessen zu",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hsogroupbv/finance-process-architect-484824",
-   "url": "https://www.arbeitnow.com/jobs/companies/hsogroupbv/finance-process-architect-484824"
-  },
-  {
-   "id": "sy-a71d8dba22b11efa0e4b",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Expert (Staff) Data Scientist (f/m/x) - Auto1Group",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "<p>Company Description</p> <p>&nbsp;</p> <p>We are seeking a technically skilled and passionate Expert Data Scientist with expertise in advanced machine learning methods to join our international and dynamic Data Science department at AUTO1 Group Technology. AUTO1 Group is Europe's leading digital a",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/auto1group/expert-staff-data-scientist-hq-berlin-bergmannstr-214bergmannstr-389906",
-   "url": "https://www.arbeitnow.com/jobs/companies/auto1group/expert-staff-data-scientist-hq-berlin-bergmannstr-214bergmannstr-389906"
-  },
-  {
-   "id": "sy-e8b8300b9700164ba6a4",
-   "tags": [],
-   "title": "Senior Digital Transformation & Process Optimisation Consultant - Public Sector - celonis",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operat",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-digital-transformation-process-optimisation-consultant-public-sector-481086",
-   "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-digital-transformation-process-optimisation-consultant-public-sector-481086"
-  },
-  {
-   "id": "sy-e0deee526a58d9189d3c",
-   "tags": [],
-   "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector - celonis",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operat",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-public-sector-448986",
-   "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-public-sector-448986"
   }
  ]
 }
