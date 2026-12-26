@@ -1,7 +1,52 @@
 {
- "generatedAt": "2026-12-26T21:34:42.939Z",
+ "generatedAt": "2026-12-26T22:35:56.649Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-10e3efb33218df1db363",
+   "tags": [],
+   "title": "Group Product Manager, Lucie Platform - Oscar",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Hi, we're Oscar. We're hiring a Group Product Manager, Lucie Platform to join our Product Management team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health in",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171938-group-product-manager-lucie-platform",
+   "url": "https://jobicy.com/jobs/171938-group-product-manager-lucie-platform"
+  },
+  {
+   "id": "sy-3f69854fcced21f303cf",
+   "tags": [],
+   "title": "Manager, Service Transformation - Oscar",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Hi, we're Oscar. We're hiring a Manager, Service Transformation to join our Concierge Optimization team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171944-manager-service-transformation",
+   "url": "https://jobicy.com/jobs/171944-manager-service-transformation"
+  },
+  {
+   "id": "sy-6d0ce819e8bb83b51e03",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "Senior Manager, Network Optimization - Oscar",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Hi, we're Oscar. We're hiring a Senior Manager to join our Network Optimization team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we wo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171961-senior-manager-network-optimization",
+   "url": "https://jobicy.com/jobs/171961-senior-manager-network-optimization"
+  },
   {
    "id": "sy-7762422dd56790575be1",
    "tags": [
@@ -30556,51 +30601,6 @@
    "sourceName": "AusTender - مناقصات أستراليا",
    "sourceUrl": "https://www.tenders.gov.au/Atm/Show/11422ffa-f8db-4084-bf15-422a8a9aa8dc",
    "url": "https://www.tenders.gov.au/Atm/Show/11422ffa-f8db-4084-bf15-422a8a9aa8dc"
-  },
-  {
-   "id": "sy-c35a1e26a0b43a991eb5",
-   "tags": [
-    "packaging",
-    "logistics"
-   ],
-   "title": "ESE26/9851: Development and Delivery of National Thriving Kids Child Development Educator Workforce Training",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-11",
-   "deadline": "",
-   "summary": "<p><em>Request for Tender for the development and delivery of a Thriving Kids Child Development Educator Workforce Training package, in accordance with this Request for Tender (RFT).</em></p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/4721ac88-4a1a-4c1e-b6db-2757e1db1fc2",
-   "url": "https://www.tenders.gov.au/Atm/Show/4721ac88-4a1a-4c1e-b6db-2757e1db1fc2"
-  },
-  {
-   "id": "sy-a9e956076bfcb5724935",
-   "tags": [],
-   "title": "Regional HR Manager - Act",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "About ActAI There are over 5 billion users using basic applications today such email, notes, tasks, calendar and they're not AI-native. Our mission is to build proactive applications for anyone in the world, who are not used to complex prompting. We aim to bring intelligence to conversations, errand",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-regional-hr-manager-act-1139360",
-   "url": "https://remoteok.com/remote-jobs/remote-regional-hr-manager-act-1139360"
-  },
-  {
-   "id": "sy-822ff567c748c6f1c4db",
-   "tags": [],
-   "title": "Compliance Analyst - Clipboard",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Clipboard Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces that need amazing workers. This enables hundreds of thousands of people to achieve financial stability for themselves and ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170330-compliance-analyst-5",
-   "url": "https://jobicy.com/jobs/170330-compliance-analyst-5"
   }
  ]
 }
