@@ -1,7 +1,372 @@
 {
- "generatedAt": "2026-12-25T23:36:50.188Z",
+ "generatedAt": "2026-12-26T00:58:07.972Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-d476ac98d8e0bf28e26c",
+   "tags": [],
+   "title": "REALISATION DE DIVERSES OPERATIONS DE TRAVAUX SUR LES RESEAUX D’EAU POTABLE ET D’ASSAINISSEMENT DES EAUX USEES (EN CAS D’OPERATION COMMUNE AVEC LES TRAVAUX D’EAU POTABLE) DE MARSEILLE ET DE TRAVAUX DE",
+   "entity": "Métropole Aix Marseille Provence",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-16",
+   "deadline": "2027-01-14",
+   "summary": "Métropole Aix Marseille Provence - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110883",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110883"
+  },
+  {
+   "id": "sy-6183746f428518b37c43",
+   "tags": [],
+   "title": "Exploitation d'équipements touristiques - Refuge du Rulhe - Délégation de service public 2027-2032",
+   "entity": "Communauté de Communes de la Haute Ariège",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-16",
+   "deadline": "2027-01-08",
+   "summary": "Communauté de Communes de la Haute Ariège - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111343",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111343"
+  },
+  {
+   "id": "sy-7ee8cab1ac87bf5b3b35",
+   "tags": [],
+   "title": "Travaux de fiabilisation de la digue de Vernusson en Maine-et-Loire (49)",
+   "entity": "Etablissement Public Loire",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-16",
+   "deadline": "2027-01-20",
+   "summary": "Etablissement Public Loire - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111341",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111341"
+  },
+  {
+   "id": "sy-b0a50ad7515d6bd6dba6",
+   "tags": [],
+   "title": "Installation de systèmes de chauffage-climatisation dans les bâtiments communaux de la ville de Spay : Mairie, école primaire, école maternelle/Restaurant scolaire et Maison des as",
+   "entity": "Commune de Spay",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-16",
+   "deadline": "2027-01-04",
+   "summary": "Commune de Spay - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111057",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111057"
+  },
+  {
+   "id": "sy-805ac1ef69d5eb0d2f0c",
+   "tags": [],
+   "title": "Mise à disposition d'un Distributeur Automatique de Billets (Dab)",
+   "entity": "Ville Des Pennes Mirabeau",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-16",
+   "deadline": "2027-01-05",
+   "summary": "Ville Des Pennes Mirabeau - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111223",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111223"
+  },
+  {
+   "id": "sy-e3f0b6f35944acba29e7",
+   "tags": [
+    "construction"
+   ],
+   "title": "Travaux de construction d'un programme mixte comprenant un centre socio-culturel et une maison du droit sur la Commune de Miramas",
+   "entity": "Commune de Miramas",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-16",
+   "deadline": "2027-01-12",
+   "summary": "Commune de Miramas - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111209",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111209"
+  },
+  {
+   "id": "sy-5cd679060174ba1368ae",
+   "tags": [],
+   "title": "CONTRAT DE PRESTATION DE SERVICES POUR L’EXPLOITATION DU SYSTEME D’ASSAINISSEMENT COLLECTIF",
+   "entity": "COMMUNE EGLIGNY",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-16",
+   "deadline": "2027-01-11",
+   "summary": "COMMUNE EGLIGNY - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111171",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111171"
+  },
+  {
+   "id": "sy-c8ade59dd6e83b496082",
+   "tags": [],
+   "title": "Travaux de mise en œuvre de clôtures, portillons et portails pour la Collectivité européenne d'Alsace",
+   "entity": "Collectivité européenne d'Alsace",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-16",
+   "deadline": "2027-01-21",
+   "summary": "Collectivité européenne d'Alsace - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111195",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111195"
+  },
+  {
+   "id": "sy-dce5da75c398b8fd5df2",
+   "tags": [],
+   "title": "Appel à Manifestation d'Intérêt pour la mise en place et l'exploitation de bornes de recharge pour véhicules électriques",
+   "entity": "Commune du Croisic",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-16",
+   "deadline": "2027-01-04",
+   "summary": "Commune du Croisic - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111068",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111068"
+  },
+  {
+   "id": "sy-450be0f4df0a571414a2",
+   "tags": [],
+   "title": "Fourniture de carburants en stations-services via des cartes accréditives et prestation associées (péage, lavage) pour les véhicules de la Ville et de l'Eurométropole de Strasbourg",
+   "entity": "Eurométropole de Strasbourg",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-15",
+   "deadline": "2027-01-05",
+   "summary": "Eurométropole de Strasbourg - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110339",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110339"
+  },
+  {
+   "id": "sy-63a2acc6ddaac8654ef0",
+   "tags": [],
+   "title": "AOO. GESTION DU CENTRE DE TRAITEMENT ET VALORISATION DE DECHETS DE LA RIVIERE SAINT-ETIENNE",
+   "entity": "ILEVA SMTD Sud et Ouest de La Réunion",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-15",
+   "deadline": "2027-01-04",
+   "summary": "ILEVA SMTD Sud et Ouest de La Réunion - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110360",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110360"
+  },
+  {
+   "id": "sy-c7d9645ac1e3c0dad440",
+   "tags": [],
+   "title": "Le présent marché a pour objet la fourniture, l'intégration, le paramétrage, le déploiement, la mise en service et la formation relatifs à un système de Gestion Technique Centralisée (GTC) desti",
+   "entity": "SOCIETE PUBLIQUE LOCALE DU STATIONNEMENT GRENOBLOIS",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-15",
+   "deadline": "2027-01-07",
+   "summary": "SOCIETE PUBLIQUE LOCALE DU STATIONNEMENT GRENOBLOIS - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110453",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110453"
+  },
+  {
+   "id": "sy-ae1d32bd9d05f4fbc88d",
+   "tags": [],
+   "title": "Mise en oeuvre du document d'objectifs des sites NATURA 2000 sous maitrise d'ouvrage Région pour la période 2027-2030 - vague 9",
+   "entity": "Région Grand Est",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-15",
+   "deadline": "2027-01-06",
+   "summary": "Région Grand Est - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110506",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110506"
+  },
+  {
+   "id": "sy-4df8d4d57d7aac8ab2c4",
+   "tags": [],
+   "title": "Fourniture de tenues sérigraphiées et de leurs équipements de protection passive destinés aux agents motocyclistes de la DGDDI",
+   "entity": "DGDDI - Bureau des achats et approvisionnements (FIN2)",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-15",
+   "deadline": "2027-01-26",
+   "summary": "DGDDI - Bureau des achats et approvisionnements (FIN2) - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110809",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110809"
+  },
+  {
+   "id": "sy-66c082f1f97559c212e6",
+   "tags": [
+    "construction"
+   ],
+   "title": "Performance Marketer (Remote - Worldwide) - EverAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171638-performance-marketer-remote-worldwide-2",
+   "url": "https://jobicy.com/jobs/171638-performance-marketer-remote-worldwide-2"
+  },
+  {
+   "id": "sy-44b2d86ced3c44a56453",
+   "tags": [
+    "it"
+   ],
+   "title": "Enterprise Account Executive - South Korea - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171639-enterprise-account-executive-south-korea-2",
+   "url": "https://jobicy.com/jobs/171639-enterprise-account-executive-south-korea-2"
+  },
+  {
+   "id": "sy-f53bd1f703560f0d29a9",
+   "tags": [],
+   "title": "Enterprise Account Executive, New Business Development - Acceleration Partners",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Enterprise Account Executive, New Business Development Affiliate Marketing / MarTech — Acceleration Partners LOCATION This is a remote, work-from-home role, as are all positions at Acceleration Partners, a structure central to our culture and our vision to change the work/life paradigm. Some travel ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171640-enterprise-account-executive-new-business-development-3",
+   "url": "https://jobicy.com/jobs/171640-enterprise-account-executive-new-business-development-3"
+  },
+  {
+   "id": "sy-1f19d84215beb27b0ba2",
+   "tags": [],
+   "title": "Customer Success Producer (Japan) - Aghanim",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Aghanim is an integrated commerce, liveops automation, community engagement, and payments platform for video games. Mobile games have traditionally depended on app stores for distribution, payments, and player relationships. We believe there is a better way. Aghanim helps game studios build direct r",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171641-customer-success-producer-japan-2",
+   "url": "https://jobicy.com/jobs/171641-customer-success-producer-japan-2"
+  },
+  {
+   "id": "sy-b3b3a160c81c90196080",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Regional Marketing Manager - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171642-senior-regional-marketing-manager",
+   "url": "https://jobicy.com/jobs/171642-senior-regional-marketing-manager"
+  },
+  {
+   "id": "sy-472d152e79f34d6f2b06",
+   "tags": [],
+   "title": "Customer Success Producer (China) - Aghanim",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Aghanim is an integrated commerce, liveops automation, community engagement, and payments platform for video games. Mobile games have traditionally depended on app stores for distribution, payments, and player relationships. We believe there is a better way. Aghanim helps game studios build direct r",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171643-customer-success-producer-china-2",
+   "url": "https://jobicy.com/jobs/171643-customer-success-producer-china-2"
+  },
+  {
+   "id": "sy-6b133b067169ab1f9aec",
+   "tags": [],
+   "title": "Customer Success Producer (South Korea) - Aghanim",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Aghanim is an integrated commerce, liveops automation, community engagement, and payments platform for video games. Mobile games have traditionally depended on app stores for distribution, payments, and player relationships. We believe there is a better way. Aghanim helps game studios build direct r",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171644-customer-success-producer-south-korea-2",
+   "url": "https://jobicy.com/jobs/171644-customer-success-producer-south-korea-2"
+  },
+  {
+   "id": "sy-81c013a24164f3f4a26f",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171645-senior-staff-sre-architecture-engineering-hosted-runners-2",
+   "url": "https://jobicy.com/jobs/171645-senior-staff-sre-architecture-engineering-hosted-runners-2"
+  },
+  {
+   "id": "sy-19b4531afedd4360bb8b",
+   "tags": [],
+   "title": "Customer Success Producer (Vietnam) - Aghanim",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "Aghanim is an integrated commerce, liveops automation, community engagement, and payments platform for video games. Mobile games have traditionally depended on app stores for distribution, payments, and player relationships. We believe there is a better way. Aghanim helps game studios build direct r",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171646-customer-success-producer-vietnam-2",
+   "url": "https://jobicy.com/jobs/171646-customer-success-producer-vietnam-2"
+  },
+  {
+   "id": "sy-301244256c8fc364a298",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Backend Engineer (Go), Async - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171647-staff-backend-engineer-go-async",
+   "url": "https://jobicy.com/jobs/171647-staff-backend-engineer-go-async"
+  },
+  {
+   "id": "sy-25220ec599051aad8e50",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Product Designer, AI Automations and Events - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-25",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171648-staff-product-designer-ai-automations-and-events",
+   "url": "https://jobicy.com/jobs/171648-staff-product-designer-ai-automations-and-events"
+  },
   {
    "id": "sy-c28a8962888cfff3a21e",
    "tags": [],
@@ -30254,401 +30619,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/170256-b2b-marketing-manager-dach",
    "url": "https://jobicy.com/jobs/170256-b2b-marketing-manager-dach"
-  },
-  {
-   "id": "sy-c5f5956d7eaf57ff5f2e",
-   "tags": [],
-   "title": "Senior Weapon Concept Artist - HyperHug",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "HyperHug is an international game development studio specializing in the shooter genre. Our main office is based in Cyprus, but our talented team works remotely from around the world. We’re developing Oxide: Survival Island, an immersive multiplayer survival shooter for mobile platforms, and we’re a",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170257-senior-weapon-concept-artist",
-   "url": "https://jobicy.com/jobs/170257-senior-weapon-concept-artist"
-  },
-  {
-   "id": "sy-c2b2aaf1bcbaca76b250",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "LLM Engineer — Post-Training (Remote - Greece) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170258-llm-engineer-post-training-remote-greece",
-   "url": "https://jobicy.com/jobs/170258-llm-engineer-post-training-remote-greece"
-  },
-  {
-   "id": "sy-d790f03fdc2bd9f9d7fc",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Accounting Manager (M&A or PMI experiences) - saas.group",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "This role is part of our Central Finance Team at saas.group. What is saas.group? Think of us as the driving catalyst behind your favorite software success stories. saas.group, established in 2017, is on a mission to turbocharge promising B2B SaaS ventures, unlocking their full potential. As a Softwa",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170259-senior-accounting-manager-m-a-or-pmi-experiences",
-   "url": "https://jobicy.com/jobs/170259-senior-accounting-manager-m-a-or-pmi-experiences"
-  },
-  {
-   "id": "sy-7ceaa5ba8682c2e1d2d1",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "LLM Engineer — Post-Training (Remote - Czech Republic) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170266-llm-engineer-post-training-remote-czech-republic",
-   "url": "https://jobicy.com/jobs/170266-llm-engineer-post-training-remote-czech-republic"
-  },
-  {
-   "id": "sy-c7f71f6707eadd188713",
-   "tags": [
-    "construction"
-   ],
-   "title": "Data Engineering Tech Lead - freelance - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170268-data-engineering-tech-lead-freelance",
-   "url": "https://jobicy.com/jobs/170268-data-engineering-tech-lead-freelance"
-  },
-  {
-   "id": "sy-68435d5c4bebc6477962",
-   "tags": [],
-   "title": "Founding Go-to-Market Lead (m/w/d) - Lucid Labs",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Wir begleiten den deutschen Mittelstand bei der KI-Transformation und sorgen dafür, dass unsere Kunden mit der eigenen Mannschaft deutlich mehr schaffen und sich zukunftsfähig aufstellen. Uns treibt der Moment an, in dem ein Agent im Alltag läuft und ein Team plötzlich Zeit für die Arbeit hat, für d",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lucid-labs/founding-go-to-market-lead-berlin-155263",
-   "url": "https://www.arbeitnow.com/jobs/companies/lucid-labs/founding-go-to-market-lead-berlin-155263"
-  },
-  {
-   "id": "sy-e142ba6e6d9f87dcb4e0",
-   "tags": [],
-   "title": "Technischer Kundenberater / Technischer Support (m/w/d) - Bela Aqua GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Bela Aqua GmbH | Vollzeit | Zusmarshausen | Ab sofort Über uns Die Bela Aqua GmbH ist ein innovatives Unternehmen im Bereich hochwertiger Wasseraufbereitung und Osmosetechnologie. Zur Verstärkung unseres Teams suchen wir einen technisch versierten und kaufmännisch denkenden Mitarbeiter (m/w/d) für u",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bela-aqua-gmbh/technischer-kundenberater-technischer-support-zusmarshausen-290127",
-   "url": "https://www.arbeitnow.com/jobs/companies/bela-aqua-gmbh/technischer-kundenberater-technischer-support-zusmarshausen-290127"
-  },
-  {
-   "id": "sy-4ec37da0b54a517bbdc3",
-   "tags": [
-    "energy"
-   ],
-   "title": "Controller (m/w/d) - ADVITOS GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Du suchst nicht nur einen Job mit Zahlen, sondern willst die Story dahinter verstehen? Bei uns bist Du kein Excel-Eremit, sondern spürst Trends auf, deckst Potenziale auf und lieferst die Datenbasis für wichtige Management-Entscheidungen. Als Controller (m/w/d) bringst Du frischen Wind in unser Fina",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/advitos-gmbh/controller-munich-110696",
-   "url": "https://www.arbeitnow.com/jobs/companies/advitos-gmbh/controller-munich-110696"
-  },
-  {
-   "id": "sy-10b5f570e289d3a602f9",
-   "tags": [],
-   "title": "Performance Marketing Manager (m/w/d) - Explorer Hotels & Oberstdorf Resort",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Zahlen im Blick. Berge vor der Tür. Du liebst datengetriebenes Marketing, denkst strategisch und willst Kampagnen nicht nur verwalten, sondern wirklich weiterentwickeln? Dann bist du bei den Explorer Hotels genau richtig. Gemeinsam mit unserem Head of Performance Marketing arbeitest du daran, unsere",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/explorer-hotels-oberstdorf-resort/performance-marketing-manager-fischen-68806",
-   "url": "https://www.arbeitnow.com/jobs/companies/explorer-hotels-oberstdorf-resort/performance-marketing-manager-fischen-68806"
-  },
-  {
-   "id": "sy-53f2e5029407923e52ff",
-   "tags": [
-    "it"
-   ],
-   "title": "CA18816 - Wigan & Leigh College HR & Payroll Software",
-   "entity": "Wigan and Leigh College",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-21",
-   "deadline": "2027-01-28",
-   "summary": "Wigan and Leigh College - HR & Payroll Software service requirement for Wigan & Leigh College. To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18816. Not registered: Visit https://suppliers.multiquote.com then register and quote CA18816 as",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/9395a3a9-6c94-4ff6-acb5-b027701ec127",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/9395a3a9-6c94-4ff6-acb5-b027701ec127"
-  },
-  {
-   "id": "sy-4715caa7d48c7ba7cd23",
-   "tags": [
-    "construction"
-   ],
-   "title": "Staff Engineer / Tech Lead- HazardHub - Guidewire",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-20",
-   "deadline": "",
-   "summary": "Summary Guidewire is seeking a Staff Engineer / Tech Lead to own agency in the engineering behind HazardHub, the P&C insurance industryâs most comprehensive API for property risk data, casualty risk data, and hazard risk scoring. Youâll bring deep expertise in designing, architecting, building, ",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
-   "url": "https://remoteok.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336"
-  },
-  {
-   "id": "sy-627178a2fb8edecf59d3",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Observability Architect | Germany | Remote - Grafana Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170260-senior-observability-architect-germany-remote",
-   "url": "https://jobicy.com/jobs/170260-senior-observability-architect-germany-remote"
-  },
-  {
-   "id": "sy-a5e63fa338797d01861b",
-   "tags": [
-    "machinery",
-    "it"
-   ],
-   "title": "Principal Software Engineer, Data Lakes - Fivetran",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organization",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170261-principal-software-engineer-data-lakes-3",
-   "url": "https://jobicy.com/jobs/170261-principal-software-engineer-data-lakes-3"
-  },
-  {
-   "id": "sy-1c828581e09ab3485d5a",
-   "tags": [],
-   "title": "Business Development Manager (Greater Manchester, Cheshire & Staffordshire) - Ajax Systems",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Ajax Systems is an international technological company and Europe's largest security system manufacturer. In addition, the company offers solutions for video surveillance, smart homes, fire detection, and flood prevention. The product portfolio includes 180 wireless and wired devices for security an",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170262-business-development-manager-greater-manchester-cheshire-staffordshire",
-   "url": "https://jobicy.com/jobs/170262-business-development-manager-greater-manchester-cheshire-staffordshire"
-  },
-  {
-   "id": "sy-da774805034cd54c3ca0",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "LLM Engineer — Post-Training (Remote - Romania) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170263-llm-engineer-post-training-remote-romania",
-   "url": "https://jobicy.com/jobs/170263-llm-engineer-post-training-remote-romania"
-  },
-  {
-   "id": "sy-b1804fb888929fcb7433",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Observability Architect | Netherlands | Remote - Grafana Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170264-senior-observability-architect-netherlands-remote",
-   "url": "https://jobicy.com/jobs/170264-senior-observability-architect-netherlands-remote"
-  },
-  {
-   "id": "sy-3c30cf42b8ed5478793f",
-   "tags": [],
-   "title": "Business Development Manager (West & South Yorkshire) - Ajax Systems",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Ajax Systems is an international technological company and Europe's largest security system manufacturer. In addition, the company offers solutions for video surveillance, smart homes, fire detection, and flood prevention. The product portfolio includes 180 wireless and wired devices for security an",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170265-business-development-manager-west-south-yorkshire",
-   "url": "https://jobicy.com/jobs/170265-business-development-manager-west-south-yorkshire"
-  },
-  {
-   "id": "sy-1cfa11c1e0a30d3a6dc8",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "LLM Engineer — Post-Training (Remote - Ireland) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland",
-   "url": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland"
-  },
-  {
-   "id": "sy-07192dd36da80235996f",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff AI Engineer, Grafana AI/ML | Germany | Remote - Grafana Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170270-staff-ai-engineer-grafana-ai-ml-germany-remote-2",
-   "url": "https://jobicy.com/jobs/170270-staff-ai-engineer-grafana-ai-ml-germany-remote-2"
-  },
-  {
-   "id": "sy-12798da56d8f48a72d20",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "LLM Engineer — Post-Training (Remote - Serbia) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia",
-   "url": "https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia"
-  },
-  {
-   "id": "sy-14f4d31e8f051ff95474",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff AI Engineer, Grafana AI/ML | Ireland | Remote - Grafana Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170272-staff-ai-engineer-grafana-ai-ml-ireland-remote-2",
-   "url": "https://jobicy.com/jobs/170272-staff-ai-engineer-grafana-ai-ml-ireland-remote-2"
-  },
-  {
-   "id": "sy-addd087c9c539e604870",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "LLM Engineer — Post-Training (Remote - Turkey) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey",
-   "url": "https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey"
-  },
-  {
-   "id": "sy-38219118ba8f538f44c4",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff AI Engineer, Grafana AI/ML | Spain | Remote - Grafana Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170274-staff-ai-engineer-grafana-ai-ml-spain-remote-2",
-   "url": "https://jobicy.com/jobs/170274-staff-ai-engineer-grafana-ai-ml-spain-remote-2"
-  },
-  {
-   "id": "sy-ae51fdb9a065a53f3086",
-   "tags": [
-    "construction"
-   ],
-   "title": "Service Level Manager - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive comm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170275-service-level-manager",
-   "url": "https://jobicy.com/jobs/170275-service-level-manager"
-  },
-  {
-   "id": "sy-f8e6b142aaacdc0a98cf",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff AI Engineer, Grafana AI/ML | Sweden | Remote - Grafana Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170276-staff-ai-engineer-grafana-ai-ml-sweden-remote-2",
-   "url": "https://jobicy.com/jobs/170276-staff-ai-engineer-grafana-ai-ml-sweden-remote-2"
   }
  ]
 }
