@@ -1,7 +1,207 @@
 {
- "generatedAt": "2026-12-26T10:36:29.187Z",
+ "generatedAt": "2026-12-26T11:34:43.268Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-19c496e3d7ef839350fe",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Mission Success Engineer, US Federal - Armada",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Armada Armada is the Sovereign AI Infrastructure company. AI is the fastest-moving technology in human history, yet it still runs on a centralized infrastructure model built for a different era: a few massive campuses that take years to build and are rented from providers, networks and jurisdi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171776-senior-mission-success-engineer-us-federal",
+   "url": "https://jobicy.com/jobs/171776-senior-mission-success-engineer-us-federal"
+  },
+  {
+   "id": "sy-c4cb95ba48c039c8298e",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Engineer Intern - ShopBack",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Our Journey The ShopBack Group is Asia-Pacific's leading shopping and rewards platform, trusted by over 20 million active members across 13 markets, including Germany and the United States. Driven by the vision to make every day more rewarding, ShopBack saves members money and time with more ways to",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171777-software-engineer-intern",
+   "url": "https://jobicy.com/jobs/171777-software-engineer-intern"
+  },
+  {
+   "id": "sy-188dbbbe876c720a9fad",
+   "tags": [
+    "medical"
+   ],
+   "title": "Longevity Physician (MD/DO) - Lifeforce",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "JOIN THE WORLD LEADER IN LONGEVITY MEDICINE We are in the early stages of a generational shift in how people approach their health. No longer satisfied with the reactive, fragmented care offered by the traditional healthcare system, millions of people are taking a more proactive approach. They want ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171779-longevity-physician-md-do",
+   "url": "https://jobicy.com/jobs/171779-longevity-physician-md-do"
+  },
+  {
+   "id": "sy-c23eb4d9a1515967ceab",
+   "tags": [],
+   "title": "Executive Director - Ambulatory - Regard",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "We're seeking a strategic, driven, and innovative Executive Director for Ambulatory to help build the zero-to-one sales motion for Regard. They will report directly to the VP of Outpatient and work closely with the VP Sales, CEO, and President. As one of the first sales hire in the outpatient divisi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171780-executive-director-ambulatory",
+   "url": "https://jobicy.com/jobs/171780-executive-director-ambulatory"
+  },
+  {
+   "id": "sy-42bf8a7dd68968cdb030",
+   "tags": [
+    "it"
+   ],
+   "title": "Product Manager, ZoneProcure - Zone &#038; Co",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Zone & Company Software Consulting LLC (“Zone”) is the ERP-native AI platform for financial operations, purpose-built for organizations running on Oracle NetSuite. We are redefining how finance teams operate by delivering an AI-powered system that automates, connects, and scales financial workflows ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171781-product-manager-zoneprocure",
+   "url": "https://jobicy.com/jobs/171781-product-manager-zoneprocure"
+  },
+  {
+   "id": "sy-abe0f605e42240af3655",
+   "tags": [],
+   "title": "Underwriter, Mortgages - Neo Financial",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "At Neo, we stand for the 99% of Canadians—more than 30 million people who deserve reliable access to fair credit and real financial progress. Life at a high-velocity, AI-enabled fintech isn’t for everyone. We move with urgency, sweat the small edges, and build as owners rather than passengers. If yo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171782-underwriter-mortgages",
+   "url": "https://jobicy.com/jobs/171782-underwriter-mortgages"
+  },
+  {
+   "id": "sy-e368cfd4ecc91d48d911",
+   "tags": [
+    "it"
+   ],
+   "title": "Engineering Manager, Product Engineering - TRM Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171783-engineering-manager-product-engineering-2",
+   "url": "https://jobicy.com/jobs/171783-engineering-manager-product-engineering-2"
+  },
+  {
+   "id": "sy-818633ee14ce788eddc6",
+   "tags": [
+    "it"
+   ],
+   "title": "Billing Engineer - Tailscale",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171784-billing-engineer-3",
+   "url": "https://jobicy.com/jobs/171784-billing-engineer-3"
+  },
+  {
+   "id": "sy-3a06cac1611a4119a2ae",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Product Manager, Federal - Armada",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Armada Armada is the Sovereign AI Infrastructure company. AI is the fastest-moving technology in human history, yet it still runs on a centralized infrastructure model built for a different era: a few massive campuses that take years to build and are rented from providers, networks and jurisdi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171785-senior-product-manager-federal",
+   "url": "https://jobicy.com/jobs/171785-senior-product-manager-federal"
+  },
+  {
+   "id": "sy-10869a3190875e7a8b5c",
+   "tags": [
+    "it"
+   ],
+   "title": "AI Agent Engineer - US Remote - TRM Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171786-ai-agent-engineer-us-remote",
+   "url": "https://jobicy.com/jobs/171786-ai-agent-engineer-us-remote"
+  },
+  {
+   "id": "sy-004e88108faaff5e84f4",
+   "tags": [],
+   "title": "Curriculum Developer - Tailscale",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171787-curriculum-developer",
+   "url": "https://jobicy.com/jobs/171787-curriculum-developer"
+  },
+  {
+   "id": "sy-d75c79fdd7c1acc8edbd",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Senior People Partner (all genders) - Distribusion Technologies",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About us Distribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail, and ferry operators in 70+ countries with",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/senior-people-partner-all-genders-berlin-63056",
+   "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/senior-people-partner-all-genders-berlin-63056"
+  },
+  {
+   "id": "sy-99c9fdfc5c892ea80119",
+   "tags": [],
+   "title": "Strategy & Operations - (m/w/d) - Germany 🇩🇪 - Pennylane De",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France and Europe? Do you thrive in a trustful, fast-paced environment? Then Pennylane might be the right place for you — and you, might be the perfect fit for this role 🙂 Our vision We aim to become the most belove",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pennylane-de/strategy-operations-germany-berlin-431310",
+   "url": "https://www.arbeitnow.com/jobs/companies/pennylane-de/strategy-operations-germany-berlin-431310"
+  },
   {
    "id": "sy-d85f4d0b2df8dca76d4c",
    "tags": [],
@@ -30400,194 +30600,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110762",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110762"
-  },
-  {
-   "id": "sy-0b1aa0d822ba6454c0ad",
-   "tags": [],
-   "title": "Réaménagement du barrage du Gué de Maulny sur l'Huisne au Mans L'opération consiste à : Etape 1 : Installation de chantier, enlèvement de la végétation et travaux préalab",
-   "entity": "Le Mans Métropole",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-13",
-   "deadline": "2027-01-22",
-   "summary": "Le Mans Métropole - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110338",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110338"
-  },
-  {
-   "id": "sy-1c2ccb136737c94b805c",
-   "tags": [
-    "construction"
-   ],
-   "title": "TRAVAUX DE MARQUAGE ET SIGNALSATION SUR INFRASTRUCTURE POUR RECHARGE DE VEHICULES ELECTRIQUES (IRVE).",
-   "entity": "TERRITOIRE ENERGIE HAUTES ALPES SYME05",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-13",
-   "deadline": "2026-12-31",
-   "summary": "TERRITOIRE ENERGIE HAUTES ALPES SYME05 - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110646",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110646"
-  },
-  {
-   "id": "sy-0d6df13b9de53ea18dee",
-   "tags": [],
-   "title": "POLEYMIEUX (69) - BA942 – Ré-aménagement du PFB",
-   "entity": "SID Sud-Est",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-13",
-   "deadline": "2027-01-15",
-   "summary": "SID Sud-Est - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110350",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110350"
-  },
-  {
-   "id": "sy-9a069fa2fc0c5f1531d2",
-   "tags": [],
-   "title": "FOURNITURE ET GESTION DE TITRES RESTAURANT DEMATERIALISES A DESTINATION DES AGENTS DE LA COMMUNE DE PORNICHET",
-   "entity": "MAIRIE DE PORNICHET",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-13",
-   "deadline": "2027-01-08",
-   "summary": "MAIRIE DE PORNICHET - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-109774",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109774"
-  },
-  {
-   "id": "sy-e1676d39235acd05961c",
-   "tags": [],
-   "title": "Fourniture de produits, pièces détachées, outillage et matériaux pour le Centre Technique Municipal (Ctm) de la Ville des Clayes-sous-Bois",
-   "entity": "Mairie Des Clayes Sous Bois",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-13",
-   "deadline": "2026-12-28",
-   "summary": "Mairie Des Clayes Sous Bois - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110788",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110788"
-  },
-  {
-   "id": "sy-5f21c5291349e3acfb6b",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Maintenance préventive et curative chaudières du Chu Nimes ainsi que la fourniture de pièces détachées",
-   "entity": "Centre Hospitalier Universitaire de Nîmes",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-13",
-   "deadline": "2027-01-25",
-   "summary": "Centre Hospitalier Universitaire de Nîmes - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110398",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110398"
-  },
-  {
-   "id": "sy-4f7b8c606a8b5158b77a",
-   "tags": [],
-   "title": "Fourniture de divers équipements (parka et gants) destinés aux Equipes Régionales d’Intervention et de Sécurité et personnels de surveillance de l’Administration Pénitentiaire",
-   "entity": "ATIGIP SEP RIEP",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-13",
-   "deadline": "2027-01-18",
-   "summary": "ATIGIP SEP RIEP - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-109725",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109725"
-  },
-  {
-   "id": "sy-c33ee1a63f98d050bd0f",
-   "tags": [],
-   "title": "Reprise structurelle de la médiathèque de Barenton (50720)",
-   "entity": "CA Mont Saint Michel - Normandie",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-13",
-   "deadline": "2027-01-08",
-   "summary": "CA Mont Saint Michel - Normandie - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110700",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110700"
-  },
-  {
-   "id": "sy-9e91cb91f1e293ed8253",
-   "tags": [
-    "construction"
-   ],
-   "title": "travaux de construction du bâtiment BAC - NGAP",
-   "entity": "SMMAT",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-12",
-   "deadline": "2027-01-15",
-   "summary": "SMMAT - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-109545",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109545"
-  },
-  {
-   "id": "sy-fdbc7bff0f40a6ca1e52",
-   "tags": [],
-   "title": "Travaux de rénovation d'une cuisine centrale à Ivry-sur-Seine - Lot 33b - Métallerie et sécurisation des accès",
-   "entity": "Tables Communes",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-12",
-   "deadline": "2027-01-11",
-   "summary": "Tables Communes - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110303",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110303"
-  },
-  {
-   "id": "sy-932b38bd47e99814f30f",
-   "tags": [],
-   "title": "Travaux de renouvellement des réseaux humides _chemin de Malanot à Corenc_secteur Est",
-   "entity": "Grenoble Alpes Metropole",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-12",
-   "deadline": "2027-01-14",
-   "summary": "Grenoble Alpes Metropole - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110134",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110134"
-  },
-  {
-   "id": "sy-9d3c13fb9ca73c325668",
-   "tags": [],
-   "title": "service réseau dans les territoires d’outre-mer français au profit du RIE",
-   "entity": "SPM-DSAF",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-12",
-   "deadline": "2027-01-04",
-   "summary": "SPM-DSAF - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-109461",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109461"
-  },
-  {
-   "id": "sy-10574f8999ba2934db4f",
-   "tags": [],
-   "title": "Maitrise d'oeuvre des travaux de rénovation des chapelles Saint Roch et Saint Jean",
-   "entity": "commune de Val d'Isère",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-12",
-   "deadline": "2027-01-04",
-   "summary": "commune de Val d'Isère - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-109733",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109733"
   }
  ]
 }
