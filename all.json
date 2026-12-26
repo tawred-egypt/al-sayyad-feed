@@ -1,7 +1,221 @@
 {
- "generatedAt": "2026-12-26T15:36:18.698Z",
+ "generatedAt": "2026-12-26T16:38:06.432Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-63fc54097df30b71cdf0",
+   "tags": [],
+   "title": "Complaints Specialist, UK - Lemonade",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "We're looking for a Complaints Specialist to help us get every UK Buildings and Contents complaint right, and to make sure customers can see why. You'll sit in our UK Home complaints team, review claims decisions with fresh eyes, and fix what's behind the problems you find. Your work shapes how fair",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171833-complaints-specialist-uk-3",
+   "url": "https://jobicy.com/jobs/171833-complaints-specialist-uk-3"
+  },
+  {
+   "id": "sy-fefbe465d41d2e08c9aa",
+   "tags": [],
+   "title": "Senior Insurance Product Manager, UK Market - Lemonade",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "We're looking for a Senior Insurance Product Manager to help scale Lemonade's Home insurance in the UK. You'll own the product strategy and performance end to end, and rethink what a home policy should look like while keeping profitability, risk, and regulation front and center. You'll sit in Insura",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171834-senior-insurance-product-manager-uk-market-3",
+   "url": "https://jobicy.com/jobs/171834-senior-insurance-product-manager-uk-market-3"
+  },
+  {
+   "id": "sy-3a330edfc5fa7178b46d",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Engineer - Python - Cloud - graduate level - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
+   "url": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2"
+  },
+  {
+   "id": "sy-f605fdf4ef0fd739ef63",
+   "tags": [],
+   "title": "Architectural Assessor II - CannonDesign",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "The Opportunity: At FOS, it’s all about the people. We’re constantly growing, and that’s where this new opportunity comes in. This position can be done in any state in the United States. Preference will be given to candidates located in the Houston, Denver, Chicago, or Buffalo region. In this positi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171836-architectural-assessor-ii",
+   "url": "https://jobicy.com/jobs/171836-architectural-assessor-ii"
+  },
+  {
+   "id": "sy-cd484a9c1f5220febc86",
+   "tags": [],
+   "title": "Director, Revenue Marketing - Descript",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About the Role Descript is the video editing platform where you and AI work on the same footage—you give creative direction, it does the edits. Our self-serve business is growing and well funded, and our enterprise motion is scaling fast. We’re looking for a Director, Revenue Marketing to own the en",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171837-director-revenue-marketing",
+   "url": "https://jobicy.com/jobs/171837-director-revenue-marketing"
+  },
+  {
+   "id": "sy-44d71d512d9f24f4174c",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Alliances Field Engineer - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers includ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171838-alliances-field-engineer-2",
+   "url": "https://jobicy.com/jobs/171838-alliances-field-engineer-2"
+  },
+  {
+   "id": "sy-1b94df351b12bab54ddb",
+   "tags": [],
+   "title": "Head of Strategic Partnerships - Solace",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Solace Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to m",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171839-head-of-strategic-partnerships",
+   "url": "https://jobicy.com/jobs/171839-head-of-strategic-partnerships"
+  },
+  {
+   "id": "sy-81777da670b877a1d88a",
+   "tags": [],
+   "title": "Insight Channel Sales Engineer - Commvault",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Recruitment Fraud Alert We’ve learned that scammers are impersonating Commvault team members—including HR and leadership—via email or text. These bad actors may conduct fake interviews and ask for personal information, such as your social security number. What to know: Commvault does not conduct int",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171840-insight-channel-sales-engineer",
+   "url": "https://jobicy.com/jobs/171840-insight-channel-sales-engineer"
+  },
+  {
+   "id": "sy-d294285d7782cb03c195",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Machine Learning Engineer - Reddit",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171841-machine-learning-engineer-11",
+   "url": "https://jobicy.com/jobs/171841-machine-learning-engineer-11"
+  },
+  {
+   "id": "sy-8262d38255da17702034",
+   "tags": [
+    "energy",
+    "it"
+   ],
+   "title": "Electrical III - CannonDesign",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. This role is remote within the U.S., with a preference for candidates located in or near: Arlington, VA; Baltimore, MD; Boston, MA; Buffalo, NY; Chicago, IL; Dallas, TX; Denver, C",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171842-electrical-iii",
+   "url": "https://jobicy.com/jobs/171842-electrical-iii"
+  },
+  {
+   "id": "sy-18e4503f1590cd48dcb5",
+   "tags": [
+    "construction"
+   ],
+   "title": "Lead Data Scientist, Product - Descript",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Our vision is to build the next generation platform to enable easy and fast creation of audio and video content powered by cutting-edge AI. Building a revolutionary way to record, transcribe, edit, and mix spoken audio and video comes with a series of unique challenges and requires solving hard and ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171843-lead-data-scientist-product",
+   "url": "https://jobicy.com/jobs/171843-lead-data-scientist-product"
+  },
+  {
+   "id": "sy-0b43930626c81b039f76",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Cloud Engineering Manager - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers inclu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171844-cloud-engineering-manager-2",
+   "url": "https://jobicy.com/jobs/171844-cloud-engineering-manager-2"
+  },
+  {
+   "id": "sy-0aeefc24ae513f33d479",
+   "tags": [],
+   "title": "Analytics Engineer - Solace",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Solace Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to m",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171845-analytics-engineer-7",
+   "url": "https://jobicy.com/jobs/171845-analytics-engineer-7"
+  },
+  {
+   "id": "sy-b326cec2c8f8cde79125",
+   "tags": [
+    "machinery",
+    "construction"
+   ],
+   "title": "Machine Learning Platform Engineer - Reddit",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171846-machine-learning-platform-engineer",
+   "url": "https://jobicy.com/jobs/171846-machine-learning-platform-engineer"
+  },
   {
    "id": "sy-b5f8c5ace48881e2c2a3",
    "tags": [
@@ -30407,220 +30621,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/163651-senior-software-engineer-ams",
    "url": "https://jobicy.com/jobs/163651-senior-software-engineer-ams"
-  },
-  {
-   "id": "sy-a003a3053b880c916d4f",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior Performance Marketing Manager - NerdWallet",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "At NerdWallet, our mission is to bring clarity to all of life’s financial decisions so people can move forward with confidence. We’re building a team of exceptional Nerds in an inclusive, flexible, and candid culture where you’re encouraged to grow, take smart risks, and be yourself. Whether you wor",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163654-senior-performance-marketing-manager-3",
-   "url": "https://jobicy.com/jobs/163654-senior-performance-marketing-manager-3"
-  },
-  {
-   "id": "sy-e4ab7c3b42e8fb125ac6",
-   "tags": [],
-   "title": "Sr. Data Scientist, Forward-Deployed - 6sense",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163656-sr-data-scientist-forward-deployed",
-   "url": "https://jobicy.com/jobs/163656-sr-data-scientist-forward-deployed"
-  },
-  {
-   "id": "sy-431b6410c77b97e4349c",
-   "tags": [],
-   "title": "Senior Data Scientist (Applied ML) - NerdWallet",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "At NerdWallet, our mission is to provide clarity for all of life's financial decisions. Data Science plays a critical role in delivering on that mission, helping us better understand our consumers, personalize their experiences, and connect them with the financial products that best meet their needs",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163658-senior-data-scientist-applied-ml",
-   "url": "https://jobicy.com/jobs/163658-senior-data-scientist-applied-ml"
-  },
-  {
-   "id": "sy-0745ce23fc6a3043a9bb",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Software Engineer - 3Y Health",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About 3Y Health 3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations team runs the back office for the clinics we ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163686-senior-software-engineer-27",
-   "url": "https://jobicy.com/jobs/163686-senior-software-engineer-27"
-  },
-  {
-   "id": "sy-c91c2878f1e3fe84f0a4",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Staff Data Product Manager (Machine Learning) - Canada - NerdWallet",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "NerdWallet’s mission is to provide clarity for all of life’s financial decisions. Machine learning is how we get there at scale. It helps us understand our consumers, personalize their experiences, and connect them with the financial products that fit their needs. We’re hiring a Staff Data Product M",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163669-staff-data-product-manager-machine-learning-canada",
-   "url": "https://jobicy.com/jobs/163669-staff-data-product-manager-machine-learning-canada"
-  },
-  {
-   "id": "sy-baa94f758e765076e30d",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff Security Engineer - SecOps & Threats - 6sense",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163670-staff-security-engineer-secops-threats",
-   "url": "https://jobicy.com/jobs/163670-staff-security-engineer-secops-threats"
-  },
-  {
-   "id": "sy-25ec26e81be222528450",
-   "tags": [],
-   "title": "Customer Success Manager - Semperis",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "At Semperis, our mission is to be a Force for Good. Starting with being a great place to work. We believe that when people feel valued, supported, and empowered, they do their best work. That’s why we focus on creating an employee experience rooted in purpose, growth, and balance. Semperis has been ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163672-customer-success-manager-64",
-   "url": "https://jobicy.com/jobs/163672-customer-success-manager-64"
-  },
-  {
-   "id": "sy-8e0616460c9166e6c96f",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Security Engineer - Corporate Security - Ashby",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Hi I’m Louis, Head of Security. We’re building out the security function at Ashby. What Ashby gives you in return is the best of both early and growth-stage environments. The agency and no-nonsense approach of a seed startup: you write product specs, make product and design decisions, and build in a",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163677-senior-security-engineer-corporate-security",
-   "url": "https://jobicy.com/jobs/163677-senior-security-engineer-corporate-security"
-  },
-  {
-   "id": "sy-af5325b115a5451c9ed7",
-   "tags": [],
-   "title": "Sales Manager, Mid-Market - EMEA - Ashby",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Why Join Sales at Ashby Sales at Ashby is a unique opportunity to sell a product customers genuinely love during an AI-fueled market expansion. Over 5,000 companies rely on Ashby, including OpenAI, Doctolib, Bolt, Mistral and Monday.com, and our business is durably growing faster than 100% year-over",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163681-sales-manager-mid-market-emea-2",
-   "url": "https://jobicy.com/jobs/163681-sales-manager-mid-market-emea-2"
-  },
-  {
-   "id": "sy-02429d6b070914f7261f",
-   "tags": [],
-   "title": "Sr. Product Manager - 6sense",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163664-sr-product-manager-2",
-   "url": "https://jobicy.com/jobs/163664-sr-product-manager-2"
-  },
-  {
-   "id": "sy-c172017724d0082220ba",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Staff Data Product Manager (Machine Learning) - NerdWallet",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "NerdWallet’s mission is to provide clarity for all of life’s financial decisions. Machine learning is how we get there at scale. It helps us understand our consumers, personalize their experiences, and connect them with the financial products that fit their needs. We’re hiring a Staff Data Product M",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163666-staff-data-product-manager-machine-learning",
-   "url": "https://jobicy.com/jobs/163666-staff-data-product-manager-machine-learning"
-  },
-  {
-   "id": "sy-6250952ffddddf61526c",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff Software Engineer, Open Source Server - Temporal Technologies",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Role Summary We are currently hiring Staff Software Engineers across multiple back-end systems teams. The work you will do as a Staff Engineer is key to developing features without complicating Temporal, as the increasing complexity of our systems creates additional challenges. You will design, buil",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163698-staff-software-engineer-open-source-server",
-   "url": "https://jobicy.com/jobs/163698-staff-software-engineer-open-source-server"
-  },
-  {
-   "id": "sy-1cc35b5d8d7d9c1225e5",
-   "tags": [
-    "it"
-   ],
-   "title": "Quechua Interpreter - Language Services Associates",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Overview: As a telephonic interpreter for Quechua in LSA’s network of Independently Contracted Interpreters, you are responsible for handling telephone calls on demand and facilitating language communication for the Limited English Proficient (LEP) community in a variety of settings. Language Servic",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163699-quechua-interpreter",
-   "url": "https://jobicy.com/jobs/163699-quechua-interpreter"
-  },
-  {
-   "id": "sy-8a3bbab4d23b19cc8704",
-   "tags": [],
-   "title": "508 Compliance Specialist - Oddball",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/163702-508-compliance-specialist",
-   "url": "https://jobicy.com/jobs/163702-508-compliance-specialist"
   }
  ]
 }
