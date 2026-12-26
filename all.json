@@ -1,7 +1,295 @@
 {
- "generatedAt": "2026-12-26T22:35:56.649Z",
+ "generatedAt": "2026-12-26T23:32:48.731Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-40784caccd6d030b62a2",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Site Selection Manager, EMEA - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171963-site-selection-manager-emea",
+   "url": "https://jobicy.com/jobs/171963-site-selection-manager-emea"
+  },
+  {
+   "id": "sy-8188b6b0b2df7e14ba98",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "System Engineer (Token Factory) - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171965-system-engineer-token-factory-2",
+   "url": "https://jobicy.com/jobs/171965-system-engineer-token-factory-2"
+  },
+  {
+   "id": "sy-683ea49c8114c2746828",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Technical Program Manager, Data Centers - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171966-technical-program-manager-data-centers-3",
+   "url": "https://jobicy.com/jobs/171966-technical-program-manager-data-centers-3"
+  },
+  {
+   "id": "sy-667ce38bcbbdbdba6bde",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Technical Program Manager - IP Backbone - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171967-technical-program-manager-ip-backbone-2",
+   "url": "https://jobicy.com/jobs/171967-technical-program-manager-ip-backbone-2"
+  },
+  {
+   "id": "sy-20b6a2549b070061949d",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Technical Project Manager (Hardware) - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171969-technical-project-manager-hardware-2",
+   "url": "https://jobicy.com/jobs/171969-technical-project-manager-hardware-2"
+  },
+  {
+   "id": "sy-2dd2b7e33d5c55b6963f",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Technical Project Manager (Major Maintenances) - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171970-technical-project-manager-major-maintenances",
+   "url": "https://jobicy.com/jobs/171970-technical-project-manager-major-maintenances"
+  },
+  {
+   "id": "sy-76ad1c2d13e4bed4e00f",
+   "tags": [],
+   "title": "Product Manager - AI Investing - BJAK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171971-product-manager-ai-investing-2",
+   "url": "https://jobicy.com/jobs/171971-product-manager-ai-investing-2"
+  },
+  {
+   "id": "sy-f6ed3b7e41d616509554",
+   "tags": [
+    "it"
+   ],
+   "title": "Engineering Lead - BJAK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171972-engineering-lead",
+   "url": "https://jobicy.com/jobs/171972-engineering-lead"
+  },
+  {
+   "id": "sy-da5b8ef04e367e9b4b29",
+   "tags": [
+    "medical"
+   ],
+   "title": "Senior Clinical Research Scientist - Anteris Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Anteris® Technologies is a global structural heart company dedicated to revolutionizing cardiac care. With offices in Minneapolis, MN, US; Geneva, Switzerland; and Brisbane and Perth, Australia, we have a growing and inclusive team. Our mission is to forge new frontiers in cardiac care by pioneering",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171973-senior-clinical-research-scientist",
+   "url": "https://jobicy.com/jobs/171973-senior-clinical-research-scientist"
+  },
+  {
+   "id": "sy-51a5a5bffdb360d8c817",
+   "tags": [
+    "machinery",
+    "energy"
+   ],
+   "title": "Inside Sales Representative - Provo, Utah - Sila Services",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Inside Sales Representative – Part-Time Remote Location: Remote – Provo, UT Candidates MUST live in the Provo, UT area to be considered for this position – NO EXCEPTIONS. Sila Services is one of the nation's fastest-growing home services companies, providing exceptional HVAC, plumbing, and electrica",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171975-inside-sales-representative-provo-utah",
+   "url": "https://jobicy.com/jobs/171975-inside-sales-representative-provo-utah"
+  },
+  {
+   "id": "sy-094251cc747be95d43f4",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Applied AI Engineer - Playlab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About Playlab Playlab is a tech non-profit dedicated to helping educators and students become critical consumers and creators of AI. We believe that an open-source, community-driven approach is key to harnessing the potential of AI in education. We equip educators & students to build custom AI apps ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171976-staff-applied-ai-engineer-3",
+   "url": "https://jobicy.com/jobs/171976-staff-applied-ai-engineer-3"
+  },
+  {
+   "id": "sy-9a96ede603918363ebc6",
+   "tags": [],
+   "title": "Director of B2B Growth - DeleteMe",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About DeleteMe: DeleteMe is the leader in proactive privacy protection. We help security teams reduce their human attack surface by continuously monitoring and removing exposed personal data (PII) from the open web — the very data threat actors use to launch social engineering, phishing, Gen-AI deep",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171978-director-of-b2b-growth",
+   "url": "https://jobicy.com/jobs/171978-director-of-b2b-growth"
+  },
+  {
+   "id": "sy-dfaf3bf3a47eba156a2d",
+   "tags": [],
+   "title": "Content Syndication Specialist - Launch Potato",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "WHO ARE WE? Launch Potato is the discovery and conversion company. We reach tens of millions of people every month through our brands, including FinanceBuzz, All About Cookies, and OnlyInYourState. We turn that attention into real outcomes for our partners, some of the world's leading companies. Our",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171979-content-syndication-specialist",
+   "url": "https://jobicy.com/jobs/171979-content-syndication-specialist"
+  },
+  {
+   "id": "sy-b02f5c6f6e49b3fdde77",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Software Engineer - Episode Six",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "How do you want to pay? It’s a question you’ve answered on-screen or in-person thousands of times, but your choices have always been limited. Imagine the flexibility to pay however you want – card, QR code, credit, installments, debit, multiple currencies, reward points, or a combination of any of t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171980-senior-software-engineer-45",
+   "url": "https://jobicy.com/jobs/171980-senior-software-engineer-45"
+  },
+  {
+   "id": "sy-7b785fd39881df0030ec",
+   "tags": [
+    "construction"
+   ],
+   "title": "Paid Media Specialist - Reunion Marketing",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "Paid Media Specialist — Reunion Marketing Remote or hybrid (US) · Full time · Paid Media team · Automotive Make every dealer's ad dollar work harder Reunion Marketing runs Google, Meta, and Microsoft ads for automotive dealerships across the country. You will own a portfolio of more than 200 dealers",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171981-paid-media-specialist-3",
+   "url": "https://jobicy.com/jobs/171981-paid-media-specialist-3"
+  },
+  {
+   "id": "sy-814a2036e400fd671d01",
+   "tags": [
+    "construction",
+    "medical"
+   ],
+   "title": "Creative Strategist & Producer (m/f/d) - praxipal",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "TL;DR - We’re building the healthcare workforce for tomorrow. Our AI receptionist Luna is already automating patient communication in medical practices today. As the market leader in German and Austrian dentistry, and with major funding under our belt, we’re now taking the next big step: new medical",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/praxipal/creative-strategist-producer-berlin-475364",
+   "url": "https://www.arbeitnow.com/jobs/companies/praxipal/creative-strategist-producer-berlin-475364"
+  },
+  {
+   "id": "sy-dd9dba799de8c677bda9",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Engineer, Operations Research - Circuithub",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About CircuitHub CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world of prototyping and low-volume production:",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
+   "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898"
+  },
+  {
+   "id": "sy-88af32446ed7c62f797e",
+   "tags": [],
+   "title": "People Ops Intern - Taktile",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-26",
+   "deadline": "",
+   "summary": "About The Role Taktile empowers financial institutions to transform into truly AI-native organizations. We're growing rapidly with enterprise customers across banks and insurance companies, and we're looking for an People Ops Intern to be Taktile's ambassador to our future employees. You will collab",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/taktile/people-ops-intern-berlin-429320",
+   "url": "https://www.arbeitnow.com/jobs/companies/taktile/people-ops-intern-berlin-429320"
+  },
   {
    "id": "sy-10e3efb33218df1db363",
    "tags": [],
@@ -30336,271 +30624,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/170397-sales-development-representative-meta",
    "url": "https://jobicy.com/jobs/170397-sales-development-representative-meta"
-  },
-  {
-   "id": "sy-3509c1bc41445a4f5f4c",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "Senior Python Engineer – AI Agents for B2B Sales - enmit",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About enmit We're a young, fast-growing and bootstrapped startup. We build AI agents for inside sales teams at manufacturers and wholesalers. Most of our customers are German Mittelstand companies that sell things like sensors, medical devices and hygiene products. Their customers send orders and re",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enmit/senior-python-engineer-ai-agents-for-b2b-sales-berlin-129334",
-   "url": "https://www.arbeitnow.com/jobs/companies/enmit/senior-python-engineer-ai-agents-for-b2b-sales-berlin-129334"
-  },
-  {
-   "id": "sy-a38803340122c3ddfc8c",
-   "tags": [],
-   "title": "Head of Marketing (m/w/d) - sera Werke Heimtierbedarf J. Ravnak GmbH & Co.KG",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Über sera Als mittelständisches Familienunternehmen mit rund 200 Mitarbeitenden weltweit gehören wir zu den führenden Anbietern von Produkten für Aquaristik, Terraristik und Gartenteich. Seit unserer Gründung im Jahr 1970 als Zwei-Personen-Betrieb haben wir uns kontinuierlich weiterentwickelt. An un",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sera-werke-heimtierbedarf-j-ravnak-gmbh-cokg/head-of-marketing-heinsberg-219055",
-   "url": "https://www.arbeitnow.com/jobs/companies/sera-werke-heimtierbedarf-j-ravnak-gmbh-cokg/head-of-marketing-heinsberg-219055"
-  },
-  {
-   "id": "sy-beae2ee299303f9573dc",
-   "tags": [],
-   "title": "Mitarbeiter Marketing für Kommunikation - Mühldorfer Nutrition Holding GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Du möchtest unsere Markenwebsite mit Landingpages, Bannern und Blogartikeln lebendig halten und unsere Produkte auf Marktplätzen erfolgreich platzieren? Dann suchen wir genau Dich ! Wir sind Dr.Clauder, ein traditionsreiches Unternehmen vom Niederrhein – seit 2025 Teil der Mühldorfer Group, einem st",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/muhldorfer-nutrition-holding-gmbh/mitarbeiter-marketing-fur-kommunikation-hamminkeln-230849",
-   "url": "https://www.arbeitnow.com/jobs/companies/muhldorfer-nutrition-holding-gmbh/mitarbeiter-marketing-fur-kommunikation-hamminkeln-230849"
-  },
-  {
-   "id": "sy-9cbf0980fe7b16604e84",
-   "tags": [],
-   "title": "Senior Consultant Insurance (m/w/d) - crossconsulting GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Wir sind crossconsulting , eine unabhängige Managementberatung mit Schwerpunkt auf Finanzdienstleister wie Banken und Versicherungen. Als Teil einer Unternehmensgruppe mit Company Builder, Venture Capitalist und Personaldienstleister arbeiten wir mit mehr als 60 Beraterinnen und Beratern für unsere ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/crossconsulting-gmbh/senior-consultant-insurance-cologne-248374",
-   "url": "https://www.arbeitnow.com/jobs/companies/crossconsulting-gmbh/senior-consultant-insurance-cologne-248374"
-  },
-  {
-   "id": "sy-35dab354e5c4e62640e6",
-   "tags": [],
-   "title": "Senior Digital Marketing Consultant (m/w/d) | SEO & Performance Marketing | Remote - nerdly",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Vollzeit oder Teilzeit ab 32 Std. Du willst Kundenprojekte selbst führen und nicht nur Aufgaben abarbeiten? Du bist stark im SEO/GEO oder Performance Marketing und willst beides zusammendenken? Dann passt diese Stelle. Über nerdly Die nerdly GmbH ist Teil der Silberball-Gruppe mit Standorten in Breg",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nerdly/senior-digital-marketing-consultant-seo-performance-marketing-remote-berlin-305796",
-   "url": "https://www.arbeitnow.com/jobs/companies/nerdly/senior-digital-marketing-consultant-seo-performance-marketing-remote-berlin-305796"
-  },
-  {
-   "id": "sy-42a8e3a1a5c813b190cd",
-   "tags": [
-    "it"
-   ],
-   "title": "IT-Systemadministrator (m/w/d) - LECARE",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Über LECARE Happy to Meet You: Wir sind ein Hamburger Familienunternehmen in 2. Generation! Verstaubt? Im Gegenteil - wir sind mutig und dynamisch, jung und erfahren (manche schon seit mehr als 25 Jahren Teil der Crew ⛵️), familiär und wertschätzend im Umgang - Humor, Neugier und Drive sind bei uns ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lecare/it-systemadministrator-hamburg-160832",
-   "url": "https://www.arbeitnow.com/jobs/companies/lecare/it-systemadministrator-hamburg-160832"
-  },
-  {
-   "id": "sy-99506925a1fc23a682d6",
-   "tags": [],
-   "title": "Managementsystembeauftragter (m/w/d) - SHB Stahl- und Hartgusswerk Bösdorf GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Stellenbezeichnung: Managementsystembeauftragter (m/w/d) Startzeitpunkt: Aufgaben Aufbau, Implementierung, Pflege und kontinuierliche Weiterentwicklung des integrierten Managementsystems (IMS) IMS + technische Zusatznormen Sicherstellung der Erfüllung aller Anforderungen der relevanten Standards auf",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/shb-stahl-und-hartgusswerk-bosdorf-gmbh/managementsystembeauftragter-leipzig-413121",
-   "url": "https://www.arbeitnow.com/jobs/companies/shb-stahl-und-hartgusswerk-bosdorf-gmbh/managementsystembeauftragter-leipzig-413121"
-  },
-  {
-   "id": "sy-9c00ecb1492747423abc",
-   "tags": [],
-   "title": "Founder's Associate (Intern, German-Speaking) - enmit",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Wir sind ein junges, stark wachsendes und eigenfinanziertes („bootstrapped“) Startup, das KI-Agenten für den Vertriebsinnendienst im produzierenden Gewerbe und Großhandel entwickelt. Unsere Kunden kommen häufig aus dem deutschen Mittelstand und verkaufen Sensoren, Medizinprodukte oder Hygieneartikel",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enmit/founders-associate-intern-german-speaking-munich-389033",
-   "url": "https://www.arbeitnow.com/jobs/companies/enmit/founders-associate-intern-german-speaking-munich-389033"
-  },
-  {
-   "id": "sy-9153ee0832f29b13cccf",
-   "tags": [],
-   "title": "Working Student Motion & Graphic Design - Zattoo",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "YOUR FUTURE, ON DEMAND The ideal blend of stability and flexibility. A genuinely human employer that cares for people and the planet. True autonomy to shape what comes next, for us and you. This is the perfect platform to take your career where you want. Back in 2005, we pioneered Europe’s first TV ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zattoo/working-student-motion-graphic-design-berlin-305989",
-   "url": "https://www.arbeitnow.com/jobs/companies/zattoo/working-student-motion-graphic-design-berlin-305989"
-  },
-  {
-   "id": "sy-90643c90d160e20475f7",
-   "tags": [
-    "it"
-   ],
-   "title": "Advisor Paid Social Media (w/m/d) - IONOS SE",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Über IONOS Bei IONOS verwalten wir nicht nur Server, wir prägen mit unseren Lösungen die digitale Zukunft für über 6,2 Millionen Kundinnen und Kunden weltweit. Als Europas führender Hosting-Anbieter und Pionier für unabhängige Cloud-Lösungen bauen wir eine Infrastruktur der nächsten Generation: von ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ionos-se/advisor-paid-social-media-berlin-204264",
-   "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/advisor-paid-social-media-berlin-204264"
-  },
-  {
-   "id": "sy-ef47f6bceb5b4cc13342",
-   "tags": [
-    "it"
-   ],
-   "title": "Software Tester (m/w/d) - MY Humancapital GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt als Software Tester (m/w/d) . Freuen Sie sich auf ein engagiertes Team, das gemeinsam an anspruchsvollen Projekten arbeitet. Aufgaben Als Software Tester (m/w/d) planen und führen Sie manuelle und automatisierte Tes",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-288702",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-288702"
-  },
-  {
-   "id": "sy-ffceb5b5ed27aeb9c5dd",
-   "tags": [],
-   "title": "Founder's Associate (Working Student, German-Speaking) - enmit",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Wir sind ein junges, stark wachsendes und eigenfinanziertes („bootstrapped“) Startup, das KI-Agenten für den Vertriebsinnendienst im produzierenden Gewerbe und Großhandel entwickelt. Unsere Kunden kommen häufig aus dem deutschen Mittelstand und verkaufen Sensoren, Medizinprodukte oder Hygieneartikel",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enmit/founders-associate-working-student-german-speaking-munich-66132",
-   "url": "https://www.arbeitnow.com/jobs/companies/enmit/founders-associate-working-student-german-speaking-munich-66132"
-  },
-  {
-   "id": "sy-7032595ba44c75355b04",
-   "tags": [],
-   "title": "IND-RELREM-2026: Defence Relocation and Removal Services - Industry Notice",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-10",
-   "deadline": "",
-   "summary": "<p>Future Defence Relocation and Removal Services</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/bc17103b-b91b-4cf8-9084-bc87fc0faeb5",
-   "url": "https://www.tenders.gov.au/Atm/Show/bc17103b-b91b-4cf8-9084-bc87fc0faeb5"
-  },
-  {
-   "id": "sy-a38349c4460f1befdf20",
-   "tags": [],
-   "title": "ASD/RFI/95382/1: FUTURE LEAD-IN FIGHTER",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-10",
-   "deadline": "",
-   "summary": "<p>AIR6002 FUTURE LEAD-IN FIGHTER</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/142519d9-fb48-4cea-a2eb-83a3066cc9ca",
-   "url": "https://www.tenders.gov.au/Atm/Show/142519d9-fb48-4cea-a2eb-83a3066cc9ca"
-  },
-  {
-   "id": "sy-cbdf7002832c9af37ef5",
-   "tags": [],
-   "title": "PSC002987-01: EOI ANSTO Master Plan",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-10",
-   "deadline": "",
-   "summary": "<p>The Australian Nuclear Science and Technology Organisation (ANSTO) is seeking Expressions of Interest from suitably qualified multidisciplinary consultants or consultant consortiums capable of developing a long term master planning framework for the Lucas Heights campus in New South Wales.</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/19936edd-3105-4354-9820-bd8deab4bbae",
-   "url": "https://www.tenders.gov.au/Atm/Show/19936edd-3105-4354-9820-bd8deab4bbae"
-  },
-  {
-   "id": "sy-13b2a7fd536f56927f95",
-   "tags": [
-    "it"
-   ],
-   "title": "ATM_2026_3923: An OTS Software Solution for the Management of Petroleum Production Data",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-10",
-   "deadline": "",
-   "summary": "<p>To establish a contract for an off-the-shelf (OTS) software solution that can be configured for the management of petroleum production data<strong>&nbsp;</strong></p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/6a3d86fa-677b-4b16-9260-ffc828c49f38",
-   "url": "https://www.tenders.gov.au/Atm/Show/6a3d86fa-677b-4b16-9260-ffc828c49f38"
-  },
-  {
-   "id": "sy-48809351954ce20edd48",
-   "tags": [],
-   "title": "LCD-26-0067: Engineering Working Group 2027",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-10",
-   "deadline": "",
-   "summary": "<p>Generic Training and Simulation Architecture (GTSA) Review - Engineering Working Group&nbsp;</p>",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/5203eccc-2f8c-4a30-8f7a-fc3cf7869fc9",
-   "url": "https://www.tenders.gov.au/Atm/Show/5203eccc-2f8c-4a30-8f7a-fc3cf7869fc9"
-  },
-  {
-   "id": "sy-76d75d06ce164d8bda00",
-   "tags": [
-    "construction"
-   ],
-   "title": "PSC002888-03: Campus Utilities Building (CUB)",
-   "entity": "",
-   "country": "أستراليا",
-   "type": "tender",
-   "published": "2026-12-10",
-   "deadline": "",
-   "summary": "<p><span><span>The Australian Nuclear Science and Technology (ANSTO) Lucas Heights Campus was established in the 1950s, with many of its current buildings and much of its site infrastructure dating back to that era. There is a need to renew large areas of the Campus that include buildings that are w",
-   "sourceName": "AusTender - مناقصات أستراليا",
-   "sourceUrl": "https://www.tenders.gov.au/Atm/Show/11422ffa-f8db-4084-bf15-422a8a9aa8dc",
-   "url": "https://www.tenders.gov.au/Atm/Show/11422ffa-f8db-4084-bf15-422a8a9aa8dc"
   }
  ]
 }
