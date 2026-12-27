@@ -1,7 +1,159 @@
 {
- "generatedAt": "2026-12-27T08:44:44.277Z",
+ "generatedAt": "2026-12-27T09:40:13.480Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-e2af8620a912387a0cb3",
+   "tags": [],
+   "title": "Capture Manager - Oddball",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172096-capture-manager-3",
+   "url": "https://jobicy.com/jobs/172096-capture-manager-3"
+  },
+  {
+   "id": "sy-a088eedc6e820448fd1d",
+   "tags": [
+    "it"
+   ],
+   "title": "Acumatica Solutions Developer Lead - Pine Services Group",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "One of Pine's portfolio companies is a full-service IT consulting and managed services organization and a leading Acumatica Cloud ERP partner. Built on a people-centric culture and a high, personalized level of client care, they serve clients across manufacturing, distribution, healthcare, senior li",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172097-acumatica-solutions-developer-lead",
+   "url": "https://jobicy.com/jobs/172097-acumatica-solutions-developer-lead"
+  },
+  {
+   "id": "sy-a3a422519fda5e2e7b27",
+   "tags": [],
+   "title": "Advancement Data and Reporting Analyst - 2025960 - World Relief",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Are you a person of compassion? An advocate for justice? Someone who stands up for the rights of the vulnerable and speaks out for the marginalized, the exploited and the forgotten? Do you believe in our calling as Christians to welcome the least of these and love our neighbor? If you answered ‘yes’",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172098-advancement-data-and-reporting-analyst-2025960",
+   "url": "https://jobicy.com/jobs/172098-advancement-data-and-reporting-analyst-2025960"
+  },
+  {
+   "id": "sy-343f4e33d6988a7fc0e5",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Sales Coordinator, AI Factory - Armada",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Armada Armada is the Sovereign AI Infrastructure company. AI is the fastest-moving technology in human history, yet it still runs on a centralized infrastructure model built for a different era: a few massive campuses that take years to build and are rented from providers, networks and jurisdi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172099-senior-sales-coordinator-ai-factory",
+   "url": "https://jobicy.com/jobs/172099-senior-sales-coordinator-ai-factory"
+  },
+  {
+   "id": "sy-c0e1d3e6102c6db6e1cd",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Account Executive, Enterprise - Mountain - Motive",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system. Combi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172100-account-executive-enterprise-mountain-2",
+   "url": "https://jobicy.com/jobs/172100-account-executive-enterprise-mountain-2"
+  },
+  {
+   "id": "sy-a8abc5ad1b9c38fa6365",
+   "tags": [],
+   "title": "Database Developer - Oddball",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172101-database-developer",
+   "url": "https://jobicy.com/jobs/172101-database-developer"
+  },
+  {
+   "id": "sy-a3a4a81462edb2d82f3f",
+   "tags": [
+    "it"
+   ],
+   "title": "AI-Native ERP Consultant - Pine Services Group",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Raiz helps growing businesses save time and money by implementing AI-native ERP and finance systems. As one of the earliest partners of Rillet, the leading AI-native ERP. We sell, implement, and support Rillet and the modern finance stack around it. We partner with our customers to move faster, clos",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172102-ai-native-erp-consultant",
+   "url": "https://jobicy.com/jobs/172102-ai-native-erp-consultant"
+  },
+  {
+   "id": "sy-50de2fb2d8342bcb8081",
+   "tags": [],
+   "title": "Director, Monitoring, Evaluation, Accountability, and Learning - 2025948 - World Relief",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Are you a person of compassion? An advocate for justice? Someone who stands up for the rights of the vulnerable and speaks out for the marginalized, the exploited and the forgotten? Do you believe in our calling as Christians to welcome the least of these and love our neighbor? If you answered ‘yes’",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172103-director-monitoring-evaluation-accountability-and-learning-2025948",
+   "url": "https://jobicy.com/jobs/172103-director-monitoring-evaluation-accountability-and-learning-2025948"
+  },
+  {
+   "id": "sy-0589a26ac571f702ae55",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Sales Strategy and Operations Manager - Armada",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Armada Armada is the Sovereign AI Infrastructure company. AI is the fastest-moving technology in human history, yet it still runs on a centralized infrastructure model built for a different era: a few massive campuses that take years to build and are rented from providers, networks and jurisdi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172104-senior-sales-strategy-and-operations-manager",
+   "url": "https://jobicy.com/jobs/172104-senior-sales-strategy-and-operations-manager"
+  },
+  {
+   "id": "sy-83ad625dc8ad8f51e96f",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Account Executive, Enterprise - West - Motive",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system. Combi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172105-account-executive-enterprise-west-2",
+   "url": "https://jobicy.com/jobs/172105-account-executive-enterprise-west-2"
+  },
   {
    "id": "sy-1dc877cf0cb37e10127e",
    "tags": [
@@ -30454,154 +30606,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/ai-native-product-engineer-munich-407877",
    "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/ai-native-product-engineer-munich-407877"
-  },
-  {
-   "id": "sy-bfacaa0776cb479e3030",
-   "tags": [
-    "it"
-   ],
-   "title": "Java Fullstack Developer – Camunda (m/w/d) - Collaboration Betters The World GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Willkommen bei CBTW! Wir sind ein innovatives Team mit über 3.000 Mitarbeitern in 21 Ländern und führend in den Bereichen Strategie & Governance, Software-Engineering, Datenanalyse & KI und mehr. Du möchtest moderne Softwareentwicklung mit intelligenter Prozessautomatisierung verbinden? Du begeister",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/java-fullstack-developer-camunda-frankfurt-am-main-225361",
-   "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/java-fullstack-developer-camunda-frankfurt-am-main-225361"
-  },
-  {
-   "id": "sy-6efa0a6c2afb2df3c480",
-   "tags": [],
-   "title": "Junior Content Creation (all genders) - Miss Germany Studios GmbH & Co. KG",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Düsseldorf - ab - Vollzeit (40 Std./Woche) Nein, Miss Germany ist kein Schönheitswettbewerb. Miss Germany ist heute eine Plattform für Frauen, die Verantwortung übernehmen und etwas bewegen wollen. Wir erzählen die Geschichten dieser Frauen, ihre Persönlichkeiten und Momente dort, wo sie gesehen wer",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/miss-germany-studios-gmbh-co-kg/junior-content-creation-all-genders-dusseldorf-49316",
-   "url": "https://www.arbeitnow.com/jobs/companies/miss-germany-studios-gmbh-co-kg/junior-content-creation-all-genders-dusseldorf-49316"
-  },
-  {
-   "id": "sy-2807e4d27794df1f12a7",
-   "tags": [],
-   "title": "Senior Projektmanager*in (f/m/d) - Moby Digg GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Wir suchen ab sofort eine/n Senior Projektmanager*in (f/m/d) in Vollzeit (40 Std./Woche) in München bei 5 Tagen Home Office / Monat. Als Senior Projektmanager*in (f/m/d) verantwortest du die Planung, Steuerung und Umsetzung unserer Kundenprojekte in den Bereichen Brand, Marketing und Talent. Dazu ge",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/moby-digg-gmbh/senior-projektmanagerin-munich-275756",
-   "url": "https://www.arbeitnow.com/jobs/companies/moby-digg-gmbh/senior-projektmanagerin-munich-275756"
-  },
-  {
-   "id": "sy-80a2983f3a042275dbbe",
-   "tags": [],
-   "title": "Projektmanager:in & Business Analyst (w/d/m) - WEBUILDAI GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Wir sind WE BUILD AI, rund zehn Leute aus Köln-Ehrenfeld, und bauen seit Februar 2025 AI-Lösungen für den gehobenen Mittelstand. Weil unser Team wächst, suchen wir jetzt Verstärkung im Projektmanagement. Du gehst in die Prozesse unserer Kund:innen, findest das Problem hinter dem Problem und leitest ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/webuildai-gmbh/projektmanagerin-business-analyst-cologne-447130",
-   "url": "https://www.arbeitnow.com/jobs/companies/webuildai-gmbh/projektmanagerin-business-analyst-cologne-447130"
-  },
-  {
-   "id": "sy-71fdad4e055b297e1156",
-   "tags": [
-    "it"
-   ],
-   "title": "Service Designer:in (w/d/m) - WEBUILDAI GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Wir sind WE BUILD AI, rund zehn Leute aus Köln-Ehrenfeld, und bauen seit Februar 2025 AI-Lösungen für den gehobenen Mittelstand. Weil unser Team wächst, suchen wir jetzt Verstärkung im Service Design. Du gestaltest, wie Menschen und Software/ AI zusammenarbeiten, vom ersten Interview im Fachbereich ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/webuildai-gmbh/service-designerin-cologne-17669",
-   "url": "https://www.arbeitnow.com/jobs/companies/webuildai-gmbh/service-designerin-cologne-17669"
-  },
-  {
-   "id": "sy-5cb74c1ec00354068cbf",
-   "tags": [],
-   "title": "IT-Mitarbeiter (m/w/d) – IT-Support & Systembetreuung - BSW Handels GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "IT-Mitarbeiter (m/w/d) – IT-Support & Systembetreuung Auch für Quereinsteiger – keine IT-Ausbildung erforderlich Du hast Spaß an Technik, richtest gerne Computer ein, findest Lösungen für technische Probleme und möchtest dein Wissen im IT-Bereich weiter ausbauen? Dann bist du bei uns genau richtig! ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bsw-handels-gmbh/it-mitarbeiter-it-support-systembetreuung-anklam-427072",
-   "url": "https://www.arbeitnow.com/jobs/companies/bsw-handels-gmbh/it-mitarbeiter-it-support-systembetreuung-anklam-427072"
-  },
-  {
-   "id": "sy-49789ef85c4f8fe08d99",
-   "tags": [],
-   "title": "Creative Strategist Paid Social (m/w/d) - Start To Finish Consulting GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Wir sind Start to Finish. Kein Startup kann wachsen ohne das richtige Team: Aus diesem Grund unterstützen wir aufstrebende Startups und Growth Companies wie Snocks, Seller X, Mellow Noir, Pets Deli und viele mehr dabei, die Schlüsselpositionen in ihren Teams zu besetzen. Mit über 100 zufriedenen Kun",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/start-to-finish-consulting-gmbh/creative-strategist-paid-social-berlin-29727",
-   "url": "https://www.arbeitnow.com/jobs/companies/start-to-finish-consulting-gmbh/creative-strategist-paid-social-berlin-29727"
-  },
-  {
-   "id": "sy-6f224ece6426a6c7252f",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior DevOps Engineer (m/w/d) - Collaboration Betters The World GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Willkommen bei CBTW! Wir sind ein innovatives Team mit über 3.000 Mitarbeitern in 21 Ländern und führend in den Bereichen Strategie & Governance, Software-Engineering, Datenanalyse & KI und mehr. Du möchtest moderne Cloud-Infrastrukturen gestalten, komplexe Systeme automatisieren und skalierbare Pla",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/senior-devops-engineer-munich-33841",
-   "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/senior-devops-engineer-munich-33841"
-  },
-  {
-   "id": "sy-8968e3b0ebb9961e2a2b",
-   "tags": [],
-   "title": "(Senior) Learning & Development Manager:in (m/w/d) - momox",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Du möchtest Menschen dabei unterstützen, zu wachsen? Als (Senior) Learning & Development Manager:in bist du die erste Ansprechperson für die Führungskräfte und Teams in Berlin und berichtest direkt an die L&D Lead in Leipzig. Du gestaltest Trainings, die die Berliner Teams in ihrer Arbeit weiterbrin",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/momox/senior-learning-development-managerin-berlin-494463",
-   "url": "https://www.arbeitnow.com/jobs/companies/momox/senior-learning-development-managerin-berlin-494463"
-  },
-  {
-   "id": "sy-3d2ad2f0679232d8e053",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior DevOps Engineer (m/w/d) - Collaboration Betters The World GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Willkommen bei CBTW! Wir sind ein innovatives Team mit über 3.000 Mitarbeitern in 21 Ländern und führend in den Bereichen Strategie & Governance, Software-Engineering, Datenanalyse & KI und mehr. Du möchtest moderne Cloud-Infrastrukturen gestalten, komplexe Systeme automatisieren und skalierbare Pla",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/senior-devops-engineer-berlin-58823",
-   "url": "https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/senior-devops-engineer-berlin-58823"
   }
  ]
 }
