@@ -1,7 +1,160 @@
 {
- "generatedAt": "2026-12-27T15:35:38.747Z",
+ "generatedAt": "2026-12-27T16:38:23.061Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-8238a639fa4089e646f3",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Procurement of Inflatable Pneumatic Frame Tent Sets with Additional Equipment",
+   "entity": "Chemonics International, Inc.",
+   "country": "المملكة المتحدة",
+   "type": "tender",
+   "published": "2026-12-24",
+   "deadline": "2027-01-08",
+   "summary": "Chemonics International, Inc. - Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Inflatable Pneu",
+   "sourceName": "UK Contracts Finder",
+   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/b5d6201c-09b0-47ae-bf21-c2e04423e879",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/b5d6201c-09b0-47ae-bf21-c2e04423e879"
+  },
+  {
+   "id": "sy-e8c72469a397a8541dc0",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Accounting Specialist - Thailand - Cloudbeds",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172162-accounting-specialist-thailand",
+   "url": "https://jobicy.com/jobs/172162-accounting-specialist-thailand"
+  },
+  {
+   "id": "sy-3a9ec64100c7fbeecdb9",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Staff Software Engineer - Revenue Intelligence - Cloudbeds",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2",
+   "url": "https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2"
+  },
+  {
+   "id": "sy-da50390671d13de7ee68",
+   "tags": [],
+   "title": "Business Travel Consultant - English - Remote Portugal - TripActions",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Join Navan in Powering In-Person Connections with Relentless Innovation At Navan, our mission is to make travel seamless and empowering, so travelers can focus on being there, not getting there. Our Travel Experience team is at the heart of this mission! As a key member of our fast-growing Travel Ex",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172166-business-travel-consultant-english-remote-portugal-2",
+   "url": "https://jobicy.com/jobs/172166-business-travel-consultant-english-remote-portugal-2"
+  },
+  {
+   "id": "sy-fe1748e8b9cc2a869d8d",
+   "tags": [],
+   "title": "Business Travel Consultant - Hebrew - Portugal - TripActions",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Join Navan in Powering In-Person Connections with Relentless Innovation At Navan, our mission is to make travel seamless and empowering, so travelers can focus on being there, not getting there. Our Travel Experience team is at the heart of this mission! As a key member of our fast-growing Travel Ex",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172167-business-travel-consultant-hebrew-portugal-2",
+   "url": "https://jobicy.com/jobs/172167-business-travel-consultant-hebrew-portugal-2"
+  },
+  {
+   "id": "sy-5f39e20814400e6166fd",
+   "tags": [],
+   "title": "Technical Manager (North) - Ajax Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Ajax Systems is an international tech company and the largest manufacturer of security systems in Europe, with over 4.5 million end users and 330K PRO users in more than 180 countries worldwide. The company offers end-to-end solutions for protecting homes and businesses оf any scale. To date, Ajax p",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172168-technical-manager-north-2",
+   "url": "https://jobicy.com/jobs/172168-technical-manager-north-2"
+  },
+  {
+   "id": "sy-21cbf8c28b64ec7b92e1",
+   "tags": [],
+   "title": "Technical Pre-Sales Engineer (Athens) - Ajax Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Ajax Systems is an international tech company and the largest manufacturer of security systems in Europe, with over 4.5 million end users and 330K PRO users in more than 180 countries worldwide. The company offers end-to-end solutions for protecting homes and businesses оf any scale. To date, Ajax p",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172169-technical-pre-sales-engineer-athens",
+   "url": "https://jobicy.com/jobs/172169-technical-pre-sales-engineer-athens"
+  },
+  {
+   "id": "sy-d369354c54fa5c4a13d3",
+   "tags": [
+    "energy"
+   ],
+   "title": "Technical Sales Specialist (Electrical Market) - Ajax Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Ajax Systems is an international tech company and the largest manufacturer of security systems in Europe, with over 4.5 million end users and 330K PRO users in more than 180 countries worldwide. The company offers end-to-end solutions for protecting homes and businesses оf any scale. To date, Ajax p",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172170-technical-sales-specialist-electrical-market-3",
+   "url": "https://jobicy.com/jobs/172170-technical-sales-specialist-electrical-market-3"
+  },
+  {
+   "id": "sy-a3c12ae33acd10cd41ee",
+   "tags": [],
+   "title": "Field Operations Team Lead - Halter",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172171-field-operations-team-lead-2",
+   "url": "https://jobicy.com/jobs/172171-field-operations-team-lead-2"
+  },
+  {
+   "id": "sy-57af354a1f6d66e571e9",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Hypervisor Engineer - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172172-senior-hypervisor-engineer-3",
+   "url": "https://jobicy.com/jobs/172172-senior-hypervisor-engineer-3"
+  },
   {
    "id": "sy-136052a72074ea2d3361",
    "tags": [
@@ -30543,164 +30696,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pergolux/content-marketing-intern-france-berlin-390513",
    "url": "https://www.arbeitnow.com/jobs/companies/pergolux/content-marketing-intern-france-berlin-390513"
-  },
-  {
-   "id": "sy-bb49f72d34091feeb56d",
-   "tags": [],
-   "title": "HANNOVER - Fahrzeugaufbereiter (m/w/d) - Roadsurfer",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Warum roadsurfer? TEAMSPIRIT & TEAMEVENTS : Freu dich auf eine kollegiale Atmosphäre mit flachen Hierarchien, jede Menge Spaß und großartigem Teamspirit sowie regelmäßige Teamevents wie gemeinsame Sportsessions, Grillabende oder einfach nur ein Feierabenddrink an deiner Station. CAMPER BUDGET : Du b",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hannover-fahrzeugaufbereiter-38630",
-   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hannover-fahrzeugaufbereiter-38630"
-  },
-  {
-   "id": "sy-312218574fc596e0b0e4",
-   "tags": [],
-   "title": "HANNOVER - Car Cleaner Tourism Industry (m/f/d) - Roadsurfer",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Warum roadsurfer? TEAMSPIRIT & TEAMEVENTS : Freu dich auf eine kollegiale Atmosphäre mit flachen Hierarchien, jede Menge Spaß und großartigem Teamspirit sowie regelmäßige Teamevents wie gemeinsame Sportsessions, Grillabende oder einfach nur ein Feierabenddrink an deiner Station. CAMPER BUDGET : Du b",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hannover-car-cleaner-tourism-industry-411670",
-   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hannover-car-cleaner-tourism-industry-411670"
-  },
-  {
-   "id": "sy-27142502c4a184ca7a7d",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior iOS Developer (f/m/d) - adjoe",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "adjoe builds the technologies behind mobile apps growth and monetization. Powered by advanced AI, first-party data, and world-class engineering, we connect app developers to over 600 million users worldwide. From our global leadership in rewarded advertising with Playtime to breaking ground in progr",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/adjoe/senior-ios-developer-hamburg-143328",
-   "url": "https://www.arbeitnow.com/jobs/companies/adjoe/senior-ios-developer-hamburg-143328"
-  },
-  {
-   "id": "sy-8e507bfb7f5d2543017c",
-   "tags": [],
-   "title": "Technical Product Owner (f/m/d) - adjoe",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "adjoe is redefining the future of mobile ads. Powered by advanced AI, first-party data and world-class engineers, we've perfected the offerwall experience for monetizing and scaling app publishers with solutions like Playtime and Arcade. It is now the fastest growing rewarded advertising channel glo",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/adjoe/technical-product-owner-hamburg-65921",
-   "url": "https://www.arbeitnow.com/jobs/companies/adjoe/technical-product-owner-hamburg-65921"
-  },
-  {
-   "id": "sy-5596a88c758ca750e0fe",
-   "tags": [],
-   "title": "Sales Development Representative Praktikant - Deutschsprachig (f/m/d) - Hive.app",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "OTE: €28,920 - €40,800 (70/30 base-variable split) Die Position Bereit, deine Sales-Karriere bei einem der spannendsten Start-ups Europas zu starten? Bei Hive bauen wir die Zukunft des E-Commerce auf und suchen ambitionierte, motivierte Talente, die mit uns wachsen wollen. Als Sales Intern für die D",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hiveapp/sales-development-representative-praktikant-deutschsprachig-berlin-258376",
-   "url": "https://www.arbeitnow.com/jobs/companies/hiveapp/sales-development-representative-praktikant-deutschsprachig-berlin-258376"
-  },
-  {
-   "id": "sy-a8adc798764e9320ff50",
-   "tags": [
-    "it"
-   ],
-   "title": "Site Lead – Berlin Fulfillment Center (BER3) (f/m/d) - Hive.app",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Total Compensation Range: €72,930 - €104,550 The Position BER3 is our Berlin flagship - and the site where we pilot the processes, tools, and automation that later scale across the whole Hive network. We're looking for a Site Lead to own it end-to-end: its people, its performance, its P&L, and its s",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hiveapp/site-lead-berlin-fulfillment-center-ber3-199452",
-   "url": "https://www.arbeitnow.com/jobs/companies/hiveapp/site-lead-berlin-fulfillment-center-ber3-199452"
-  },
-  {
-   "id": "sy-ca6b1959feb59662a5dd",
-   "tags": [],
-   "title": "Account Executive Germany (f/m/d) - start date April 2027 - Hive.app",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Total Compensation Range: €61,000 - €79,800 (base + bonus) The position Your mission is to spearhead new logos in all commerce industry verticals, and contribute to the team’s strategy and thought leadership. You will be responsible for managing lower funnel sales cycles within innovative commerce b",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hiveapp/account-executive-germany-start-date-april-2027-berlin-441428",
-   "url": "https://www.arbeitnow.com/jobs/companies/hiveapp/account-executive-germany-start-date-april-2027-berlin-441428"
-  },
-  {
-   "id": "sy-43809be1338dd79441f5",
-   "tags": [
-    "logistics",
-    "it"
-   ],
-   "title": "IT Support Engineer - Nsc Global",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "IT Support Engineer Overview NSC Global is seeking an IT Support Engineer to provide dedicated on-site support within a GMP (Good Manufacturing Practice) manufacturing environment. This role is responsible for supporting manufacturing and business users by ensuring the availability and performance o",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nsc-global/it-support-engineer-penzberg-269007",
-   "url": "https://www.arbeitnow.com/jobs/companies/nsc-global/it-support-engineer-penzberg-269007"
-  },
-  {
-   "id": "sy-fbdfc30d2f448230dfdf",
-   "tags": [
-    "machinery",
-    "construction",
-    "logistics",
-    "medical",
-    "it"
-   ],
-   "title": "Lab IT and Equipment Support Specialist - Nsc Global",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Overview NSC Global is seeking a Lab IT & Equipment Support Specialist to manage, maintain, and support laboratory IT infrastructure and analytical instruments. This role requires 100% on-site presence within clean-room and controlled laboratory environments to perform instrument connectivity setups",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nsc-global/lab-it-and-equipment-support-specialist-penzberg-263973",
-   "url": "https://www.arbeitnow.com/jobs/companies/nsc-global/lab-it-and-equipment-support-specialist-penzberg-263973"
-  },
-  {
-   "id": "sy-d96b5ec246a8ac6953b9",
-   "tags": [
-    "machinery",
-    "construction",
-    "logistics",
-    "it"
-   ],
-   "title": "OT Infrastructure Specialist - Nsc Global",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "OT Infrastructure Specialist Overview NSC Global is seeking an OT Infrastructure Specialist to manage and support operational technology (OT) computing hardware, server platforms, and industrial networking environments. This position requires 100% on-site presence across manufacturing facilities, co",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nsc-global/ot-infrastructure-specialist-penzberg-103147",
-   "url": "https://www.arbeitnow.com/jobs/companies/nsc-global/ot-infrastructure-specialist-penzberg-103147"
   }
  ]
 }
