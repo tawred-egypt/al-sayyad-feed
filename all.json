@@ -1,7 +1,763 @@
 {
- "generatedAt": "2026-12-27T13:47:03.264Z",
+ "generatedAt": "2026-12-27T14:36:42.928Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-be4d2eee31da10433855",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Senior Automation & Process Specialist (pooling) - Thumbtack",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Thumbtack helps millions of people confidently care for their homes. Thumbtack is the one app you need to take care of and improve your home — from personalized guidance to AI tools and a best-in-class hiring experience. Every day in every county of the U.S., people turn to Thumbtack to complete urg",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172146-senior-automation-process-specialist-pooling",
+   "url": "https://jobicy.com/jobs/172146-senior-automation-process-specialist-pooling"
+  },
+  {
+   "id": "sy-23eee6fc5368a03a9f06",
+   "tags": [],
+   "title": "Technical Director UK&I - Ajax Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Ajax Systems is an international tech company and the largest manufacturer of security systems in Europe, with over 4.5 million end users and 330K PRO users in more than 180 countries worldwide. The company offers end-to-end solutions for protecting homes and businesses оf any scale. To date, Ajax p",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172148-technical-director-uk-i",
+   "url": "https://jobicy.com/jobs/172148-technical-director-uk-i"
+  },
+  {
+   "id": "sy-8496ca3888f37a1b4773",
+   "tags": [
+    "construction"
+   ],
+   "title": "Account Executive - US, Remote - Eleos Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Who is Eleos Health? The people who deliver care in our communities and homes do some of the most important work in healthcare. But too often, theyʼre asked to spend their time navigating paperwork, administrative burden, and problems they only discover after something has already gone wrong. Eleos ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172149-account-executive-us-remote-2",
+   "url": "https://jobicy.com/jobs/172149-account-executive-us-remote-2"
+  },
+  {
+   "id": "sy-f8864779aff5710a4145",
+   "tags": [
+    "it"
+   ],
+   "title": "AI Engineer, Customer Experience - Boulevard",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Who is Boulevard? Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that matter most. Before launching in 2016, our founders spent months interviewing salon managers",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172150-ai-engineer-customer-experience",
+   "url": "https://jobicy.com/jobs/172150-ai-engineer-customer-experience"
+  },
+  {
+   "id": "sy-49a69ddb96d1cae8e16d",
+   "tags": [],
+   "title": "National Real Estate Practice Leader - IMA Financial Group",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "The National Real Estate Practice Leader is responsible for advancing IMA’s national presence, growth, and expertise across the real estate industry. This leader brings deep knowledge of real estate risks, sophisticated carrier and market relationships, and a strategic mindset oriented around comple",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172151-national-real-estate-practice-leader-2",
+   "url": "https://jobicy.com/jobs/172151-national-real-estate-practice-leader-2"
+  },
+  {
+   "id": "sy-56cdeeb9970f76bb9d3f",
+   "tags": [
+    "energy"
+   ],
+   "title": "Account Manager - Orennia",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Location: Texas, New York, California, Chicago or US RemotePosition Type: Full time, salariedReports to: Chief Commercial Officer About Orennia Orennia provides an all-in-one platform for accurate data, predictive analytics and actionable insights across the energy transition. We drive faster capita",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172153-account-manager-30",
+   "url": "https://jobicy.com/jobs/172153-account-manager-30"
+  },
+  {
+   "id": "sy-cbb0fd03ec7cca45a6c1",
+   "tags": [],
+   "title": "Firm-wide Science and Tech Market Leader - CannonDesign",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. This position may be filled anywhere in the United States with a preference to be filled in our Chicago, DC, Los Angeles or our St. Louis office. ABOUT THE ROLE Your role is focus",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172154-firm-wide-science-and-tech-market-leader",
+   "url": "https://jobicy.com/jobs/172154-firm-wide-science-and-tech-market-leader"
+  },
+  {
+   "id": "sy-46ff4adb087ce2bca6de",
+   "tags": [
+    "construction"
+   ],
+   "title": "Personal Lines Account Manager - IMA Financial Group",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "What We Have to Offer: The Richards Group an IMA Company is looking for a highly motivated Account Manager to join our Personal Lines team. If you have strong interpersonal skills, a passion for building relationships, and a commitment to exceptional service, we’d love to hear from you! This positio",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172156-personal-lines-account-manager-2",
+   "url": "https://jobicy.com/jobs/172156-personal-lines-account-manager-2"
+  },
+  {
+   "id": "sy-026c7b26b0a991da28b4",
+   "tags": [
+    "agriculture"
+   ],
+   "title": "Digital Product Design Lead - Bobbie",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Bobbie Bobbie makes European-style organic infant formula manufactured end-to-end in the U.S., because we believe every parent deserves to feed their baby with confidence, without judgment and without compromise. No mystery ingredients. No shortcuts. Just clean, thoughtfully made formula that ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172157-digital-product-design-lead-2",
+   "url": "https://jobicy.com/jobs/172157-digital-product-design-lead-2"
+  },
+  {
+   "id": "sy-04f337a657505a2fe2d5",
+   "tags": [],
+   "title": "Risk Program Manager - Boulevard",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Who is Boulevard? Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that matter most. Before launching in 2016, our founders spent months interviewing salon managers",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172159-risk-program-manager",
+   "url": "https://jobicy.com/jobs/172159-risk-program-manager"
+  },
+  {
+   "id": "sy-5da71e7ca4d69649ca2c",
+   "tags": [
+    "agriculture"
+   ],
+   "title": "Director of Innovation, New Ventures - Bobbie",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Bobbie Bobbie makes European-style organic infant formula manufactured end-to-end in the U.S., because we believe every parent deserves to feed their baby with confidence, without judgment and without compromise. No mystery ingredients. No shortcuts. Just clean, thoughtfully made formula that ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172160-director-of-innovation-new-ventures-2",
+   "url": "https://jobicy.com/jobs/172160-director-of-innovation-new-ventures-2"
+  },
+  {
+   "id": "sy-f3d389c2a59ec485101b",
+   "tags": [
+    "it"
+   ],
+   "title": "Mechanical II - CannonDesign",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. Candidates must be located in or near a CannonDesign office. ABOUT THE ROLE You will be a member of our multi-disciplinary team and will work under the direction of a licensed eng",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172161-mechanical-ii",
+   "url": "https://jobicy.com/jobs/172161-mechanical-ii"
+  },
+  {
+   "id": "sy-1fb8899a5c902e96c752",
+   "tags": [
+    "medical"
+   ],
+   "title": "Senior Consultant SAP MM - S/4HANA Sourcing and Procurement (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-mm-s-4hana-sourcing-and-procurement-heidelberg-448450",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-mm-s-4hana-sourcing-and-procurement-heidelberg-448450"
+  },
+  {
+   "id": "sy-03b60b9822d198d12d25",
+   "tags": [
+    "medical"
+   ],
+   "title": "Senior Consultant SAP DM (m/w/d) Digital Manufacturing - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer : Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scien",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-dm-digital-manufacturing-heidelberg-91184",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-dm-digital-manufacturing-heidelberg-91184"
+  },
+  {
+   "id": "sy-7f61fcc3efdb409aead0",
+   "tags": [
+    "logistics",
+    "medical"
+   ],
+   "title": "(Senior) Consultant Business Process Management / Supply Chain Management (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-business-process-management-supply-chain-management-heidelberg-164391",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-business-process-management-supply-chain-management-heidelberg-164391"
+  },
+  {
+   "id": "sy-c22b30c2557cad580672",
+   "tags": [
+    "logistics",
+    "medical",
+    "it"
+   ],
+   "title": "(Senior) Consultant SAP PP/DS (m/w/d) Supply Chain Planning - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-ds-supply-chain-planning-heidelberg-36257",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-ds-supply-chain-planning-heidelberg-36257"
+  },
+  {
+   "id": "sy-17748681433c6c9c1f92",
+   "tags": [
+    "logistics",
+    "medical"
+   ],
+   "title": "Senior / Principal Consultant SAP IBP (m/w/d) Supply Chain Planning - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-principal-consultant-sap-ibp-supply-chain-planning-heidelberg-35128",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-principal-consultant-sap-ibp-supply-chain-planning-heidelberg-35128"
+  },
+  {
+   "id": "sy-d332595bef66617d7e14",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "(Senior) Consultant Global E-invoicing SAP FI (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-global-e-invoicing-sap-fi-heidelberg-436836",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-global-e-invoicing-sap-fi-heidelberg-436836"
+  },
+  {
+   "id": "sy-bb65159b67f3099c3751",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "Senior Consultant SAP Security (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-security-heidelberg-410376",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-security-heidelberg-410376"
+  },
+  {
+   "id": "sy-b00671170353f67021ca",
+   "tags": [
+    "medical"
+   ],
+   "title": "(Senior) Consultant SAP SuccessFactors – Employee Central (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-successfactors-employee-central-munchen-143412",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-successfactors-employee-central-munchen-143412"
+  },
+  {
+   "id": "sy-d40dcb6e61c3ddc826df",
+   "tags": [
+    "medical"
+   ],
+   "title": "SAP (Senior) Account Manager (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-senior-account-manager-heidelberg-12276",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-senior-account-manager-heidelberg-12276"
+  },
+  {
+   "id": "sy-7be3ca1e2d407f7a0257",
+   "tags": [
+    "medical"
+   ],
+   "title": "(Senior) Consultant SAP BI (m/w/d) im Application Management Support - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-bi-im-application-management-support-heidelberg-225840",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-bi-im-application-management-support-heidelberg-225840"
+  },
+  {
+   "id": "sy-420d6629c05648856429",
+   "tags": [
+    "medical"
+   ],
+   "title": "(Senior) Consultant SAP EWM für Application Management Support (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ewm-fur-application-management-support-heidelberg-114932",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ewm-fur-application-management-support-heidelberg-114932"
+  },
+  {
+   "id": "sy-f7fe4933effcce6a509c",
+   "tags": [
+    "medical"
+   ],
+   "title": "Senior Learning Consultant – Strategie, Transformation & Change (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-learning-consultant-strategie-transformation-change-heidelberg-90451",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-learning-consultant-strategie-transformation-change-heidelberg-90451"
+  },
+  {
+   "id": "sy-81bc406a2ae14318cdb7",
+   "tags": [
+    "medical"
+   ],
+   "title": "Salesforce CRM (Senior) Consultant (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/salesforce-crm-senior-consultant-heidelberg-258140",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/salesforce-crm-senior-consultant-heidelberg-258140"
+  },
+  {
+   "id": "sy-986e2f724ab43b37c13a",
+   "tags": [
+    "medical"
+   ],
+   "title": "(Senior) ABAP Entwickler (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-abap-entwickler-heidelberg-117436",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-abap-entwickler-heidelberg-117436"
+  },
+  {
+   "id": "sy-97c166214b095e1ab9e4",
+   "tags": [
+    "medical"
+   ],
+   "title": "SAP Technical Consultant / Solution Architect (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-technical-consultant-solution-architect-heidelberg-256901",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-technical-consultant-solution-architect-heidelberg-256901"
+  },
+  {
+   "id": "sy-ae462eef49039c857b58",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "Digital Architect Cloud (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/digital-architect-cloud-heidelberg-372859",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/digital-architect-cloud-heidelberg-372859"
+  },
+  {
+   "id": "sy-bbc1e1275b7361202849",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "Senior Consultant / Architect SAP Business Technology Platform (SAP BTP) (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-architect-sap-business-technology-platform-sap-btp-heidelberg-96585",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-architect-sap-business-technology-platform-sap-btp-heidelberg-96585"
+  },
+  {
+   "id": "sy-94331204cd61835cd891",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "Senior Consultant SAP Cloud und Process Integration (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-cloud-und-process-integration-heidelberg-464858",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-cloud-und-process-integration-heidelberg-464858"
+  },
+  {
+   "id": "sy-9b9afffd9132e4776240",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "(Senior) Solution Architect (m/w/d) SAP Datasphere/ SAP Business Data Cloud - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-datasphere-sap-business-data-cloud-heidelberg-279767",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-datasphere-sap-business-data-cloud-heidelberg-279767"
+  },
+  {
+   "id": "sy-4bb72a45acfe0884fde6",
+   "tags": [
+    "medical"
+   ],
+   "title": "(Senior) Manager – SAP S/4HANA Controlling (SAP CO) (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-s-4hana-controlling-sap-co-heidelberg-133777",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-s-4hana-controlling-sap-co-heidelberg-133777"
+  },
+  {
+   "id": "sy-142030f26f6e584971a8",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "(Senior) Consultant SAP S/4HANA Public Cloud Finance (w/m/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-s-4hana-public-cloud-finance-heidelberg-406587",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-s-4hana-public-cloud-finance-heidelberg-406587"
+  },
+  {
+   "id": "sy-cdfcc38dc9330ce90a58",
+   "tags": [
+    "medical"
+   ],
+   "title": "(Senior) Consultant (m/w/d) SAP Treasury & Risk Management - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-treasury-risk-management-heidelberg-648",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-treasury-risk-management-heidelberg-648"
+  },
+  {
+   "id": "sy-ab551a03c6144444af13",
+   "tags": [
+    "medical"
+   ],
+   "title": "(Senior) Consultant Change Management (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-change-management-heidelberg-5396",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-change-management-heidelberg-5396"
+  },
+  {
+   "id": "sy-ee1af1e92c25c0fe5a03",
+   "tags": [
+    "medical"
+   ],
+   "title": "Manager (m/w/d) Data & Analytics Consulting - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-data-analytics-consulting-heidelberg-445654",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-data-analytics-consulting-heidelberg-445654"
+  },
+  {
+   "id": "sy-29137a7b8509a4b95e2c",
+   "tags": [
+    "medical"
+   ],
+   "title": "Senior Consultant SAP Basis Technology (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-basis-technology-heidelberg-390897",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-basis-technology-heidelberg-390897"
+  },
+  {
+   "id": "sy-45571d3136307b3ea354",
+   "tags": [
+    "medical"
+   ],
+   "title": "Entwickler SAP Global Trade Services (GTS) (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/entwickler-sap-global-trade-services-gts-heidelberg-435396",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/entwickler-sap-global-trade-services-gts-heidelberg-435396"
+  },
+  {
+   "id": "sy-7b2487eb761502f9c9c6",
+   "tags": [
+    "medical"
+   ],
+   "title": "(Senior) Solution Architect SAP MDM (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-mdm-heidelberg-195631",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-mdm-heidelberg-195631"
+  },
+  {
+   "id": "sy-dd61855f32498164c900",
+   "tags": [
+    "medical"
+   ],
+   "title": "(Senior) Consultant SAP Authorizations / Berechtigungen (m/w/d) in Voll- oder Teilzeit - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-authorizations-berechtigungen-in-voll-oder-teilzeit-freiburg-im-breisgau-343390",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-authorizations-berechtigungen-in-voll-oder-teilzeit-freiburg-im-breisgau-343390"
+  },
+  {
+   "id": "sy-60fab5de83e4799a7ffa",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "Senior Consultant SAP Analytics Cloud/ SAP Business Data Cloud (m/w/d) SAP BDC - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-analytics-cloud-sap-business-data-cloud-sap-bdc-heidelberg-374909",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-analytics-cloud-sap-business-data-cloud-sap-bdc-heidelberg-374909"
+  },
+  {
+   "id": "sy-ab635b41699e653a6501",
+   "tags": [
+    "medical"
+   ],
+   "title": "(Senior Consultant) SAP GTS (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-gts-heidelberg-369097",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-gts-heidelberg-369097"
+  },
+  {
+   "id": "sy-a7fec9efac321eaf448f",
+   "tags": [
+    "medical"
+   ],
+   "title": "Senior Consultant SAP Data Transformation & Migration (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-data-transformation-migration-heidelberg-416540",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-data-transformation-migration-heidelberg-416540"
+  },
+  {
+   "id": "sy-53de3ef62ab3af854df4",
+   "tags": [
+    "medical"
+   ],
+   "title": "(Senior) Manager SAP FI/CO (m/w/d) – S/4HANA Finance - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-fi-co-s-4hana-finance-heidelberg-440724",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-fi-co-s-4hana-finance-heidelberg-440724"
+  },
+  {
+   "id": "sy-86f3969f201fded3685e",
+   "tags": [
+    "medical"
+   ],
+   "title": "Senior Consultant SAP FI/CO Application Management (m/w/d) - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-fi-co-application-management-heidelberg-23569",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-fi-co-application-management-heidelberg-23569"
+  },
+  {
+   "id": "sy-8c632f592a9aeba190b7",
+   "tags": [
+    "medical"
+   ],
+   "title": "Senior Consultant SAP FI/CO (m/w/d) S/4HANA Finance - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609"
+  },
+  {
+   "id": "sy-ad6e2578f15f80a7fb10",
+   "tags": [
+    "medical"
+   ],
+   "title": "Senior Consultant SAP SD (m/w/d) S/4HANA Sales - cbs Corporate Business Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447"
+  },
   {
    "id": "sy-6f95eece760c2a908e06",
    "tags": [],
@@ -29918,717 +30674,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/aerodesignworks-gmbh/embedded-entwickler-hardware-und-software-fur-triebwerksregelung-koln-402345",
    "url": "https://www.arbeitnow.com/jobs/companies/aerodesignworks-gmbh/embedded-entwickler-hardware-und-software-fur-triebwerksregelung-koln-402345"
-  },
-  {
-   "id": "sy-828c6e68ad773aa5b36c",
-   "tags": [],
-   "title": "Creative Manager (m/w/d) - mitte | Boutique Padel",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Über mitte Wir sind fest davon überzeugt, dass Padel ein magischer Sport ist – einer, der Menschen durch seine einzigartige Kombination aus Leichtigkeit, Dynamik und sozialer Interaktion begeistert. Padel ist für alle da: von Jung bis Alt, vom Anfänger bis zum Profi – jeder kann an dieser Leidenscha",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mitte-boutique-padel/creative-manager-berlin-357979",
-   "url": "https://www.arbeitnow.com/jobs/companies/mitte-boutique-padel/creative-manager-berlin-357979"
-  },
-  {
-   "id": "sy-e773fbfc75cb413b43ee",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior DevOps Engineer - sustaind GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Mit Sustaind bauen wir KI-Agenten, die jede für unsere B2B-Kunden relevante Rechtsänderung verfolgen : täglich, weltweit und ohne manuelle Recherche. Unsere Kunden nutzen diese Daten, um Compliance-Risiken zu minimieren und Rechtspflichten weltweit zu managen. Als einer der ersten Anbieter im Legal-",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-487024",
-   "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-487024"
-  },
-  {
-   "id": "sy-59d5b1e6e55275152049",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Product Engineer - sustaind GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Mit Sustaind bauen wir KI-Agenten, die jede für unsere B2B-Kunden relevante Rechtsänderung verfolgen : täglich, weltweit und ohne manuelle Recherche. Unsere Kunden nutzen diese Daten, um Compliance-Risiken zu minimieren und Rechtspflichten weltweit zu managen. Als einer der ersten Anbieter im Legal-",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-product-engineer-berlin-374719",
-   "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-product-engineer-berlin-374719"
-  },
-  {
-   "id": "sy-40ff3e421e927417e7d4",
-   "tags": [],
-   "title": "Senior Research Engineer, Performance - AssemblyAI",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Why AssemblyAI AssemblyAI builds the best-in-class Voice AI models powering the next generation of voice applications. We have a lab, and we also power our own models in our own proprietary inference environment. Our models serve 500M+ inference calls monthly, and process nearly 2 million hours of a",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/assemblyai/senior-research-engineer-performance-germany-25702",
-   "url": "https://www.arbeitnow.com/jobs/companies/assemblyai/senior-research-engineer-performance-germany-25702"
-  },
-  {
-   "id": "sy-b2010ce48f97aa9fbfe7",
-   "tags": [],
-   "title": "Senior Research Engineer, Evaluations - AssemblyAI",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Why AssemblyAI AssemblyAI builds the best-in-class Voice AI models powering the next generation of voice applications. We have a lab, and we also power our own models in our own proprietary inference environment. Our models serve 500M+ inference calls monthly, and process nearly 2 million hours of a",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/assemblyai/senior-research-engineer-evaluations-germany-3748",
-   "url": "https://www.arbeitnow.com/jobs/companies/assemblyai/senior-research-engineer-evaluations-germany-3748"
-  },
-  {
-   "id": "sy-c3b3e3acb0da229d735f",
-   "tags": [],
-   "title": "Senior Research Engineer, On-Device - AssemblyAI",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Why AssemblyAI AssemblyAI builds the best-in-class Voice AI models powering the next generation of voice applications. We have a lab, and we also power our own models in our own proprietary inference environment. Our models serve 500M+ inference calls monthly, and process nearly 2 million hours of a",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/assemblyai/senior-research-engineer-on-device-berlin-430347",
-   "url": "https://www.arbeitnow.com/jobs/companies/assemblyai/senior-research-engineer-on-device-berlin-430347"
-  },
-  {
-   "id": "sy-7ad5b905a88bdfd25622",
-   "tags": [
-    "construction"
-   ],
-   "title": "Enterprise Account Executive - DACH- Germany Based - ClickUp",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as par",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170407-enterprise-account-executive-dach-germany-based",
-   "url": "https://jobicy.com/jobs/170407-enterprise-account-executive-dach-germany-based"
-  },
-  {
-   "id": "sy-a774b324b27c6bc9b622",
-   "tags": [
-    "medical"
-   ],
-   "title": "Clinical Pharmacist - Shields Health Solutions",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Clinical Pharmacist Job Purpose: Provide integrated support to patients and physicians by providing a \"hands-on\" approach to improve the quality of patient care. This is accomplished by developing personalized relationships with patients and prescribers to improve medication adherence and promote ev",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170438-clinical-pharmacist",
-   "url": "https://jobicy.com/jobs/170438-clinical-pharmacist"
-  },
-  {
-   "id": "sy-9f629e2c1826e26588d7",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior Project Manager - Maya HTT",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Through our family of apps and services, we're building a different kind of company that connects billions of people around the world, gives them ways to share what matters most to them, and helps bring people closer together. Whether we're creating new products or helping a small business expand it",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170439-senior-project-manager-3",
-   "url": "https://jobicy.com/jobs/170439-senior-project-manager-3"
-  },
-  {
-   "id": "sy-087e3796e16780d6d691",
-   "tags": [],
-   "title": "Senior FP&A Manager - Varicent",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "At Varicent, we’re not just transforming the Sales Performance Management (SPM) market—we’re redefining how organizations achieve revenue success. Our cutting-edge SaaS solutions empower revenue leaders globally to design smarter go-to-market strategies, maximize seller performance, and unlock untap",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170440-senior-fp-a-manager",
-   "url": "https://jobicy.com/jobs/170440-senior-fp-a-manager"
-  },
-  {
-   "id": "sy-e153ef067b4e5a217213",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Solutions Engineer - Automox",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Are you ready to own something big? Automox is turning IT admins into IT heroes by replacing traditional tools with our award winning cloud-native endpoint management platform. Our product works autonomously and so do our teams. We value a ‘one team’ mentality where everyone’s unique skills contribu",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170444-senior-solutions-engineer-2",
-   "url": "https://jobicy.com/jobs/170444-senior-solutions-engineer-2"
-  },
-  {
-   "id": "sy-ede8d7919789494e34c8",
-   "tags": [],
-   "title": "Manager, Internal Controls - Mineralys Therapeutics",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Broad Function The Manager, Internal Controls will play a key role in executing and continuously enhancing Mineralys’ internal control framework and Sarbanes-Oxley (SOX) 404 compliance program. Acting as the Company’s second line of defense, this role will be responsible for coordinating SOX complia",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170445-manager-internal-controls",
-   "url": "https://jobicy.com/jobs/170445-manager-internal-controls"
-  },
-  {
-   "id": "sy-aeb5c05f9f223b90ec64",
-   "tags": [],
-   "title": "Patent Attorney - Scale LLP",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Scale LLP, a fully remote-work, national law firm, is looking for a midlevel patent attorney to join a busy, growing patent prosecution practice serving current and longtime clients. Our firm is built for high-performing attorneys who want the freedom to shape and grow their practices, own their car",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170446-patent-attorney",
-   "url": "https://jobicy.com/jobs/170446-patent-attorney"
-  },
-  {
-   "id": "sy-3bcc820f64150f7ba5ef",
-   "tags": [
-    "it"
-   ],
-   "title": "Peer to Peer Software Engineer - Product - webAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Us: At webAI we firmly believe that the future of AI lies in distributed processing at the edge, bringing computation closer to the source of data generation. Our mission is to build a future where local and private is the default, servers and data centers are optional. Where valuable data and",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170461-peer-to-peer-software-engineer-product",
-   "url": "https://jobicy.com/jobs/170461-peer-to-peer-software-engineer-product"
-  },
-  {
-   "id": "sy-70cc5827e6378666897e",
-   "tags": [
-    "medical"
-   ],
-   "title": "Sr. Medical Science Liaisons (MSL) -Cardiovascular, North Plains - Mineralys Therapeutics",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "“Mineralys Therapeutics is a clinical-stage biopharmaceutical company focused on developing medicines to target hypertension and related comorbidities such as chronic kidney disease (CKD), obstructive sleep apnea (OSA) and other diseases driven by dysregulated aldosterone. Its initial product candid",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170462-sr-medical-science-liaisons-msl-cardiovascular-north-plains",
-   "url": "https://jobicy.com/jobs/170462-sr-medical-science-liaisons-msl-cardiovascular-north-plains"
-  },
-  {
-   "id": "sy-a16e707c9f3eaee029d1",
-   "tags": [],
-   "title": "Trademark Associate - Scale LLP",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Scale LLP, a fully remote, rapidly expanding national law firm, is looking for a seasoned trademark and brand protection attorney to work directly with the practice lead. This is a true growth role: you'll run trademark matters end to end for clients ranging from pre-revenue startups to $1B+ brands,",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170463-trademark-associate",
-   "url": "https://jobicy.com/jobs/170463-trademark-associate"
-  },
-  {
-   "id": "sy-7d9c80fe58ec1bb358aa",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Associate Account Executive - FireMon",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-21",
-   "deadline": "",
-   "summary": "FireMon delivers Network Security Policy Control for the Modern Enterprise. Most enterprises run firewalls from multiple vendors alongside cloud security groups and microsegmentation platforms, and no single console can say whether it all works together. We believe policy is the control plane for ne",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-associate-account-executive-firemon-1139362",
-   "url": "https://remoteok.com/remote-jobs/remote-associate-account-executive-firemon-1139362"
-  },
-  {
-   "id": "sy-f389c02830025d171ef5",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Staff Machine Learning Engineer - webAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Us: webAI is the first end-to-end private AI platform. Enterprises and Governments use webAI to bring AI to their data, powering specialized intelligence trained on their own knowledge and compounding in value with every use. Our approach is guided by a simple philosophy: AI should be speciali",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170453-staff-machine-learning-engineer-5",
-   "url": "https://jobicy.com/jobs/170453-staff-machine-learning-engineer-5"
-  },
-  {
-   "id": "sy-7c40044b5a3357a8086f",
-   "tags": [
-    "medical"
-   ],
-   "title": "Sr. Medical Science Liaisons (MSL) -Cardiovascular, Central CA - Mineralys Therapeutics",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "“Mineralys Therapeutics is a clinical-stage biopharmaceutical company focused on developing medicines to target hypertension and related comorbidities such as chronic kidney disease (CKD), obstructive sleep apnea (OSA) and other diseases driven by dysregulated aldosterone. Its initial product candid",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170454-sr-medical-science-liaisons-msl-cardiovascular-central-ca",
-   "url": "https://jobicy.com/jobs/170454-sr-medical-science-liaisons-msl-cardiovascular-central-ca"
-  },
-  {
-   "id": "sy-be6d13110d6432860a0f",
-   "tags": [],
-   "title": "Payments & Lending Counsel - Scale LLP",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Scale LLP, a fully remote-work, national law firm, is looking for a counsel with 8+ years of experience in fintech, including cards, payments, and consumer and commercial lending, to join our growing Fintech & Financial Services practice. Our firm is built for high-performing attorneys who want the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170455-payments-lending-counsel",
-   "url": "https://jobicy.com/jobs/170455-payments-lending-counsel"
-  },
-  {
-   "id": "sy-37614ad191c37d49af6c",
-   "tags": [
-    "medical"
-   ],
-   "title": "Clinical Pharmacist- Delaware License Required - Shields Health Solutions",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Clinical Pharmacist - Delaware License Required Job Purpose: Provide integrated support to patients and physicians by providing a \"hands-on\" approach to improve the quality of patient care. This is accomplished by developing personalized relationships with patients and prescribers to improve medicat",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170449-clinical-pharmacist-delaware-license-required",
-   "url": "https://jobicy.com/jobs/170449-clinical-pharmacist-delaware-license-required"
-  },
-  {
-   "id": "sy-3c59e24418b59fb34951",
-   "tags": [],
-   "title": "1 on 1 Math Competition Tutor (US Remote, Part-Time) - Think Academy US",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Job type: Part-Time (15-20hrs/week) Location: Remote Intended Start Date: As soon as possible Pay Range: $20-$25/hr Who we are: Think Academy US (www.TheThinkAcademy.com), a 100% owned subsidiary of TAL Education Group(NYSE: TAL), is recently established education technology (Ed-Tech) company to pro",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170457-1-on-1-math-competition-tutor-us-remote-part-time",
-   "url": "https://jobicy.com/jobs/170457-1-on-1-math-competition-tutor-us-remote-part-time"
-  },
-  {
-   "id": "sy-36c423e1c71fefa7c6fe",
-   "tags": [
-    "medical"
-   ],
-   "title": "Clinical Pharmacist - TN License Required - Shields Health Solutions",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Clinical Pharmacist Job Purpose: Provide integrated support to patients and physicians by providing a \"hands-on\" approach to improve the quality of patient care. This is accomplished by developing personalized relationships with patients and prescribers to improve medication adherence and promote ev",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170458-clinical-pharmacist-tn-license-required",
-   "url": "https://jobicy.com/jobs/170458-clinical-pharmacist-tn-license-required"
-  },
-  {
-   "id": "sy-72d60fa1750d5adc3f7e",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Principal Architect - Trolley",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Principal Architect Location: Remote within Ontario or Quebec, Canada Reports to: CTO About us Trolley is the payouts platform for the internet economy. Our mission is to unlock the global economic opportunity of the internet by building a truly borderless payouts ecosystem. Through our platform and",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170459-principal-architect",
-   "url": "https://jobicy.com/jobs/170459-principal-architect"
-  },
-  {
-   "id": "sy-3aa1d6a0b4d65a64c9ed",
-   "tags": [],
-   "title": "1-on-1 Middle School Math Tutor (Remote in US, Part-Time) - Think Academy US",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Job type: Part-Time (less than 20hrs/week) Location: Remote in US Intended Start Date: As soon as possible Pay Range: $20–25/hr Who we are: Think Academy US (www.TheThinkAcademy.com), a 100% owned subsidiary of TAL Education Group(NYSE: TAL), is recently established education technology (Ed-Tech) co",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170464-1-on-1-middle-school-math-tutor-remote-in-us-part-time-2",
-   "url": "https://jobicy.com/jobs/170464-1-on-1-middle-school-math-tutor-remote-in-us-part-time-2"
-  },
-  {
-   "id": "sy-eecfd7f6c70e4730ede8",
-   "tags": [],
-   "title": "Director, Operations (Specialty Pharmacy) - Shields Health Solutions",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About the Role Shields Health Solutions is seeking a Director of Operations to lead specialty pharmacy operations across our health system partnerships. Our ideal candidate is a licensed pharmacist with specialty pharmacy experience who brings strong operational leadership, business acumen, and a pa",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170465-director-operations-specialty-pharmacy",
-   "url": "https://jobicy.com/jobs/170465-director-operations-specialty-pharmacy"
-  },
-  {
-   "id": "sy-868d3282947b9c7ce17f",
-   "tags": [
-    "it"
-   ],
-   "title": "CRDT Software Engineer - Product - webAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Special Note: This role is the exact same as our Peer to Peer Software Engineer role in terms of overall work and responsibility over time. However in this role, CRDT experience is required and would be the primary focus of work when joining the team. About Us: At webAI we firmly believe that the fu",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170468-crdt-software-engineer-product",
-   "url": "https://jobicy.com/jobs/170468-crdt-software-engineer-product"
-  },
-  {
-   "id": "sy-0142c66815f03bedb261",
-   "tags": [],
-   "title": "Territory Manager - Cleveland, TN - Mineralys Therapeutics",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "“Mineralys Therapeutics is a clinical-stage biopharmaceutical company focused on developing medicines to target hypertension and related comorbidities such as chronic kidney disease (CKD), obstructive sleep apnea (OSA) and other diseases driven by dysregulated aldosterone. Its initial product candid",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170469-territory-manager-cleveland-tn",
-   "url": "https://jobicy.com/jobs/170469-territory-manager-cleveland-tn"
-  },
-  {
-   "id": "sy-7d7e2625de1111ec8856",
-   "tags": [],
-   "title": "Territory Manager - Pittsburgh, PA - Mineralys Therapeutics",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "“Mineralys Therapeutics is a clinical-stage biopharmaceutical company focused on developing medicines to target hypertension and related comorbidities such as chronic kidney disease (CKD), obstructive sleep apnea (OSA) and other diseases driven by dysregulated aldosterone. Its initial product candid",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170475-territory-manager-pittsburgh-pa",
-   "url": "https://jobicy.com/jobs/170475-territory-manager-pittsburgh-pa"
-  },
-  {
-   "id": "sy-2d632820704a0ffead44",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Edge Network Software Engineer - webAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Us: webAI is pioneering the future of artificial intelligence by establishing the first distributed AI infrastructure dedicated to personalized AI. We recognize the evolving demands of a data-driven society for scalability and flexibility, and we firmly believe that the future of AI lies in di",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170474-edge-network-software-engineer",
-   "url": "https://jobicy.com/jobs/170474-edge-network-software-engineer"
-  },
-  {
-   "id": "sy-e34926dddc91cc8d8239",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior AI Enablement Engineer - Trolley",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Senior AI Enablement Engineer Location: Remote within Ontario or Quebec, Canada Reports to: CTO About us Trolley is the payouts platform for the internet economy. Our mission is to unlock the global economic opportunity of the internet by building a truly borderless payouts ecosystem. Through our pl",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170478-senior-ai-enablement-engineer",
-   "url": "https://jobicy.com/jobs/170478-senior-ai-enablement-engineer"
-  },
-  {
-   "id": "sy-21a8d6e789e33dc91772",
-   "tags": [],
-   "title": "Territory Manager - Tulsa, OK - Mineralys Therapeutics",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "“Mineralys Therapeutics is a clinical-stage biopharmaceutical company focused on developing medicines to target hypertension and related comorbidities such as chronic kidney disease (CKD), obstructive sleep apnea (OSA) and other diseases driven by dysregulated aldosterone. Its initial product candid",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170481-territory-manager-tulsa-ok",
-   "url": "https://jobicy.com/jobs/170481-territory-manager-tulsa-ok"
-  },
-  {
-   "id": "sy-925b648bd0561f270a10",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Staff Security Engineer - Trolley",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Staff Security Engineer Location: Remote within Ontario or Quebec Canada. Reports to: Head of Information Security and Technology Operations About us Trolley is the payouts platform for the internet economy. Our mission is to unlock the global economic opportunity of the internet by building a truly",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170484-staff-security-engineer-5",
-   "url": "https://jobicy.com/jobs/170484-staff-security-engineer-5"
-  },
-  {
-   "id": "sy-9baf7f8e258806b34d46",
-   "tags": [
-    "it"
-   ],
-   "title": "Mission Integration Engineer, Mobile - webAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Us: At webAI we firmly believe that the future of AI lies in distributed processing at the edge, bringing computation closer to the source of data generation. Our mission is to build a future where local and private is the default, servers and data centers are optional. Where valuable data and",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170486-mission-integration-engineer-mobile",
-   "url": "https://jobicy.com/jobs/170486-mission-integration-engineer-mobile"
-  },
-  {
-   "id": "sy-44d795b047edf56537a5",
-   "tags": [],
-   "title": "Middle School Math Teacher - Think Academy US",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Job Type: Full-Time (30–40 hours/week, W2); Location: Remote (U.S. based) Compensation: $35-45/hour for teaching + $16–20/hour for non-teaching/admin time Join Think Academy as a full-time Math Teacher. Teach with a structured, high-quality curriculum, receive paid training, and grow into long-term ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170487-middle-school-math-teacher",
-   "url": "https://jobicy.com/jobs/170487-middle-school-math-teacher"
-  },
-  {
-   "id": "sy-a2131e5b03faff8ae38b",
-   "tags": [
-    "medical"
-   ],
-   "title": "Patient Outreach Supervisor - Certified Pharmacy Technician - Shields Health Solutions",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Patient Outreach Supervisor - Certified Pharmacy Technician - East Coast (Eastern Standard Time) Lead a High-Impact Team Connecting Patients to Better Pharmacy Care Are you a passionate people leader with experience in patient outreach, customer service, healthcare operations, or sales? Join our tea",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170488-patient-outreach-supervisor-certified-pharmacy-technician",
-   "url": "https://jobicy.com/jobs/170488-patient-outreach-supervisor-certified-pharmacy-technician"
-  },
-  {
-   "id": "sy-800ba701ac1e0473750f",
-   "tags": [
-    "construction"
-   ],
-   "title": "Customer Success Manager, Fixed-Term — Parental Leave Coverage - ActiveCampaign",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "At ActiveCampaign, our mission is to empower businesses to grow through automation and exceptional customer experiences. As a Customer Success Manager, you’ll own the success strategy for a portfolio of high-value customers across APAC, building trusted relationships with senior stakeholders and con",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170489-customer-success-manager-fixed-term-parental-leave-coverage",
-   "url": "https://jobicy.com/jobs/170489-customer-success-manager-fixed-term-parental-leave-coverage"
-  },
-  {
-   "id": "sy-33dd39b66d92ee0375d4",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Solutions Engineer | France | Remote - Grafana Labs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170490-senior-solutions-engineer-france-remote",
-   "url": "https://jobicy.com/jobs/170490-senior-solutions-engineer-france-remote"
-  },
-  {
-   "id": "sy-f92591fb09e302af9c27",
-   "tags": [
-    "construction"
-   ],
-   "title": "Site Reliability Engineer - GoDaddy",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Location Details: At GoDaddy the future of work looks different for each team. Some teams work in the office full-time; others have a hybrid arrangement (they work remotely some days and in the office some days) and some work entirely remotely.​ Remote: This is a remote position, so you’ll be workin",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170491-site-reliability-engineer-10",
-   "url": "https://jobicy.com/jobs/170491-site-reliability-engineer-10"
-  },
-  {
-   "id": "sy-5c808288e9221a32dd76",
-   "tags": [],
-   "title": "Change Partner - Monzo",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170492-change-partner-3",
-   "url": "https://jobicy.com/jobs/170492-change-partner-3"
-  },
-  {
-   "id": "sy-5da2f9d412588e567f3e",
-   "tags": [],
-   "title": "Change Partner, FTC - Monzo",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170493-change-partner-ftc",
-   "url": "https://jobicy.com/jobs/170493-change-partner-ftc"
-  },
-  {
-   "id": "sy-5f60b6908679362b5f06",
-   "tags": [],
-   "title": "Credit Analyst, Business Borrowing - Monzo",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170494-credit-analyst-business-borrowing",
-   "url": "https://jobicy.com/jobs/170494-credit-analyst-business-borrowing"
-  },
-  {
-   "id": "sy-678e443235ddad944599",
-   "tags": [],
-   "title": "Credit Data Commercial Specialist - Monzo",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170495-credit-data-commercial-specialist",
-   "url": "https://jobicy.com/jobs/170495-credit-data-commercial-specialist"
-  },
-  {
-   "id": "sy-2943a71cc19313616fd1",
-   "tags": [],
-   "title": "Employee Relations Advisor, EU - Monzo",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170496-employee-relations-advisor-eu",
-   "url": "https://jobicy.com/jobs/170496-employee-relations-advisor-eu"
-  },
-  {
-   "id": "sy-d1d0d44eec3f56865e96",
-   "tags": [],
-   "title": "Lead Financial Crime Analyst, Transaction Monitoring (12-month Fixed Term Contract) - Monzo",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170497-lead-financial-crime-analyst-transaction-monitoring-12-month-fixed-term-contract",
-   "url": "https://jobicy.com/jobs/170497-lead-financial-crime-analyst-transaction-monitoring-12-month-fixed-term-contract"
-  },
-  {
-   "id": "sy-341bf3678c28919429d6",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Partner Risk Delivery Lead - Monzo",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170498-partner-risk-delivery-lead-2",
-   "url": "https://jobicy.com/jobs/170498-partner-risk-delivery-lead-2"
-  },
-  {
-   "id": "sy-211dad2d0f089bcc1765",
-   "tags": [],
-   "title": "Product Operations Manager - Binance",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170499-product-operations-manager",
-   "url": "https://jobicy.com/jobs/170499-product-operations-manager"
   }
  ]
 }
