@@ -1,7 +1,178 @@
 {
- "generatedAt": "2026-12-27T17:33:30.687Z",
+ "generatedAt": "2026-12-27T18:43:05.460Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-c170d1209fbb0fd00878",
+   "tags": [],
+   "title": "Account Executive, Commercial - Chicago - Zscaler",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172188-account-executive-commercial-chicago",
+   "url": "https://jobicy.com/jobs/172188-account-executive-commercial-chicago"
+  },
+  {
+   "id": "sy-f48bb05bd89dd8671065",
+   "tags": [
+    "it"
+   ],
+   "title": "Autonomous Systems Security Engineer - Anthropic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working tog",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172189-autonomous-systems-security-engineer",
+   "url": "https://jobicy.com/jobs/172189-autonomous-systems-security-engineer"
+  },
+  {
+   "id": "sy-06ce42298a9229f3f545",
+   "tags": [
+    "it"
+   ],
+   "title": "AI Engineer - Makai Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "AI Engineer Who we are Makai Labs builds software that automates entire companies. We work across a diversified portfolio, which means our systems touch a wide range of domains, processes, and operational constraints. Our engineering team is small, senior, and high-output. We move fast, hold high st",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172190-ai-engineer-10",
+   "url": "https://jobicy.com/jobs/172190-ai-engineer-10"
+  },
+  {
+   "id": "sy-542c0460dfd1de812f73",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Customer Solutions Director - Cloudbeds",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172191-customer-solutions-director",
+   "url": "https://jobicy.com/jobs/172191-customer-solutions-director"
+  },
+  {
+   "id": "sy-9aea2bc6b7d3698ac93b",
+   "tags": [
+    "it"
+   ],
+   "title": "Enterprise Sales Executive, Healthcare and Life Sciences - Toptal",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Toptal Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue and team members based around the globe, Toptal is the world’s largest fully remote workforce. We take the best eleme",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172192-enterprise-sales-executive-healthcare-and-life-sciences",
+   "url": "https://jobicy.com/jobs/172192-enterprise-sales-executive-healthcare-and-life-sciences"
+  },
+  {
+   "id": "sy-c400fb678b2772edd6aa",
+   "tags": [],
+   "title": "Account Executive, Commercial - Heartland - Zscaler",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172193-account-executive-commercial-heartland",
+   "url": "https://jobicy.com/jobs/172193-account-executive-commercial-heartland"
+  },
+  {
+   "id": "sy-b5f47a5fc2d5d1b08fd0",
+   "tags": [],
+   "title": "Capacity Deployment Lead - Data Center Operations - Anthropic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working tog",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172194-capacity-deployment-lead-data-center-operations",
+   "url": "https://jobicy.com/jobs/172194-capacity-deployment-lead-data-center-operations"
+  },
+  {
+   "id": "sy-5a179dea82f44ab924ab",
+   "tags": [
+    "machinery",
+    "construction",
+    "it"
+   ],
+   "title": "Senior Azure Platform / DevOps Engineer - Makai Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Senior Azure Platform / DevOps Engineer About Makai Makai uses best-in-class AI and data to solve real-world operational and strategic challenges at scale. We help businesses with enterprise automation, human-machine teaming, product design and development, and market intelligence. Until now, people",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172195-senior-azure-platform-devops-engineer-2",
+   "url": "https://jobicy.com/jobs/172195-senior-azure-platform-devops-engineer-2"
+  },
+  {
+   "id": "sy-d01222b1bb12d9cfbf02",
+   "tags": [
+    "it"
+   ],
+   "title": "General Manager, Communication, Media, Entertainment and Technology - Toptal",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Toptal Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue and team members based around the globe, Toptal is the world’s largest fully remote workforce. We take the best eleme",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172196-general-manager-communication-media-entertainment-and-technology-2",
+   "url": "https://jobicy.com/jobs/172196-general-manager-communication-media-entertainment-and-technology-2"
+  },
+  {
+   "id": "sy-989f32cb7bd65d02f58a",
+   "tags": [],
+   "title": "Account Executive, Commercial - NYC - Zscaler",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172197-account-executive-commercial-nyc",
+   "url": "https://jobicy.com/jobs/172197-account-executive-commercial-nyc"
+  },
+  {
+   "id": "sy-02f15dad4e0c22603916",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Global Product Manager - Machine Vision (m/f/d) - Vision Markets - Your global growth in Machine Vision",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Our client is a leading player in industrial imaging and machine vision, valued by manufacturers worldwide for its precision-engineered cameras and deep application know how. For more than four decades, the company has built a strong presence across Europe, North America, and Asia. Its cameras are e",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vision-markets-your-global-growth-in-machine-vision/global-product-manager-machine-vision-berlin-493764",
+   "url": "https://www.arbeitnow.com/jobs/companies/vision-markets-your-global-growth-in-machine-vision/global-product-manager-machine-vision-berlin-493764"
+  },
   {
    "id": "sy-37871df5c8148866d5a2",
    "tags": [],
@@ -30533,171 +30704,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/rizm/field-value-engineer-munster-411655",
    "url": "https://www.arbeitnow.com/jobs/companies/rizm/field-value-engineer-munster-411655"
-  },
-  {
-   "id": "sy-d5ed9aedb979228cd6c9",
-   "tags": [],
-   "title": "AI & IT specialist (x/f/m) - NewClimate Institute",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Preferred start date: February/March 2027 Employment type: Full time – 38 hours per week Salary range: 54.000 – 64.000 EUR / year Location: Cologne Application deadline: 10 January 2027 The position NewClimate is looking for an AI & IT Specialist to advance the responsible and effective use of AI ac",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/newclimate-institute/ai-it-specialist-cologne-54458",
-   "url": "https://www.arbeitnow.com/jobs/companies/newclimate-institute/ai-it-specialist-cologne-54458"
-  },
-  {
-   "id": "sy-7fe4c77e30a09d351972",
-   "tags": [],
-   "title": "Team Lead Quality (m/w/d) - Pure Flavour GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Die Pure Flavour GmbH wurde im Mai 2015 gegründet und hat sich in den darauffolgenden Jahren auf die Entwicklung und Herstellung von Nahrungsergänzungsmitteln sowie Compounds, Grundstoffen und Sirupen für die Getränkeindustrie spezialisiert. Am Firmensitz in Oberhaching findet sowohl die Produktenwi",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pure-flavour-gmbh/team-lead-quality-oberhaching-266131",
-   "url": "https://www.arbeitnow.com/jobs/companies/pure-flavour-gmbh/team-lead-quality-oberhaching-266131"
-  },
-  {
-   "id": "sy-108d39630f2231cf0389",
-   "tags": [
-    "it"
-   ],
-   "title": "Technical Lead Software Integration & Architecture (m/f/d) - smartmicro",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Einleitung Wir sind smartmicro, der führende Spezialist für leistungsstarke Automobil- und Verkehrsradar- sowie Radar-/Kamera-Hybridsensortechnologie. Wir entwerfen, entwickeln und fertigen Hightech-Sensoren für autonomes Fahren, intelligente Verkehrsinfrastruktur und Smart Cities. Unsere Mission is",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/smartmicro/technical-lead-software-integration-architecture-braunschweig-55104",
-   "url": "https://www.arbeitnow.com/jobs/companies/smartmicro/technical-lead-software-integration-architecture-braunschweig-55104"
-  },
-  {
-   "id": "sy-afb0f9fdf59560cb9ccf",
-   "tags": [],
-   "title": "Vertriebscoach / Sales Coach für Handwerksunternehmer (m/w/d) - HWS Handwerks-Schmiede GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "HWS Handwerks-Schmiede GmbH | Solingen | Vollzeit & Teilzeit möglich Du verstehst Handwerk. Du lebst Vertrieb. Du begeisterst Menschen. Du weißt, wie ein Handwerksbetrieb funktioniert, beherrschst Vertrieb nicht nur in der Theorie und hast das Feuer, andere Menschen erfolgreich zu machen? Wir bei de",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hws-handwerks-schmiede-gmbh/vertriebscoach-sales-coach-fur-handwerksunternehmer-solingen-346544",
-   "url": "https://www.arbeitnow.com/jobs/companies/hws-handwerks-schmiede-gmbh/vertriebscoach-sales-coach-fur-handwerksunternehmer-solingen-346544"
-  },
-  {
-   "id": "sy-df3b7312d1a37111d1a9",
-   "tags": [],
-   "title": "Senior/Leading Business Consultant Insurance (m/w/d) - Headsquare",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Deine Aufgaben Du berätst Entscheidungsträger aus Vertrieb, Schaden, Operations und Sparte/Underwriting auf Augenhöhe Du gestaltest innovative Services, Prozesse und IT-Lösungen unter Einsatz neuester Technologien sowie KI und führst sie von der Idee über die Pilotierung bis in den Betrieb Deine The",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/headsquare/senior-leading-business-consultant-insurance-munich-299645",
-   "url": "https://www.arbeitnow.com/jobs/companies/headsquare/senior-leading-business-consultant-insurance-munich-299645"
-  },
-  {
-   "id": "sy-69eb693d8efdba4678f4",
-   "tags": [],
-   "title": "Content Strategist & Creator – Social Media (m/w/d) - HWS Handwerks-Schmiede GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Du weißt, dass guter Content mehr ist als ein starker Hook, ein sauberer Videoschnitt und möglichst viele Aufrufe? Du verstehst, warum Menschen bestimmten Content konsumieren, wie man komplexe Themen verständlich vermittelt und wie aus einer guten Idee ein erfolgreiches Content-Format entsteht? Dann",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hws-handwerks-schmiede-gmbh/content-strategist-creator-social-media-solingen-13850",
-   "url": "https://www.arbeitnow.com/jobs/companies/hws-handwerks-schmiede-gmbh/content-strategist-creator-social-media-solingen-13850"
-  },
-  {
-   "id": "sy-aa492daa59d724ad529d",
-   "tags": [
-    "machinery",
-    "it"
-   ],
-   "title": "Software Architekt C++ (m/w/d) Werkzeugbahnberechnung - OPEN MIND Technologies AG",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Join the #TEAMCAMFORCE! MIT LEIDENSCHAFT UND ERFAHRUNG KANN MAN ALLES ERREICHEN Was haben ein Top-Mountainbike, ein künstliches Hüftgelenk und ein Smartphone gemeinsam? Wir entwickeln die Software, um diese High-End-Produkte herzustellen! Mit hyperMILL® steuern wir CNC-Maschinen und haben höchste An",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/open-mind-technologies-ag/software-architekt-c-werkzeugbahnberechnung-wessling-122896",
-   "url": "https://www.arbeitnow.com/jobs/companies/open-mind-technologies-ag/software-architekt-c-werkzeugbahnberechnung-wessling-122896"
-  },
-  {
-   "id": "sy-194104755fa334026aea",
-   "tags": [
-    "it"
-   ],
-   "title": "Hardware/Software Quality Assurance Engineer - smartmicro",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Introduction We are smartmicro, the leading specialist in high-performance radar and radar-camera hybrid sensor technology. We design, develop and manufacture high-tech sensors for automotive, traffic, defense and airborne applications. Our mission is to make roads safer, enable autonomous driving i",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/smartmicro/hardware-software-quality-assurance-engineer-braunschweig-10657",
-   "url": "https://www.arbeitnow.com/jobs/companies/smartmicro/hardware-software-quality-assurance-engineer-braunschweig-10657"
-  },
-  {
-   "id": "sy-55d922bf5840403a16e5",
-   "tags": [],
-   "title": "Growth Marketing Manager B2B – Paid, E-Mail & Go-to-Market (m/w/d) - getspecialfasteners.com",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Bielefeld (Hybrid) Wir sind getspecialfasteners und digitalisieren den schwierigsten Prozess im Handel mit Verbindungselementen: die Anfrage für Sonder- und Zeichnungsteile. Gemeinsam mit einem etablierten Sonderschrauben-Spezialisten bauen wir die Wachstums-Engine für den industriellen Mittelstand,",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/getspecialfastenerscom/growth-marketing-manager-b2b-paid-e-mail-go-to-market-bielefeld-25373",
-   "url": "https://www.arbeitnow.com/jobs/companies/getspecialfastenerscom/growth-marketing-manager-b2b-paid-e-mail-go-to-market-bielefeld-25373"
-  },
-  {
-   "id": "sy-7dce497f8f73134984e0",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Head of Product and Menu (m/w/d) - Domino's Pizza Deutschland",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Nr. 1 in People - Nr. 1 in Pizza. Domino’s Pizza ist Weltmarktführer im Pizza Delivery Business. Domino’s Pizza Deutschland ist ein Teil des Unternehmensnetzwerks Domino’s Pizza Enterprise Limited mit Sitz in Australien, dem größten Lizenznehmer von Domino’s Pizza International. In Deutschland arbei",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dominos-pizza-deutschland/head-of-product-and-menu-hamburg-114851",
-   "url": "https://www.arbeitnow.com/jobs/companies/dominos-pizza-deutschland/head-of-product-and-menu-hamburg-114851"
-  },
-  {
-   "id": "sy-eec2edf4d416d48c33ce",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Data Reliability Engineer (TrustFlow) - All Your BI",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Maybe you call yourself a Data Reliability Engineer, a DataOps Engineer, an ETL Developer, or the \"why is this number different from yesterday?\" detective, or maybe you just call yourself Luca. Whatever you call yourself: you'll join TrustFlow, AYBI's managed data service, and make sure our customer",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/all-your-bi/data-reliability-engineer-trustflow-berlin-56027",
-   "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/data-reliability-engineer-trustflow-berlin-56027"
   }
  ]
 }
