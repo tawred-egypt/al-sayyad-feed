@@ -1,7 +1,450 @@
 {
- "generatedAt": "2026-12-27T10:36:55.248Z",
+ "generatedAt": "2026-12-27T11:40:50.998Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-a958104c816e957616d0",
+   "tags": [],
+   "title": "Director, Sales Engineering (Southern Europe) - Ping Identity",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a c",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172111-director-sales-engineering-southern-europe-2",
+   "url": "https://jobicy.com/jobs/172111-director-sales-engineering-southern-europe-2"
+  },
+  {
+   "id": "sy-1e86ffdb7051adeaf72a",
+   "tags": [],
+   "title": "Business Unit Head, Vietnam - BJAK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172112-business-unit-head-vietnam",
+   "url": "https://jobicy.com/jobs/172112-business-unit-head-vietnam"
+  },
+  {
+   "id": "sy-8c1b62527b830d63ef01",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Technical Program Manager - Armada",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Armada Armada is the Sovereign AI Infrastructure company. AI is the fastest-moving technology in human history, yet it still runs on a centralized infrastructure model built for a different era: a few massive campuses that take years to build and are rented from providers, networks and jurisdi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172113-senior-technical-program-manager-3",
+   "url": "https://jobicy.com/jobs/172113-senior-technical-program-manager-3"
+  },
+  {
+   "id": "sy-59f84d25ecb2f07e2cba",
+   "tags": [
+    "it"
+   ],
+   "title": "Incident Escalations Manager - Ping Identity",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a c",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172114-incident-escalations-manager-2",
+   "url": "https://jobicy.com/jobs/172114-incident-escalations-manager-2"
+  },
+  {
+   "id": "sy-291ba50a2c3e037de711",
+   "tags": [],
+   "title": "Head of Finance - BJAK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172115-head-of-finance-2",
+   "url": "https://jobicy.com/jobs/172115-head-of-finance-2"
+  },
+  {
+   "id": "sy-fb90f990c124d8e56e17",
+   "tags": [
+    "it"
+   ],
+   "title": "Field CTO - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172116-field-cto-3",
+   "url": "https://jobicy.com/jobs/172116-field-cto-3"
+  },
+  {
+   "id": "sy-a1e63fc557aad3aadd6a",
+   "tags": [
+    "it"
+   ],
+   "title": "Strategic Account Executive (DACH) - Datadog",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Our Strategic Account Executives target and close new business with Datadog’s largest, most strategic customers and prospects. In this role you’ll be focused on uncovering the pain points organizations face as they operate in or migrate to a cloud environment at scale as well as delivering the appro",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172117-strategic-account-executive-dach-3",
+   "url": "https://jobicy.com/jobs/172117-strategic-account-executive-dach-3"
+  },
+  {
+   "id": "sy-ce3fd6a190ab8f80912d",
+   "tags": [
+    "it"
+   ],
+   "title": "Lead Customer Advocacy Manager, APJ - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172118-lead-customer-advocacy-manager-apj-2",
+   "url": "https://jobicy.com/jobs/172118-lead-customer-advocacy-manager-apj-2"
+  },
+  {
+   "id": "sy-159d98c13e676191da30",
+   "tags": [
+    "it"
+   ],
+   "title": "Major Account Executive - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172119-major-account-executive-2",
+   "url": "https://jobicy.com/jobs/172119-major-account-executive-2"
+  },
+  {
+   "id": "sy-a522c250872b8deb632a",
+   "tags": [
+    "it"
+   ],
+   "title": "Major Account Executive, UK Public Sector - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172120-major-account-executive-uk-public-sector-2",
+   "url": "https://jobicy.com/jobs/172120-major-account-executive-uk-public-sector-2"
+  },
+  {
+   "id": "sy-14585ec5dd8d41ea3fd7",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Professional Services Engineer, Japan - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172121-senior-professional-services-engineer-japan-2",
+   "url": "https://jobicy.com/jobs/172121-senior-professional-services-engineer-japan-2"
+  },
+  {
+   "id": "sy-c930899969df5ee4e077",
+   "tags": [
+    "it"
+   ],
+   "title": "Strategic Account Executive Netherlands - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172124-strategic-account-executive-netherlands-3",
+   "url": "https://jobicy.com/jobs/172124-strategic-account-executive-netherlands-3"
+  },
+  {
+   "id": "sy-43a26017fff0c5bba7fa",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Technical Account Manager (EMEA) - ClickUp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as par",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172125-senior-technical-account-manager-emea-2",
+   "url": "https://jobicy.com/jobs/172125-senior-technical-account-manager-emea-2"
+  },
+  {
+   "id": "sy-c527c807d32e2fc2a6a3",
+   "tags": [
+    "machinery",
+    "logistics",
+    "energy",
+    "it"
+   ],
+   "title": "CMM Programmer (m/w/d) - Isembard",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Isembard Isembard is rebuilding industrial capacity through a connected network of factories. We bring skilled people, advanced machine tools and our own software, MasonOS, together to make precision components for aerospace, defence, energy and robotics. The role You will own dimensional insp",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/isembard/cmm-programmer-hamburg-174400",
+   "url": "https://www.arbeitnow.com/jobs/companies/isembard/cmm-programmer-hamburg-174400"
+  },
+  {
+   "id": "sy-b84f04184df6864ceb90",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "CMM-Programmierer (m/w/d) - Isembard",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Über Isembard Isembard baut industrielle Kapazität neu auf, mit einem vernetzten Netzwerk aus Fabriken. Wir bringen qualifizierte Fachkräfte, moderne Werkzeugmaschinen und unsere eigene Software MasonOS zusammen und fertigen Präzisionsteile für Luft- und Raumfahrt, Verteidigung, Energie und Robotik.",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/isembard/cmm-programmierer-hamburg-313222",
+   "url": "https://www.arbeitnow.com/jobs/companies/isembard/cmm-programmierer-hamburg-313222"
+  },
+  {
+   "id": "sy-406c03abcdf3c8376600",
+   "tags": [
+    "machinery",
+    "construction",
+    "energy",
+    "it"
+   ],
+   "title": "CNC Machinist (m/w/d) - Isembard",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Isembard Isembard is rebuilding industrial capacity through a connected network of factories. We bring skilled people, advanced machine tools and our own software, MasonOS, together to make precision components for aerospace, defence, energy and robotics. The role The parts you cut go into air",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/isembard/cnc-machinist-hamburg-280023",
+   "url": "https://www.arbeitnow.com/jobs/companies/isembard/cnc-machinist-hamburg-280023"
+  },
+  {
+   "id": "sy-e8b095ba82359ed330ba",
+   "tags": [
+    "machinery",
+    "logistics",
+    "energy",
+    "it"
+   ],
+   "title": "Operations Manager (m/w/d) - Isembard",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Isembard Isembard is rebuilding industrial capacity through a connected network of factories. We bring skilled people, advanced machine tools and our own software, MasonOS, together to make precision components for aerospace, defence, energy and robotics. The role You will run operations in Ha",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/isembard/operations-manager-hamburg-33153",
+   "url": "https://www.arbeitnow.com/jobs/companies/isembard/operations-manager-hamburg-33153"
+  },
+  {
+   "id": "sy-83607dcbb194aa2d109b",
+   "tags": [
+    "machinery",
+    "logistics",
+    "energy",
+    "it"
+   ],
+   "title": "Supply Chain Analyst (m/w/d) - Isembard",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Isembard Isembard is rebuilding industrial capacity through a connected network of factories. We bring skilled people, advanced machine tools and our own software, MasonOS, together to make precision components for aerospace, defence, energy and robotics. The role You will track every order th",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/isembard/supply-chain-analyst-hamburg-158879",
+   "url": "https://www.arbeitnow.com/jobs/companies/isembard/supply-chain-analyst-hamburg-158879"
+  },
+  {
+   "id": "sy-bf410522427be5b19774",
+   "tags": [
+    "machinery",
+    "energy",
+    "it"
+   ],
+   "title": "Manufacturing Engineer (m/w/d) - Isembard",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Isembard Isembard is rebuilding industrial capacity through a connected network of factories. We bring skilled people, advanced machine tools and our own software, MasonOS, together to make precision components for aerospace, defence, energy and robotics. The role You will own manufacturing pr",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/isembard/manufacturing-engineer-hamburg-121110",
+   "url": "https://www.arbeitnow.com/jobs/companies/isembard/manufacturing-engineer-hamburg-121110"
+  },
+  {
+   "id": "sy-b2c692113668417e2390",
+   "tags": [
+    "machinery",
+    "energy",
+    "it"
+   ],
+   "title": "CAM Engineer (m/w/d) - Isembard",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Isembard Isembard is rebuilding industrial capacity through a connected network of factories. We bring skilled people, advanced machine tools and our own software, MasonOS, together to make precision components for aerospace, defence, energy and robotics. The role You will own CAM programming ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/isembard/cam-engineer-hamburg-141931",
+   "url": "https://www.arbeitnow.com/jobs/companies/isembard/cam-engineer-hamburg-141931"
+  },
+  {
+   "id": "sy-18f8b828471afec57152",
+   "tags": [
+    "machinery",
+    "it"
+   ],
+   "title": "CNC-Zerspanungsmechaniker (m/w/d) - Isembard",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Über Isembard Isembard baut industrielle Kapazität neu auf, mit einem vernetzten Netzwerk aus Fabriken. Wir bringen qualifizierte Fachkräfte, moderne Werkzeugmaschinen und unsere eigene Software MasonOS zusammen und fertigen Präzisionsteile für Luft- und Raumfahrt, Verteidigung, Energie und Robotik.",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/isembard/cnc-zerspanungsmechaniker-hamburg-143242",
+   "url": "https://www.arbeitnow.com/jobs/companies/isembard/cnc-zerspanungsmechaniker-hamburg-143242"
+  },
+  {
+   "id": "sy-055f49f57b7011dd8538",
+   "tags": [
+    "it"
+   ],
+   "title": "Operations Manager (m/w/d) - Isembard",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Über Isembard Isembard baut industrielle Kapazität neu auf, mit einem vernetzten Netzwerk aus Fabriken. Wir bringen qualifizierte Fachkräfte, moderne Werkzeugmaschinen und unsere eigene Software MasonOS zusammen und fertigen Präzisionsteile für Luft- und Raumfahrt, Verteidigung, Energie und Robotik.",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/isembard/operations-manager-hamburg-494720",
+   "url": "https://www.arbeitnow.com/jobs/companies/isembard/operations-manager-hamburg-494720"
+  },
+  {
+   "id": "sy-4f9d9d7f7ec9e30e124f",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "Supply Chain Analyst (m/w/d) - Isembard",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Über Isembard Isembard baut industrielle Kapazität neu auf, mit einem vernetzten Netzwerk aus Fabriken. Wir bringen qualifizierte Fachkräfte, moderne Werkzeugmaschinen und unsere eigene Software MasonOS zusammen und fertigen Präzisionsteile für Luft- und Raumfahrt, Verteidigung, Energie und Robotik.",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/isembard/supply-chain-analyst-hamburg-34522",
+   "url": "https://www.arbeitnow.com/jobs/companies/isembard/supply-chain-analyst-hamburg-34522"
+  },
+  {
+   "id": "sy-423277f842b9985d95a0",
+   "tags": [
+    "machinery",
+    "it"
+   ],
+   "title": "Fertigungsingenieur (m/w/d) - Isembard",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Über Isembard Isembard baut industrielle Kapazität neu auf, mit einem vernetzten Netzwerk aus Fabriken. Wir bringen qualifizierte Fachkräfte, moderne Werkzeugmaschinen und unsere eigene Software MasonOS zusammen und fertigen Präzisionsteile für Luft- und Raumfahrt, Verteidigung, Energie und Robotik.",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/isembard/fertigungsingenieur-hamburg-242121",
+   "url": "https://www.arbeitnow.com/jobs/companies/isembard/fertigungsingenieur-hamburg-242121"
+  },
+  {
+   "id": "sy-b805a73fea79c0c07ebc",
+   "tags": [
+    "it"
+   ],
+   "title": "CAM-Ingenieur (m/w/d) - Isembard",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Über Isembard Isembard baut industrielle Kapazität neu auf, mit einem vernetzten Netzwerk aus Fabriken. Wir bringen qualifizierte Fachkräfte, moderne Werkzeugmaschinen und unsere eigene Software MasonOS zusammen und fertigen Präzisionsteile für Luft- und Raumfahrt, Verteidigung, Energie und Robotik.",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/isembard/cam-ingenieur-hamburg-238351",
+   "url": "https://www.arbeitnow.com/jobs/companies/isembard/cam-ingenieur-hamburg-238351"
+  },
+  {
+   "id": "sy-1aee04261e7a4e0f88ad",
+   "tags": [],
+   "title": "Senior Treasury Specialist (w/m/d) - Black Semiconductor GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Gestalte unsere Treasury-Strukturen und schaffe Transparenz über Liquidität und Cashflows für unsere nächste Wachstumsphase. Black Semiconductor wächst international und entwickelt seine Finance-Organisation für die nächste Wachstumsphase weiter. Dabei schaffen wir die Treasury-Strukturen und Prozes",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-treasury-specialist-aachen-494201",
+   "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-treasury-specialist-aachen-494201"
+  },
+  {
+   "id": "sy-f4b25290a2150787b7d6",
+   "tags": [],
+   "title": "Senior Mechanical Engineer (f/m/d) - Black Semiconductor GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About us We see the semiconductor industry as a realm of possibility. We see opportunity. We see the profound impact that our graphene solutions will have in transforming the industry. We invite you to join us in driving change with our fundamentally human-centered approach, uniting bright minds aro",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-mechanical-engineer-aachen-431934",
+   "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-mechanical-engineer-aachen-431934"
+  },
   {
    "id": "sy-1d496ada20a5861222cd",
    "tags": [
@@ -30185,428 +30628,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/copa-systeme-gmbh-co-kg/softwareentwickler-ai-wesel-185054",
    "url": "https://www.arbeitnow.com/jobs/companies/copa-systeme-gmbh-co-kg/softwareentwickler-ai-wesel-185054"
-  },
-  {
-   "id": "sy-e7b0d44a351e442114b0",
-   "tags": [],
-   "title": "Marketing Manager (m/w/d) – Teilzeit (30 Std./Woche) - Little Dot Studios Deutschland",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Wir sind Little Dot Studios Deutschland – ein mehrfach ausgezeichnetes Multi-Plattform-Produktionsunternehmen, Social-Media-Agentur und digitales Mediennetzwerk. Als einer der weltweit führenden YouTube-Spezialisten entwickeln und produzieren wir seit 2018 von München aus Formate, die Communitys auf",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/little-dot-studios-deutschland/marketing-manager-teilzeit-30-std-woche-munich-63505",
-   "url": "https://www.arbeitnow.com/jobs/companies/little-dot-studios-deutschland/marketing-manager-teilzeit-30-std-woche-munich-63505"
-  },
-  {
-   "id": "sy-a737fdc447392b622b2a",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Marketing & Customer Advisor – UK Market (m/f/d) - Augletics GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Help more people in the UK discover AUGLETICS and choose the right rowing machine for their home. You’ll talk directly with customers, turn their questions into useful content and run campaigns that help grow our UK business. We design and build connected rowing machines at our headquarters in König",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/augletics-gmbh/marketing-customer-advisor-uk-market-konigs-wusterhausen-326365",
-   "url": "https://www.arbeitnow.com/jobs/companies/augletics-gmbh/marketing-customer-advisor-uk-market-konigs-wusterhausen-326365"
-  },
-  {
-   "id": "sy-957dfffe50a122719a73",
-   "tags": [],
-   "title": "Junior Gebietsleiter (m/w/d) im Raum Berlin/Hamburg - Biotech Nutrition Germany GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Junior Gebietsleiter (m/w/d) im Raum Berlin/Hamburg STELLENBESCHREIBUNG: BioTechUSA steht für hochwertige Nahrungsergänzungsmittel und Sportnahrung. Unser Sortiment umfasst mehr als 600 Produkte – von Proteinpulvern und Pre-Workout-Produkten über Produkte für den Ausdauersport bis hin zu Diätprodukt",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/biotech-nutrition-germany-gmbh/junior-gebietsleiter-im-raum-berlin-hamburg-116580",
-   "url": "https://www.arbeitnow.com/jobs/companies/biotech-nutrition-germany-gmbh/junior-gebietsleiter-im-raum-berlin-hamburg-116580"
-  },
-  {
-   "id": "sy-782287b5dca53823df4c",
-   "tags": [],
-   "title": "Bundesvorstand (m/w/d) Demeter e. V. - Kugler & Rosenberger GmbH & Co. KG",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Demeter e. V. – Vollzeit Seit über 100 Jahren zeigt die biologisch-dynamische Bewegung, dass Landwirtschaft und Lebensmittelwirtschaft anders gedacht und gelebt werden können. Als ältester Bioverband Deutschlands führt der Demeter e. V. die Qualitätsmarke Demeter, stärkt die Wertschöpfung vom Hof bi",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kugler-rosenberger-gmbh-co-kg/bundesvorstand-demeter-e-v-darmstadt-444789",
-   "url": "https://www.arbeitnow.com/jobs/companies/kugler-rosenberger-gmbh-co-kg/bundesvorstand-demeter-e-v-darmstadt-444789"
-  },
-  {
-   "id": "sy-b734c8dd69faab85f320",
-   "tags": [],
-   "title": "Senior Manager - International SOX Compliance - Signode",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "The International SOX Compliance Sr Manager leads Sarbanes-Oxley Act (SOX) compliance activities across the EMEA region , combining regional leadership with hands-on execution and technical expertise. This role is responsible for strengthening internal controls, executing global Compliance programs ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/signode/senior-manager-international-sox-compliance-dusseldorf-24853",
-   "url": "https://www.arbeitnow.com/jobs/companies/signode/senior-manager-international-sox-compliance-dusseldorf-24853"
-  },
-  {
-   "id": "sy-dead3de31a9847cd7e7c",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Software Asset Manager / IT-Lizenzmanager (m/w/d) - cigus GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Hochtechnologie und Innovation... …aktiv mitgestalten und vorantreiben – für diese Position suchen wir eine engagierte Persönlichkeit (m/w/d), die mit Ideenreichtum, Verantwortungsbewusstsein und fachlicher Kompetenz überzeugt. Als Beratungsunternehmen unterstützen wir unseren Kunden bei der Suche n",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/senior-software-asset-manager-it-lizenzmanager-laupheim-391241",
-   "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/senior-software-asset-manager-it-lizenzmanager-laupheim-391241"
-  },
-  {
-   "id": "sy-bb9482f2625ef4d52b8b",
-   "tags": [],
-   "title": "Senior IT Training & Adoption Specialist (Microsoft Dynamics 365) - Signode",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About the Role Help our employees succeed with new systems. As Senior IT Training & Adoption Specialist, you will turn complex Microsoft Dynamics 365 Finance & Operations (D365 F&O) and Dynamics 365 CRM/CE changes into clear, practical learning that people can use on the job. You will work hand in h",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/signode/senior-it-training-adoption-specialist-microsoft-dynamics-365-dusseldorf-372029",
-   "url": "https://www.arbeitnow.com/jobs/companies/signode/senior-it-training-adoption-specialist-microsoft-dynamics-365-dusseldorf-372029"
-  },
-  {
-   "id": "sy-d27b770dc1561bf203b8",
-   "tags": [],
-   "title": "Praktikant Engineering / Verfahrenstechnik (m/w/d) - Cronimet Envirotec GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Gestalte mit uns die Recyclingtechnologien von morgen! Willkommen bei CRONIMET Envirotec & revomet – wir entwickeln und betreiben innovative Recyclingverfahren für metallhaltige Industrieabfälle und Lithium-Ionen-Batterien. An unserem Standort in Bitterfeld-Wolfen verbinden wir ingenieurtechnisches ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cronimet-envirotec-gmbh/praktikant-engineering-verfahrenstechnik-bitterfeld-wolfen-309116",
-   "url": "https://www.arbeitnow.com/jobs/companies/cronimet-envirotec-gmbh/praktikant-engineering-verfahrenstechnik-bitterfeld-wolfen-309116"
-  },
-  {
-   "id": "sy-e94a8310fa9f5aa00ec0",
-   "tags": [
-    "it"
-   ],
-   "title": "Systemadministrator Windows (m/w/d) - CipSoft GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Seit 30 Jahren betreiben wir als unabhängiges, profitables Studio Tibia und entwickeln weitere lebendige Online-Spiele. Als Windows-Admin im Technik-Team unterstützt Du die Entwicklung unserer Games : Du hältst den Spieleteams den Rücken frei, damit sie sich um neue Ideen und Bugs kümmern können sta",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cipsoft-gmbh/systemadministrator-windows-regensburg-102606",
-   "url": "https://www.arbeitnow.com/jobs/companies/cipsoft-gmbh/systemadministrator-windows-regensburg-102606"
-  },
-  {
-   "id": "sy-bfdb6b1d98bdb582f958",
-   "tags": [
-    "packaging",
-    "it"
-   ],
-   "title": "Senior Account Executive | Remote - 360Dialog Gmbh",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to do what makes sense fr",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/360dialog-gmbh/senior-account-executive-remote-germany-104752",
-   "url": "https://www.arbeitnow.com/jobs/companies/360dialog-gmbh/senior-account-executive-remote-germany-104752"
-  },
-  {
-   "id": "sy-d05242c931de46b4f0e5",
-   "tags": [
-    "machinery",
-    "logistics",
-    "it"
-   ],
-   "title": "Account Executive - Circonomit",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Hi, I'm Alex, Commercial Lead at Circonomit. We build a decision platform that lets industrial companies model their operations and optimize critical decisions, from orders to machines to people. In this role, you own new customers end to end: from the first conversation through discovery and a paid",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/circonomit/account-executive-cologne-316381",
-   "url": "https://www.arbeitnow.com/jobs/companies/circonomit/account-executive-cologne-316381"
-  },
-  {
-   "id": "sy-64bb7e82a5818e3fe240",
-   "tags": [
-    "machinery",
-    "logistics",
-    "it"
-   ],
-   "title": "Account Executive - Circonomit",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Hi, I'm Alex, Commercial Lead at Circonomit. We build a decision platform that lets industrial companies model their operations and optimize critical decisions, from orders to machines to people. In this role, you own new customers end to end: from the first conversation through discovery and a paid",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/circonomit/account-executive-hamburg-149075",
-   "url": "https://www.arbeitnow.com/jobs/companies/circonomit/account-executive-hamburg-149075"
-  },
-  {
-   "id": "sy-22fb997f488249edb9d7",
-   "tags": [],
-   "title": "FußpflegerIn (m/w/d) für selbstständige Partnerschaft - NB Consulting",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Deine Selbstständigkeit als FußpflegerIn in Wetzlar Du bist selbstständig im Bereich Fußpflege oder Kosmetik und möchtest dich beruflich weiterentwickeln? Du arbeitest gerne mit Menschen und kannst dir vorstellen, gemeinsam mit einer erfahrenen Inhaberin eine bestehende Praxis weiterzuführen und aus",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nb-consulting/fusspflegerin-fur-selbststandige-partnerschaft-wetzlar-318919",
-   "url": "https://www.arbeitnow.com/jobs/companies/nb-consulting/fusspflegerin-fur-selbststandige-partnerschaft-wetzlar-318919"
-  },
-  {
-   "id": "sy-00813bd493ed08c9126d",
-   "tags": [],
-   "title": "Visiting Founders Associate - Marketing (m/w/d) - Sunpeak Capital",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Rund 74 % aller CO₂-Emissionen in Deutschland entstehen im Zusammenhang mit der Energieproduktion, das sind über 543 Millionen Tonnen pro Jahr. Um die europäischen Klimaziele zu erreichen, müssen wir dieses Problem dringend und entschlossen angehen, und genau hier setzen wir bei Sunpeak Capital an. ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sunpeak-capital/visiting-founders-associate-marketing-berlin-405827",
-   "url": "https://www.arbeitnow.com/jobs/companies/sunpeak-capital/visiting-founders-associate-marketing-berlin-405827"
-  },
-  {
-   "id": "sy-bc2c137f0d5210cee576",
-   "tags": [
-    "machinery",
-    "energy"
-   ],
-   "title": "Business Development Manager (m/w/d) – Energy Tech Startup - RIZM",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "01 · Why this role exists Invest in Values. Produce in Freedom. Boost Europe. Somewhere in Germany right now, a plant manager is deciding how to run a factory's energy next week. Most still do it with a spreadsheet and a gut feeling. RIZMO, our AI agent, does it with data, and it already runs at BMW",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/rizm/business-development-manager-energy-tech-startup-munich-140725",
-   "url": "https://www.arbeitnow.com/jobs/companies/rizm/business-development-manager-energy-tech-startup-munich-140725"
-  },
-  {
-   "id": "sy-b11933c5420e2a2ac8fe",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Staff/Senior Software Engineer – Hydris Integrations (d/f/m) - Project Q",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Project Q Project Q is a European defence tech company with offices in Munich and Berlin. We connect existing sensors, effectors and command systems – regardless of manufacturer – so that armed forces, security agencies and critical infrastructure operators can act faster, from detection to re",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/project-q/staff-senior-software-engineer-hydris-integrations-berlin-29595",
-   "url": "https://www.arbeitnow.com/jobs/companies/project-q/staff-senior-software-engineer-hydris-integrations-berlin-29595"
-  },
-  {
-   "id": "sy-62387d95b0e5eea7dfea",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Unsolicited Application - Project Q",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Project Q Project Q is a European defence tech company with offices in Munich and Berlin. We connect existing sensors, effectors and command systems – regardless of manufacturer – so that armed forces, security agencies and critical infrastructure operators can act faster, from detection to re",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/project-q/unsolicited-application-germany-21259",
-   "url": "https://www.arbeitnow.com/jobs/companies/project-q/unsolicited-application-germany-21259"
-  },
-  {
-   "id": "sy-67c322089f53ec5329f4",
-   "tags": [
-    "energy"
-   ],
-   "title": "Mechanical Technician (m/w/d) - Starforge",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Hier klicken um zur deutschen Stellenanzeige zu gelangen. About Starforge Starforge is on a mission to make fusion energy a practical utility by factory-manufacturing modular, fleet-deployable fusion reactors. We are fusion's Henry Ford moment. Our first reactor product line, Unit One, is a 250 MWe ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/starforge/mechanical-technician-munich-81609",
-   "url": "https://www.arbeitnow.com/jobs/companies/starforge/mechanical-technician-munich-81609"
-  },
-  {
-   "id": "sy-fc916caa4cceda185e81",
-   "tags": [
-    "energy"
-   ],
-   "title": "Working Student, Prototyping (m/w/d) - Starforge",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Starforge Starforge is on a mission to make fusion energy a practical utility by factory manufacturing modular, fleet-deployable fusion reactors. We are fusion's Henry Ford moment. Our first reactor product line, Unit One, is a 250 MWe spherical tokamak, built from demountable high-temperature",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/starforge/working-student-prototyping-munich-392455",
-   "url": "https://www.arbeitnow.com/jobs/companies/starforge/working-student-prototyping-munich-392455"
-  },
-  {
-   "id": "sy-0f83d3441e3e7e33bb31",
-   "tags": [
-    "energy"
-   ],
-   "title": "In-Vessel Systems Lead (m/w/d) - Starforge",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Starforge Starforge is on a mission to make fusion energy a practical utility by factory-manufacturing modular, fleet-deployable fusion reactors. We are fusion's Henry Ford moment. Our first reactor product line, Unit One, is a 250 MWe spherical tokamak, built from demountable high-temperature",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/starforge/in-vessel-systems-lead-munich-187555",
-   "url": "https://www.arbeitnow.com/jobs/companies/starforge/in-vessel-systems-lead-munich-187555"
-  },
-  {
-   "id": "sy-b62966ed56bf0a059bf3",
-   "tags": [
-    "energy"
-   ],
-   "title": "RF Heating & Power Balance Systems Lead (m/w/d) - Starforge",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Starforge Starforge is on a mission to make fusion energy a practical utility by factory-manufacturing modular, fleet-deployable fusion reactors. We are fusion's Henry Ford moment. Our first reactor product line, Unit One, is a 250 MWe spherical tokamak, built from demountable high-temperature",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/starforge/rf-heating-power-balance-systems-lead-munich-248539",
-   "url": "https://www.arbeitnow.com/jobs/companies/starforge/rf-heating-power-balance-systems-lead-munich-248539"
-  },
-  {
-   "id": "sy-43aae07cbcda31a1da50",
-   "tags": [
-    "energy"
-   ],
-   "title": "Systems Engineering & Interfaces Lead (m/w/d) - Starforge",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Starforge Starforge is on a mission to make fusion energy a practical utility by factory-manufacturing modular, fleet-deployable fusion reactors. We are fusion's Henry Ford moment. Our first reactor product line, Unit One, is a 250 MWe spherical tokamak, built from demountable high-temperature",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/starforge/systems-engineering-interfaces-lead-munich-55627",
-   "url": "https://www.arbeitnow.com/jobs/companies/starforge/systems-engineering-interfaces-lead-munich-55627"
-  },
-  {
-   "id": "sy-702a16e11ac029a356d1",
-   "tags": [
-    "energy"
-   ],
-   "title": "Mechanical Engineer, Reactor Systems (m/w/d) - Starforge",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Starforge Starforge is on a mission to make fusion energy a practical utility by factory-manufacturing modular, fleet-deployable fusion reactors. We are fusion's Henry Ford moment. Our first reactor product line, Unit One, is a 250 MWe spherical tokamak, built from demountable high-temperature",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/starforge/mechanical-engineer-reactor-systems-munich-250360",
-   "url": "https://www.arbeitnow.com/jobs/companies/starforge/mechanical-engineer-reactor-systems-munich-250360"
-  },
-  {
-   "id": "sy-a50af14feba129c5563d",
-   "tags": [
-    "energy"
-   ],
-   "title": "Neutronics & Shielding Lead (m/w/d) - Starforge",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Starforge Starforge is on a mission to make fusion energy a practical utility by factory-manufacturing modular, fleet-deployable fusion reactors. We are fusion's Henry Ford moment. Our first reactor product line, Unit One, is a 250 MWe spherical tokamak, built from demountable high-temperature",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/starforge/neutronics-shielding-lead-munich-108696",
-   "url": "https://www.arbeitnow.com/jobs/companies/starforge/neutronics-shielding-lead-munich-108696"
-  },
-  {
-   "id": "sy-f4242342848d492e112c",
-   "tags": [
-    "energy"
-   ],
-   "title": "Cryogenics Specialist (m/w/d) - Starforge",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Starforge Starforge is on a mission to make fusion energy a practical utility by factory-manufacturing modular, fleet-deployable fusion reactors. We are fusion's Henry Ford moment. Our first reactor product line, Unit One, is a 250 MWe spherical tokamak, built from demountable high-temperature",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/starforge/cryogenics-specialist-munich-326133",
-   "url": "https://www.arbeitnow.com/jobs/companies/starforge/cryogenics-specialist-munich-326133"
-  },
-  {
-   "id": "sy-ad49e22026d4f9279ad6",
-   "tags": [
-    "energy"
-   ],
-   "title": "Fuel Systems Lead (m/w/d) - Starforge",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "About Starforge Starforge is on a mission to make fusion energy a practical utility by factory-manufacturing modular, fleet-deployable fusion reactors. We are fusion's Henry Ford moment. Our first reactor product line, Unit One, is a 250 MWe spherical tokamak, built from demountable high-temperature",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/starforge/fuel-systems-lead-munich-33397",
-   "url": "https://www.arbeitnow.com/jobs/companies/starforge/fuel-systems-lead-munich-33397"
-  },
-  {
-   "id": "sy-db986057eeabc7a06e62",
-   "tags": [],
-   "title": "Feinwerkmechaniker (m/w/d) - Starforge",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Please find the English job description here . Über Starforge Starforge will Fusionsenergie zu einem praktischen Versorgungsgut machen. Dafür fertigen wir modulare Fusionsreaktoren in der Fabrik, die sich in Flotten einsetzen lassen. Wir sind der Henry-Ford-Moment der Fusion. Unsere erste Reaktor-Pr",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/starforge/feinwerkmechaniker-munich-324556",
-   "url": "https://www.arbeitnow.com/jobs/companies/starforge/feinwerkmechaniker-munich-324556"
   }
  ]
 }
