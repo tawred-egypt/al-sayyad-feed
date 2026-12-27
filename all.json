@@ -1,7 +1,168 @@
 {
- "generatedAt": "2026-12-27T21:35:00.691Z",
+ "generatedAt": "2026-12-27T22:38:18.483Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-ff8420f967e64b08c923",
+   "tags": [
+    "chemicals",
+    "food",
+    "machinery",
+    "medical"
+   ],
+   "title": "Enterprise Account Executive - Cradle",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "This is Cradle Proteins are the molecular machines of life, used for many therapeutic, diagnostic, chemical, agricultural and food applications. Designing and optimizing proteins takes a lot of expert knowledge and manual effort, through the use of custom computational and biological tools. Machine ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172243-enterprise-account-executive-63",
+   "url": "https://jobicy.com/jobs/172243-enterprise-account-executive-63"
+  },
+  {
+   "id": "sy-45f09e73d69e9396146a",
+   "tags": [
+    "it"
+   ],
+   "title": "VP, Software Quality Engineering - Grant Street Group",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Own GSG’s software quality strategy, standards, and measurement. Translate client obligations and GSG’s risk profile into clear quality outcomes, then build the organization and operating system that make quality dependable and visible across development, testing, release, and post-release learning.",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172244-vp-software-quality-engineering",
+   "url": "https://jobicy.com/jobs/172244-vp-software-quality-engineering"
+  },
+  {
+   "id": "sy-534e9a3906fe0d854052",
+   "tags": [
+    "medical"
+   ],
+   "title": "Director, Clinical Science, Psychiatry - Cogstate",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "At Cogstate, we’re advancing the science of brain health - making it faster, easier, and more accurate to assess cognition across clinical trials, healthcare settings, and everyday life. Our digital cognitive assessments are trusted by researchers, clinicians, and pharmaceutical partners around the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172246-director-clinical-science-psychiatry",
+   "url": "https://jobicy.com/jobs/172246-director-clinical-science-psychiatry"
+  },
+  {
+   "id": "sy-6ce3c4223900ad69ac8e",
+   "tags": [
+    "medical"
+   ],
+   "title": "Commercial Account Manager | East - Plasmidsaurus",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Plasmidsaurus Plasmidsaurus is on a mission to accelerate new cures and promote a healthier planet by unlocking a new level of productivity for scientists. Our sequencing services are used daily by thousands of innovators, including Nobel laureates, Fortune 100 pharma, and over 70,000 scientis",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172247-commercial-account-manager-east",
+   "url": "https://jobicy.com/jobs/172247-commercial-account-manager-east"
+  },
+  {
+   "id": "sy-2965853cbc2a02eb8fee",
+   "tags": [],
+   "title": "Event Manager - Contract - WalkMe",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Industry leader? Well, how about an industry creator?! WalkMe, an SAP company, pioneered the world's leading Digital Adoption Platform, helping organizations navigate change across any application or system. Today it is the platform that drives AI adoption across the enterprise. Enterprise work stay",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172248-event-manager-contract",
+   "url": "https://jobicy.com/jobs/172248-event-manager-contract"
+  },
+  {
+   "id": "sy-91deab70a176ec122e06",
+   "tags": [
+    "construction"
+   ],
+   "title": "Personal Injury Case Manager - Utah - Finch",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Finch We’re building the applied AI platform for consumer law. Legal is the largest services market in the global economy, and consumer law drives tangible, customer outcomes. Our purpose-built platform combines AI agents and legal operators to reduce manual work, enabling firms to serve far m",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172249-personal-injury-case-manager-utah",
+   "url": "https://jobicy.com/jobs/172249-personal-injury-case-manager-utah"
+  },
+  {
+   "id": "sy-201b6266c719432128da",
+   "tags": [
+    "medical"
+   ],
+   "title": "Manager, Rater Services - Cogstate",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "At Cogstate, we’re advancing the science of brain health - making it faster, easier, and more accurate to assess cognition across clinical trials, healthcare settings, and everyday life. Our digital cognitive assessments are trusted by researchers, clinicians, and pharmaceutical partners around the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172250-manager-rater-services",
+   "url": "https://jobicy.com/jobs/172250-manager-rater-services"
+  },
+  {
+   "id": "sy-5ec58d4e17343fcef14f",
+   "tags": [
+    "medical"
+   ],
+   "title": "Commercial Account Manager | West - Plasmidsaurus",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Plasmidsaurus Plasmidsaurus is on a mission to accelerate new cures and promote a healthier planet by unlocking a new level of productivity for scientists. Our sequencing services are used daily by thousands of innovators, including Nobel laureates, Fortune 100 pharma, and over 70,000 scientis",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172251-commercial-account-manager-west",
+   "url": "https://jobicy.com/jobs/172251-commercial-account-manager-west"
+  },
+  {
+   "id": "sy-92449ccb2cb568cc0088",
+   "tags": [
+    "construction"
+   ],
+   "title": "Personal Injury Case Manager - Portuguese Speaking - Finch",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Finch We’re building the applied AI platform for consumer law. Legal is the largest services market in the global economy, and consumer law drives tangible, customer outcomes. Our purpose-built platform combines AI agents and legal operators to reduce manual work, enabling firms to serve far m",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172252-personal-injury-case-manager-portuguese-speaking",
+   "url": "https://jobicy.com/jobs/172252-personal-injury-case-manager-portuguese-speaking"
+  },
+  {
+   "id": "sy-3f43115aca948b33d86e",
+   "tags": [
+    "medical"
+   ],
+   "title": "Senior Project Manager, Clinical Trials - Cogstate",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "At Cogstate, we’re advancing the science of brain health - making it faster, easier, and more accurate to assess cognition across clinical trials, healthcare settings, and everyday life. Our digital cognitive assessments are trusted by researchers, clinicians, and pharmaceutical partners around the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172253-senior-project-manager-clinical-trials-2",
+   "url": "https://jobicy.com/jobs/172253-senior-project-manager-clinical-trials-2"
+  },
   {
    "id": "sy-e7814825fb56ed528460",
    "tags": [],
@@ -30560,154 +30721,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gfic/mitarbeiter-qualitatssicherung-naturliche-rohstoffe-fur-food-feed-nutrition-munich-159278",
    "url": "https://www.arbeitnow.com/jobs/companies/gfic/mitarbeiter-qualitatssicherung-naturliche-rohstoffe-fur-food-feed-nutrition-munich-159278"
-  },
-  {
-   "id": "sy-51a07816fdefe98c9bc5",
-   "tags": [],
-   "title": "Werkstudent:in Guest Service (m/f/d) - limehome",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Greif mit uns nach den Sternen! Als Werkstudent (m/w/d) Guest Service übernimmst du eine zentrale Rolle in unserem operativen Tagesgeschäft im Hotel Miano by Limehome. Dein Schwerpunkt liegt im morgendlichen Frühstücksservice, Barbetrieb und gleichzeitig bist du im Frontbereich eine zentrale Anlaufs",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/limehome/werkstudentin-guest-service-munich-118353",
-   "url": "https://www.arbeitnow.com/jobs/companies/limehome/werkstudentin-guest-service-munich-118353"
-  },
-  {
-   "id": "sy-74483454ef600f03223c",
-   "tags": [],
-   "title": "Enterprise Deployment Strategist - Telli",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "about us telli is an applied AI company that helps businesses build, deploy, and improve customer-facing agents. Every 10 minutes, 18 million conversations happen between businesses and consumers around the world. For decades, the consumer side of those conversations sucked: long queues, robotic men",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/telli/enterprise-deployment-strategist-berlin-74925",
-   "url": "https://www.arbeitnow.com/jobs/companies/telli/enterprise-deployment-strategist-berlin-74925"
-  },
-  {
-   "id": "sy-00d87f07238991c1e053",
-   "tags": [],
-   "title": "Finance Engineer - Lyceum",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Your mission You’ll build Lyceum’s finance engine: the systems, integrations and automations that move our money and keep our books right. Working directly with our Head of Finance, you’ll turn invoicing, payables, payments, reconciliations and the monthly close into code-driven workflows, with a cl",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lyceum/finance-engineer-berlin-303573",
-   "url": "https://www.arbeitnow.com/jobs/companies/lyceum/finance-engineer-berlin-303573"
-  },
-  {
-   "id": "sy-0724a187154cfab20295",
-   "tags": [],
-   "title": "Senior Talent Partner - Lyceum",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Your mission At Lyceum, talent is everything. We have built a team of exceptional people, and we are extremely selective because we can be: we have a big vision and strong traction, and the people we hire now will shape the company for years. As our Senior Talent Partner, you find and win people wit",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lyceum/senior-talent-partner-berlin-272266",
-   "url": "https://www.arbeitnow.com/jobs/companies/lyceum/senior-talent-partner-berlin-272266"
-  },
-  {
-   "id": "sy-9c15a0878c32d0f6c475",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Embedded Software Engineer – Device Platform (all genders) - Tonies",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "tonies is the world’s leading interactive audio platform for children, with over 12 million Tonieboxes and 173 million Tonies sold globally. Our intuitive, screen-free system empowers children to learn and play independently in a safe and engaging way. With a presence in over 100 countries and a div",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/tonies/remote-senior-embedded-software-engineer-device-platform-all-genders-376036",
-   "url": "https://www.arbeitnow.com/jobs/companies/tonies/remote-senior-embedded-software-engineer-device-platform-all-genders-376036"
-  },
-  {
-   "id": "sy-a9a7aacd4c8e42c8750d",
-   "tags": [],
-   "title": "Legal AI Engineer (all genders) - Kertos",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Compliance is what stands between a European company and its next enterprise deal. Kertos clears it. Information security, data protection, and AI management run in one system covering ISO 27001, GDPR, NIS2, the EU AI Act, and more, with certified experts on the project from start to finish. KAIA, o",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/kertos/legal-ai-engineer-all-genders-munich-239677",
-   "url": "https://www.arbeitnow.com/jobs/companies/kertos/legal-ai-engineer-all-genders-munich-239677"
-  },
-  {
-   "id": "sy-6c9dad6d3108e488e563",
-   "tags": [],
-   "title": "Senior People Business Partner - Moss",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "At Moss, we give finance professionals the power to automate their day-to-day and make forward-thinking decisions. Our culture is what makes that possible: we play to win, we obsess over quality, and we win as One Moss, and it works. Moss closed a €35 million Series C in August 2026, crossing a €1 b",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/moss/senior-people-business-partner-berlin-483262",
-   "url": "https://www.arbeitnow.com/jobs/companies/moss/senior-people-business-partner-berlin-483262"
-  },
-  {
-   "id": "sy-0a9940c2ab3e9ed453d4",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Founding Designer (German-speaking) - Bowatt",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Munich · Full-time · Four days a week in the office · €60,000 to €80,000 plus virtual equity You love aesthetics. You think in user flows. You're the one who says: if we do it this way, we save two clicks. You'll shape how our product looks and feels, together with our founder and CEO, Steven Moore,",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bowatt/founding-designer-german-speaking-munich-84316",
-   "url": "https://www.arbeitnow.com/jobs/companies/bowatt/founding-designer-german-speaking-munich-84316"
-  },
-  {
-   "id": "sy-f36a4e8c8ffb816fd3f5",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Lagermitarbeiter / Picker / Kommissionierer (m/w/d) - Rohlik",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Knuspr, Teil der Rohlik-Gruppe, ist Deutschlands führende Online-Lebensmittel Plattform, die intelligente Technologie, effiziente Logistik und eine Leidenschaft für frische, hochwertige Lebensmittel kombiniert, um den täglichen Einkauf einfacher und nachhaltiger zu gestalten. Als Teammitglied bei Kn",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/rohlik/lagermitarbeiter-picker-kommissionierer-garching-bei-munchen-472045",
-   "url": "https://www.arbeitnow.com/jobs/companies/rohlik/lagermitarbeiter-picker-kommissionierer-garching-bei-munchen-472045"
-  },
-  {
-   "id": "sy-430e20210cb4d0425429",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Lagerhelfer / Mitarbeiter Logistik (m/w/d) - Rohlik",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Lagerhelfer / Mitarbeiter Logistik & Inventur (m/w/d) Garching bei München (Gewerbegebiet) | Logistik / Operations | Vollzeit (keine Werkstudenten / Studenten) Knuspr ist Teil der Rohlik Gruppe – und wir verändern die Art und Weise, wie Menschen Lebensmittel einkaufen. Unser Herz schlägt für frische",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/rohlik/lagerhelfer-mitarbeiter-logistik-garching-bei-munchen-484887",
-   "url": "https://www.arbeitnow.com/jobs/companies/rohlik/lagerhelfer-mitarbeiter-logistik-garching-bei-munchen-484887"
   }
  ]
 }
