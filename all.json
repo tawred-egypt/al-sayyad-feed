@@ -1,7 +1,155 @@
 {
- "generatedAt": "2026-12-27T02:50:06.307Z",
+ "generatedAt": "2026-12-27T03:50:35.619Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-e5230d32b1a0f3065d82",
+   "tags": [
+    "it"
+   ],
+   "title": "Full Stack Web Engineer (Python & React) - Oowlish Technology",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contrib",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172018-full-stack-web-engineer-python-react-3",
+   "url": "https://jobicy.com/jobs/172018-full-stack-web-engineer-python-react-3"
+  },
+  {
+   "id": "sy-0b097501378b55a52310",
+   "tags": [],
+   "title": "Data Sales Director, South Korea - ICEYE",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Role highlights: Data Sales Director Location: Seoul, South Korea Department: International Data Sales Reports to: Head of International Data Sales Employment type: Permanent Workplace model: Seoul, South Korea, with national and international travel Employment is subject to applicable security scre",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172019-data-sales-director-south-korea-2",
+   "url": "https://jobicy.com/jobs/172019-data-sales-director-south-korea-2"
+  },
+  {
+   "id": "sy-f707cae91c788b3cb450",
+   "tags": [],
+   "title": "Account Director, Southern Europe - Public Sector - TRM Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172020-account-director-southern-europe-public-sector-2",
+   "url": "https://jobicy.com/jobs/172020-account-director-southern-europe-public-sector-2"
+  },
+  {
+   "id": "sy-28b899d78b0dd85b58ed",
+   "tags": [],
+   "title": "Assistant VIP Relationship Manager - OKX",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172021-assistant-vip-relationship-manager-2",
+   "url": "https://jobicy.com/jobs/172021-assistant-vip-relationship-manager-2"
+  },
+  {
+   "id": "sy-f5aa8c845b39414dfb61",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Freelance - Data Annotation Specialist All Languages (100% Remote within Europe) - Docplanner",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "How You'll Contribute As a Freelance Spanish Data Annotation Specialist at Docplanner, your main focus will be preparing and curating linguistically and medically oriented datasets in Spanish to power our machine learning and natural language processing (NLP) initiatives. You will work independently",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172022-freelance-data-annotation-specialist-all-languages-100-remote-within-europe",
+   "url": "https://jobicy.com/jobs/172022-freelance-data-annotation-specialist-all-languages-100-remote-within-europe"
+  },
+  {
+   "id": "sy-5ffae5e072de93116121",
+   "tags": [],
+   "title": "Design Engineer - EU - Ashby",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Hi I’m Abhik, Ashby's Co-Founder and CTO. This role is close to my heart because, as someone who can both design and code, it’s where I’ve always done my best work, but also where I was seen as a rebel and an outsider. I want folks like me to feel at home at Ashby,&hellip;",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172023-design-engineer-eu-2",
+   "url": "https://jobicy.com/jobs/172023-design-engineer-eu-2"
+  },
+  {
+   "id": "sy-a16113246545c86bd0aa",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Forward Deployed Engineer — Data Engineering & AI - Oowlish Technology",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contrib",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172024-senior-forward-deployed-engineer-data-engineering-ai-2",
+   "url": "https://jobicy.com/jobs/172024-senior-forward-deployed-engineer-data-engineering-ai-2"
+  },
+  {
+   "id": "sy-d644fbeef211fd50f2cf",
+   "tags": [],
+   "title": "Senior Data Analyst (Customer Success Operations) - Docplanner",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Company Description At Docplanner Group, we’re on a mission to help people live longer, healthier lives. As the world’s largest healthcare platform, each month, we connect 24 million patients with 280k doctors across 13 countries (through brands like ZnanyLekarz, Doctoralia, MioDottore, DoktorTakvim",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172025-senior-data-analyst-customer-success-operations-2",
+   "url": "https://jobicy.com/jobs/172025-senior-data-analyst-customer-success-operations-2"
+  },
+  {
+   "id": "sy-9661beee209121504170",
+   "tags": [],
+   "title": "Design Engineer - UK - Ashby",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Hi I’m Abhik, Ashby's Co-Founder and CTO. This role is close to my heart because, as someone who can both design and code, it’s where I’ve always done my best work, but also where I was seen as a rebel and an outsider. I want folks like me to feel at home at Ashby,&hellip;",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172026-design-engineer-uk-2",
+   "url": "https://jobicy.com/jobs/172026-design-engineer-uk-2"
+  },
+  {
+   "id": "sy-ef40c2fa3d6fe7dca15f",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Forward Deployed Engineer — Full Stack & AI - Oowlish Technology",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contrib",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172027-senior-forward-deployed-engineer-full-stack-ai-2",
+   "url": "https://jobicy.com/jobs/172027-senior-forward-deployed-engineer-full-stack-ai-2"
+  },
   {
    "id": "sy-aa6ae1d69148bb0294d7",
    "tags": [],
@@ -30440,156 +30588,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/n12h-digital-gmbh/customer-success-manager-enova-editor-berlin-206568",
    "url": "https://www.arbeitnow.com/jobs/companies/n12h-digital-gmbh/customer-success-manager-enova-editor-berlin-206568"
-  },
-  {
-   "id": "sy-991b736641040c8795b8",
-   "tags": [
-    "it"
-   ],
-   "title": "Chief of Staff (f/m/d) - IP Pilot",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Job Description Chief of Staff (f/m/d): the deputy and right hand of our leadership IP Pilot builds the AI platform that turns global patent and trademark data into a competitive edge for IP law firms and IP professionals in around 35 countries. We are an independent, bootstrapped B2B software compa",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ip-pilot/chief-of-staff-munich-20092",
-   "url": "https://www.arbeitnow.com/jobs/companies/ip-pilot/chief-of-staff-munich-20092"
-  },
-  {
-   "id": "sy-966e1464417047f10275",
-   "tags": [],
-   "title": "Lead Data & AI (m/w/d) - Whow Games GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Come for the job. Stay for the WHOW. Wir sind Whow Games – und DU kannst es werden! Wir, das sind mehr als 50 Menschen aus den verschiedensten Nationen: leidenschaftliche Gamer, erfahrene Spieleentwickler und Marketing-Profis, die gemeinsam unterhaltsame Spiele planen, entwickeln, veröffentlichen un",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/whow-games-gmbh/lead-data-ai-hamburg-221288",
-   "url": "https://www.arbeitnow.com/jobs/companies/whow-games-gmbh/lead-data-ai-hamburg-221288"
-  },
-  {
-   "id": "sy-e27967b368b021ec0a1e",
-   "tags": [],
-   "title": "Werkstudent (m/w/d) Recruiting & Customer Support - ProviPanda GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Über uns ProviPanda ist die größte Vertriebs-Jobplattform im DACH-Raum. Über 50.000 verifizierte Vertriebler und mehr als 1.000 Kunden vertrauen auf uns. Wir sind ein Team von rund 17 Leuten aus Hamburg: schnell, direkt und mit dem Anspruch, dass unsere Kunden wirklich Ergebnisse sehen. Darum geht's",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/werkstudent-recruiting-customer-support-berlin-23582",
-   "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/werkstudent-recruiting-customer-support-berlin-23582"
-  },
-  {
-   "id": "sy-c077d7de4361b30d5817",
-   "tags": [
-    "it"
-   ],
-   "title": "Sr. Customer Success Advisor - Illumio",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Onwards Together! Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience. Powered by the Illumio AI Security Graph, our breach containment platform identifies and contains threats across hybrid multi-cloud envir",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/illumio/remote-sr-customer-success-advisor-378183",
-   "url": "https://www.arbeitnow.com/jobs/companies/illumio/remote-sr-customer-success-advisor-378183"
-  },
-  {
-   "id": "sy-8d2d409f672a9fc05375",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Head of Product Quality & Compliance, Machinery (f/m/d) - Orbem",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "We see the potential inside everything and everyone. Starting with you. Orbem uses AI to industrialize MRI, delivering non-invasive insight into everything from fruits to eggs to the human body. We are transforming what is becoming the world's largest biological dataset into actionable intelligence ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/orbem/head-of-product-quality-compliance-machinery-munich-200974",
-   "url": "https://www.arbeitnow.com/jobs/companies/orbem/head-of-product-quality-compliance-machinery-munich-200974"
-  },
-  {
-   "id": "sy-9c82c795f9f001f0fe00",
-   "tags": [],
-   "title": "VP Finance (F/M/*) - Amber",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Aus Europa, für Europa – Wir bauen Europas Business-KI. Wir sind amber, ein wachsendes und innovatives KI-Startup. Mit über 1.000 Kunden und rund 60 Mitarbeitenden in Aachen, Köln und Tirana stehen wir vor der nächsten Skalierungsphase. KMUs profitieren davon, wenn internes Wissen sofort nutzbar wir",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/amber/vp-finance-f-m-koln-210319",
-   "url": "https://www.arbeitnow.com/jobs/companies/amber/vp-finance-f-m-koln-210319"
-  },
-  {
-   "id": "sy-82a9b63228668ed72cc2",
-   "tags": [],
-   "title": "Project Management (PMO) Intern / Working Student (All Genders) - Skdse",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/skdse/project-management-pmo-intern-working-student-all-genders-munich-bavaria-266682",
-   "url": "https://www.arbeitnow.com/jobs/companies/skdse/project-management-pmo-intern-working-student-all-genders-munich-bavaria-266682"
-  },
-  {
-   "id": "sy-67c0d50022a0451f2b3f",
-   "tags": [
-    "it"
-   ],
-   "title": "Databricks Resident Solutions Architect (m/f/*) - Ultratendency",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "<h3><strong>About Ultra Tendency</strong></h3> <p>Ultra Tendency is a leading data and AI consultancy helping organizations accelerate digital transformation through modern data platforms, advanced analytics, and AI-driven solutions. As a trusted partner to enterprise customers across Europe, we spe",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ultratendency/databricks-resident-solutions-architect-m-f-magdeburg-saxony-anhalt-387648",
-   "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/databricks-resident-solutions-architect-m-f-magdeburg-saxony-anhalt-387648"
-  },
-  {
-   "id": "sy-e2431c6e53e7cffe3096",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Databricks Consulting Engineer (m/f/*) - Ultratendency",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "<h3><strong>About Ultra Tendency</strong></h3> <p>Ultra Tendency is a leading data and AI consultancy helping organizations accelerate digital transformation through modern data platforms, advanced analytics, and AI-driven solutions. As a trusted partner to enterprise customers across Europe, we spe",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ultratendency/senior-databricks-consulting-engineer-m-f-magdeburg-saxony-anhalt-145664",
-   "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/senior-databricks-consulting-engineer-m-f-magdeburg-saxony-anhalt-145664"
-  },
-  {
-   "id": "sy-8b126997a8de5073e875",
-   "tags": [],
-   "title": "Principal Consultant - Endur Technical - Germany1",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "<p>&nbsp;</p> <p><strong>Principal Consultant - Endur Technical</strong></p> <p>(Endur Solution Architect / Developer)</p> <p>&nbsp;</p> <p><strong>Location: UK or Germany (remote with occasional client site travel)</strong></p> <p><strong>(Permanent/Contract)</strong></p> <p><strong>&nbsp;</strong>",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/germany1/principal-consultant-endur-technical-201372",
-   "url": "https://www.arbeitnow.com/jobs/companies/germany1/principal-consultant-endur-technical-201372"
   }
  ]
 }
