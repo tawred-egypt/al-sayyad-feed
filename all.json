@@ -1,7 +1,604 @@
 {
- "generatedAt": "2026-12-27T23:34:38.663Z",
+ "generatedAt": "2026-12-28T01:04:17.864Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-b2a0e02c6d5701a1365a",
+   "tags": [],
+   "title": "Marché d'entretien des itinéraires de randonnée, circuits VTT labellisés, chemins d'accès à des sites de pratique des activités de pleine nature et aires d'accueil d'intérêt communautaire Accord",
+   "entity": "Communauté de Communes de la Haute Ariège",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-17",
+   "deadline": "2027-01-11",
+   "summary": "Communauté de Communes de la Haute Ariège - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111056",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111056"
+  },
+  {
+   "id": "sy-1f6ea43cc19f174afc5b",
+   "tags": [],
+   "title": "Accord-cadre relatif à la fourniture de matériaux et matériels pour la signalisation routière et prestation de marquage au sol",
+   "entity": "Ville de Livry-Gargan",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-17",
+   "deadline": "2027-01-08",
+   "summary": "Ville de Livry-Gargan - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110980",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110980"
+  },
+  {
+   "id": "sy-4111ae86ebecae4c5126",
+   "tags": [],
+   "title": "Révision du Plan Local d'Urbanisme de Mauges-sur-Loire",
+   "entity": "Commune Mauges sur Loire",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-17",
+   "deadline": "2027-01-18",
+   "summary": "Commune Mauges sur Loire - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110899",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110899"
+  },
+  {
+   "id": "sy-c48393e9369d2facdf59",
+   "tags": [],
+   "title": "Réhabilitation des réservoirs d'eau potable 2nde tranche SEABB : Baleix - Pontacq sur Tour- Pontacq les Enclaves et Espoey bas service",
+   "entity": "SEABB",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-17",
+   "deadline": "2027-01-08",
+   "summary": "SEABB - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111831",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111831"
+  },
+  {
+   "id": "sy-43c17aff97bf724d5ed8",
+   "tags": [],
+   "title": "Accompagnement à l’élaboration d’un plan stratégique à 3-5 ans",
+   "entity": "ASREC",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-17",
+   "deadline": "2027-02-15",
+   "summary": "ASREC - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111497",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111497"
+  },
+  {
+   "id": "sy-315912d06e68fefac1e1",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Accord-cadre de maîtrise de la végétation sur le Réseau Ferré Portuaire",
+   "entity": "Port autonome de Strasbourg",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-17",
+   "deadline": "2027-01-20",
+   "summary": "Port autonome de Strasbourg - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111072",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111072"
+  },
+  {
+   "id": "sy-590d1f2f2d2998ff9a8f",
+   "tags": [],
+   "title": "A63-059 - Travaux de réparation et de remplacement de dispositifs de retenue métalliques sur la section courante, les bretelles des diffuseurs et les dépendances de l'autoroute A63 entre Salles(33...",
+   "entity": "Atlandes",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-17",
+   "deadline": "2027-01-12",
+   "summary": "Atlandes - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110941",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110941"
+  },
+  {
+   "id": "sy-812ca2899c1c915e630a",
+   "tags": [],
+   "title": "Mise en pseudo-séparatif du réseau unitaire d'une partie du centre-bourg de Criquetotl'Esneval",
+   "entity": "Le Havre Seine Metropole",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-17",
+   "deadline": "2027-01-15",
+   "summary": "Le Havre Seine Metropole - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111581",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111581"
+  },
+  {
+   "id": "sy-5b1c34760790f6ac109f",
+   "tags": [
+    "agriculture"
+   ],
+   "title": "Prestations de restauration collective",
+   "entity": "Chambre d'agriculture Alsace",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-17",
+   "deadline": "2026-12-30",
+   "summary": "Chambre d'agriculture Alsace - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111693",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111693"
+  },
+  {
+   "id": "sy-9d3399cf510ec7a83fdf",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Accueil et maintenance de l'espace de glisse parisien (Paris 18e arrondissement)",
+   "entity": "VILLE de PARIS - DFA - SDA",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-17",
+   "deadline": "2027-01-12",
+   "summary": "VILLE de PARIS - DFA - SDA - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110922",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110922"
+  },
+  {
+   "id": "sy-6fd341f4c221042687d1",
+   "tags": [],
+   "title": "Fiabilisation de la cartographie des ouvrages enterrés existants - Groupement de commandes",
+   "entity": "Territoire d'énergie Mayenne",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-17",
+   "deadline": "2026-12-28",
+   "summary": "Territoire d'énergie Mayenne - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111014",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111014"
+  },
+  {
+   "id": "sy-cbfe21aec2347a377135",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Mission facultative d'entretien des installations ANC : pompage et transport des matières de vidange (2027-2031)",
+   "entity": "Syndicat Mixte d'Eau et d'Assainissement Gave et Baïse",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-16",
+   "deadline": "2027-01-15",
+   "summary": "Syndicat Mixte d'Eau et d'Assainissement Gave et Baïse - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110975",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110975"
+  },
+  {
+   "id": "sy-ad1b2851731be3a35a16",
+   "tags": [
+    "construction"
+   ],
+   "title": "REHABILITATION DU STADE NAUTIQUE JEAN BOUIN A SAVIGNY LE TEMPLE (77176) - Lot 4 : EQUIPEMENTS DE VESTIAIRES (RELANCE SUITE INFRUCTUOSITE)",
+   "entity": "CA GRAND PARIS SUD SEINE ESSONNE SENART",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-16",
+   "deadline": "2027-01-11",
+   "summary": "CA GRAND PARIS SUD SEINE ESSONNE SENART - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111328",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111328"
+  },
+  {
+   "id": "sy-b6adb78f6b6ea07739b6",
+   "tags": [],
+   "title": "Remplacement complet des équipements de production de froid et remplacement partiel de la distribution des salles blanches des bâtiments 105 et 121 de l’IAS du CNRS.",
+   "entity": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-16",
+   "deadline": "2027-01-04",
+   "summary": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111299",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111299"
+  },
+  {
+   "id": "sy-c041554f27f527bcdc70",
+   "tags": [
+    "construction"
+   ],
+   "title": "Construction d'un Centre d'Exploitation sur la Commune de Saint-Sylvestre-Cappel - Lot 12 - Mobilier",
+   "entity": "NOREADE SIDEN-SIAN",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-16",
+   "deadline": "2027-01-15",
+   "summary": "NOREADE SIDEN-SIAN - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111333",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111333"
+  },
+  {
+   "id": "sy-7654534757cce3a87003",
+   "tags": [
+    "construction"
+   ],
+   "title": "Content Orchestrator - Mission Inbox",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "The Opportunity Mission Inbox gives companies their own dedicated email infrastructure, so their emails land in the inbox instead of spam. We check 50M+ emails every month, and our leadership team has plenty to say about it. We need someone to turn that knowledge into content people follow, share, a",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
+   "url": "https://remoteok.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538"
+  },
+  {
+   "id": "sy-a15e1e7381e9f203bc3d",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Events Manager - Unite Us",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Job Title: Events Manager Department: Marketing About the Role: The Events Manager is responsible for the planning and execution of national Unite Us-hosted events and webinars, conferences/tradeshows, and other brand-related events. You will work closely with the go-to-market teams to support in th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172273-events-manager-3",
+   "url": "https://jobicy.com/jobs/172273-events-manager-3"
+  },
+  {
+   "id": "sy-f198a7b0eaeb165083ea",
+   "tags": [],
+   "title": "Executive Assistant - Demandbase, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Introduction to Demandbase: Demandbase is the only pipeline AI platform that empowers GTM teams to automate growth at scale. With a unified view of data, insights, actions, and outcomes, B2B enterprises can seamlessly align and execute their account-based GTM strategies with confidence. Thousands of",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172274-executive-assistant-7",
+   "url": "https://jobicy.com/jobs/172274-executive-assistant-7"
+  },
+  {
+   "id": "sy-bd25c44c9176dfbf5b2c",
+   "tags": [],
+   "title": "Marketing Coordinator, West Virginia - ACCEL Schools",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "The Marketing Coordinator is a dynamic and results-driven professional responsible for driving enrollment growth at assigned schools in West Virginia. This role involves a collaborative and hands-on approach to executing school marketing plans, managing campaigns, and fostering community engagement ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172275-marketing-coordinator-west-virginia",
+   "url": "https://jobicy.com/jobs/172275-marketing-coordinator-west-virginia"
+  },
+  {
+   "id": "sy-799c95b20be019f7f0d3",
+   "tags": [],
+   "title": "Client Account Manager - BlackCloak",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "BlackCloak’s mission is to protect corporate executives and high-profile individuals in their personal lives, mitigating risks to their families, companies, reputation, and finances. We defend our clients’ digital lives from hackers, privacy leaks, and identity theft. If you are passionate about hel",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172276-client-account-manager-2",
+   "url": "https://jobicy.com/jobs/172276-client-account-manager-2"
+  },
+  {
+   "id": "sy-a5615ff19e99780de475",
+   "tags": [
+    "construction"
+   ],
+   "title": "Staff Platform Engineer - Playlab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Playlab Playlab is a tech non-profit dedicated to helping educators and students become critical consumers and creators of AI. We believe that an open-source, community-driven approach is key to harnessing the potential of AI in education. We equip educators & students to build custom AI apps ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172277-staff-platform-engineer-6",
+   "url": "https://jobicy.com/jobs/172277-staff-platform-engineer-6"
+  },
+  {
+   "id": "sy-b2d1a8122092c06b52b2",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Operations Analyst - Unite Us",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Job Title: Operations Analyst Department: Product Delivery About the Role: The Operations Analyst is a multi-faceted role with responsibilities in process creation and implementation, technical administration, and driving efficiencies across operational workstreams. The role requires strong communic",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172278-operations-analyst-6",
+   "url": "https://jobicy.com/jobs/172278-operations-analyst-6"
+  },
+  {
+   "id": "sy-d86a578979d776e141ac",
+   "tags": [],
+   "title": "Senior Product Manager, AI Adoption & Growth - Demandbase, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Introduction to Demandbase: Demandbase is the only pipeline AI platform that empowers GTM teams to automate growth at scale. With a unified view of data, insights, actions, and outcomes, B2B enterprises can seamlessly align and execute their account-based GTM strategies with confidence. Thousands of",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172279-senior-product-manager-ai-adoption-growth-2",
+   "url": "https://jobicy.com/jobs/172279-senior-product-manager-ai-adoption-growth-2"
+  },
+  {
+   "id": "sy-2d6b3d809a7390a38185",
+   "tags": [],
+   "title": "Virtual Special Education Teacher - ACCEL Schools",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "We are seeking a highly qualified Virtual Special Education Teacher who is dedicated to providing a superior education for all students! ACCEL Schools uses a cutting-edge 21st-century curriculum, which can be accessed online and through a variety of traditional methods. The Virtual Special Education",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172280-virtual-special-education-teacher",
+   "url": "https://jobicy.com/jobs/172280-virtual-special-education-teacher"
+  },
+  {
+   "id": "sy-37e662d1f66abcb58b3e",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Head of Machine Learning - Playlab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Playlab Playlab is a tech non-profit dedicated to helping educators and students become critical consumers and creators of AI. We believe that an open-source, community-driven approach is key to harnessing the potential of AI in education. We equip educators & students to build custom AI apps ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172282-head-of-machine-learning",
+   "url": "https://jobicy.com/jobs/172282-head-of-machine-learning"
+  },
+  {
+   "id": "sy-ecf0e61e82e80e2a6a08",
+   "tags": [
+    "machinery",
+    "construction",
+    "it"
+   ],
+   "title": "Compiler Engineer - Machine Learning Compiler - Mythic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About us Mythic is building the future of AI computing with breakthrough analog technology that delivers 100× the performance of traditional digital systems at the same power and cost. This unlocks bigger, more capable models and faster, more responsive applications—whether in edge devices like dron",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172283-compiler-engineer-machine-learning-compiler-2",
+   "url": "https://jobicy.com/jobs/172283-compiler-engineer-machine-learning-compiler-2"
+  },
+  {
+   "id": "sy-d5c40a615d32fefaf78e",
+   "tags": [
+    "food",
+    "logistics"
+   ],
+   "title": "Product Counsel - Instacart",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless op",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172284-product-counsel-3",
+   "url": "https://jobicy.com/jobs/172284-product-counsel-3"
+  },
+  {
+   "id": "sy-f29b161fc875c5700107",
+   "tags": [
+    "energy",
+    "it"
+   ],
+   "title": "Spectrum Engineer - Astranis",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Astranis builds advanced satellites for high orbits, expanding humanity’s reach into the solar system. Today Astranis satellites provide dedicated, secure networks to highly-sophisticated customers across the globe – large enterprises, sovereign governments, and the US military. With five satellites",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172285-spectrum-engineer",
+   "url": "https://jobicy.com/jobs/172285-spectrum-engineer"
+  },
+  {
+   "id": "sy-94bb7637be2451c0031d",
+   "tags": [],
+   "title": "Product Manager, Scheduling - TeamSnap",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Us TeamSnap is made up of innovators, technologists, builders, and problem-solvers shaping the future of youth sports. We’ve been setting the standard in youth sports technology since we were founded in 2009. We hire for big ideas and tiny egos — which is part of how we landed on Outside Magaz",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172286-product-manager-scheduling",
+   "url": "https://jobicy.com/jobs/172286-product-manager-scheduling"
+  },
+  {
+   "id": "sy-4bf5dbe53fe940ad332e",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "Safety Case Engineering Technical Lead - Motional",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Motional is developing autonomous driving technology to make transportation safer, more accessible, and more efficient. Safety is foundational to our mission and drives how we design, develop, validate, and deploy our autonomous driving systems. Motional's Enterprise Safety organization provides the",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172287-safety-case-engineering-technical-lead",
+   "url": "https://jobicy.com/jobs/172287-safety-case-engineering-technical-lead"
+  },
+  {
+   "id": "sy-d92472cd8276be988a27",
+   "tags": [
+    "food",
+    "logistics"
+   ],
+   "title": "Sales Engineer - Instacart",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless op",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172288-sales-engineer-11",
+   "url": "https://jobicy.com/jobs/172288-sales-engineer-11"
+  },
+  {
+   "id": "sy-c0c16e4463a8de974191",
+   "tags": [],
+   "title": "Senior Account Executive - TeamSnap",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Youth sports is the largest unclaimed platform in sports marketing. Roughly 60 million people move through it every week, and it is the one place a brand can reach a family at the exact moment they are making decisions about what to buy, where to eat, what to drive, and what to do with their&hellip;",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172289-senior-account-executive-25",
+   "url": "https://jobicy.com/jobs/172289-senior-account-executive-25"
+  },
+  {
+   "id": "sy-ef172868b7602843f907",
+   "tags": [
+    "food",
+    "logistics"
+   ],
+   "title": "Sales Executive II, Strategic - Instacart",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless op",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172291-sales-executive-ii-strategic",
+   "url": "https://jobicy.com/jobs/172291-sales-executive-ii-strategic"
+  },
+  {
+   "id": "sy-80acf88d0be4342b8ec5",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Backend Engineer - TeamSnap",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About Us TeamSnap is made up of innovators, technologists, builders, and problem-solvers shaping the future of youth sports. We’ve been setting the standard in youth sports technology since we were founded in 2009. We hire for big ideas and tiny egos — which is part of how we landed on Outside Magaz",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172292-senior-backend-engineer-23",
+   "url": "https://jobicy.com/jobs/172292-senior-backend-engineer-23"
+  },
+  {
+   "id": "sy-7b1eea10fcc5bf195903",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Engineer - Perception Modeling - Motional",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "On our Perception team, you have the opportunity to work with world-class ML engineers and research scientists, whose mission is to make self-driving vehicles a reality and to create a positive social impact. Our team works on the tech stack responsible for perceiving the dynamic scenarios, and furt",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172293-senior-engineer-perception-modeling",
+   "url": "https://jobicy.com/jobs/172293-senior-engineer-perception-modeling"
+  },
+  {
+   "id": "sy-26240c800ae1bdcf99a8",
+   "tags": [
+    "energy"
+   ],
+   "title": "Customer & Product Manager (CPM) (m/f/d) - BMZ Battery Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "About BMZ Battery Solutions GmbH The BMZ Group specialises in innovative, bespoke battery systems and energy storage solutions. Drawing on our technological expertise, international collaboration and a clear focus on our customers, we develop high-performance, cost-effective and sustainable solution",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bmz-battery-solutions-gmbh/customer-product-manager-cpm-karlstein-am-main-226623",
+   "url": "https://www.arbeitnow.com/jobs/companies/bmz-battery-solutions-gmbh/customer-product-manager-cpm-karlstein-am-main-226623"
+  },
+  {
+   "id": "sy-12d73229e67819423f64",
+   "tags": [
+    "medical"
+   ],
+   "title": "Sales Manager:in Business Development (m/w/d) - SalesPotentials",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Das international wachsende Unternehmen (>200 Mitarbeiter) im Bereich Testing, Inspection, Certification & Compliance (TICC) baut das Geschäft in der DACH-Region aus. Die Gruppe prüft und zertifiziert kontrollierte Umgebungen (> 1000 Kunden aus Pharma, Biotech, Medizintechnik, Healthcare und Luftfah",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/salespotentials/sales-managerin-business-development-berlin-320274",
+   "url": "https://www.arbeitnow.com/jobs/companies/salespotentials/sales-managerin-business-development-berlin-320274"
+  },
+  {
+   "id": "sy-84815510bdf239193a39",
+   "tags": [],
+   "title": "Social Media Marketing - Medienberatung Blome",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "Über Medienberatung Blome Ich bin Jana, Gründerin von Medienberatung Blome, und betreue Unternehmen aus unterschiedlichen Branchen in den Bereichen Social Media, Webdesign, Mediengestaltung und strategisches Marketing. Ich bin neugierig, probiere gerne neue Medien und Technologien aus, traue mich, n",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/medienberatung-blome/social-media-marketing-berlin-111734",
+   "url": "https://www.arbeitnow.com/jobs/companies/medienberatung-blome/social-media-marketing-berlin-111734"
+  },
+  {
+   "id": "sy-6e11217c78912cfe2b4e",
+   "tags": [
+    "energy"
+   ],
+   "title": "Global Communications Manager (m/f/d) - BMZ Battery Solutions GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-27",
+   "deadline": "",
+   "summary": "The BMZ Group specialises in innovative, bespoke battery systems and energy storage solutions. Drawing on our technological expertise, international collaboration and a clear focus on our customers, we develop high-performance, cost-effective and sustainable solutions for the energy supply of tomorr",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bmz-battery-solutions-gmbh/global-communications-manager-karlstein-am-main-41421",
+   "url": "https://www.arbeitnow.com/jobs/companies/bmz-battery-solutions-gmbh/global-communications-manager-karlstein-am-main-41421"
+  },
   {
    "id": "sy-9a2a14e9dd0aa367fb19",
    "tags": [
@@ -30129,596 +30726,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/170566-staff-software-development-engineer",
    "url": "https://jobicy.com/jobs/170566-staff-software-development-engineer"
-  },
-  {
-   "id": "sy-5279ec7604cdf1bcca76",
-   "tags": [
-    "food",
-    "logistics"
-   ],
-   "title": "Manager, Policy Communications (West, Canada & Social Impact) - Instacart",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless op",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170567-manager-policy-communications-west-canada-social-impact",
-   "url": "https://jobicy.com/jobs/170567-manager-policy-communications-west-canada-social-impact"
-  },
-  {
-   "id": "sy-82e1c7d00d4f92fc4b58",
-   "tags": [
-    "construction"
-   ],
-   "title": "Technical Consultant, Workday Financial Planning | Enterprise - Ramp",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170568-technical-consultant-workday-financial-planning-enterprise",
-   "url": "https://jobicy.com/jobs/170568-technical-consultant-workday-financial-planning-enterprise"
-  },
-  {
-   "id": "sy-ac80ee4382be88cf141b",
-   "tags": [],
-   "title": "Renewals Account Manager - Zscaler",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170569-renewals-account-manager-2",
-   "url": "https://jobicy.com/jobs/170569-renewals-account-manager-2"
-  },
-  {
-   "id": "sy-c3b0a1deacf55ba9b1d8",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Data Services Import Analyst - Cloudbeds",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170570-data-services-import-analyst-2",
-   "url": "https://jobicy.com/jobs/170570-data-services-import-analyst-2"
-  },
-  {
-   "id": "sy-f3d4169c52e115751397",
-   "tags": [],
-   "title": "Senior Product Manager, Outside Experience Platform (OXP) - Outside",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "ARE YOU READY TO TAKE YOUR CAREER TO NEW HEIGHTS? ARE YOU SEEKING A NEW CHALLENGE IN A DYNAMIC SECTOR? This is a very exciting and highly innovative time here at Outside. OUR TRUE NORTH:Outside Interactive, Inc., the premier hub for active lifestyle enthusiasts, offers best-in-class content and expe",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170573-senior-product-manager-outside-experience-platform-oxp",
-   "url": "https://jobicy.com/jobs/170573-senior-product-manager-outside-experience-platform-oxp"
-  },
-  {
-   "id": "sy-9366402ac432a2480fc5",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Senior IT Operations Specialist - Hopper",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About the Role Customer advocacy is at the heart of Hopper, and customer service is an important driver of core business metrics, in particular retention and lifetime customer value. As a Senior IT Operations Specialist, you will be vital in ensuring that Hopper's customer service tools are optimize",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170575-senior-it-operations-specialist",
-   "url": "https://jobicy.com/jobs/170575-senior-it-operations-specialist"
-  },
-  {
-   "id": "sy-caaf160ab24bf7bd6dbe",
-   "tags": [
-    "it"
-   ],
-   "title": "Sr. Data Scientist II, Applied AI/ML (Remote) - CrowdStrike",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We ",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
-   "url": "https://remoteok.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400"
-  },
-  {
-   "id": "sy-036438b4a94477971602",
-   "tags": [
-    "it"
-   ],
-   "title": "Principal Product Manager, AI Systems (Remote) - CrowdStrike",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We ",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401",
-   "url": "https://remoteok.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401"
-  },
-  {
-   "id": "sy-af9473421a37d8129150",
-   "tags": [],
-   "title": "Senior Data Engineer (m/f/d) - Recare Deutschland GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "As one of the leading German HealthTech companies, we are reshaping discharge management – technology-driven, patient-centered, and free from bureaucracy. In addition to our market-leading SaaS platform, we develop AI solutions that radically simplify processes in hospitals and for aftercare provide",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-data-engineer-berlin-482925",
-   "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-data-engineer-berlin-482925"
-  },
-  {
-   "id": "sy-9daa92e7817335d4785c",
-   "tags": [],
-   "title": "Senior Backend Engineer (Go) (m/w/d) - Recare Deutschland GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About us As one of Germany's leading HealthTech companies, we are transforming discharge management by making it technology driven, patient centered, and free of bureaucracy. In addition to our market leading SaaS platform, we are developing AI solutions that radically simplify processes in clinics ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-backend-engineer-go-berlin-339380",
-   "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-backend-engineer-go-berlin-339380"
-  },
-  {
-   "id": "sy-0f887dad7f392bf395f8",
-   "tags": [],
-   "title": "Teamleiter Kalkulation Schlüsselfertiger Hochbau (m/w/d) - Hypertrics GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Teamleiter Kalkulation Schlüsselfertiger Hochbau (m/w/d) Standort: Berlin | Vollzeit | Unbefristet Für unseren Mandanten, ein etabliertes Bauunternehmen im Bereich schlüsselfertiger Hochbau mit anspruchsvollen Projekten ausschließlich im Berliner Raum und modernen, digital geprägten Planungs- und Ba",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-teamleiter-kalkulation-schlusselfertiger-hochbau-berlin-54617",
-   "url": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-teamleiter-kalkulation-schlusselfertiger-hochbau-berlin-54617"
-  },
-  {
-   "id": "sy-c0e89b6588b704abc2d2",
-   "tags": [],
-   "title": "Senior Projektentwickler Wohnungsbau (m/w/d) - Hypertrics GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Senior Projektentwickler Wohnungsbau (m/w/d) Standort: Berlin | Vollzeit | Unbefristet Für unseren Mandanten, ein etabliertes Unternehmen mit Projektentwicklung und Bauorganisation unter einem Dach und anspruchsvollen Wohnungsbauprojekten im Berliner Raum, suchen wir im exklusiven Auftrag zum nächst",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-senior-projektentwickler-wohnungsbau-berlin-405578",
-   "url": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-senior-projektentwickler-wohnungsbau-berlin-405578"
-  },
-  {
-   "id": "sy-095271d4f1eb06148c92",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Senior Quality Control & Supplier Quality Specialist (m/f/d) - Counter - Quantum-Systems GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Als Senior Quality Control & Supplier Quality Specialist bei der QS Counter GmbH in Gilching übernimmst du eine zentrale Rolle für die Qualität unserer zugekauften Komponenten, elektronischen und mechanischen Baugruppen sowie integrierten Counter-UAS-Systeme. Du verbindest operative Quality Control ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-quality-control-supplier-quality-specialist-counter-gilching-141992",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-quality-control-supplier-quality-specialist-counter-gilching-141992"
-  },
-  {
-   "id": "sy-86311f0a0e3d754229d0",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Data & Process Expert – Operational Excellence (m/w/d) - Quantum-Systems GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About the role: Als Data & Process Expert (m/w/d) im Team Operational Excellence verbesserst du Prozesse und Datenflüsse in Operations. Du verantwortest den technischen Teil in Zusammenarbeit mit dem Projektmanagement oder setzt eigene Verbesserungsprojekte von der Analyse bis zur Einführung um. Wha",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/data-process-expert-operational-excellence-gilching-278863",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/data-process-expert-operational-excellence-gilching-278863"
-  },
-  {
-   "id": "sy-9f018fef50bbc667f486",
-   "tags": [],
-   "title": "Senior FP&A Controller (m/f/d) - Quantum-Systems GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "As a Senior FP&A Controller , you will play a key role in driving the company´s financial planning, forecasting and performance analysis process. This is a highly operational and hands-on role with a clear focus on FP&A-excellence , ensuring high-quality financial transparency and actionable insight",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-fpa-controller-gilching-444468",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-fpa-controller-gilching-444468"
-  },
-  {
-   "id": "sy-7cbbc49d25f0517b71cf",
-   "tags": [],
-   "title": "GER | Werkstudent HR Administration (m/w/d) - Emagine",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Worum geht´s? Um Unterstützung für unser tolles HR-Team in Düsseldorf & Frankfurt am Main. Gut gemischt und alle ziehen an einem Strang. Um Dich und Deine Zukunft. Wir bieten Dir eine Plattform, auf der Du erfolgreich sein kannst und nehmen dich an die Hand während du professionelles Recruiting erle",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/emagine/ger-werkstudent-hr-administration-dusseldorf-24502",
-   "url": "https://www.arbeitnow.com/jobs/companies/emagine/ger-werkstudent-hr-administration-dusseldorf-24502"
-  },
-  {
-   "id": "sy-0532821a3c5796886b86",
-   "tags": [
-    "machinery",
-    "construction",
-    "energy"
-   ],
-   "title": "Sales Development Representative, DACH - Andercore",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Andercore Andercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end, on our own account, at the speed of compute - and we are becoming the supplier of record for the entire industry. Industrial procurement ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/andercore/sales-development-representative-dach-berlin-89876",
-   "url": "https://www.arbeitnow.com/jobs/companies/andercore/sales-development-representative-dach-berlin-89876"
-  },
-  {
-   "id": "sy-f1485e40890176824a0a",
-   "tags": [],
-   "title": "CONCESSION DE TYPE DÉLÉGATION DE SERVICE PUBLIC",
-   "entity": "Communauté de communes Retz-en-Valois",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-15",
-   "deadline": "2027-01-08",
-   "summary": "Communauté de communes Retz-en-Valois - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110369",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110369"
-  },
-  {
-   "id": "sy-658b35c9dd7a91f0a7fa",
-   "tags": [],
-   "title": "Senior Product Manager, Ads Ranking - Reddit",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximate",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-product-manager-ads-ranking-reddit-1139397",
-   "url": "https://remoteok.com/remote-jobs/remote-senior-product-manager-ads-ranking-reddit-1139397"
-  },
-  {
-   "id": "sy-9f1dc113a854d9e9cd6b",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Software Platform Safety Architect - Autonomous Vehicles - NVIDIA",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. A",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-software-platform-safety-architect-autonomous-vehicles-nvidia-1139399",
-   "url": "https://remoteok.com/remote-jobs/remote-senior-software-platform-safety-architect-autonomous-vehicles-nvidia-1139399"
-  },
-  {
-   "id": "sy-fdd75dfef85c976c97a2",
-   "tags": [],
-   "title": "Werkstudent Growth & Development Fitness (m/w/d) - Zirkla GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Deine Mission: Gewinne die ersten 100 Coaches für unsere App. Wie? Das findest du heraus. Zirkla ist eine App, in der Coaches ihre Coachees persönlich begleiten. Wir starten jetzt und suchen Menschen, die von Anfang an mitgestalten wollen. Du bekommst keinen fertigen Marketingplan, sondern eine eige",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zirkla-gmbh/werkstudent-growth-development-fitness-berlin-192091",
-   "url": "https://www.arbeitnow.com/jobs/companies/zirkla-gmbh/werkstudent-growth-development-fitness-berlin-192091"
-  },
-  {
-   "id": "sy-73e69d4154f8737436a0",
-   "tags": [],
-   "title": "Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE) - Reddit",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximate",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-trust-safety-policy-senior-user-rights-policy-senior-specialist-ie-reddit-1139395",
-   "url": "https://remoteok.com/remote-jobs/remote-trust-safety-policy-senior-user-rights-policy-senior-specialist-ie-reddit-1139395"
-  },
-  {
-   "id": "sy-6d39e521d8f084a54dc0",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff Software Engineer - Procurement Integrations - agiloft",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the found",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
-   "url": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391"
-  },
-  {
-   "id": "sy-8280a0f40d40d4d46bfc",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-22",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
-   "url": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392"
-  },
-  {
-   "id": "sy-5d1e12d40035bea2790a",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Sales FM Director Germany - Ircagroup",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Who we are: IRCA Group, an Advent portfolio company, was founded in Italy in 1919, and it is a leading international B2B provider of high-quality semi-finished ingredients such as chocolate, decorations, creams, inclusions, nuts and pistachios, pastry mixes, gelato ingredients, and other essential s",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ircagroup/sales-fm-director-germany-35663",
-   "url": "https://www.arbeitnow.com/jobs/companies/ircagroup/sales-fm-director-germany-35663"
-  },
-  {
-   "id": "sy-be42869bc07d3c377a47",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Werkstudent (m/w/d) für den Bereich Engineering - Ircagroup",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "IRCA ist ein führender internationaler Anbieter von Halbfertigprodukten für den Bäckerei-, Konditorei- und Eiscrememarkt und bedient sowohl unabhängige Produzenten als auch große Lebensmittelhersteller (z.B. CPG). Zu den Kernprodukten gehören Schokolade, Schokoladendekorationen, Cremes, Teigmischung",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ircagroup/werkstudent-fur-den-bereich-engineering-hochheim-am-main-germany-214629",
-   "url": "https://www.arbeitnow.com/jobs/companies/ircagroup/werkstudent-fur-den-bereich-engineering-hochheim-am-main-germany-214629"
-  },
-  {
-   "id": "sy-6b4007c8c73dec210dde",
-   "tags": [
-    "it"
-   ],
-   "title": "Partner Business Director - 11956 - Coupa",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across a global network of 10M+ buyers and suppliers. We empower you wit",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/coupa/partner-business-director-11956-germany-120465",
-   "url": "https://www.arbeitnow.com/jobs/companies/coupa/partner-business-director-11956-germany-120465"
-  },
-  {
-   "id": "sy-b6200ffb1a04dd26d1b6",
-   "tags": [],
-   "title": "Business Development Intern to the Senior Growth Leadership (m/w/d) - FINN",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Your Role Join FINN’s Growth department in Munich as a Business Development Intern (m/w/d). You will be matched into one of two high-impact tracks based on your strengths and interests: the CGO Office (working alongside our CGO, Jan Hansen) or our B2B Sales Unit (working alongside our VP of Sales, J",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/finn/business-development-intern-to-the-senior-growth-leadership-munich-283475",
-   "url": "https://www.arbeitnow.com/jobs/companies/finn/business-development-intern-to-the-senior-growth-leadership-munich-283475"
-  },
-  {
-   "id": "sy-3e86a475875b8374797a",
-   "tags": [],
-   "title": "Intern – CTO Office (m/f/x) - FINN",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Your Role As an Intern to the CTO Office, you will report to Henriette, our Chief of Staff to the CTO, and support our CTO Andi on day-to-day operations and strategic projects. You'll gain hands-on experience driving initiatives, shaping processes, and collaborating with senior leaders to build our ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/finn/intern-cto-office-munich-213858",
-   "url": "https://www.arbeitnow.com/jobs/companies/finn/intern-cto-office-munich-213858"
-  },
-  {
-   "id": "sy-c610d9b795244c4d3370",
-   "tags": [],
-   "title": "Senior Customer Success Manager - Walkme",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Industry leader? Well, how about an industry creator?! WalkMe, an SAP company, pioneered the world's leading Digital Adoption Platform, helping organizations navigate change across any application or system. Today it is the platform that drives AI adoption across the enterprise. Enterprise work stay",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/walkme/senior-customer-success-manager-berlin-294529",
-   "url": "https://www.arbeitnow.com/jobs/companies/walkme/senior-customer-success-manager-berlin-294529"
-  },
-  {
-   "id": "sy-18e01aa85029eadd6f77",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Manufacturing Lead (f/m/d) - Quantumdiamonds",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "The role You’ll build QD’s manufacturing from the ground up. As we move from complex systems built by experts to repeatable series production, you set up a lean, takt-based assembly line in our new Munich production facility and build the team that runs it. You own output, build quality and assembly",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/manufacturing-lead-munich-185657",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/manufacturing-lead-munich-185657"
-  },
-  {
-   "id": "sy-5abba617061fce0f1bca",
-   "tags": [
-    "it"
-   ],
-   "title": "Working Student - Media Design (f/m/d) - Zeal Network",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "ZEAL Network SE is an international group shaping the future of digital lotteries and dream-driven experiences. As Germany’s leading online lottery provider through LOTTO24 and Tipp24, and a partner of Spain’s ONCE, ZEAL combines innovation, technology, and entertainment to inspire millions of custo",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zeal-network/working-student-media-design-hamburg-218637",
-   "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/working-student-media-design-hamburg-218637"
-  },
-  {
-   "id": "sy-2fbfc625541da25f8b74",
-   "tags": [],
-   "title": "Praktikum Product Marketing (x/f/m) - Doctolib",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Gemeinsam gestalten wir die Gesundheitsversorgung der Zukunft Doctolib sucht Dich zum nächstmöglichen Zeitpunkt als Praktikant:in im Bereich Product Marketing für unseren Standort in Berlin . Als Teil des Product Marketing Teams bei Doctolib trägst du dazu bei, innovative Lösungen für das Gesundheit",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/doctolib/praktikum-product-marketing-berlin-441640",
-   "url": "https://www.arbeitnow.com/jobs/companies/doctolib/praktikum-product-marketing-berlin-441640"
-  },
-  {
-   "id": "sy-bcb57dcb362cdfb63192",
-   "tags": [
-    "construction"
-   ],
-   "title": "Associate Director, Customer Success - Spring Health",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Our mission: eliminating every barrier to mental health. Spring Health is a global mental health company on a mission to eliminate every barrier to mental health. We're building a world where getting support is simple, personal, and built around the person, so care can continue through every job, mo",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/spring-health/remote-associate-director-customer-success-109196",
-   "url": "https://www.arbeitnow.com/jobs/companies/spring-health/remote-associate-director-customer-success-109196"
-  },
-  {
-   "id": "sy-a25c914c7e667c793de5",
-   "tags": [
-    "agriculture"
-   ],
-   "title": "Technical Support Engineer (APAC) - Lovable",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "TL;DR This role is for an experienced support professional who wants to work closer to product, customers and AI. Our AI agent already handles the first line. Your job is to make known issues smaller, ideally until they disappear, through better documentation, smarter workflows, product fixes and tr",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152",
-   "url": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152"
-  },
-  {
-   "id": "sy-b1c642d97e9191d5caf8",
-   "tags": [],
-   "title": "Enterprise Account Executive – Banking (DACH) - nCino, Inc.",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p><strong>Curious Minds. Bold Ideas. Extraordinary Impact</strong>.<br><br>We're transforming financial services through bold innovation and relentless execution. You bring the ideas and drive. We'll build what's next — together.</p></div><p></p> <p>As Enterprise Account ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ncino-inc/enterprise-account-executive-banking-dach-341023",
-   "url": "https://www.arbeitnow.com/jobs/companies/ncino-inc/enterprise-account-executive-banking-dach-341023"
-  },
-  {
-   "id": "sy-0a9ccc82b3b0a2a06697",
-   "tags": [],
-   "title": "ACCORD-CADRE DE FOURNITURES COURANTES ET DE SERVICES -Entretien des Espaces verts du Patrimoine du Campus de l'Espace à VERNON (27)",
-   "entity": "CAMPUS DE L'ESPACE",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-15",
-   "deadline": "2027-01-04",
-   "summary": "CAMPUS DE L'ESPACE - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110512",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110512"
-  },
-  {
-   "id": "sy-0b40251083bf8ed1dce5",
-   "tags": [
-    "machinery"
-   ],
-   "title": "GROUPEMENT DE COMMANDE RELATIF A L'ACHAT ET MAINTENANCE DES DÉFIBRILLATEURS AUTOMATISES EXTERNES (DAE)",
-   "entity": "Ville de Livry-Gargan",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-15",
-   "deadline": "2027-01-11",
-   "summary": "Ville de Livry-Gargan - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110774",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110774"
-  },
-  {
-   "id": "sy-d68a61cd28c4ddb3573d",
-   "tags": [],
-   "title": "Fournitures administratives, scolaires et pédagogiques",
-   "entity": "Commune du Plessis-Trévise",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-15",
-   "deadline": "2027-01-06",
-   "summary": "Commune du Plessis-Trévise - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110678",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110678"
   }
  ]
 }
