@@ -1,7 +1,46 @@
 {
- "generatedAt": "2026-12-28T18:51:31.146Z",
+ "generatedAt": "2026-12-28T19:50:21.508Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-39c84e8c63b65806b142",
+   "title": "Staff Engineer (100% Remote within Poland) - Docplanner",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Welcome to the good side of tech You might have heard about us, but with a different name: Doctoralia. It all started 12 years ago when we asked ourselves: is anyone in healthcare thinking about patients? We jumped in and we empowered patients by giving them access to leave and read reviews about th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/169209-staff-engineer-100-remote-within-poland",
+   "url": "https://jobicy.com/jobs/169209-staff-engineer-100-remote-within-poland"
+  },
+  {
+   "id": "sy-6656ba4e5f8c211e0229",
+   "title": "Advanced Practice Provider - Virtual Urgent Care - Oscar",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Hi, we're Oscar Medical Group. We're hiring a Nurse Practitioner or Physician Assistant to join our Virtual Urgent Care team. At Oscar Medical Group, we are refactoring healthcare. We want to help each of our members achieve their healthcare goals in a personalized way. To help us achieve that goal ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171922-advanced-practice-provider-virtual-urgent-care",
+   "url": "https://jobicy.com/jobs/171922-advanced-practice-provider-virtual-urgent-care"
+  },
+  {
+   "id": "sy-800929b1f9e89975ea18",
+   "title": "People & Culture Manager (f/m/d) - Plantura GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Deine Mission bei uns Wir bei Plantura revolutionieren die Art, wie Menschen Pflanzen entdecken, kaufen und erfolgreich pflegen. Unser Ziel: Europas führende digitale Plattform für alles rund um Pflanzen. Damit wir dieses Ziel erreichen, braucht es vor allem ein starkes Team, das unsere Vision jeden",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/plantura-gmbh/people-culture-manager-munich-297460",
+   "url": "https://www.arbeitnow.com/jobs/companies/plantura-gmbh/people-culture-manager-munich-297460"
+  },
   {
    "id": "sy-d170139fa6e54b32aa13",
    "title": "Associate, Payment Integrity - Oscar",
@@ -25962,45 +26001,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/170843-director-of-product-clasp-student-finance",
    "url": "https://jobicy.com/jobs/170843-director-of-product-clasp-student-finance"
-  },
-  {
-   "id": "sy-253b7e479e0b0f075d89",
-   "title": "Senior Technical Product Marketing Manager - Level Access",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "We are seeking a Senior Technical Product Marketing Manager to drive awareness and adoption of Level Access as the Digital Accessibility Platform of choice for global SMB, Enterprise and Public Sectors through differentiated positioning and messaging and revenue impacting go-to-market programs. As a",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170845-senior-technical-product-marketing-manager",
-   "url": "https://jobicy.com/jobs/170845-senior-technical-product-marketing-manager"
-  },
-  {
-   "id": "sy-0d7496fff48cf69902d9",
-   "title": "Solution Consultant - Zocks",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "THE OPPORTUNITY Join a team that’s changing financial services Zocks is the #1 AI assistant for financial advisors. We help advisors automate their operational work and grow their business. 5,000+ firms use Zocks to turn client conversations into completed work. We're a venture-backed team, building",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170847-solution-consultant-2",
-   "url": "https://jobicy.com/jobs/170847-solution-consultant-2"
-  },
-  {
-   "id": "sy-c3dccd81387741d86eda",
-   "title": "Enterprise Account Director, Central - Yubico",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Meet Yubico Yubico is a global leader in identity security and creator of the YubiKey, the original hardware-backed passkey. We are publicly traded on Nasdaq Stockholm; our global footprint includes headquarters in Stockholm, Sweden, Silicon Valley, California; and Singapore. Why Join Our Mission? A",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170848-enterprise-account-director-central",
-   "url": "https://jobicy.com/jobs/170848-enterprise-account-director-central"
   }
  ]
 }
