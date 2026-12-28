@@ -1,7 +1,299 @@
 {
- "generatedAt": "2026-12-28T02:08:20.099Z",
+ "generatedAt": "2026-12-28T03:57:32.853Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-7b4730491f91e07753ea",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Partner Marketing Manager - Tines",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 ente",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172306-senior-partner-marketing-manager",
+   "url": "https://jobicy.com/jobs/172306-senior-partner-marketing-manager"
+  },
+  {
+   "id": "sy-499655434eb4bf9233a9",
+   "tags": [
+    "it"
+   ],
+   "title": "GRC & Privacy Consultant (Part-Time) - Firework",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "About Firework Join Firework – Where Innovation Meets Impact Firework is redefining the future of commerce as an AI and video commerce company — combining cutting-edge technology, an exclusive network of enterprise brands and retailers, and a first-mover position to win the agentic commerce race. We",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172307-grc-privacy-consultant-part-time",
+   "url": "https://jobicy.com/jobs/172307-grc-privacy-consultant-part-time"
+  },
+  {
+   "id": "sy-9f9914a8c96bbb411748",
+   "tags": [],
+   "title": "Senior Product Marketing Manager - DataGrail",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "The Opportunity: Data privacy has become one of the most strategic challenges facing modern enterprises — sitting at the intersection of AI governance, data operations, and customer trust. As companies adopt AI at scale, they need new ways to automate privacy and manage risk without slowing innovati",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172308-senior-product-marketing-manager-11",
+   "url": "https://jobicy.com/jobs/172308-senior-product-marketing-manager-11"
+  },
+  {
+   "id": "sy-c4ce9fc75dbd795c1e0a",
+   "tags": [
+    "medical"
+   ],
+   "title": "Group Account Supervisor - Market Access Marketing - Precision Medicine Group",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Precision AQ, is the top payer marketing agency in the country. We partner with global pharmaceutical and life sciences companies who are developing groundbreaking treatments to make medicines accessible and affordable. We excel at demonstrating the economic, clinical, and societal value of creative",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172309-group-account-supervisor-market-access-marketing",
+   "url": "https://jobicy.com/jobs/172309-group-account-supervisor-market-access-marketing"
+  },
+  {
+   "id": "sy-133bf64950a217654f87",
+   "tags": [],
+   "title": "Bioinformatics Scientist II - Veracyte",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "At Veracyte, we offer exciting career opportunities for those interested in joining a pioneering team that is committed to transforming cancer care for patients across the globe. Working at Veracyte enables our employees to not only make a meaningful impact on the lives of patients, but to also lear",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172311-bioinformatics-scientist-ii-2",
+   "url": "https://jobicy.com/jobs/172311-bioinformatics-scientist-ii-2"
+  },
+  {
+   "id": "sy-bbcaa485b9e0e7efc1f6",
+   "tags": [
+    "it"
+   ],
+   "title": "Sr. Manager, Supply Planning - iFIT",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "iFIT’s vision is to create the world's most holistic health and fitness platform, integrating all elements of health - physical fitness, mental health, nutrition and active recovery - into a seamless interactive experience. We develop proprietary software that learns and adjusts to the habits of eac",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172312-sr-manager-supply-planning",
+   "url": "https://jobicy.com/jobs/172312-sr-manager-supply-planning"
+  },
+  {
+   "id": "sy-75616528fb3ac90c0479",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff GRC Analyst - Tines",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 ente",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172314-staff-grc-analyst-2",
+   "url": "https://jobicy.com/jobs/172314-staff-grc-analyst-2"
+  },
+  {
+   "id": "sy-d1474b38cafe76a5e504",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Software Engineer - DataGrail",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "The Opportunity: Data privacy has become one of the most strategic challenges facing modern enterprises — sitting at the intersection of AI governance, data operations, and customer trust. As companies adopt AI at scale, they need new ways to automate privacy and manage risk without slowing innovati",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172315-senior-software-engineer-46",
+   "url": "https://jobicy.com/jobs/172315-senior-software-engineer-46"
+  },
+  {
+   "id": "sy-4ddf14036b6b38532137",
+   "tags": [
+    "medical"
+   ],
+   "title": "Group Copy Supervisor - Healthcare Advertising - Precision Medicine Group",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Why Precision AQ – Advertising When you love what you do, it won’t feel like work. Who says your calling and career have to be mutually exclusive? People who join us at Precision AQ are drawn to our agency because of their passion for and commitment to truly cutting-edge and incredible work – they s",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172316-group-copy-supervisor-healthcare-advertising",
+   "url": "https://jobicy.com/jobs/172316-group-copy-supervisor-healthcare-advertising"
+  },
+  {
+   "id": "sy-f7225d4ce8f8452a7df1",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Staff Platform Engineer - iFIT",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "iFIT’s vision is to create the world's most holistic health and fitness platform, integrating all elements of health - physical fitness, mental health, nutrition and active recovery - into a seamless interactive experience. We develop proprietary software that learns and adjusts to the habits of eac",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172319-staff-platform-engineer-7",
+   "url": "https://jobicy.com/jobs/172319-staff-platform-engineer-7"
+  },
+  {
+   "id": "sy-2d36e55e754790453a74",
+   "tags": [
+    "construction",
+    "medical"
+   ],
+   "title": "Medical Writing Fellow – Value-Based Care - Eastwood &#038; Cleef",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "American Academy of Value-Based Care (AAVBC) Location: Remote | Type: Part-Time or Full-Time Contract Reports To: Head of Strategy & Operations About This Role AAVBC is building the clinical backbone of value-based care — the documentation standards, coding frameworks, and educational tools that hel",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172322-medical-writing-fellow-value-based-care",
+   "url": "https://jobicy.com/jobs/172322-medical-writing-fellow-value-based-care"
+  },
+  {
+   "id": "sy-551585186b16c11f1dee",
+   "tags": [],
+   "title": "Founding Account Executive, Dallas - Flowhub",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "A note from Kyle Sherman, Founder and CEO: We're not a lifestyle company, and we're not an early startup that could be gone in two years. We're profitable, we're going from tens of millions in revenue to hundreds of millions with as few people as possible. That means every person here directs AI age",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172323-founding-account-executive-dallas",
+   "url": "https://jobicy.com/jobs/172323-founding-account-executive-dallas"
+  },
+  {
+   "id": "sy-8650ce38138777a60866",
+   "tags": [],
+   "title": "Corporate & Securities Paralegal - Upwork",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Upwork Inc.’s (Nasdaq: UPWK) family of companies connects businesses with global, AI-enabled talent across every contingent work type including freelance, fractional, and payrolled. This portfolio includes the Upwork Marketplace, which connects businesses with on-demand access to highly skilled tale",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172325-corporate-securities-paralegal",
+   "url": "https://jobicy.com/jobs/172325-corporate-securities-paralegal"
+  },
+  {
+   "id": "sy-e0aad5abb3d582fe9bc7",
+   "tags": [],
+   "title": "Balance Sheet Strategy Analyst - Pathward",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Join Pathward and Empower Your Future! We are a hybrid, remote-office company dedicated to growing talent from anywhere! Our Onsite Locations: Sioux Falls, SD Scottsdale, AZ Louisville, KY Troy, MI Franklin, TN Easton, PA About Us: At Pathward, our mission is to create financial inclusion for all™. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172326-balance-sheet-strategy-analyst",
+   "url": "https://jobicy.com/jobs/172326-balance-sheet-strategy-analyst"
+  },
+  {
+   "id": "sy-37da21da23b15f930e82",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Technical Program Manager - Security - OpenAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "About the Team OpenAI builds powerful AI systems like ChatGPT, the OpenAI API, and enterprise products that serve millions of users across the globe. As we scale, securing our infrastructure, protecting sensitive data, and meeting global compliance standards are essential to our success and societal",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172328-senior-technical-program-manager-security-2",
+   "url": "https://jobicy.com/jobs/172328-senior-technical-program-manager-security-2"
+  },
+  {
+   "id": "sy-8fbd5ce6ad190c6ddb7c",
+   "tags": [],
+   "title": "Founding Account Executive, Chicago - Flowhub",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "A note from Kyle Sherman, Founder and CEO: We're not a lifestyle company, and we're not an early startup that could be gone in two years. We're profitable, we're going from tens of millions in revenue to hundreds of millions with as few people as possible. That means every person here directs AI age",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172330-founding-account-executive-chicago",
+   "url": "https://jobicy.com/jobs/172330-founding-account-executive-chicago"
+  },
+  {
+   "id": "sy-c21cf1f9fdc947968675",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Engineer, Security Observability - OpenAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "About the Team Security is at the foundation of OpenAI’s mission to ensure that artificial general intelligence benefits all of humanity. The Security team protects OpenAI’s technology, people, and products. We are technical in what we build but are operational in how we do our work, and are committ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172332-software-engineer-security-observability-2",
+   "url": "https://jobicy.com/jobs/172332-software-engineer-security-observability-2"
+  },
+  {
+   "id": "sy-dcc3267fb78555aad463",
+   "tags": [
+    "construction"
+   ],
+   "title": "Government Partnership Lead - Scout Space",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Scout Space is building a new way to see and operate in space: with a new paradigm of data empowering every satellite to make space safer. We are a rapidly-growing team; we are deploying real solutions to orbit over the next 2 years; and our work will transform the face of spaceflight. We are lookin",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172333-government-partnership-lead",
+   "url": "https://jobicy.com/jobs/172333-government-partnership-lead"
+  },
+  {
+   "id": "sy-707671f1bee0aeefe26a",
+   "tags": [],
+   "title": "Senior Legal Counsel, Advertising & Claims - Ro",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Ro is a direct-to-patient healthcare company with a mission of helping patients achieve their health goals by delivering the easiest, most effective care possible. Ro is the only company to offer nationwide telehealth, labs, and pharmacy services. This is enabled by Ro's vertically integrated platfo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172334-senior-legal-counsel-advertising-claims",
+   "url": "https://jobicy.com/jobs/172334-senior-legal-counsel-advertising-claims"
+  },
   {
    "id": "sy-3e0c792e6aa462645023",
    "tags": [
@@ -30415,304 +30707,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/170759-actuarial-associate-car",
    "url": "https://jobicy.com/jobs/170759-actuarial-associate-car"
-  },
-  {
-   "id": "sy-1e183ef64e3bd7eb42bd",
-   "tags": [
-    "it"
-   ],
-   "title": "Pricing Specialist - Tekion",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Tekion: Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170761-pricing-specialist",
-   "url": "https://jobicy.com/jobs/170761-pricing-specialist"
-  },
-  {
-   "id": "sy-22549504dbf9fc90df3c",
-   "tags": [
-    "construction",
-    "medical"
-   ],
-   "title": "Vice President, Marketing - SmithRx",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Who We Are: SmithRx is a rapidly growing, venture-backed Health-Tech company. Our mission is to disrupt the expensive and inefficient Pharmacy Benefit Management (PBM) sector by building a next-generation drug acquisition platform driven by cutting edge technology, innovative cost saving tools, and ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170758-vice-president-marketing-2",
-   "url": "https://jobicy.com/jobs/170758-vice-president-marketing-2"
-  },
-  {
-   "id": "sy-726fb7d6ffcced62e29f",
-   "tags": [
-    "construction",
-    "medical"
-   ],
-   "title": "Vice President, Pricing and Forecasting - SmithRx",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Who We Are: SmithRx is a rapidly growing, venture-backed Health-Tech company. Our mission is to disrupt the expensive and inefficient Pharmacy Benefit Management (PBM) sector by building a next-generation drug acquisition platform driven by cutting edge technology, innovative cost saving tools, and ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170762-vice-president-pricing-and-forecasting",
-   "url": "https://jobicy.com/jobs/170762-vice-president-pricing-and-forecasting"
-  },
-  {
-   "id": "sy-2e261e97e5d2c52acc48",
-   "tags": [
-    "it"
-   ],
-   "title": "Sales Operations Manager-Generalist - Tekion",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Tekion: Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170765-sales-operations-manager-generalist",
-   "url": "https://jobicy.com/jobs/170765-sales-operations-manager-generalist"
-  },
-  {
-   "id": "sy-2b55338b7f7a0a890034",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Software Engineer, Kong Identity - Kong Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you'",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170519-senior-software-engineer-kong-identity",
-   "url": "https://jobicy.com/jobs/170519-senior-software-engineer-kong-identity"
-  },
-  {
-   "id": "sy-f8685810afc87a7a56e2",
-   "tags": [],
-   "title": "Community Engagement Manager, Data Centres (Canada) - Anthropic",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working tog",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170520-community-engagement-manager-data-centres-canada",
-   "url": "https://jobicy.com/jobs/170520-community-engagement-manager-data-centres-canada"
-  },
-  {
-   "id": "sy-7a0e1d9d515dbd9137c5",
-   "tags": [
-    "construction"
-   ],
-   "title": "Solutions Consultant, Post Sales | Enterprise - Ramp",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170521-solutions-consultant-post-sales-enterprise",
-   "url": "https://jobicy.com/jobs/170521-solutions-consultant-post-sales-enterprise"
-  },
-  {
-   "id": "sy-e61a57f1a1e6e135d922",
-   "tags": [],
-   "title": "Strategic Payments Partnerships Director - Lightspeed Commerce",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Hi there! Thanks for stopping by Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! The Strategic Payments Partnerships Director will own the relationships with Lightspeed’s key financial services partners, including all major car",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170523-strategic-payments-partnerships-director",
-   "url": "https://jobicy.com/jobs/170523-strategic-payments-partnerships-director"
-  },
-  {
-   "id": "sy-e628c5ef90c3d61194ca",
-   "tags": [],
-   "title": "Client Services Partner - Outside",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "ARE YOU READY TO TAKE YOUR CAREER TO NEW HEIGHTS? ARE YOU SEEKING A NEW CHALLENGE IN A DYNAMIC SECTOR? This is a very exciting and highly innovative time here at Outside. OUR TRUE NORTH:Outside Interactive, Inc., the premier hub for active lifestyle enthusiasts, offers best-in-class content and expe",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170530-client-services-partner",
-   "url": "https://jobicy.com/jobs/170530-client-services-partner"
-  },
-  {
-   "id": "sy-730ca25882198bfae842",
-   "tags": [
-    "it"
-   ],
-   "title": "Sales, Channel - Regional Partners (Canada) - Meter",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "At Meter, our bet is simple: we’ll use the internet more tomorrow than we do today. Nearly every human ambition depends on fast, reliable and secure connectivity. But networking hasn’t kept pace with the rest of computing. Many customers have to stitch together hardware from one vendor, software fro",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170532-sales-channel-regional-partners-canada",
-   "url": "https://jobicy.com/jobs/170532-sales-channel-regional-partners-canada"
-  },
-  {
-   "id": "sy-9c0e9985ed735e0faa2d",
-   "tags": [
-    "medical"
-   ],
-   "title": "Sr. Director, Clinical Strategy - H1",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "At H1, we believe access to the best healthcare information is a basic human right. Our mission is to provide a platform that can optimally inform every doctor interaction globally. This promotes health equity and builds needed trust in healthcare systems. To accomplish this our teams harness the po",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170533-sr-director-clinical-strategy",
-   "url": "https://jobicy.com/jobs/170533-sr-director-clinical-strategy"
-  },
-  {
-   "id": "sy-ecd15bc32ee36b073e5b",
-   "tags": [
-    "construction"
-   ],
-   "title": "Marketing & Content Lead - Alma",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Alma Alma is building a new standard for business immigration, combining exceptional legal work with cutting-edge technology. We bring together experienced immigration attorneys and an AI-native platform that makes immigration faster, more transparent, and easier to manage for companies and th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170535-marketing-content-lead",
-   "url": "https://jobicy.com/jobs/170535-marketing-content-lead"
-  },
-  {
-   "id": "sy-7bdc0dee6624d58b27d1",
-   "tags": [],
-   "title": "Senior Product Partnerships Manager (Remote within USA or Canada) - DuckDuckGo",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Who We Are Hi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, our annual revenue is in the hundreds of millions USD and millions use our browser on Mac, Windows, iOS, and And",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170536-senior-product-partnerships-manager-remote-within-usa-or-canada-2",
-   "url": "https://jobicy.com/jobs/170536-senior-product-partnerships-manager-remote-within-usa-or-canada-2"
-  },
-  {
-   "id": "sy-f85b278deb5ec77edced",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Software Engineer, Backend (AI Agent Runtime) - Cresta",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170538-senior-software-engineer-backend-ai-agent-runtime",
-   "url": "https://jobicy.com/jobs/170538-senior-software-engineer-backend-ai-agent-runtime"
-  },
-  {
-   "id": "sy-3318cb72b134e04c3dfd",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Software Development Engineer - GoDaddy",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Location Details: Canada, remote At GoDaddy, the future of work looks different for each team. Some teams work in the office full-time; others have a hybrid arrangement (they work remotely some days and in the office some days) and some work entirely remotely.​ This is a remote position, so you’ll b",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170539-senior-software-development-engineer",
-   "url": "https://jobicy.com/jobs/170539-senior-software-development-engineer"
-  },
-  {
-   "id": "sy-14a35011b25033086830",
-   "tags": [
-    "food",
-    "logistics"
-   ],
-   "title": "Insights Lead, Instacart Business - Instacart",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless op",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170542-insights-lead-instacart-business",
-   "url": "https://jobicy.com/jobs/170542-insights-lead-instacart-business"
-  },
-  {
-   "id": "sy-51e0f813572db3953c5c",
-   "tags": [
-    "construction"
-   ],
-   "title": "Enterprise Account Executive, Financial Services - Kong Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you'",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170543-enterprise-account-executive-financial-services",
-   "url": "https://jobicy.com/jobs/170543-enterprise-account-executive-financial-services"
-  },
-  {
-   "id": "sy-ec1620b1fb85817cc178",
-   "tags": [],
-   "title": "Transaction Manager, Canada - Anthropic",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working tog",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170544-transaction-manager-canada",
-   "url": "https://jobicy.com/jobs/170544-transaction-manager-canada"
-  },
-  {
-   "id": "sy-92a7e50e439279177de5",
-   "tags": [
-    "construction"
-   ],
-   "title": "Customer Onboarding Operations Manager - Dandy",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach globall",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170545-customer-onboarding-operations-manager-3",
-   "url": "https://jobicy.com/jobs/170545-customer-onboarding-operations-manager-3"
   }
  ]
 }
