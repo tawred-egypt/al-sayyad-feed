@@ -1,7 +1,328 @@
 {
- "generatedAt": "2026-12-28T07:25:30.318Z",
+ "generatedAt": "2026-12-28T09:00:52.489Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-7f6c222330924b55a267",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Customer Success Manager (Nordics & Benelux) - Kong Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you'",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172372-senior-customer-success-manager-nordics-benelux-2",
+   "url": "https://jobicy.com/jobs/172372-senior-customer-success-manager-nordics-benelux-2"
+  },
+  {
+   "id": "sy-463a1554ff754a0d19bc",
+   "tags": [],
+   "title": "Japan Marketing Manager - Cresta",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172373-japan-marketing-manager-2",
+   "url": "https://jobicy.com/jobs/172373-japan-marketing-manager-2"
+  },
+  {
+   "id": "sy-aca3d926265ddd3b562a",
+   "tags": [
+    "construction"
+   ],
+   "title": "Staff Solutions Engineer - Kong Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you'",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172374-staff-solutions-engineer-3",
+   "url": "https://jobicy.com/jobs/172374-staff-solutions-engineer-3"
+  },
+  {
+   "id": "sy-e510bf12ebb929a9b85a",
+   "tags": [],
+   "title": "Senior Account Executive (Education) - ROMENA - Instructure",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "At Instructure, we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning and personal development, facilitate meaningful relationships, and inspire people to go further in their education and",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172375-senior-account-executive-education-romena-2",
+   "url": "https://jobicy.com/jobs/172375-senior-account-executive-education-romena-2"
+  },
+  {
+   "id": "sy-59977fa4cce70ca19739",
+   "tags": [
+    "machinery",
+    "it"
+   ],
+   "title": "Staff Machine Learning Engineer, Recommendation Systems - Quora - Quora",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "[Quora is a privately held, \"remote-first\" company. This position can be performed remotely from multiple countries around the world. Please visit careers.quora.com/eligible-countries for details regarding employment eligibility by country.] About Quora: Quora’s mission is to grow the world's collec",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172376-staff-machine-learning-engineer-recommendation-systems-quora-2",
+   "url": "https://jobicy.com/jobs/172376-staff-machine-learning-engineer-recommendation-systems-quora-2"
+  },
+  {
+   "id": "sy-5d9bc0ca415d25488d14",
+   "tags": [
+    "it"
+   ],
+   "title": "Enterprise Account Executive, Acquisition | Tokyo, Japan - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172377-enterprise-account-executive-acquisition-tokyo-japan-2",
+   "url": "https://jobicy.com/jobs/172377-enterprise-account-executive-acquisition-tokyo-japan-2"
+  },
+  {
+   "id": "sy-ca66e87571094bbe9100",
+   "tags": [
+    "construction"
+   ],
+   "title": "Implementation Specialist, Professional Services - Commvault",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Recruitment Fraud Alert We’ve learned that scammers are impersonating Commvault team members—including HR and leadership—via email or text. These bad actors may conduct fake interviews and ask for personal information, such as your social security number. What to know: Commvault does not conduct int",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172378-implementation-specialist-professional-services",
+   "url": "https://jobicy.com/jobs/172378-implementation-specialist-professional-services"
+  },
+  {
+   "id": "sy-401b5973701049b92984",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Solutions Engineer | Germany | Remote - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172382-senior-solutions-engineer-germany-remote-2",
+   "url": "https://jobicy.com/jobs/172382-senior-solutions-engineer-germany-remote-2"
+  },
+  {
+   "id": "sy-97dbf1e6b54a69600a28",
+   "tags": [
+    "construction",
+    "logistics",
+    "it"
+   ],
+   "title": "Senior Atlassian Cloud Engineer, Jira Service Management - Dropbox",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Role Description As a Senior Atlassian Cloud Engineer at Dropbox, you will design, build, and evolve the platforms that help our employees collaborate and get support. With a focus on Jira Service Management (JSM), you will own solutions that simplify service delivery, automate manual processes, and",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172385-senior-atlassian-cloud-engineer-jira-service-management-2",
+   "url": "https://jobicy.com/jobs/172385-senior-atlassian-cloud-engineer-jira-service-management-2"
+  },
+  {
+   "id": "sy-c90fc24bae2f1bc12cad",
+   "tags": [],
+   "title": "Regional Director, Enterprise Sales - OpenArt AI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "About the company OpenArt AI is one of the largest AI creative platforms in the world, with millions of monthly active users. Our enterprise platform helps marketing, creative, and studio teams at the world's largest brands, agencies, and entertainment companies supercharge their image and video pro",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172387-regional-director-enterprise-sales",
+   "url": "https://jobicy.com/jobs/172387-regional-director-enterprise-sales"
+  },
+  {
+   "id": "sy-5335d81ca196f83a9844",
+   "tags": [],
+   "title": "Territory Manager (North West Missouri) - Halter",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172388-territory-manager-north-west-missouri-2",
+   "url": "https://jobicy.com/jobs/172388-territory-manager-north-west-missouri-2"
+  },
+  {
+   "id": "sy-2551b7e642102dd427fb",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Data Scientist, Credit Risk Analytics (Sr. level open) - Prosper",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Your role in our mission Prosper is seeking a Data Scientist for the Data Science team under our Credit Risk Analytics vertical. You will become a core contributor with machine learning expertise on the credit risk team and deliver results that directly impact our business. How you’ll make an impact",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172389-data-scientist-credit-risk-analytics-sr-level-open-2",
+   "url": "https://jobicy.com/jobs/172389-data-scientist-credit-risk-analytics-sr-level-open-2"
+  },
+  {
+   "id": "sy-e1502207a2b0321ff25b",
+   "tags": [
+    "construction"
+   ],
+   "title": "Private Sector Partnerships Manager - Pacific Legal Foundation",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "You: You're a natural relationship builder with an entrepreneurial spirit, a strategic mind, and a knack for turning conversations into opportunities. In this role, you'll be PLF's bridge to the business world: building relationships with companies, trade associations, and industry leaders, learning",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172390-private-sector-partnerships-manager-2",
+   "url": "https://jobicy.com/jobs/172390-private-sector-partnerships-manager-2"
+  },
+  {
+   "id": "sy-605d6434a4704c3ac4ef",
+   "tags": [],
+   "title": "Enterprise Performance Manager (Texas) - Halter",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172391-enterprise-performance-manager-texas",
+   "url": "https://jobicy.com/jobs/172391-enterprise-performance-manager-texas"
+  },
+  {
+   "id": "sy-dfaff98cd1f69246be01",
+   "tags": [],
+   "title": "Director, Credit Risk Analytics - Prosper",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Your role in our mission As the first peer to peer lending marketplace in the United States, Prosper has a history of innovation. As a growing company that generates cash (rare in the valley), Prosper also has a history of generating results. The Director, Credit Risk Analytics is responsible for un",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172392-director-credit-risk-analytics-2",
+   "url": "https://jobicy.com/jobs/172392-director-credit-risk-analytics-2"
+  },
+  {
+   "id": "sy-6f2b91944cb7c5ff310f",
+   "tags": [],
+   "title": "Social Media Specialist - Pacific Legal Foundation",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "You: The voice behind PLF's daily presence on social media. Every day, government officials trample someone's rights, and every day PLF's freedom fighters push back in court. Your job is to make sure people see it. You'll take a dense case filing or a new legislative initiative and turn it into a po",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172393-social-media-specialist-2",
+   "url": "https://jobicy.com/jobs/172393-social-media-specialist-2"
+  },
+  {
+   "id": "sy-3df0064d933991d1d6c6",
+   "tags": [
+    "it"
+   ],
+   "title": "Regional Sales Director, Enterprise Acquisition | Mid Atlantic | Remote - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172394-regional-sales-director-enterprise-acquisition-mid-atlantic-remote",
+   "url": "https://jobicy.com/jobs/172394-regional-sales-director-enterprise-acquisition-mid-atlantic-remote"
+  },
+  {
+   "id": "sy-df61a2c003b2d6987e97",
+   "tags": [],
+   "title": "Regional Sales Lead (North Dakota) - Halter",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172395-regional-sales-lead-north-dakota-2",
+   "url": "https://jobicy.com/jobs/172395-regional-sales-lead-north-dakota-2"
+  },
+  {
+   "id": "sy-b1052a15c49304f35d9c",
+   "tags": [
+    "it"
+   ],
+   "title": "Sr. Application Security Engineer - Prosper",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Your role in our mission We are seeking a Sr. Application Security Engineer to join our security team. In this role, you will be a critical partner to engineering, product, and SRE teams, helping to identify, assess, and mitigate security risks across the software development lifecycle (SDLC). You w",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172396-sr-application-security-engineer-3",
+   "url": "https://jobicy.com/jobs/172396-sr-application-security-engineer-3"
+  },
+  {
+   "id": "sy-5079d261778de57dfc92",
+   "tags": [],
+   "title": "Wirtschaftsinformatiker/in (Vollzeit) (m/w/d) - Goldmantax",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Wir suchen neue Mitarbeiter (m/w/d) im IT-Management, Digitalisierung & Prozesse , die uns mit ihrer fachlichen Expertise unterstützen. Du möchtest in einer der führenden Steuerkanzleien in Düsseldorf tätig sein und die Kanzlei bei Digitalisierung, Automatisierung und stabilen IT-Prozessen unterstüt",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/goldmantax/wirtschaftsinformatiker-in-vollzeit-dusseldorf-245529",
+   "url": "https://www.arbeitnow.com/jobs/companies/goldmantax/wirtschaftsinformatiker-in-vollzeit-dusseldorf-245529"
+  },
+  {
+   "id": "sy-ba3d5166dbdfb996ea40",
+   "tags": [
+    "it"
+   ],
+   "title": "Strategic Account Executive (m/f/d) - Axonius",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "<p>Axonius is a cybersecurity company that gives organizations a complete, continuously updated view of all their assets and helps them find and close security gaps. We work with large enterprises around the world, and DACH is a key focus area of our expansion in EMEA. As a Strategic Account Executi",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/axonius/strategic-account-executive-213102",
+   "url": "https://www.arbeitnow.com/jobs/companies/axonius/strategic-account-executive-213102"
+  },
   {
    "id": "sy-38f4e6ffb221bfefbeaa",
    "tags": [
@@ -30368,333 +30689,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/170640-senior-software-engineer-ii-ads-data-solutions-engineering",
    "url": "https://jobicy.com/jobs/170640-senior-software-engineer-ii-ads-data-solutions-engineering"
-  },
-  {
-   "id": "sy-a97b4766724e4f568b99",
-   "tags": [
-    "food",
-    "logistics",
-    "it"
-   ],
-   "title": "Senior Software Engineer II, Marketing Enablement & Technology - Instacart",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless op",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170643-senior-software-engineer-ii-marketing-enablement-technology",
-   "url": "https://jobicy.com/jobs/170643-senior-software-engineer-ii-marketing-enablement-technology"
-  },
-  {
-   "id": "sy-67c4f80d1f879b8773d3",
-   "tags": [
-    "food",
-    "logistics"
-   ],
-   "title": "Sr. MarTech Platform Strategist, Integrated Programs - Instacart",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless op",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170646-sr-martech-platform-strategist-integrated-programs",
-   "url": "https://jobicy.com/jobs/170646-sr-martech-platform-strategist-integrated-programs"
-  },
-  {
-   "id": "sy-e2421d86552a839208f8",
-   "tags": [
-    "food",
-    "logistics",
-    "it"
-   ],
-   "title": "Staff Software Engineer, Ads Data Platform - Instacart",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless op",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170649-staff-software-engineer-ads-data-platform",
-   "url": "https://jobicy.com/jobs/170649-staff-software-engineer-ads-data-platform"
-  },
-  {
-   "id": "sy-2788dedd20ad957e3745",
-   "tags": [
-    "food",
-    "logistics",
-    "it"
-   ],
-   "title": "Staff Software Engineer, Developer Experience - Instacart",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless op",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170652-staff-software-engineer-developer-experience",
-   "url": "https://jobicy.com/jobs/170652-staff-software-engineer-developer-experience"
-  },
-  {
-   "id": "sy-d3b7941ac364800b912a",
-   "tags": [],
-   "title": "Clinical Compliance Specialist - Alimentiv",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170709-clinical-compliance-specialist-2",
-   "url": "https://jobicy.com/jobs/170709-clinical-compliance-specialist-2"
-  },
-  {
-   "id": "sy-0ab59f640b03381553c8",
-   "tags": [
-    "it"
-   ],
-   "title": "Data Analytics & Revenue Reporting Specialist - LevelUp",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Company Overview LevelUp is a specialist agency that provides outsourcing solutions to agencies, software vendors, and website owners. For over seven years, we have successfully collaborated with a variety of companies, providing valuable technical, operational, and back-office support. We have a la",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170710-data-analytics-revenue-reporting-specialist-2",
-   "url": "https://jobicy.com/jobs/170710-data-analytics-revenue-reporting-specialist-2"
-  },
-  {
-   "id": "sy-8ba2b8a7abc37aa817f4",
-   "tags": [
-    "plastics"
-   ],
-   "title": "Senior Data Engineer, Ads Data (AI Native) - Life360",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver re",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170711-senior-data-engineer-ads-data-ai-native-2",
-   "url": "https://jobicy.com/jobs/170711-senior-data-engineer-ads-data-ai-native-2"
-  },
-  {
-   "id": "sy-09b59d751ed338ac6d83",
-   "tags": [
-    "it"
-   ],
-   "title": "Database Developer, PL/SQL - Banyan Software",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Banyan Software is the best permanent home for software businesses that serve specialized industries, their employees, and their customers. With a buy-grow-and-hold-for-life approach and a permanent capital base, Banyan acquires and grows companies worldwide, honoring founder legacies and helping po",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170712-database-developer-pl-sql",
-   "url": "https://jobicy.com/jobs/170712-database-developer-pl-sql"
-  },
-  {
-   "id": "sy-86f245d801d2ed856196",
-   "tags": [],
-   "title": "Senior Solution Engineer (Pre-Sales) - Zip",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Zip Zip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world’s most i",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170713-senior-solution-engineer-pre-sales-2",
-   "url": "https://jobicy.com/jobs/170713-senior-solution-engineer-pre-sales-2"
-  },
-  {
-   "id": "sy-52186c06bb006484adf3",
-   "tags": [],
-   "title": "Head of Strategy and Product - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170721-head-of-strategy-and-product-2",
-   "url": "https://jobicy.com/jobs/170721-head-of-strategy-and-product-2"
-  },
-  {
-   "id": "sy-f3f5d85318a273f1ad16",
-   "tags": [],
-   "title": "Quality Assurance Specialist - Alimentiv",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170722-quality-assurance-specialist-2",
-   "url": "https://jobicy.com/jobs/170722-quality-assurance-specialist-2"
-  },
-  {
-   "id": "sy-05c42391408af6ea849d",
-   "tags": [
-    "plastics",
-    "construction"
-   ],
-   "title": "Senior Site Reliability Engineer II, Infrastructure (AI Native) - Life360",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver re",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170723-senior-site-reliability-engineer-ii-infrastructure-ai-native",
-   "url": "https://jobicy.com/jobs/170723-senior-site-reliability-engineer-ii-infrastructure-ai-native"
-  },
-  {
-   "id": "sy-c9f0bb56fb23187110fa",
-   "tags": [],
-   "title": "Senior M&A Manager | Buy & Build - enomyc GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Gemeinsam mit einem führenden Private-Equity-Investor entsteht derzeit eine neue Buy-&-Build-Plattform im Professional-Services-Markt. enomyc bildet als erstes Plattformunternehmen den Grundstein dieser Wachstumsstrategie. In den kommenden Jahren soll die Gruppe durch gezielte Akquisitionen und die ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enomyc-gmbh/senior-ma-manager-buy-build-berlin-178679",
-   "url": "https://www.arbeitnow.com/jobs/companies/enomyc-gmbh/senior-ma-manager-buy-build-berlin-178679"
-  },
-  {
-   "id": "sy-777cc7530a7b94779479",
-   "tags": [],
-   "title": "Freiberuflicher Trainer (m/w/d) für Grundlagen SAP SuccessFactors – Personalwirtschaft (online) - Comhard Gesellschaft für Bildung und Personalentwicklung mbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Passionierte, freiberufliche Trainerinnen bzw. Trainer im Bereich Personalwirtschaft gesucht! Engagieren Sie sich in der Fortbildung Erwachsener mit Freiraum für kreative Lehrmethoden. Zur Verstärkung unseres Teams suchen wir eine engagierte SAP-Trainerin bzw. einen engagierten SAP-Trainer auf Honor",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/comhard-gesellschaft-fur-bildung-und-personalentwicklung-mbh/remote-freiberuflicher-trainer-fur-grundlagen-sap-successfactors-personalwirtschaft-online-berlin-336468",
-   "url": "https://www.arbeitnow.com/jobs/companies/comhard-gesellschaft-fur-bildung-und-personalentwicklung-mbh/remote-freiberuflicher-trainer-fur-grundlagen-sap-successfactors-personalwirtschaft-online-berlin-336468"
-  },
-  {
-   "id": "sy-58fbb96ef2e908c36805",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Werkstudent Bauüberwachung (m/w/d) - ILF Consulting Engineers Germany GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Ein Team, in dem man sich wohlfühlt: Wir sind ein mittelständisches Familienunternehmen mit mehr als 500 Mitarbeitenden an verschiedenen Standorten in Deutschland. Als Ingenieurs- und Beratungsdienstleister sind wir weltweit in Projekten tätig, welche die Energiewende vorantreiben, den Schutz der Um",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ilf-consulting-engineers-germany-gmbh/werkstudent-bauuberwachung-essen-422835",
-   "url": "https://www.arbeitnow.com/jobs/companies/ilf-consulting-engineers-germany-gmbh/werkstudent-bauuberwachung-essen-422835"
-  },
-  {
-   "id": "sy-aa538b12af9c02d7524a",
-   "tags": [
-    "machinery",
-    "construction",
-    "it"
-   ],
-   "title": "Automation, IT Systems & Security Specialist (m/f/d) - RobCo",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About the Role at RobCo RobCo is building the category of Autonomous Industrial Robotics and we're doing it fast. We believe that automating the ordinary frees humans to do the extraordinary, and we're building the end-to-end robotics infrastructure to make that possible - hardware, software, and AI",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/robco/automation-it-systems-security-specialist-munich-136000",
-   "url": "https://www.arbeitnow.com/jobs/companies/robco/automation-it-systems-security-specialist-munich-136000"
-  },
-  {
-   "id": "sy-768116634566b4a1501d",
-   "tags": [],
-   "title": "Senior People Operations Manager (f/m/x) - Lemon Markets",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About lemon.markets 🍋 We enable anyone to be an investor. Our mission is to grow investing opportunities for all European customers and businesses. By empowering FinTechs, banks, and wealth managers to offer investment products, we help create financial well-being for their customers. lemon.markets",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lemon-markets/senior-people-operations-manager-berlin-21497",
-   "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/senior-people-operations-manager-berlin-21497"
-  },
-  {
-   "id": "sy-4add5333a15e0b4fecc9",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Event Manager - Proxima Fusion GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "WHO WE ARE Proxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are devel",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/event-manager-munich-314730",
-   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/event-manager-munich-314730"
-  },
-  {
-   "id": "sy-219bd9dd32c2cdc0689a",
-   "tags": [],
-   "title": "(Associate) RevOps Manager (f/m/d) - Upvest",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "At Upvest, we are on a mission to make investing as easy as spending money . Upvest empowers businesses to offer a wide range of investment products and the best experience in the field of capital market investment and retirement planning. Upvest’s Investment API is easy to integrate so that fintech",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/upvest/associate-revops-manager-berlin-199046",
-   "url": "https://www.arbeitnow.com/jobs/companies/upvest/associate-revops-manager-berlin-199046"
-  },
-  {
-   "id": "sy-38040437bb331641abc1",
-   "tags": [],
-   "title": "Senior RevOps Manager (f/m/d) - Upvest",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "At Upvest, we are on a mission to make investing as easy as spending money . Upvest empowers businesses to offer a wide range of investment products and the best experience in the field of capital market investment and retirement planning. Upvest’s Investment API is easy to integrate so that fintech",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/upvest/senior-revops-manager-berlin-328431",
-   "url": "https://www.arbeitnow.com/jobs/companies/upvest/senior-revops-manager-berlin-328431"
-  },
-  {
-   "id": "sy-bc4894d05dd5e1046724",
-   "tags": [],
-   "title": "(Junior) Accountant (f/m/d) - Upvest",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "At Upvest, we are on a mission to make investing as easy as spending money . Upvest empowers businesses to offer a wide range of investment products and the best experience in the field of capital market investment and retirement planning. Upvest’s Investment API is easy to integrate so that fintech",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/upvest/junior-accountant-berlin-368590",
-   "url": "https://www.arbeitnow.com/jobs/companies/upvest/junior-accountant-berlin-368590"
   }
  ]
 }
