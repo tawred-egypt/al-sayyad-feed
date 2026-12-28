@@ -1,7 +1,303 @@
 {
- "generatedAt": "2026-12-28T14:06:57.777Z",
+ "generatedAt": "2026-12-28T14:58:00.967Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-df9f43a10c56a2ee9634",
+   "tags": [
+    "machinery",
+    "it"
+   ],
+   "title": "Product Owner - Makai Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Product Owner About Makai Makai uses best-in-class AI and data to solve real-world operational and strategic challenges at scale. We help businesses with enterprise automation, human-machine teaming, product design and development, and market intelligence. Until now, people have had to learn and ada",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172451-product-owner-6",
+   "url": "https://jobicy.com/jobs/172451-product-owner-6"
+  },
+  {
+   "id": "sy-5eb9ff95eb864cb2e1d3",
+   "tags": [
+    "medical"
+   ],
+   "title": "National Account Director, Enterprise Access (West) - Immunome, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Company Overview Immunome is a clinical-stage targeted oncology company committed to developing first-in-class and best-in-class targeted cancer therapies. We are advancing an innovative portfolio of therapeutics, supported by a leadership team with deep experience in the design, development, and co",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172453-national-account-director-enterprise-access-west",
+   "url": "https://jobicy.com/jobs/172453-national-account-director-enterprise-access-west"
+  },
+  {
+   "id": "sy-a562429c7240623249bd",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "Mission Executive, USSF - Rise8",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Your Dream. Our Team. About Rise8 Rise8 builds custom, secure software for government organizations, measuring success by impact: lives saved, time returned, and missions advanced. We think big, start small, and scale fast with elite teams across product, design, and engineering to drive continuous ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172454-mission-executive-ussf",
+   "url": "https://jobicy.com/jobs/172454-mission-executive-ussf"
+  },
+  {
+   "id": "sy-a960e1ea67c66845f2f9",
+   "tags": [
+    "it"
+   ],
+   "title": "Director, Ecosystem Operations - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172455-director-ecosystem-operations",
+   "url": "https://jobicy.com/jobs/172455-director-ecosystem-operations"
+  },
+  {
+   "id": "sy-c256e053de744ad8c2e0",
+   "tags": [
+    "it"
+   ],
+   "title": "Sr. Security Engineer (Penetration Testing) - CertiK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Why Us? CertiK is a pioneer in blockchain security, leveraging best-in-class AI technology to protect and monitor blockchain protocols and smart contracts. Founded in 2018 by professors from Yale University and Columbia University, CertiK’s mission is to secure the web3 world. CertiK applies cutting",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172456-sr-security-engineer-penetration-testing-2",
+   "url": "https://jobicy.com/jobs/172456-sr-security-engineer-penetration-testing-2"
+  },
+  {
+   "id": "sy-bcda256a3fad86ba552f",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "Mission Executive, VA - Rise8",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Your Dream. Our Team. About Rise8 Rise8 builds custom, secure software for government organizations, measuring success by impact: lives saved, time returned, and missions advanced. We think big, start small, and scale fast with elite teams across product, design, and engineering to drive continuous ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172459-mission-executive-va",
+   "url": "https://jobicy.com/jobs/172459-mission-executive-va"
+  },
+  {
+   "id": "sy-c4beaeb9ab27766d124e",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Director of Engineering, Database Excellence - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172460-director-of-engineering-database-excellence",
+   "url": "https://jobicy.com/jobs/172460-director-of-engineering-database-excellence"
+  },
+  {
+   "id": "sy-fd2a490e74fc95e64a85",
+   "tags": [
+    "construction",
+    "logistics",
+    "it"
+   ],
+   "title": "Platform Engineer III - Rise8",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Your Dream. Our Team. About Rise8 Rise8 builds custom, secure software for government organizations, measuring success by impact: lives saved, time returned, and missions advanced. We think big, start small, and scale fast with elite teams across product, design, and engineering to drive continuous ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172462-platform-engineer-iii",
+   "url": "https://jobicy.com/jobs/172462-platform-engineer-iii"
+  },
+  {
+   "id": "sy-e858374c99f5537bb267",
+   "tags": [
+    "it"
+   ],
+   "title": "Director, Professional Services Technical Architects - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172463-director-professional-services-technical-architects",
+   "url": "https://jobicy.com/jobs/172463-director-professional-services-technical-architects"
+  },
+  {
+   "id": "sy-7eed8cc12db30073d291",
+   "tags": [
+    "construction",
+    "logistics",
+    "it"
+   ],
+   "title": "Senior Platform Engineer (GCP) - Rise8",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Your Dream. Our Team. About Rise8 Rise8 builds custom, secure software for government organizations, measuring success by impact: lives saved, time returned, and missions advanced. We think big, start small, and scale fast with elite teams across product, design, and engineering to drive continuous ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172465-senior-platform-engineer-gcp",
+   "url": "https://jobicy.com/jobs/172465-senior-platform-engineer-gcp"
+  },
+  {
+   "id": "sy-cbf740a4b73b83931331",
+   "tags": [
+    "it"
+   ],
+   "title": "Ecosystem Sales Manager, Named - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172466-ecosystem-sales-manager-named",
+   "url": "https://jobicy.com/jobs/172466-ecosystem-sales-manager-named"
+  },
+  {
+   "id": "sy-98341eaf647e62174513",
+   "tags": [],
+   "title": "Designer (Temporary) - The New York Times",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It’s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It’s why we&h",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172467-designer-temporary",
+   "url": "https://jobicy.com/jobs/172467-designer-temporary"
+  },
+  {
+   "id": "sy-64fc57cd0edaf8a18caa",
+   "tags": [],
+   "title": "Growth Marketing Manager - Glimmer",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Über Glimmer Schwangerschaft, Geburt und die erste Zeit mit Kind bringen zahlreiche Veränderungen und Fragen mit sich. Glimmer unterstützt Familien dabei, in dieser prägenden Phase den Überblick zu behalten, indem wir fundiertes Expertenwissen, digitale Hebammenberatung und praktische Tipps in einer",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/glimmer/growth-marketing-manager-berlin-107566",
+   "url": "https://www.arbeitnow.com/jobs/companies/glimmer/growth-marketing-manager-berlin-107566"
+  },
+  {
+   "id": "sy-14f64cac4a7bfe3f3ca8",
+   "tags": [],
+   "title": "(Senior) Business Development Manager - Klink Labs",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Location: Lisbon, Portugal (remote worldwide possible) · Type: Full-time · Reports to: Co-founder About Klink Labs Klink is a rewards and performance marketing platform connecting advertisers, users and publishers through measurable results. We help apps, games and brands acquire high-intent users t",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/klink-labs/senior-business-development-manager-berlin-72329",
+   "url": "https://www.arbeitnow.com/jobs/companies/klink-labs/senior-business-development-manager-berlin-72329"
+  },
+  {
+   "id": "sy-5b6d64049ea3271b3ae8",
+   "tags": [],
+   "title": "Personalrecruiter (m/w/d) - Sparkasse Karlsruhe",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Mit einer Bilanzsumme von rund 12 Mrd. €, ca. 1.300 Mitarbeitenden und einer über 214-jährigen Unternehmensgeschichte sind wir eines der größten und das älteste selbstständige Finanzdienstleistungsinstitut unserer Region. Gemessen an der Bilanzsumme ist die Sparkasse Karlsruhe die fünftgrößte Sparka",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sparkasse-karlsruhe/personalrecruiter-karlsruhe-381603",
+   "url": "https://www.arbeitnow.com/jobs/companies/sparkasse-karlsruhe/personalrecruiter-karlsruhe-381603"
+  },
+  {
+   "id": "sy-b7c5fa7fa9f1920dc092",
+   "tags": [],
+   "title": "Senior Creator Marketing Manager (m/w/d) - gocomo GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Deine Rolle Du weißt, was erfolgreiche Creator-Kampagnen ausmacht, erkennst Trends bevor sie viral gehen und hast ein Gespür für starke Markenstrategien? Dann bist du hier genau richtig! In dieser Rolle bringst du dein strategisches Know-how ein, arbeitest auf Augenhöhe mit Kunden und Creators und g",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-creator-marketing-manager-berlin-481009",
+   "url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-creator-marketing-manager-berlin-481009"
+  },
+  {
+   "id": "sy-00089d6287ac6a691f08",
+   "tags": [],
+   "title": "(Senior) Creator Marketing Coordinator (m/w/d) - gocomo GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Deine Rolle Du weißt, was erfolgreiche Creator-Kampagnen ausmacht, erkennst Trends bevor sie viral gehen und hast ein Gespür für starke Markenstrategien? Dann bist du hier genau richtig! In dieser Rolle bringst du dein strategisches Know-how ein, arbeitest auf Augenhöhe mit Kunden und Creators und g",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-creator-marketing-coordinator-berlin-41342",
+   "url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-creator-marketing-coordinator-berlin-41342"
+  },
+  {
+   "id": "sy-bb5e6fff30fe3f147d77",
+   "tags": [],
+   "title": "(Senior) Financial Controller (m/w/d) - gocomo GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Deine Rolle Du möchtest die finanzielle Steuerung eines wachsenden Unternehmens aktiv mitgestalten und dabei eng mit Accounting und Management zusammenarbeiten? Als Senior Financial Controller (m/w/d) übernimmst du eine Schlüsselrolle in unserer Finanzorganisation. Du verantwortest Forecasts, Budget",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-financial-controller-berlin-44670",
+   "url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-financial-controller-berlin-44670"
+  },
+  {
+   "id": "sy-86f2feb9c29d165dbdf1",
+   "tags": [],
+   "title": "Creator Marketing Manager (m/w/d) - gocomo GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Deine Rolle Du hast bereits Erfahrung im Influencer Marketing, weißt, wie man Kampagnen steuert, und liebst es, Marken mit den richtigen Creators zu vernetzen? Dann ist das deine Chance, noch mehr Impact zu schaffen! In dieser Rolle koordinierst du kreative Kampagnen, hältst die Fäden zwischen Kunde",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/creator-marketing-manager-berlin-10781",
+   "url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/creator-marketing-manager-berlin-10781"
+  },
   {
    "id": "sy-f2c99ceef808cef521ad",
    "tags": [],
@@ -30353,282 +30649,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/secupay-ag/mitarbeiter-identifizierung-berlin-477143",
    "url": "https://www.arbeitnow.com/jobs/companies/secupay-ag/mitarbeiter-identifizierung-berlin-477143"
-  },
-  {
-   "id": "sy-5444a2de7519d15403f2",
-   "tags": [
-    "it"
-   ],
-   "title": "Product Manager (m/f/d) – Air, Land & Sea - Quantum-Systems GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Product Manager (m/f/d) – Air, Land & Sea In 2027 we are hiring product managers across our whole portfolio: air, land, sea and the software that connects them. This is one posting for many openings, from junior to team lead. You apply once, we compare your CV with all of them, and we talk to you ab",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/product-manager-air-land-sea-gilching-144145",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/product-manager-air-land-sea-gilching-144145"
-  },
-  {
-   "id": "sy-acc13a946d5e30be04ea",
-   "tags": [],
-   "title": "SEO & GEO Manager (m/w/d) – Local Search & KI-Sichtbarkeit - pdm solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Über uns Als digitaler Hub für Deutschlands größte Verzeichnisse – Das Örtliche, Das Telefonbuch und Gelbe Seiten – verbindet die pdm solutions GmbH Menschen mit kleinen und mittleren Unternehmen (KMU). Wir unterstützen diese bei ihrer Digitalisierung und bringen unser Know-how sowie neue Technologi",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pdm-solutions-gmbh/seo-geo-manager-local-search-ki-sichtbarkeit-munich-347047",
-   "url": "https://www.arbeitnow.com/jobs/companies/pdm-solutions-gmbh/seo-geo-manager-local-search-ki-sichtbarkeit-munich-347047"
-  },
-  {
-   "id": "sy-c8a7b3c0b99f5ad6b401",
-   "tags": [],
-   "title": "Operations Director (gn) - proetzl executive search",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Das Unternehmen Unser Mandant ist eine auf die ärztliche Versorgung spezialisierte Klinik- und Praxisgruppe mit europaweiter Präsenz und Teil einer internationalen Unternehmensgruppe. Im Mittelpunkt stehen medizinische Qualität auf hohem Niveau und ein herausragendes Erlebnis für Patienten und Kunde",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/proetzl-executive-search/operations-director-gn-munich-454478",
-   "url": "https://www.arbeitnow.com/jobs/companies/proetzl-executive-search/operations-director-gn-munich-454478"
-  },
-  {
-   "id": "sy-c13f2cadcebffe77847d",
-   "tags": [],
-   "title": "Projektleiter TGA (m/w/d) - zeitgeist districts gmbh",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Vom Versorgungskonzept bis zur Umsetzung: Bei uns führen Sie Wärme- und Quartiersprojekte für Kommunen, Bauträger und Gewerbe, planen selbst mit und wechseln zwischen Kundentermin und Baustelle. Ihr TGA-Wissen setzen Sie vor allem in der technischen Infrastruktur ein, die Gebäude versorgt. Wir suche",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/zeitgeist-districts-gmbh/projektleiter-tga-essenbach-256970",
-   "url": "https://www.arbeitnow.com/jobs/companies/zeitgeist-districts-gmbh/projektleiter-tga-essenbach-256970"
-  },
-  {
-   "id": "sy-a00eadad405cb05f3bd5",
-   "tags": [],
-   "title": "Referent Online-Marketing (m/w/d) - Optigrün international AG",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Du möchtest mit deiner Arbeit etwas Positives bewirken? Dann bist du bei uns genau richtig. Bei Optigrün entwickeln wir Lösungen für Dach- und Gebäudebegrünung. Als inhabergeführtes Unternehmen mit mehr als 50 Jahren Erfahrung verbinden wir fundiertes Fachwissen, technische Lösungen und persönliche ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/optigrun-international-ag/referent-online-marketing-krauchenwies-201289",
-   "url": "https://www.arbeitnow.com/jobs/companies/optigrun-international-ag/referent-online-marketing-krauchenwies-201289"
-  },
-  {
-   "id": "sy-ae0eb724828acf20dd06",
-   "tags": [
-    "energy"
-   ],
-   "title": "Mitarbeiter:in GIS in Teilzeit (30 Std./Woche) - Orrön Energieprojekte GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Mitarbeiter:in GIS in Teilzeit (30 Std./Woche) - Planung von Freiflächensolar-, Agri-PV-, Batteriespeicher- und Rechenzentrumsprojekten (w/m/d) Orrön Energieprojekte GmbH -> Remote (100% Homeoffice) Orrön Energy ist ein börsennotiertes Unternehmen der schwedischen Lundin-Unternehmensgruppe, welches ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/orron-energieprojekte-gmbh/mitarbeiterin-gis-in-teilzeit-30-std-woche-berlin-28339",
-   "url": "https://www.arbeitnow.com/jobs/companies/orron-energieprojekte-gmbh/mitarbeiterin-gis-in-teilzeit-30-std-woche-berlin-28339"
-  },
-  {
-   "id": "sy-19a352967c705e5f1bb8",
-   "tags": [],
-   "title": "Mitarbeiter im Backoffice (m/w/d) - secupay AG",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Festanstellung | Vollzeit | Teilzeit | Hybrid | Pulsnitz Wir wachsen und suchen einen neuen Mitarbeiter für unser Team Backoffice. Als Teil des Teams gestalten Sie aktiv die Abläufe hinter den Kulissen. Sie sorgen dafür, dass Zahlungen korrekt fließen, Daten stimmen und Prozesse ineinandergreifen. W",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/secupay-ag/mitarbeiter-im-backoffice-pulsnitz-128844",
-   "url": "https://www.arbeitnow.com/jobs/companies/secupay-ag/mitarbeiter-im-backoffice-pulsnitz-128844"
-  },
-  {
-   "id": "sy-64b9a6c8601d099a38be",
-   "tags": [],
-   "title": "Founders Associate (w/m/d) - Valova",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Über Valova Wir bauen die KI-Betriebsplattform für Europas Krankenhäuser, damit sich jede Ärztin und jeder Arzt auf die Patienten konzentrieren kann. Hinter jedem Fall steht eine Kette administrativer Aufgaben: Dokumentation, Kodierung, Abrechnung, Prüfungen, Planung. Sie läuft über getrennte System",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/valova/founders-associate-munich-281955",
-   "url": "https://www.arbeitnow.com/jobs/companies/valova/founders-associate-munich-281955"
-  },
-  {
-   "id": "sy-121e0b5d2fe1cbf93fa3",
-   "tags": [],
-   "title": "Werkstudent IT-Security – ISO 27001 Zertifizierung (m/w/x) - WIANCO",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Du willst IT-Security nicht nur im Hörsaal, sondern in einem echten Unternehmen erleben, und hast Lust, eine ISO-27001-Zertifizierung mitzugestalten? Dann lies weiter! Wir sind WIANCO OTT Robotics. In unserem Office in Darmstadt entwickeln wir EMMA, eine KI-basierte Automatisierungslösung für Untern",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/wianco/werkstudent-it-security-iso-27001-zertifizierung-darmstadt-108130",
-   "url": "https://www.arbeitnow.com/jobs/companies/wianco/werkstudent-it-security-iso-27001-zertifizierung-darmstadt-108130"
-  },
-  {
-   "id": "sy-305a21a0afdda6873832",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Java Engineer (m/w/d) – Architektur & KI - ehotel AG",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Über ehotel AG ehotel ist eine Hotelplattform für Unternehmen und Geschäftsreisende. Unsere Meta-Search-Technologie führt die Angebote vieler Portale und Veranstalter zusammen, damit unsere Kunden das passende Hotel zum besten Preis finden. Buchung, Abrechnung und Raten verwalten Unternehmen dabei z",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ehotel-ag/senior-java-engineer-architektur-ki-berlin-482549",
-   "url": "https://www.arbeitnow.com/jobs/companies/ehotel-ag/senior-java-engineer-architektur-ki-berlin-482549"
-  },
-  {
-   "id": "sy-2cc6e9c1c613c10da4ff",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior Security Engineer (w/m/d) - Valova",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Valova We are building the AI operations platform for European hospitals, so every clinician can focus on patients. Behind every patient sits a chain of admin work: documentation, coding, billing, audits, scheduling. It runs through disconnected systems and endless manual hand-offs , while mos",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/valova/senior-security-engineer-berlin-120743",
-   "url": "https://www.arbeitnow.com/jobs/companies/valova/senior-security-engineer-berlin-120743"
-  },
-  {
-   "id": "sy-b3541e13df1440d54e4a",
-   "tags": [],
-   "title": "Manager PMI – Post-Merger-Integration (m/w/d) - FASTR",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Über FASTR FASTR gehört zu den führenden Energiedienstleistern und Stromversorgern in Deutschland. Das Unternehmen wurde 1989 in Aachen gegründet und hat heute seinen Hauptsitz in Düsseldorf sowie Niederlassungen in Dresden, Hamburg und Berlin. Aus einem ursprünglich familiengeführten Unternehmen is",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/fastr/manager-pmi-post-merger-integration-dusseldorf-294109",
-   "url": "https://www.arbeitnow.com/jobs/companies/fastr/manager-pmi-post-merger-integration-dusseldorf-294109"
-  },
-  {
-   "id": "sy-a2b3f3fb3b1dd346a9e9",
-   "tags": [],
-   "title": "Werkstudent Identifizierung (w/m/d) - secupay AG",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Sie möchten Ihr Studium mit praktischer Erfahrung verbinden? Dann sind Sie bei uns im Bereich Identifizierung genau richtig: Wir suchen Sie als Werkstudent mit einem geschulten Blick für Details und einem hohen Verantwortungsbewusstsein im Umgang mit sensiblen Daten. IHRE WIRKUNGSFELDER & AUFGABEN S",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/secupay-ag/werkstudent-identifizierung-pulsnitz-111722",
-   "url": "https://www.arbeitnow.com/jobs/companies/secupay-ag/werkstudent-identifizierung-pulsnitz-111722"
-  },
-  {
-   "id": "sy-ed746b9132c130216b72",
-   "tags": [],
-   "title": "Brand & Communications Manager (m/f/d) - b2venture GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Help shape how b2venture is seen, understood and experienced by founders, investors and the wider tech ecosystem. We are looking for someone who combines strong writing and PR skills with an understanding of brand, a good eye for design and ideas for contemporary content formats. You will work close",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/b2venture-gmbh/brand-communications-manager-berlin-469267",
-   "url": "https://www.arbeitnow.com/jobs/companies/b2venture-gmbh/brand-communications-manager-berlin-469267"
-  },
-  {
-   "id": "sy-57ed98b383920866250d",
-   "tags": [],
-   "title": "IT-Projektmanager (m/w/d) - Connectyd GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Neues Jahr, neuer Job? Du willst etwas bewegen und mit uns die digitale Welt von morgen gestalten? Dann lass‘ uns gemeinsam mehr erreichen und unterstütze unser Team von begeisterten Softwareentwicklern und Architekten im Bereich IT-Projektmanagement. Unsere Kunden kommen aus vielen verschiedenen Br",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/connectyd-gmbh/it-projektmanager-filderstadt-47645",
-   "url": "https://www.arbeitnow.com/jobs/companies/connectyd-gmbh/it-projektmanager-filderstadt-47645"
-  },
-  {
-   "id": "sy-37d4ef1a06d32fcf2c91",
-   "tags": [],
-   "title": "Customer Success Manager (m/w/d) - Lovebetter Gesellschaft für männliche Sexualität mbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Jobbeschreibung Bei Lovebetter helfen wir Männern bei Erektionsproblemen und vorzeitigem Samenerguss, einem Thema, über das kaum jemand offen spricht. Du begleitest Kunden, die schon in unseren Programmen sind, und verkaufst ihnen den nächsten Schritt: hochpreisige Programme, bei denen sich jeder Ab",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lovebetter-gesellschaft-fur-mannliche-sexualitat-mbh/customer-success-manager-berlin-291315",
-   "url": "https://www.arbeitnow.com/jobs/companies/lovebetter-gesellschaft-fur-mannliche-sexualitat-mbh/customer-success-manager-berlin-291315"
-  },
-  {
-   "id": "sy-dcced1fffeddbb0c7b8f",
-   "tags": [],
-   "title": "Embedded Systems Engineer (m/w/d) - PCB Arts GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "\"We drive the integration of intelligent embedded systems - pioneering innovation by processing data on the Edge! Mit unseren Produkten beschleunigen wir die Entwicklung von Edge-AI Anwendungen in Europa. Von der Konzeption bis zur Umsetzung setzen wir auf deine Kreativität und auf deine Fähigkeiten",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pcb-arts-gmbh/embedded-systems-engineer-furth-263992",
-   "url": "https://www.arbeitnow.com/jobs/companies/pcb-arts-gmbh/embedded-systems-engineer-furth-263992"
-  },
-  {
-   "id": "sy-d415ab704a15d349e650",
-   "tags": [],
-   "title": "(Junior) Online-Vertrieb / E-Commerce Manager (m/w/d) - Ardap Care GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Bei Ardap Care vereinen wir Innovationsgeist und Markenstärke. Seit über 60 Jahren entwickeln wir hochwertige Produkte, die wirklich wirken – für ein ungezieferfreies, hygienisches Umfeld, mehr Wohlbefinden und ein harmonisches Zusammenleben von Mensch und Tier. Mit unseren acht starken Marken sind ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ardap-care-gmbh/junior-online-vertrieb-e-commerce-manager-bocholt-316573",
-   "url": "https://www.arbeitnow.com/jobs/companies/ardap-care-gmbh/junior-online-vertrieb-e-commerce-manager-bocholt-316573"
-  },
-  {
-   "id": "sy-80b5de4d1e4150085365",
-   "tags": [
-    "it"
-   ],
-   "title": "Lead Software Engineer, Platform (m/f/d) - RhymeQ Technologies GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Remote within Europe · Full-time · Start Q2 2027 or earlier Headquarters: Karlsruhe, Germany About RhymeQ RhymeQ is on a mission to make quantum programmable for every developer. Today, developing quantum software often requires deep physics expertise and code tailored to specific hardware. We’re re",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/rhymeq-technologies-gmbh/lead-software-engineer-platform-karlsruhe-116800",
-   "url": "https://www.arbeitnow.com/jobs/companies/rhymeq-technologies-gmbh/lead-software-engineer-platform-karlsruhe-116800"
   }
  ]
 }
