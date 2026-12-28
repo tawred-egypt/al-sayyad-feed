@@ -1,7 +1,214 @@
 {
- "generatedAt": "2026-12-28T20:42:25.280Z",
+ "generatedAt": "2026-12-28T21:40:50.805Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-b48a67fc93158251eba7",
+   "tags": [
+    "medical",
+    "it"
+   ],
+   "title": "Senior Five9 Telephony Admin - Inizio Medical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Job Purpose/Overview: The Senior Five9 Telephony Administrator serves as the primary regional technical resource responsible for administering, configuring, supporting, and enhancing the Five9 cloud contact center platform across the JAPAC region. This role partners closely with U.S.-based Informati",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172568-senior-five9-telephony-admin",
+   "url": "https://jobicy.com/jobs/172568-senior-five9-telephony-admin"
+  },
+  {
+   "id": "sy-518885eb8cfe8d445470",
+   "tags": [
+    "construction"
+   ],
+   "title": "Senior Account Manager - IMA Financial Group",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "The Richards Group, an IMA Company, is seeking an experienced Senior Account Manager who enjoys building strong client relationships, navigating complex accounts, and taking ownership of the renewal process. This role offers a high level of autonomy in technical execution while partnering closely wi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/167839-senior-account-manager",
+   "url": "https://jobicy.com/jobs/167839-senior-account-manager"
+  },
+  {
+   "id": "sy-f8fbbe5ef54cdcfb021e",
+   "tags": [
+    "it"
+   ],
+   "title": "Lead Product Marketing Manager - Appfire",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "At Appfire, we believe that great work happens when people get to choose how they work. After 20 years of creating software that empowers teams to break silos and collaborate seamlessly, we've learned that one size does not fit all. We’re a team of 700+ employees, working remotely across 28 countrie",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172612-lead-product-marketing-manager",
+   "url": "https://jobicy.com/jobs/172612-lead-product-marketing-manager"
+  },
+  {
+   "id": "sy-1387b3ea23ce70508986",
+   "tags": [],
+   "title": "Senior Data Scientist, Product Analytics - BOLD",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Reporting to VP, Analytics & Data Science, the Senior Data Scientist, Product Analytics will provide critical insights to business partners and strategic support to the executive team. You’ll have a significant impact on our product strategy with your high quality data/analyses, advanced analytics s",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172614-senior-data-scientist-product-analytics-2",
+   "url": "https://jobicy.com/jobs/172614-senior-data-scientist-product-analytics-2"
+  },
+  {
+   "id": "sy-a14c07b6c3cdfe6710ec",
+   "tags": [],
+   "title": "District Partnerships, West - Goalbook",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Are you a former educator with business experience looking for your next challenge in the education space? At Goalbook, our mission is to empower teachers to transform instruction so that ALL students can succeed. We partner with 1,200 school districts in 48 states, working closely with district and",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172617-district-partnerships-west",
+   "url": "https://jobicy.com/jobs/172617-district-partnerships-west"
+  },
+  {
+   "id": "sy-ef65e763f998d9934d72",
+   "tags": [],
+   "title": "Senior Product Manager I, Expert Apply - BOLD",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "At BOLD, our mission is to transform the lives of job seekers globally through trusted brands like Monster, MyPerfectResume, and FlexJobs. As a Senior Product Manager on our Jobs pillar, you will drive this mission forward by owning ExpertApply—our AI-powered job search automation product. You will ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172619-senior-product-manager-i-expert-apply-2",
+   "url": "https://jobicy.com/jobs/172619-senior-product-manager-i-expert-apply-2"
+  },
+  {
+   "id": "sy-6b7e0e66ebed64cf4872",
+   "tags": [],
+   "title": "Enterprise Account Executive - Databricks",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "P-1022 Ideal locations: Remote - Phoenix Remote - Texas Remote - California Remote - North Carolina Remote - Boston As a Enterprise Account Executive at Databricks, you are a sales professional experienced in leading go-to-market campaigns in Fortune 500 accounts. You know how to sell innovation and",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172620-enterprise-account-executive-2",
+   "url": "https://jobicy.com/jobs/172620-enterprise-account-executive-2"
+  },
+  {
+   "id": "sy-35a90f526dcbc1d97f76",
+   "tags": [
+    "it"
+   ],
+   "title": "Integrations Architect, Enterprise Applications - SolarWinds",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "At SolarWinds, we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help customers accelerate business transformation with simple, powerful, and secure solutions.",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172621-integrations-architect-enterprise-applications",
+   "url": "https://jobicy.com/jobs/172621-integrations-architect-enterprise-applications"
+  },
+  {
+   "id": "sy-568e782d1081dc7c7c44",
+   "tags": [],
+   "title": "Enterprise Account Executive, Federal Civilian - Databricks",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "SLSQ427R595 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. As an Enterprise Account Executive at Databricks, you will be responsible for driving sales of Databricks within a set of Federal Civilian accounts. As an experience",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172622-enterprise-account-executive-federal-civilian",
+   "url": "https://jobicy.com/jobs/172622-enterprise-account-executive-federal-civilian"
+  },
+  {
+   "id": "sy-7d4367c5cfbfe95631db",
+   "tags": [],
+   "title": "Lead Product Manager, NetSuite Order-to-Cash - SolarWinds",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "At SolarWinds, we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help customers accelerate business transformation with simple, powerful, and secure solutions.",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172623-lead-product-manager-netsuite-order-to-cash",
+   "url": "https://jobicy.com/jobs/172623-lead-product-manager-netsuite-order-to-cash"
+  },
+  {
+   "id": "sy-5e9cb67bca8a63c96277",
+   "tags": [],
+   "title": "Enterprise Account Executive, Federal Financials - Databricks",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "SLSQ128R10 While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. As an Enterprise Account Executive at Databricks, you are a seasoned sales professional experienced in selling into Federal Financials accounts within the Federal Civ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172624-enterprise-account-executive-federal-financials",
+   "url": "https://jobicy.com/jobs/172624-enterprise-account-executive-federal-financials"
+  },
+  {
+   "id": "sy-f0531909b1ca1ca5ce9f",
+   "tags": [
+    "it"
+   ],
+   "title": "Lead Product Manager, Salesforce, Sales Cloud and PRM - SolarWinds",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "At SolarWinds, we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help customers accelerate business transformation with simple, powerful, and secure solutions.",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172625-lead-product-manager-salesforce-sales-cloud-and-prm",
+   "url": "https://jobicy.com/jobs/172625-lead-product-manager-salesforce-sales-cloud-and-prm"
+  },
+  {
+   "id": "sy-fed6c36284897fe76cbb",
+   "tags": [],
+   "title": "Enterprise Account Executive - Financial Services - Databricks",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "SLSQ128R82 As an Enterprise Account Executive at Databricks, you are a seasoned sales professional with experience selling to Financial Services accounts. You know how to sell innovation and change through customer vision expansion and can guide deals forward to compress decision cycles. You love un",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172626-enterprise-account-executive-financial-services-2",
+   "url": "https://jobicy.com/jobs/172626-enterprise-account-executive-financial-services-2"
+  },
+  {
+   "id": "sy-94e5ab70cb0f57599bf0",
+   "tags": [],
+   "title": "Enterprise Account Executive - Retail - Databricks",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "SLSQ327R430 Candidates in the listed location(s) are highly encouraged for this role Remote - Dallas (ideal) Remote - Austin Remote - Charlotte, NC Remote - Chicago Remote - Boston As a Strategic Enterprise Account Executive at Databricks, you are a sales professional experienced in leading go-to-ma",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/172627-enterprise-account-executive-retail",
+   "url": "https://jobicy.com/jobs/172627-enterprise-account-executive-retail"
+  },
   {
    "id": "sy-0620858288599b6b2858",
    "tags": [
@@ -30451,214 +30658,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/jobrad-loop/junior-1st-level-support-specialist-kabelsketal-430426",
    "url": "https://www.arbeitnow.com/jobs/companies/jobrad-loop/junior-1st-level-support-specialist-kabelsketal-430426"
-  },
-  {
-   "id": "sy-ce97a4435f66b10cb539",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Delivery Manager - Complex Transformations (all genders) - Accenture",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Deine Mission Ein neues Team, eine neue Arbeitskultur, völlig neue Möglichkeiten. Accenture Digital Core bietet dir deinen nächsten Karriereschritt als Delivery Manager im Bereich Complex Transformation Delivery. Wir stellen bewusst wenige, dafür die Besten ein – Menschen mit exzellentem technischem",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/accenture/delivery-manager-complex-transformations-all-genders-frankfurt-am-main-303009",
-   "url": "https://www.arbeitnow.com/jobs/companies/accenture/delivery-manager-complex-transformations-all-genders-frankfurt-am-main-303009"
-  },
-  {
-   "id": "sy-5da949e6e34d2c14b0f2",
-   "tags": [
-    "it"
-   ],
-   "title": "Consultant Hybrid Cloud & Agentic AI (all genders) - Accenture",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Veränderung ist auch dein neues \"normal\"? Dann werde Innovationstreiber:in bei Accenture und helfe unseren Kunden, den sich ständig ändernden Anforderungen und dem beschleunigten Tempo des digitalen Wandels gerecht zu werden. Denn Unternehmen suchen nach Flexibilität und digitalen Möglichkeiten und ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/accenture/consultant-hybrid-cloud-agentic-ai-all-genders-frankfurt-am-main-329602",
-   "url": "https://www.arbeitnow.com/jobs/companies/accenture/consultant-hybrid-cloud-agentic-ai-all-genders-frankfurt-am-main-329602"
-  },
-  {
-   "id": "sy-98fb79a75e70f22ae9f6",
-   "tags": [
-    "it"
-   ],
-   "title": "Consultant für Enterprise-Netzwerke (all genders) - Accenture",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Als Spider(wo)man in die Cloud für den digitalen Wandel? – Mit deinem Netzwerkwissen und deinen Skills im Consulting und Projektmanagement schließt du dich bei Accenture der richtigen Seite an, wenn du die nächste Generation tragfähiger Netze für die digitale Transformation mit uns erschaffen willst",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/accenture/consultant-fur-enterprise-netzwerke-all-genders-dusseldorf-181072",
-   "url": "https://www.arbeitnow.com/jobs/companies/accenture/consultant-fur-enterprise-netzwerke-all-genders-dusseldorf-181072"
-  },
-  {
-   "id": "sy-f747a9897166066815e9",
-   "tags": [
-    "it"
-   ],
-   "title": "IT Service & Project Manager (m/w/d) - H&G Hansen & Gieraths EDV Vertriebsgesellschaft mbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "H&G ist ein familiengeführtes, bundesweit tätiges IT-Systemhaus mit Hauptsitz in Bonn. Bei uns machen täglich rund 200 engagierte Menschen IT zum Erfolgsfaktor für Unternehmen und öffentliche Auftraggeber. Du möchtest IT-Services zuverlässig gestalten, Kundenprojekte voranbringen und für Deine Kunde",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hg-hansen-gieraths-edv-vertriebsgesellschaft-mbh/it-service-project-manager-bonn-217198",
-   "url": "https://www.arbeitnow.com/jobs/companies/hg-hansen-gieraths-edv-vertriebsgesellschaft-mbh/it-service-project-manager-bonn-217198"
-  },
-  {
-   "id": "sy-8c1d54dec9df4c3f54fa",
-   "tags": [
-    "construction",
-    "logistics",
-    "it"
-   ],
-   "title": "DevSecOps Engineer - Würth Cloud Services GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "What we are looking for You should have solid experience in DevSecOps, security engineering or cloud engineering, a strong understanding of secure software delivery and the ability to implement improvements directly in code, infrastructure and pipelines. We are looking for someone who proactively in",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/devsecops-engineer-berlin-390897",
-   "url": "https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/devsecops-engineer-berlin-390897"
-  },
-  {
-   "id": "sy-29c9b69a8ea948301cfd",
-   "tags": [],
-   "title": "Praktikant Transformation Consulting (m/w/d) - ConMendo GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Mach Unternehmen oder den öffentlichen Sektor mit uns effizienter, stärker und wertvoller. Du willst dabei sein, wenn sich Unternehmen grundlegend verändern? Bei ConMendo arbeitest Du in Transformationsprojekten mit. Gemeinsam mit unserem Team hilfst Du Unternehmen oder dem öffentlichen Sektor, effi",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/conmendo-gmbh/praktikant-transformation-consulting-frankfurt-am-main-183221",
-   "url": "https://www.arbeitnow.com/jobs/companies/conmendo-gmbh/praktikant-transformation-consulting-frankfurt-am-main-183221"
-  },
-  {
-   "id": "sy-1ff1f82e9876cdc0d15a",
-   "tags": [],
-   "title": "Junior PostSales Mitarbeiter / Fachinformatiker für Systemintegration (m/w/d) - H&G Hansen & Gieraths EDV Vertriebsgesellschaft mbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Du denkst, Managed Print Services bedeutet einfach nur Drucker? Weit gefehlt! Unser achtköpfiges Manage Print Services Team ist ein eigenständiger Bereich, losgelöst vom klassischen Vertrieb, und spezialisiert auf komplexe, vielseitige Lösungen rund um gemanagte Druckumgebungen, IT-Sicherheit und Pr",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hg-hansen-gieraths-edv-vertriebsgesellschaft-mbh/junior-postsales-mitarbeiter-fachinformatiker-fur-systemintegration-bonn-405391",
-   "url": "https://www.arbeitnow.com/jobs/companies/hg-hansen-gieraths-edv-vertriebsgesellschaft-mbh/junior-postsales-mitarbeiter-fachinformatiker-fur-systemintegration-bonn-405391"
-  },
-  {
-   "id": "sy-f1fb783ca4949b117c5b",
-   "tags": [],
-   "title": "Associate Transformation (m/w/d) - ConMendo GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Dein Einstieg in die Top-Beratung. Du möchtest nicht mehrere Jahre nur zuarbeiten, sondern von Beginn an Verantwortung übernehmen und direkt von erfahrenen Top-Berater:innen sowie ehemaligen Führungskräften lernen? Dann ist ConMendo das richtige Umfeld für Dich. Wir begleiten Vorstände bei anspruchs",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/conmendo-gmbh/associate-transformation-frankfurt-am-main-367483",
-   "url": "https://www.arbeitnow.com/jobs/companies/conmendo-gmbh/associate-transformation-frankfurt-am-main-367483"
-  },
-  {
-   "id": "sy-e8e0c8c337afbc36d59f",
-   "tags": [],
-   "title": "Customer Service Specialist (m/w/d) für Premium Hundezubehör - William Walker GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Moin, wir sind William Walker. Hast du Lust, die Stimme einer der spannendsten Premium-Marken für Hundezubehör zu sein – und unseren Kund:innen jeden Tag weiterzuhelfen? „Creating products dogs need and humans love“ – das ist unser Anspruch an alles, was wir machen. Unsere Halsbänder, Leinen, Geschi",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/william-walker-gmbh/customer-service-specialist-fur-premium-hundezubehor-berlin-297216",
-   "url": "https://www.arbeitnow.com/jobs/companies/william-walker-gmbh/customer-service-specialist-fur-premium-hundezubehor-berlin-297216"
-  },
-  {
-   "id": "sy-ea4e1b4a4481f4faaafc",
-   "tags": [],
-   "title": "Feel-Good-Manager (m/w/d) – Geschmack & Produktqualität - Nhas City Chicken (1993)",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Life is too short for bad chicken. Und genau deshalb suchen wir dich. 1993 hat unsere Familie im Libanon ihren ersten Laden eröffnet. Heute ist Nhas City Chicken eine wachsende Halal-Chicken-Marke mit Stores in Berlin und Köln. Wir sind größer geworden, unser Anspruch ist geblieben: Auf den Tisch ko",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nhas-city-chicken-1993/feel-good-manager-geschmack-produktqualitat-berlin-398084",
-   "url": "https://www.arbeitnow.com/jobs/companies/nhas-city-chicken-1993/feel-good-manager-geschmack-produktqualitat-berlin-398084"
-  },
-  {
-   "id": "sy-955360d339372e00d26b",
-   "tags": [],
-   "title": "Feel-Good-Manager (m/w/d) – Geschmack & Produktqualität - Nhas City Chicken (1993)",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Life is too short for bad chicken. Und genau deshalb suchen wir dich. 1993 hat unsere Familie im Libanon ihren ersten Laden eröffnet. Heute ist Nhas City Chicken eine wachsende Halal-Chicken-Marke mit Stores in Berlin und Köln. Wir sind größer geworden, unser Anspruch ist geblieben: Auf den Tisch ko",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nhas-city-chicken-1993/feel-good-manager-geschmack-produktqualitat-cologne-249910",
-   "url": "https://www.arbeitnow.com/jobs/companies/nhas-city-chicken-1993/feel-good-manager-geschmack-produktqualitat-cologne-249910"
-  },
-  {
-   "id": "sy-d87487453b4eb93cd908",
-   "tags": [],
-   "title": "Trainingsentwickler Talgo 230 (m/w/d) - Flix",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Bei FlixTrain gestaltest du die Zukunft der Mobilität aktiv mit. Wir bieten dir nicht nur sichere Arbeitsplätze sowie attraktive Zusatzleistungen, sondern auch ein dynamisches, internationales Umfeld, in dem deine Ideen echten Einfluss haben. Als Trainingsentwickler Talgo 230 (m/w/d) bist du dafür v",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/flix/trainingsentwickler-talgo-230-berlin-158351",
-   "url": "https://www.arbeitnow.com/jobs/companies/flix/trainingsentwickler-talgo-230-berlin-158351"
-  },
-  {
-   "id": "sy-ab606ada679e4905510d",
-   "tags": [],
-   "title": "Creative Director (m/w/d) - NXTGEN Athlete GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Deine Aufgaben Content-Strategie: Du entwickelst für uns einen Content-Plan für die nächsten Wochen und leitest daraus einen klaren Produktionsplan ab. Ideen und Skripte: Du findest die Themen, Hooks und Titel für alle Hauptvideos auf YouTube und schreibst die Skripte selbst. Dreh: Du begleitest Dre",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nxtgen-athlete-gmbh/creative-director-frankfurt-am-main-135060",
-   "url": "https://www.arbeitnow.com/jobs/companies/nxtgen-athlete-gmbh/creative-director-frankfurt-am-main-135060"
-  },
-  {
-   "id": "sy-ac43238b216c71340455",
-   "tags": [],
-   "title": "Senior Online Marketing Manager - NXTGEN Athlete GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Als Senior Online Marketing Manager übernimmst du die Verantwortung für unsere Performance-Marketing-Aktivitäten mit Fokus auf Meta Ads und sorgst dafür, dass aus Reichweite planbar qualifizierte Leads und Kunden werden. Du arbeitest eng mit Vertrieb, Content-Team und Geschäftsführung zusammen und b",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nxtgen-athlete-gmbh/senior-online-marketing-manager-frankfurt-am-main-72621",
-   "url": "https://www.arbeitnow.com/jobs/companies/nxtgen-athlete-gmbh/senior-online-marketing-manager-frankfurt-am-main-72621"
   }
  ]
 }
