@@ -1,7 +1,155 @@
 {
- "generatedAt": "2026-12-28T09:59:37.337Z",
+ "generatedAt": "2026-12-28T10:55:19.921Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-5c99e57f4bdec543a421",
+   "tags": [],
+   "title": "Founders Associate Growth Marketing, Praktikum (m/w/d) - Fix Solutions GmbH (BidFix)",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "BidFix (Fix Solutions GmbH) · München, vor Ort · Praktikum in Vollzeit · Mindestens 10 Wochen · Start ab Februar 2027 Vergütung: 15 bis 25 € pro Stunde Wer wir sind BidFix ist das am schnellsten wachsende und marktführende Unternehmen in DACH für KI-Ausschreibungsmanagement und Public-Sector-Vertrie",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/fix-solutions-gmbh-bidfix/founders-associate-growth-marketing-praktikum-munich-283092",
+   "url": "https://www.arbeitnow.com/jobs/companies/fix-solutions-gmbh-bidfix/founders-associate-growth-marketing-praktikum-munich-283092"
+  },
+  {
+   "id": "sy-dc1d2d8ddf72dfbf8771",
+   "tags": [
+    "it"
+   ],
+   "title": "Werkstudent:in Marketing & Content (m/w/d) - docunest GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Über docunest docunest ist die Software für Steuerkanzleien: Mandantenportal, digitale Freizeichnungen, Aufträge für wiederkehrende Mandantenarbeit, KI-Buchhaltung mit DATEV-Anbindung und Zeiterfassung. Wir sind ein kleines, schnell wachsendes Team und haben viel zu erzählen: neue Funktionen, Geschi",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/docunest-gmbh/werkstudentin-marketing-content-berlin-382559",
+   "url": "https://www.arbeitnow.com/jobs/companies/docunest-gmbh/werkstudentin-marketing-content-berlin-382559"
+  },
+  {
+   "id": "sy-98411a97ca8c42f32298",
+   "tags": [],
+   "title": "Mitarbeiter Customer Service (m/w/d) - Hensslers Schnelle Nummer GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Mitarbeiter Customer Service (m/w/d) in Teilzeit oder Vollzeit Du weißt, wie guter Kundenservice funktioniert, und hast Lust, ihn mit KI und Automatisierung noch besser zu machen? Bei uns löst du die Anliegen unserer Kunden per Ticket, Chat und Telefon. Du arbeitest mit Gorgias, Shopify und unserem ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/hensslers-schnelle-nummer-gmbh/mitarbeiter-customer-service-hamburg-375407",
+   "url": "https://www.arbeitnow.com/jobs/companies/hensslers-schnelle-nummer-gmbh/mitarbeiter-customer-service-hamburg-375407"
+  },
+  {
+   "id": "sy-1f4498c4122be0758bea",
+   "tags": [],
+   "title": "Senior Business Development Manager (m/w/d) - logistik-consultants.de | Baykolog GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Unser Kunde ist ein expandierendes Unternehmen in der Kontraktlogistik mit weltweiter Präsenz. Zur weiteren Verstärkung des sehr erfolgreich eingeschlagenen Wachstumspfades suchen wir den/die Senior Manager BD (m/w/d) mit Sitz im Großraum Frankfurt. Aufgaben Aktive Gewinnung neuer Kunden über versch",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/logistik-consultantsde-baykolog-gmbh/senior-business-development-manager-frankfurt-am-main-420608",
+   "url": "https://www.arbeitnow.com/jobs/companies/logistik-consultantsde-baykolog-gmbh/senior-business-development-manager-frankfurt-am-main-420608"
+  },
+  {
+   "id": "sy-d4676d7a9497bed1b78b",
+   "tags": [],
+   "title": "Marketing Lead – Brand, Community & Growth (m/w/d) - Blue World Studio",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "BLUE WORLD STUDIO · Düsseldorf · Vollzeit · Hybrid Hi, wir sind Blue World Studio. Ein unabhängiges B2B Growth Studio aus Düsseldorf. Wir glauben daran, dass zukunftsfähige Marken mehr bewegen: Sie verbinden klare Haltung mit relevanten digitalen Erlebnissen und schaffen nachhaltiges Wachstum. Dafür",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/blue-world-studio/marketing-lead-brand-community-growth-dusseldorf-498960",
+   "url": "https://www.arbeitnow.com/jobs/companies/blue-world-studio/marketing-lead-brand-community-growth-dusseldorf-498960"
+  },
+  {
+   "id": "sy-aea778c27cabb0a6c205",
+   "tags": [
+    "it"
+   ],
+   "title": "Werkstudent:in Software & KI - Spira Labs GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Über die Position Als Werkstudent:in entwickelst du zentrale Softwarekomponenten für ein Unternehmen, das wir gerade aufbauen. Du arbeitest eng mit unserem wissenschaftlichen Team zusammen und übersetzt fachliche Methoden in verlässliche Software. Dabei gestaltest du mit, wie wir Daten verarbeiten, ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/spira-labs-gmbh/werkstudentin-software-ki-munich-414809",
+   "url": "https://www.arbeitnow.com/jobs/companies/spira-labs-gmbh/werkstudentin-software-ki-munich-414809"
+  },
+  {
+   "id": "sy-e82453a2bb2150c1b35a",
+   "tags": [],
+   "title": "Werkstudent:in Bioinformatik - Mikrobiom - Spira Labs GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Über die Position Als Werkstudent:in entwickelst du die bioinformatische Auswertung für ein Mikrobiom-Unternehmen, das wir gerade aufbauen. Du arbeitest eng mit unserem wissenschaftlichen und technischen Team zusammen und überführst metagenomische Methoden in reproduzierbare Analysen, die wir im Pro",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/spira-labs-gmbh/werkstudentin-bioinformatik-mikrobiom-munich-128904",
+   "url": "https://www.arbeitnow.com/jobs/companies/spira-labs-gmbh/werkstudentin-bioinformatik-mikrobiom-munich-128904"
+  },
+  {
+   "id": "sy-8f459a6df7c0ddb47756",
+   "tags": [
+    "machinery",
+    "construction",
+    "energy"
+   ],
+   "title": "Recruiter, Commercial - Andercore",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "About Andercore Andercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end, on our own account, at the speed of compute - and we are becoming the supplier of record for the entire industry. Industrial procurement ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/andercore/recruiter-commercial-berlin-63627",
+   "url": "https://www.arbeitnow.com/jobs/companies/andercore/recruiter-commercial-berlin-63627"
+  },
+  {
+   "id": "sy-c9d9e1650d3565562331",
+   "tags": [],
+   "title": "Content Creator & Live-Shopping Host (m/w/d) - Logbuch-Verlag GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Du stehst gern vor der Kamera, kannst Leute begeistern und hast Spaß an schönen Dingen? Dann lass uns zusammenarbeiten. Der Logbuch-Verlag aus Tegernheim bei Regensburg steht für festliche Deko und Geschenke. Über 5.000 Artikel für Weihnachten, Silvester und viele andere Anlässe im Jahr sind im Sort",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/logbuch-verlag-gmbh/content-creator-live-shopping-host-tegernheim-388532",
+   "url": "https://www.arbeitnow.com/jobs/companies/logbuch-verlag-gmbh/content-creator-live-shopping-host-tegernheim-388532"
+  },
+  {
+   "id": "sy-ccdc2934f0e9942585a0",
+   "tags": [],
+   "title": "Mitarbeiter Support Center (m/w/d) - OPUS ONE Recruitment GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Sie verfügen über erste Erfahrung in der Banksachbearbeitung und möchten sich in diesem Bereich weiterentwickeln? Sie überzeugen durch ausgeprägte Kommunikations- und Teamfähigkeit und sind kurzfristig verfügbar? Dann bietet Ihnen diese Position eine spannende Möglichkeit, Ihre Kenntnisse im Bankenu",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/mitarbeiter-support-center-nuremberg-329543",
+   "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/mitarbeiter-support-center-nuremberg-329543"
+  },
   {
    "id": "sy-d82a95d5dfc9ba493935",
    "tags": [
@@ -30511,159 +30659,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/170586-senior-director-engineering-retail-platform",
    "url": "https://jobicy.com/jobs/170586-senior-director-engineering-retail-platform"
-  },
-  {
-   "id": "sy-53a740eac867aafac413",
-   "tags": [],
-   "title": "Social Media Strategist - Cycling Specialist - Outside",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "ARE YOU READY TO TAKE YOUR CAREER TO NEW HEIGHTS? ARE YOU SEEKING A NEW CHALLENGE IN A DYNAMIC SECTOR? This is a very exciting and highly innovative time here at Outside. OUR TRUE NORTH:Outside Interactive, Inc., the premier hub for active lifestyle enthusiasts, offers best-in-class content and expe",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170588-social-media-strategist-cycling-specialist",
-   "url": "https://jobicy.com/jobs/170588-social-media-strategist-cycling-specialist"
-  },
-  {
-   "id": "sy-eb10d2f7ed4ab3bb00ad",
-   "tags": [
-    "food",
-    "logistics"
-   ],
-   "title": "Measurement Science Manager II - Instacart",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless op",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170590-measurement-science-manager-ii",
-   "url": "https://jobicy.com/jobs/170590-measurement-science-manager-ii"
-  },
-  {
-   "id": "sy-6e779caa5f4d31888f43",
-   "tags": [
-    "construction"
-   ],
-   "title": "Technical Consultant, S/4HANA | Enterprise - Ramp",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170591-technical-consultant-s-4hana-enterprise",
-   "url": "https://jobicy.com/jobs/170591-technical-consultant-s-4hana-enterprise"
-  },
-  {
-   "id": "sy-bc38d24263c0b64c85b9",
-   "tags": [],
-   "title": "Specialist Account Executive - Data Security - Zscaler",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170592-specialist-account-executive-data-security",
-   "url": "https://jobicy.com/jobs/170592-specialist-account-executive-data-security"
-  },
-  {
-   "id": "sy-57736ad03600f3d42335",
-   "tags": [],
-   "title": "Sales Performance Manager (12 month contract) - Lightspeed Commerce",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Hi there! Thanks for stopping by Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! We’re looking for a Sales Performance Manager to join our Performance Marketing team in Montreal. You will help our North American sales organizat",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170593-sales-performance-manager-12-month-contract",
-   "url": "https://jobicy.com/jobs/170593-sales-performance-manager-12-month-contract"
-  },
-  {
-   "id": "sy-217aa2dd4c8d23fd3306",
-   "tags": [
-    "construction"
-   ],
-   "title": "Technical Consultant, NetSuite | Strategic - Ramp",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170598-technical-consultant-netsuite-strategic",
-   "url": "https://jobicy.com/jobs/170598-technical-consultant-netsuite-strategic"
-  },
-  {
-   "id": "sy-a1b30cd70a2a9f7eb531",
-   "tags": [],
-   "title": "Customer Insights Data Analyst (Permanent work from home) - Lightspeed Commerce",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Hi there! Thanks for stopping by Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! We have bike enthusiasts, foodies, video game heroes, dog and cat lovers, movie buffs, musicians, and every variety of people. Lightspeed was foun",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170600-customer-insights-data-analyst-permanent-work-from-home",
-   "url": "https://jobicy.com/jobs/170600-customer-insights-data-analyst-permanent-work-from-home"
-  },
-  {
-   "id": "sy-2eaa19a8ab029855f276",
-   "tags": [
-    "food",
-    "logistics",
-    "it"
-   ],
-   "title": "Security Incident Manager - Instacart",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless op",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170603-security-incident-manager",
-   "url": "https://jobicy.com/jobs/170603-security-incident-manager"
-  },
-  {
-   "id": "sy-095e5463554e4300fe13",
-   "tags": [
-    "construction"
-   ],
-   "title": "Program Manager, Fraud Operations - Ramp",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170604-program-manager-fraud-operations",
-   "url": "https://jobicy.com/jobs/170604-program-manager-fraud-operations"
-  },
-  {
-   "id": "sy-6cf3da8d006a63a2ce4d",
-   "tags": [],
-   "title": "Account Manager (Permanent Work from home) - Lightspeed Commerce",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "Hi there! Thanks for stopping by Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! We have bike enthusiasts, foodies, video game heroes, dog and cat lovers, movie buffs, musicians, and every variety of people. Lightspeed was foun",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/170605-account-manager-permanent-work-from-home",
-   "url": "https://jobicy.com/jobs/170605-account-manager-permanent-work-from-home"
   }
  ]
 }
