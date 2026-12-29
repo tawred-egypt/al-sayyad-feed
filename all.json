@@ -1,7 +1,191 @@
 {
- "generatedAt": "2026-12-29T21:41:41.652Z",
+ "generatedAt": "2026-12-29T22:37:48.272Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-15d1706ac4d18ee4ddb1",
+   "tags": [
+    "it"
+   ],
+   "title": "Regional Sales Manager, Federal - Vectra AI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Vectra® is the leader in AI-driven threat detection and response for hybrid and multi-cloud enterprises. The Vectra AI Platform delivers integrated signal across public cloud, SaaS, identity, and data center networks in a single platform. Powered by patented Attack Signal Intelligence, it empowers s",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173211-regional-sales-manager-federal-2",
+   "url": "https://jobicy.com/jobs/173211-regional-sales-manager-federal-2"
+  },
+  {
+   "id": "sy-e29c1695e81d757442df",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Software Developer - Neo Financial",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "At Neo, we stand for the 99% of Canadians—more than 30 million people who deserve reliable access to fair credit and real financial progress. Life at a high-velocity, AI-enabled fintech isn’t for everyone. We move with urgency, sweat the small edges, and build as owners rather than passengers. If yo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173213-staff-software-developer",
+   "url": "https://jobicy.com/jobs/173213-staff-software-developer"
+  },
+  {
+   "id": "sy-1c350feccec09d90a617",
+   "tags": [],
+   "title": "Account Manager - SOCi",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Who We Are: SOCi is redefining how multi-location enterprises achieve local and AI search visibility with the world’s first agentic workforce. Built specifically for distributed brands, SOCi’s brand-trained agents are guided by a unified visibility engine that autonomously executes and optimizes loc",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173215-account-manager",
+   "url": "https://jobicy.com/jobs/173215-account-manager"
+  },
+  {
+   "id": "sy-3ae7f4f0a4918db69ab7",
+   "tags": [
+    "it"
+   ],
+   "title": "Full Stack Software Engineer - BetterHelp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Who are we and why should you join us? BetterHelp is on a mission to champion the well-being in all of us and make mental healthcare more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy across the globe. Our ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173216-full-stack-software-engineer",
+   "url": "https://jobicy.com/jobs/173216-full-stack-software-engineer"
+  },
+  {
+   "id": "sy-ca4194ffdc3f83b139bc",
+   "tags": [
+    "it"
+   ],
+   "title": "Regional Sales Manager, Federal (Civilian Agencies) - Vectra AI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Vectra® is the leader in AI-driven threat detection and response for hybrid and multi-cloud enterprises. The Vectra AI Platform delivers integrated signal across public cloud, SaaS, identity, and data center networks in a single platform. Powered by patented Attack Signal Intelligence, it empowers s",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173218-regional-sales-manager-federal-civilian-agencies",
+   "url": "https://jobicy.com/jobs/173218-regional-sales-manager-federal-civilian-agencies"
+  },
+  {
+   "id": "sy-2600e9dae33b3be3a761",
+   "tags": [],
+   "title": "Technical Product Manager - Neo Financial",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "At Neo, we stand for the 99% of Canadians—more than 30 million people who deserve reliable access to fair credit and real financial progress. Life at a high-velocity, AI-enabled fintech isn’t for everyone. We move with urgency, sweat the small edges, and build as owners rather than passengers. If yo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173220-technical-product-manager",
+   "url": "https://jobicy.com/jobs/173220-technical-product-manager"
+  },
+  {
+   "id": "sy-84a06a11965bff9527f0",
+   "tags": [
+    "energy"
+   ],
+   "title": "Senior Manager, Design Assurance - Kairos Power",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Company Overview Kairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the environment. This goal will be accomplished through",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173221-senior-manager-design-assurance",
+   "url": "https://jobicy.com/jobs/173221-senior-manager-design-assurance"
+  },
+  {
+   "id": "sy-b04fd42bb2624c4aa415",
+   "tags": [],
+   "title": "Account Manager (Property) - SOCi",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Who We Are: SOCi is redefining how multi-location enterprises achieve local and AI search visibility with the world’s first agentic workforce. Built specifically for distributed brands, SOCi’s brand-trained agents are guided by a unified visibility engine that autonomously executes and optimizes loc",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173222-account-manager-property-2",
+   "url": "https://jobicy.com/jobs/173222-account-manager-property-2"
+  },
+  {
+   "id": "sy-ea99375a9bf93fa03b4f",
+   "tags": [
+    "it"
+   ],
+   "title": "Sales Development Representative - Expansion - Tekmetric",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "About Tekmetric Tekmetric is the all-in-one, cloud-based software helping auto repair shops run smarter, grow faster, and serve customers better. Built by a shop owner and shaped by the needs of the industry, Tekmetric brings together innovation, real-world experience, and a thriving community to he",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173224-sales-development-representative-expansion",
+   "url": "https://jobicy.com/jobs/173224-sales-development-representative-expansion"
+  },
+  {
+   "id": "sy-687b493dc2f3e74db197",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Software Engineer - Convera",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Senior Software Engineer- (Data Engineering, AWS & MLOPs) Core skills: AWS, Snowflake, data ingestion, data transformation, SQL, MLOps and Python Location: Pune, India (Work from home) Role Overview We are seeking a Senior Data Engineer to design, build and operate scalable data pipelines and analyt",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173223-senior-software-engineer",
+   "url": "https://jobicy.com/jobs/173223-senior-software-engineer"
+  },
+  {
+   "id": "sy-4b96dd3975f57c26876e",
+   "tags": [
+    "energy"
+   ],
+   "title": "Senior Manager, SEC Reporting & Technical Accounting - Kairos Power",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Company Overview Kairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the environment. This goal will be accomplished through",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173225-senior-manager-sec-reporting-technical-accounting",
+   "url": "https://jobicy.com/jobs/173225-senior-manager-sec-reporting-technical-accounting"
+  },
+  {
+   "id": "sy-3c3b1335674ca8a31a24",
+   "tags": [],
+   "title": "Founder Associate (m/w/d) - Future Job Institute",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Über uns Das Future Job Institute ist ein Bildungsträger aus Leipzig. Wir machen Menschen fit für die Arbeitswelt von morgen, mit praxisnahen Weiterbildungen in KI, digitalen Technologien sowie Energie und Technik. Deine Rolle Du arbeitest direkt mit den Gründern zusammen und übernimmst, was FJI ger",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/future-job-institute/founder-associate-leipzig-415933",
+   "url": "https://www.arbeitnow.com/jobs/companies/future-job-institute/founder-associate-leipzig-415933"
+  },
   {
    "id": "sy-fe350d183f9d9ce106c2",
    "tags": [],
@@ -30395,181 +30579,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/everfield/remote-implementation-manager-457451",
    "url": "https://www.arbeitnow.com/jobs/companies/everfield/remote-implementation-manager-457451"
-  },
-  {
-   "id": "sy-d5a3abf9dd049d16c0ae",
-   "tags": [],
-   "title": "Senior Product Manager: Agent Tools - Constructor",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Senior Product Manager, Agent Tools About You You build tools for business users, such as merchandisers or category managers. You have shipped analytics, setup or review tools that people use every day without help from engineers. You know how AI agents make mistakes. You can make simple controls fo",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/constructor/senior-product-manager-agent-tools-munich-394177",
-   "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-product-manager-agent-tools-munich-394177"
-  },
-  {
-   "id": "sy-7ee81251b89fc25b8380",
-   "tags": [],
-   "title": "People Lead - Nebuly",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Location: Remote, Europe Type: Full-time Level: Mid-Senior Reporting to: CEO About Nebuly Every large company is investing in AI agents. Ask what that money has returned, and most can’t tell you. Nebuly is the ROI platform for AI agents. We show companies which agents create business value, which on",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/nebuly/remote-people-lead-283831",
-   "url": "https://www.arbeitnow.com/jobs/companies/nebuly/remote-people-lead-283831"
-  },
-  {
-   "id": "sy-085dabe0c24dd7c4504a",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Machine Learning Data Scientist - Differential.bio",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Role summary: At Differential Bio, our mission is to unlock the potential of the bioeconomy by fixing how biological R&D and scale-up are done. We’re looking for a Machine Learning Data Scientist to join our growing cutting-edge modelling team. You will develop novel machine learning algorithms and ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/differentialbio/machine-learning-data-scientist-munich-409553",
-   "url": "https://www.arbeitnow.com/jobs/companies/differentialbio/machine-learning-data-scientist-munich-409553"
-  },
-  {
-   "id": "sy-87cc655c99dd0147b6b8",
-   "tags": [],
-   "title": "Sales Consultant (m/w/d) - Carwow",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Werde Sales Consultant (m/w/d) bei Carwow ! UNSERE MISSION Carwow ist Europas führende Plattform für den Autowechsel – wir verändern, wie Menschen Autos kaufen, verkaufen, inserieren und leasen. Mit Technologie, Medien und Automotive-Expertise haben wir uns von einer reinen Bewertungsplattform zu ei",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/carwow/sales-consultant-munich-451794",
-   "url": "https://www.arbeitnow.com/jobs/companies/carwow/sales-consultant-munich-451794"
-  },
-  {
-   "id": "sy-f15142581db94d18c7a9",
-   "tags": [],
-   "title": "Digital Media Sales & Account Manager (m/w) - Carwow",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Werde Digital Media Sales & Account Manager (m/w) bei Carwow in München. Wichtig: Diese Rolle hat einen klaren Vertriebsfokus. Das heißt: Du verkaufst unsere digitalen Mediaprodukte YouTube, Meta und Data an Automobilhersteller, Partner und Mediaagenturen und begleitest die Kampagnen von der Buchung",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/carwow/digital-media-sales-account-manager-m-w-munich-205519",
-   "url": "https://www.arbeitnow.com/jobs/companies/carwow/digital-media-sales-account-manager-m-w-munich-205519"
-  },
-  {
-   "id": "sy-4b69ee49486031cb86dc",
-   "tags": [],
-   "title": "Sales Advisor (m/w/d) - Carwow",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Werde Sales Advisor (m/w/d) bei Carwow ! UNSERE MISSION Carwow ist Europas führende Plattform für den Autowechsel – wir verändern, wie Menschen Autos kaufen, verkaufen, inserieren und leasen. Mit Technologie, Medien und Automotive-Expertise haben wir uns von einer reinen Bewertungsplattform zu einem",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/carwow/sales-advisor-munich-415104",
-   "url": "https://www.arbeitnow.com/jobs/companies/carwow/sales-advisor-munich-415104"
-  },
-  {
-   "id": "sy-ba9f7d154a1f21d0b1f0",
-   "tags": [],
-   "title": "Account Manager (m/w/d) - Carwow",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Werde Account Manager (m/w/d) mit Fokus Digital Media bei Carwow in München. Du verkaufst unsere digitalen Mediaprodukte YouTube, Meta und Data an Automobilhersteller, Partner und Mediaagenturen und begleitest die Kampagnen von der Buchung bis zur Aussteuerung. Du bist dir nicht ganz sicher, ob die ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/carwow/account-manager-munich-72354",
-   "url": "https://www.arbeitnow.com/jobs/companies/carwow/account-manager-munich-72354"
-  },
-  {
-   "id": "sy-6ff43abac337f6ed7362",
-   "tags": [],
-   "title": "Business Development / BDR (m/w/d) - Carwow",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Unterstütze uns im Business Development als BDR (m/w/d) bei Carwow UNSERE MISSION Carwow ist Europas führende Plattform für den Autowechsel – wir verändern, wie Menschen Autos kaufen, verkaufen, inserieren und leasen. Mit Technologie, Medien und Automotive-Expertise haben wir uns von einer reinen Be",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/carwow/business-development-bdr-munich-493463",
-   "url": "https://www.arbeitnow.com/jobs/companies/carwow/business-development-bdr-munich-493463"
-  },
-  {
-   "id": "sy-5cceb997ab8f0eafc018",
-   "tags": [],
-   "title": "Head of Sales - B2C (m/w/d) - Stackfuel",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Jobbeschreibung Als Head of Sales B2C (m/w/d) verantwortest Du den Gesamtumsatz unseres B2C-Teams. Du führst den gesamten B2C-Vertrieb aus Inbound, Outbound, Customer Success und SDRs, coachst Deine Team Leads und sorgst dafür, dass wir unsere Umsatzziele erreichen. Das Ziel ist es, in Abstimmung mi",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/stackfuel/head-of-sales-b2c-berlin-223001",
-   "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/head-of-sales-b2c-berlin-223001"
-  },
-  {
-   "id": "sy-6e63f2facc674298bb50",
-   "tags": [],
-   "title": "Inbound Lead - B2C (m/w/d) - Stackfuel",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Jobbeschreibung Als Inbound Lead - B2C (m/w/d) führst Du unser Inbound-Team zum Erfolg. Du coachst und motivierst Deine Kolleg:innen, gewinnst Neukund:innen und machst aus Anfragen Umsatz, für Dich und Dein gesamtes Team. Das Ziel ist es, gemeinsam mit dem Head of Sales B2C die Vertriebsstrategie zu",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/stackfuel/inbound-lead-b2c-berlin-139215",
-   "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/inbound-lead-b2c-berlin-139215"
-  },
-  {
-   "id": "sy-b99c95a230e27f1c9a16",
-   "tags": [
-    "food",
-    "it"
-   ],
-   "title": "Full Stack / Software Engineer (m/w/d) - Neotaste",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Let us give you a taste Join us in revolutionizing the food-tech industry and become part of one of the fastest-growing restaurant-discovery platforms. Your mission Build and scale our user-facing web application and API, which reach millions of users Develop essential partner-facing and internal we",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/neotaste/full-stack-software-engineer-berlin-82401",
-   "url": "https://www.arbeitnow.com/jobs/companies/neotaste/full-stack-software-engineer-berlin-82401"
-  },
-  {
-   "id": "sy-40a25625706bc35b4420",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Senior Technical Recruiter - Sereact GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Senior Technical Recruiter Location: Germany Employment Type: Full time Location Type: Hybrid Department: Talent Who We Are: We build the intelligence that lets robots sense, reason, and act in the real world, moving beyond the lab and into everyday industrial settings like warehouses and factories.",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/senior-technical-recruiter-stuttgart-326579",
-   "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/senior-technical-recruiter-stuttgart-326579"
   }
  ]
 }
