@@ -1,7 +1,259 @@
 {
- "generatedAt": "2026-12-29T18:52:23.582Z",
+ "generatedAt": "2026-12-29T19:52:05.082Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-dd1525fe6fdebc3ef9eb",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Cloud Services Software Engineer - NVIDIA",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "Joining NVIDIA's DGX Cloud Team means contributing to the infrastructure that powers our innovative AI research. This team focuses on optimizing efficiency and resiliency of ML workloads, as well as developing scalable AI infrastructure tools and services. Our objective is to deliver a stable, scala",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
+   "url": "https://remoteok.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558"
+  },
+  {
+   "id": "sy-a3db5d4195a19723e813",
+   "tags": [],
+   "title": "Specialist Adoption Architect - Red Hat",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-28",
+   "deadline": "",
+   "summary": "The Specialist Adoption Architect works independently to resolve complex adoption challenges through creative solutioning, ensuring successful product deployment and consumption growth. This role assesses technical and organizational barriers, designs tailored enablement strategies, and collaborates",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
+   "url": "https://remoteok.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560"
+  },
+  {
+   "id": "sy-e931f746fd865eed5da5",
+   "tags": [],
+   "title": "Compliance Lead, Japan - Binance",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173168-compliance-lead-japan-2",
+   "url": "https://jobicy.com/jobs/173168-compliance-lead-japan-2"
+  },
+  {
+   "id": "sy-532a28cb223e40dd600a",
+   "tags": [],
+   "title": "Complaint Analysis Manager - Binance",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173167-complaint-analysis-manager",
+   "url": "https://jobicy.com/jobs/173167-complaint-analysis-manager"
+  },
+  {
+   "id": "sy-507ec7b62568a9d0904b",
+   "tags": [],
+   "title": "Customer Success Manager - Nordic Speaker - Instructure",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "At Instructure, we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning and personal development, facilitate meaningful relationships, and inspire people to go further in their education and",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173170-customer-success-manager-nordic-speaker-2",
+   "url": "https://jobicy.com/jobs/173170-customer-success-manager-nordic-speaker-2"
+  },
+  {
+   "id": "sy-d5ec471ed915b18d33a1",
+   "tags": [
+    "it"
+   ],
+   "title": "Transformation Architect - Northern Europe - Zscaler",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173171-transformation-architect-northern-europe",
+   "url": "https://jobicy.com/jobs/173171-transformation-architect-northern-europe"
+  },
+  {
+   "id": "sy-5443f056c32ef70d3328",
+   "tags": [],
+   "title": "Senior Manager, Actuarial - Oscar",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Hi, we're Oscar. We're hiring a Senior Manager, Actuarial to join our Actuarial team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we wo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/171959-senior-manager-actuarial",
+   "url": "https://jobicy.com/jobs/171959-senior-manager-actuarial"
+  },
+  {
+   "id": "sy-b709174c227903ff20f6",
+   "tags": [
+    "it"
+   ],
+   "title": "AI Champion - Teramind",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Teramind gives organizations real time visibility into digital activity so they can stop insider threats, protect data, and govern AI use. We’re looking for an AI Engineer to help shape how AI powers our platform. You’ll turn emerging AI capabilities into reliable features our customers use every da",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173172-ai-champion",
+   "url": "https://jobicy.com/jobs/173172-ai-champion"
+  },
+  {
+   "id": "sy-66b71f88f05e98ea8328",
+   "tags": [],
+   "title": "Business Operations - Teramind",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Teramind gives organizations real time visibility into digital activity so they can stop insider threats, protect data, and govern AI use. We’re looking for a Senior Business Operations Manager to bring that same clarity to how we run our own company. You’ll connect goals, data, and decisions across",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173173-business-operations",
+   "url": "https://jobicy.com/jobs/173173-business-operations"
+  },
+  {
+   "id": "sy-570a822de1258b7f9581",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "C++ Developer - Teramind",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Responsibilities • Implement high-quality software security and data protection solutions • Research and suggest the best way to implement business requirements • Identify improvements in existing architecture and legacy code to continuously refine and evolve the product • Enhance software delivery ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173174-c-developer",
+   "url": "https://jobicy.com/jobs/173174-c-developer"
+  },
+  {
+   "id": "sy-6169454dcca16bee8996",
+   "tags": [],
+   "title": "Konfigurationsmanager ITIL / Datenbanken (m/w/d) - advanced engineering GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Frankfurt am Main oder Bonn · Vollzeit · 40 % mobil Über uns Die advanced engineering GmbH ist ein etablierter Ingenieur-, Projekt- und Personaldienstleister mit langjähriger Erfahrung in der Automotive- und Technologiebranche. Wir arbeiten mit namhaften Unternehmen aus der Automobilindustrie, der L",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/konfigurationsmanager-itil-datenbanken-frankfurt-am-main-115103",
+   "url": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/konfigurationsmanager-itil-datenbanken-frankfurt-am-main-115103"
+  },
+  {
+   "id": "sy-448807be2e41b0de402e",
+   "tags": [
+    "construction"
+   ],
+   "title": "Forward Deployed AI Engineer (m/w/d) – Multi-Agent Systems & AI Venture Building - advanced engineering GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "München · Vollzeit · Festanstellung bei der advanced engineering GmbH Über uns Die advanced engineering GmbH ist ein etablierter Ingenieur-, Projekt- und Personaldienstleister mit langjähriger Erfahrung in der Automotive- und Technologiebranche. Wir arbeiten mit namhaften Unternehmen aus der Automob",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/forward-deployed-ai-engineer-multi-agent-systems-ai-venture-building-munich-232597",
+   "url": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/forward-deployed-ai-engineer-multi-agent-systems-ai-venture-building-munich-232597"
+  },
+  {
+   "id": "sy-379b6c11b68f805cfb50",
+   "tags": [
+    "it"
+   ],
+   "title": "Lead Engineer (m/w/d) - Mischok GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Die Mischok GmbH hat eine klare Mission: Wir machen Mittelstandsunternehmen digital erfolgreich. So erfolgreich, dass Deutschland und Europa wieder eine führende Rolle in der digitalen Welt einnehmen. Wir arbeiten partnerschaftlich mit unseren Kunden, bauen langfristige Beziehungen und schaffen geme",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mischok-gmbh/lead-engineer-augsburg-478214",
+   "url": "https://www.arbeitnow.com/jobs/companies/mischok-gmbh/lead-engineer-augsburg-478214"
+  },
+  {
+   "id": "sy-60b6bbe2ea210b66ec91",
+   "tags": [],
+   "title": "Werkstudent:in Marketing (m/w/d) - Mischok GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Die Mischok GmbH hat eine klare Mission: Wir machen Mittelstandsunternehmen digital erfolgreich. So erfolgreich, dass Deutschland und Europa wieder eine führende Rolle in der digitalen Welt einnehmen. Wir arbeiten partnerschaftlich mit unseren Kunden, bauen langfristige Beziehungen und schaffen geme",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mischok-gmbh/werkstudentin-marketing-augsburg-146668",
+   "url": "https://www.arbeitnow.com/jobs/companies/mischok-gmbh/werkstudentin-marketing-augsburg-146668"
+  },
+  {
+   "id": "sy-986a80e483726dfb47b2",
+   "tags": [],
+   "title": "Recruiting Consultant (m/w/d) - ONE HAND RECRUITMENT",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Wir bei ONE HAND RECRUITMENT sind eine spezialisierte Personalberatung für den IT- und Technologiesektor. Wir bringen Menschen und Unternehmen zusammen, verstehen technologische Entwicklungen und begleiten unsere Kunden beim Aufbau leistungsstarker IT-Teams. Was uns antreibt? Persönliche Beziehungen",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/one-hand-recruitment/recruiting-consultant-berlin-316039",
+   "url": "https://www.arbeitnow.com/jobs/companies/one-hand-recruitment/recruiting-consultant-berlin-316039"
+  },
+  {
+   "id": "sy-52c2463d5b12eda9f4f1",
+   "tags": [],
+   "title": "Freelance Content Creator (m/f/d) – Short-Form Video - BerlinXperience",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Job title: Freelance Content Creator (m/f/d) – Short-Form Video, Berlin Employment type: Freelance / self-employed (not an employment contract) Location: Berlin, on site at venues; editing from anywhere Start: Flexible Language of the ad: English ABOUT US BerlinXperience shows Berlin the way locals ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/berlinxperience/freelance-content-creator-short-form-video-berlin-408766",
+   "url": "https://www.arbeitnow.com/jobs/companies/berlinxperience/freelance-content-creator-short-form-video-berlin-408766"
+  },
+  {
+   "id": "sy-29522593ada3d311a682",
+   "tags": [],
+   "title": "SPS-Programmierer / Steuerungstechniker (w/m/d) - NOVAPAC Verpackungsmaschinen GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Die NOVAPAC Verpackungsmaschinen GmbH und die MASCHINPEX Maschinenbau GmbH sind zwei mittelständische Unternehmen im Sondermaschinenbau mit Sitz in Wangen im Allgäu. Beide Unternehmen werden von demselben Inhaber geführt, beschäftigen rund 50 Mitarbeiter und stehen seit Jahrzehnten für technisch ans",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/novapac-verpackungsmaschinen-gmbh/sps-programmierer-steuerungstechniker-wangen-im-allgau-379598",
+   "url": "https://www.arbeitnow.com/jobs/companies/novapac-verpackungsmaschinen-gmbh/sps-programmierer-steuerungstechniker-wangen-im-allgau-379598"
+  },
   {
    "id": "sy-87ea18a077e14af53c69",
    "tags": [
@@ -30317,264 +30569,6 @@
    "sourceName": "TED (EU tenders)",
    "sourceUrl": "https://ted.europa.eu/en/notice/775100-2026/html",
    "url": "https://ted.europa.eu/en/notice/775100-2026/html"
-  },
-  {
-   "id": "sy-d64118ab4db7fb2c6fed",
-   "tags": [],
-   "title": "Invitation for Bids: HCW treatment units for Ain Shams, French Kaser alainy hospitals, and Eldemerash",
-   "entity": "Egyptian Environmental Affairs Agency",
-   "country": "مصر",
-   "type": "tender",
-   "published": "2026-11-16",
-   "deadline": "2027-01-04",
-   "summary": "Egyptian Environmental Affairs Agency | Greater Cairo Air Pollution Management and Climate Change Project | Goods | آخر موعد",
-   "sourceName": "World Bank Procurement",
-   "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479721",
-   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479721"
-  },
-  {
-   "id": "sy-43aed8d90124c28a8169",
-   "tags": [
-    "medical"
-   ],
-   "title": "Arizona | Addiction Counselor | Telehealth - Affect",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Telehealth Substance Use Disorder Counselor – Remote Please note: This is a state-specific application. If you are not currently licensed in Arizona, we encourage you to visit www.affect.com to view our active openings by state. If you do not see a current opportunity in your state, we still welcome",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171070-arizona-addiction-counselor-telehealth-2",
-   "url": "https://jobicy.com/jobs/171070-arizona-addiction-counselor-telehealth-2"
-  },
-  {
-   "id": "sy-d813d52ebe58c25c473a",
-   "tags": [],
-   "title": "Solutions Architect - Inngest",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "About us Inngest helps developers build reliable applications with durable execution, events, and queues. Companies like Resend, Replit, and SoundCloud trust Inngest to run billions of steps every week. We care deeply about developer experience, from the APIs developers write against to how their wo",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171071-solutions-architect-9",
-   "url": "https://jobicy.com/jobs/171071-solutions-architect-9"
-  },
-  {
-   "id": "sy-3b0d181b79bd36188091",
-   "tags": [],
-   "title": "Sr. Proposal Customer Success Manager, Enterprise (GovCon) - Procurement Sciences",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Company Overview: Procurement Sciences is at the forefront of transforming the multi-billion-dollar government contracting industry with Awarded AI, our cutting-edge platform designed to help businesses excel in government sales. We simplify complex processes, drive revenue growth, and deliver real ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171072-sr-proposal-customer-success-manager-enterprise-govcon",
-   "url": "https://jobicy.com/jobs/171072-sr-proposal-customer-success-manager-enterprise-govcon"
-  },
-  {
-   "id": "sy-638db06179a6153638d7",
-   "tags": [
-    "it"
-   ],
-   "title": "Sr. Project Manager (West) - Kontakt.io",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "About Kontakt.io Inside health systems, where every second can matter, operations are still spread across dozens of disconnected tools and platforms. Kontakt.io is changing that. We combine proprietary hardware, AI-powered intelligence, and deep integrations with the technology health systems alread",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171074-sr-project-manager-west",
-   "url": "https://jobicy.com/jobs/171074-sr-project-manager-west"
-  },
-  {
-   "id": "sy-91759f8fa6dd2c37b4b8",
-   "tags": [
-    "medical"
-   ],
-   "title": "Illinois | Full-Time - Psychiatric Mental Health Nurse Practitioner – PMHNP – Telehealth Addiction & Mental Health Care - Affect",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "About Affect Affect is transforming behavioral health care by combining mobile technology with counseling and medical services to deliver 100% virtual, evidence-based treatment. Our mission is to break down barriers to care—making treatment more accessible, engaging, and effective for our members. T",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171075-illinois-full-time-psychiatric-mental-health-nurse-practitioner-pmhnp-telehealth-addiction-mental-health-care",
-   "url": "https://jobicy.com/jobs/171075-illinois-full-time-psychiatric-mental-health-nurse-practitioner-pmhnp-telehealth-addiction-mental-health-care"
-  },
-  {
-   "id": "sy-027ec73c682c7979c0dd",
-   "tags": [],
-   "title": "Enterprise Account Manager - Procurement Sciences",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Company Overview: Procurement Sciences is at the forefront of transforming the multi-billion-dollar government contracting industry with Awarded AI, our cutting-edge platform designed to help businesses excel in government sales. We simplify complex processes, drive revenue growth, and deliver real ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171076-enterprise-account-manager-3",
-   "url": "https://jobicy.com/jobs/171076-enterprise-account-manager-3"
-  },
-  {
-   "id": "sy-7b57c1fb102ef2478846",
-   "tags": [
-    "construction"
-   ],
-   "title": "Vice President Sales, North America - Avetta, LLC",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "SUMMARY Avetta is building the largest global community of hiring clients and suppliers that are Ready to Work. Its unified platform streamlines compliance, prequalification, safety and performance benchmarking in a single, integrated experience. Trusted by 360,000 businesses across more than 120 co",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171077-vice-president-sales-north-america",
-   "url": "https://jobicy.com/jobs/171077-vice-president-sales-north-america"
-  },
-  {
-   "id": "sy-c7c170502126f7090650",
-   "tags": [
-    "it"
-   ],
-   "title": "Sr. Project Manager (NY/NJ/CT) - Kontakt.io",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "About Kontakt.io Inside health systems, where every second can matter, operations are still spread across dozens of disconnected tools and platforms. Kontakt.io is changing that. We combine proprietary hardware, AI-powered intelligence, and deep integrations with the technology health systems alread",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171078-sr-project-manager-ny-nj-ct",
-   "url": "https://jobicy.com/jobs/171078-sr-project-manager-ny-nj-ct"
-  },
-  {
-   "id": "sy-7336a66c3e282aa66a10",
-   "tags": [
-    "medical"
-   ],
-   "title": "Iowa | Mental Health Therapist | Telehealth - Affect",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Telehealth Mental Health Therapist – Remote Please note: This is a state-specific application. If you are not currently licensed in Iowa, we encourage you to visit www.affect.com to view our active openings by state. If you do not see a current opportunity in your state, we still welcome you to subm",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171079-iowa-mental-health-therapist-telehealth",
-   "url": "https://jobicy.com/jobs/171079-iowa-mental-health-therapist-telehealth"
-  },
-  {
-   "id": "sy-a101d6462c4f6c8bfff6",
-   "tags": [
-    "it"
-   ],
-   "title": "Enterprise Account Executive - Software Sales - Procurement Sciences",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Company Overview: Procurement Sciences is at the forefront of transforming the multi-billion-dollar government contracting industry with Awarded AI, our cutting-edge platform designed to help businesses excel in government sales. We simplify complex processes, drive revenue growth, and deliver real ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171080-enterprise-account-executive-software-sales",
-   "url": "https://jobicy.com/jobs/171080-enterprise-account-executive-software-sales"
-  },
-  {
-   "id": "sy-5c6a3459cd268ed6cace",
-   "tags": [
-    "it"
-   ],
-   "title": "Sr. Project Manager (Midwest) - Kontakt.io",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "About Kontakt.io Inside health systems, where every second can matter, operations are still spread across dozens of disconnected tools and platforms. Kontakt.io is changing that. We combine proprietary hardware, AI-powered intelligence, and deep integrations with the technology health systems alread",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171081-sr-project-manager-midwest",
-   "url": "https://jobicy.com/jobs/171081-sr-project-manager-midwest"
-  },
-  {
-   "id": "sy-0690a1d396549de40b61",
-   "tags": [
-    "it"
-   ],
-   "title": "DevOps Engineer / KI-Orchestrator (m/w/d) - MB Software und Systeme GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Über MB Software und Systeme GmbH Made in Westerwald – weltweit genutzt. In der beschaulichen Stadt Wissen an der Sieg entwickelt das kleine Team um Gründer und Geschäftsführer Markus Bläser moderne Software für Produktionsbetriebe, Automatisierer und Maschinenbauer, die bei Kunden weltweit im Einsa",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mb-software-und-systeme-gmbh/devops-engineer-ki-orchestrator-wissen-433215",
-   "url": "https://www.arbeitnow.com/jobs/companies/mb-software-und-systeme-gmbh/devops-engineer-ki-orchestrator-wissen-433215"
-  },
-  {
-   "id": "sy-f3544d3e86e7554991af",
-   "tags": [
-    "medical"
-   ],
-   "title": "Aerodynamics Engineer (all genders) - væridion",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Your Mission: We are looking for an Aerodynamics Engineer to join the Flight Physics team. You will further evolve aerodynamic characterization of the Microliner aircraft. Responsibilities include performing trade studies, expanding aerodynamic databases, and contributing to testing campaigns in bot",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/aerodynamics-engineer-all-genders-munich-335229",
-   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/aerodynamics-engineer-all-genders-munich-335229"
-  },
-  {
-   "id": "sy-b95a684138414c9f166d",
-   "tags": [],
-   "title": "Senior Aircraft Performance Engineer (all genders) - væridion",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Your Mission: We are looking for a Senior Aircraft Performance Engineer to join the Flight Physics team. You will further evolve the already existing performance evaluation framework and datasets for the Microliner aircraft. You will actively contribute to expanding the capabilities of aircraft perf",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-aircraft-performance-engineer-all-genders-munich-156913",
-   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-aircraft-performance-engineer-all-genders-munich-156913"
-  },
-  {
-   "id": "sy-acd21fd09caa895be96d",
-   "tags": [],
-   "title": "EMI, HIRF, Lightning Engineer (all genders) - væridion",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Your Mission: We are looking for an EMI/EMC, HIRF & Lightning Engineer (all genders) to join our Central Engineering team and support electromagnetic compatibility and electromagnetic environmental effects activities for the Microliner aircraft. You will be responsible for the day-to-day engineering",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/emi-hirf-lightning-engineer-all-genders-munich-267199",
-   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/emi-hirf-lightning-engineer-all-genders-munich-267199"
-  },
-  {
-   "id": "sy-de2664be85226707934f",
-   "tags": [],
-   "title": "Senior Mass Properties Engineer (all genders) - væridion",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Your Mission: We are looking for a Senior Mass Properties Engineer (all genders) to join our Central Engineering team and lead mass properties engineering activities for the Microliner aircraft. You will be responsible for establishing, maintaining, and communicating the aircraft mass properties bas",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-mass-properties-engineer-all-genders-munich-398331",
-   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-mass-properties-engineer-all-genders-munich-398331"
   }
  ]
 }
