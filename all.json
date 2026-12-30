@@ -1,7 +1,210 @@
 {
- "generatedAt": "2026-12-30T05:54:12.095Z",
+ "generatedAt": "2026-12-30T07:04:02.407Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-9bc69e0305fbd60fae2c",
+   "tags": [
+    "it"
+   ],
+   "title": "ChatGPT Performance Engineer - OpenAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About the Team We bring OpenAI's technology to the world through products like ChatGPT and the OpenAI API. We seek to learn from deployment and distribute the benefits of AI, while ensuring that this powerful tool is used responsibly and safely. Safety is more important to us than unfettered growth.",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173324-chatgpt-performance-engineer-2",
+   "url": "https://jobicy.com/jobs/173324-chatgpt-performance-engineer-2"
+  },
+  {
+   "id": "sy-7da60a3145a738429080",
+   "tags": [],
+   "title": "Corporate Counsel - Liftoff",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Liftoff is a leading AI-powered performance marketing platform for the mobile app economy. Our end-to-end technology stack helps app marketers acquire and retain high-value users, while enabling publishers to maximize revenue across programmatic and direct demand. Liftoff’s solutions, including Acce",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173325-corporate-counsel",
+   "url": "https://jobicy.com/jobs/173325-corporate-counsel"
+  },
+  {
+   "id": "sy-9626f3c77127b4d80cdd",
+   "tags": [
+    "medical"
+   ],
+   "title": "Licensed Clinical Professional Counselor - BetterHelp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Private practice with no doors and no overhead. BetterHelp is one of the world’s largest online therapy platforms for mental health professionals who want to focus on client care — not admin or overhead. You provide the expertise. We handle the rest. Why Join BetterHelp Increased hourly compensation",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173327-licensed-clinical-professional-counselor",
+   "url": "https://jobicy.com/jobs/173327-licensed-clinical-professional-counselor"
+  },
+  {
+   "id": "sy-790ac8810ca404e434b8",
+   "tags": [
+    "it"
+   ],
+   "title": "Security Engineer, Agent Security - OpenAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About the TeamThe team’s mission is to accelerate the secure evolution of agentic AI systems at OpenAI. To achieve this, the team designs, implements, and continuously refines security policies, frameworks, and controls that defend OpenAI’s most critical assets—including the user and customer data e",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173328-security-engineer-agent-security-2",
+   "url": "https://jobicy.com/jobs/173328-security-engineer-agent-security-2"
+  },
+  {
+   "id": "sy-3bea29a2c138a7305ede",
+   "tags": [],
+   "title": "Performance Strategist (Ad Operations Executive) - Liftoff",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Liftoff is a leading AI-powered performance marketing platform for the mobile app economy. Our end-to-end technology stack helps app marketers acquire and retain high-value users, while enabling publishers to maximize revenue across programmatic and direct demand. Liftoff’s solutions, including Acce",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173329-performance-strategist-ad-operations-executive",
+   "url": "https://jobicy.com/jobs/173329-performance-strategist-ad-operations-executive"
+  },
+  {
+   "id": "sy-a7ee7373fbf89838accf",
+   "tags": [
+    "medical"
+   ],
+   "title": "Licensed Clinical Social Worker (LCSW) - BetterHelp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Private practice with no doors and no overhead. BetterHelp is one of the world’s largest online therapy platforms for mental health professionals who want to focus on client care — not admin or overhead. You provide the expertise. We handle the rest. Why Join BetterHelp $1,000 first client bonus*— E",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173331-licensed-clinical-social-worker-lcsw",
+   "url": "https://jobicy.com/jobs/173331-licensed-clinical-social-worker-lcsw"
+  },
+  {
+   "id": "sy-b1227efd088964b50ad9",
+   "tags": [
+    "construction"
+   ],
+   "title": "Strategic Business Development Executive (Private Defense & Aerospace) - Foxglove",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Build the data infrastructure that powers physical AI. Physical AI is moving from research labs into production fleets across industries. As robots scale across the real world, from factories to vehicles, to defense - every workflow from product development to deployment becomes a data problem: what",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173323-strategic-business-development-executive-private-defense-aerospace",
+   "url": "https://jobicy.com/jobs/173323-strategic-business-development-executive-private-defense-aerospace"
+  },
+  {
+   "id": "sy-ea529e8d9672953f2a45",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Security Engineer, Infrastructure Security - OpenAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About the Team Security is at the foundation of OpenAI’s mission to ensure that artificial general intelligence benefits all of humanity. The Security team protects OpenAI’s technology, people, and products. We are technical in what we build but are operational in how we do our work, and are committ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173332-security-engineer-infrastructure-security-3",
+   "url": "https://jobicy.com/jobs/173332-security-engineer-infrastructure-security-3"
+  },
+  {
+   "id": "sy-9df1b79ce25f363aed7e",
+   "tags": [],
+   "title": "Performance Strategist (Technical Account Manager) - Liftoff",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Liftoff is a leading AI-powered performance marketing platform for the mobile app economy. Our end-to-end technology stack helps app marketers acquire and retain high-value users, while enabling publishers to maximize revenue across programmatic and direct demand. Liftoff’s solutions, including Acce",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173333-performance-strategist-technical-account-manager",
+   "url": "https://jobicy.com/jobs/173333-performance-strategist-technical-account-manager"
+  },
+  {
+   "id": "sy-5b99a8e765472218f9a4",
+   "tags": [
+    "medical"
+   ],
+   "title": "Licensed Independent Clinical Social Worker - BetterHelp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Private practice with no doors and no overhead. BetterHelp is one of the world’s largest online therapy platforms for mental health professionals who want to focus on client care — not admin or overhead. You provide the expertise. We handle the rest. Why Join BetterHelp Increased hourly compensation",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173335-licensed-independent-clinical-social-worker",
+   "url": "https://jobicy.com/jobs/173335-licensed-independent-clinical-social-worker"
+  },
+  {
+   "id": "sy-2b65f656f9b3a0add181",
+   "tags": [
+    "it"
+   ],
+   "title": "Special Investigations Specialist - Binance",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173334-special-investigations-specialist",
+   "url": "https://jobicy.com/jobs/173334-special-investigations-specialist"
+  },
+  {
+   "id": "sy-f4d09c33b7902cce20b3",
+   "tags": [
+    "it"
+   ],
+   "title": "Ingenieur/Ingenieurin im Fachbereich Robotik und Applikationen (m/w/d) - robominds GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Darauf kannst du dich freuen: Als Teil von robominds kannst – und sollst – du unsere Produkte maßgeblich mitbestimmen und all deine Ideen einbringen. Du arbeitest an Software- und Hardware-Lösungen, die die Robotikwelt verändern. Dabei bist du wichtiges Mitglied eines kleinen, aber kompetenten dynam",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/robominds-gmbh/ingenieur-ingenieurin-im-fachbereich-robotik-und-applikationen-munich-174044",
+   "url": "https://www.arbeitnow.com/jobs/companies/robominds-gmbh/ingenieur-ingenieurin-im-fachbereich-robotik-und-applikationen-munich-174044"
+  },
+  {
+   "id": "sy-d1bb105630795f0c7c23",
+   "tags": [
+    "it"
+   ],
+   "title": "Project Manager (m/w/d) - robominds GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Darauf kannst du dich freuen: Als Teil von robominds kannst – und sollst – du unsere Produkte maßgeblich mitbestimmen und all deine Ideen einbringen. Du arbeitest an Software- und Hardware-Lösungen, die die Robotikwelt verändern. Dabei bist du wichtiges Mitglied eines kleinen, aber kompetenten dynam",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/robominds-gmbh/project-manager-munich-26378",
+   "url": "https://www.arbeitnow.com/jobs/companies/robominds-gmbh/project-manager-munich-26378"
+  },
   {
    "id": "sy-41f563fd0b04b5cb9807",
    "tags": [
@@ -30358,216 +30561,6 @@
    "sourceName": "RemoteOK",
    "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484",
    "url": "https://remoteok.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484"
-  },
-  {
-   "id": "sy-9e8660771697a781cf78",
-   "tags": [
-    "construction"
-   ],
-   "title": "Implementation Consultant - UpGuard",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Who are we? At UpGuard, we are replacing manual security bottlenecks with AI-driven precision. Fresh off a US$75M Series C, we are scaling our infrastructure to process around 10 billion risk signals daily. This isn’t just growth; it’s a total reimagining of how the world manages cyber risk. We buil",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171243-implementation-consultant-7",
-   "url": "https://jobicy.com/jobs/171243-implementation-consultant-7"
-  },
-  {
-   "id": "sy-7169df66925336b4092d",
-   "tags": [
-    "medical"
-   ],
-   "title": "Regional Business Director, Northwest - Xenon Pharmaceuticals Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171245-regional-business-director-northwest",
-   "url": "https://jobicy.com/jobs/171245-regional-business-director-northwest"
-  },
-  {
-   "id": "sy-3586c4b7da81ef1527a4",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "DAT Tutor - Inspira Education",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "About Inspira Education Inspira Education Group is one of the fastest-growing edtech startups in the US. We started with a simple mission to democratize access to high-quality coaching so that every student in the world has an equal opportunity to access the best opportunities. As the world’s leadin",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171246-dat-tutor",
-   "url": "https://jobicy.com/jobs/171246-dat-tutor"
-  },
-  {
-   "id": "sy-be1c0c91c29a98e1c1b7",
-   "tags": [
-    "construction"
-   ],
-   "title": "Databricks Sales Director - Xebia",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "About the Role We're hiring a Sales Director to win new Databricks-centered data and AI services business across the US. The role is focused on building pipeline from direct prospecting into new logos and co-selling with Databricks field sellers. Our Databricks Alliance Lead owns the partnership its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171247-databricks-sales-director",
-   "url": "https://jobicy.com/jobs/171247-databricks-sales-director"
-  },
-  {
-   "id": "sy-301ca26d23ab63db8358",
-   "tags": [
-    "medical"
-   ],
-   "title": "Regional Business Director, Northeast - Xenon Pharmaceuticals Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171249-regional-business-director-northeast",
-   "url": "https://jobicy.com/jobs/171249-regional-business-director-northeast"
-  },
-  {
-   "id": "sy-6ffe76b7b223fc5eaeaa",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "SAT Tutor - Inspira Education",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "About Inspira Education Inspira Education Group is one of the fastest-growing edtech startups in the US. We started with a simple mission to democratize access to high-quality coaching so that every student in the world has an equal opportunity to access the best opportunities. As the world’s leadin",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171250-sat-tutor",
-   "url": "https://jobicy.com/jobs/171250-sat-tutor"
-  },
-  {
-   "id": "sy-233744b422b10d3a68e0",
-   "tags": [
-    "medical"
-   ],
-   "title": "Regional Business Director, Great Lakes - Xenon Pharmaceuticals Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171252-regional-business-director-great-lakes",
-   "url": "https://jobicy.com/jobs/171252-regional-business-director-great-lakes"
-  },
-  {
-   "id": "sy-6951291aa612b20e813c",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "Senior Academic Advisor - Inspira Education",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "About Inspira Education Inspira Education Group is one of the fastest-growing edtech startups in the US. We started with a simple mission to democratize access to high-quality coaching so that every student in the world has an equal opportunity to access the best opportunities. As the world’s leadin",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171253-senior-academic-advisor-2",
-   "url": "https://jobicy.com/jobs/171253-senior-academic-advisor-2"
-  },
-  {
-   "id": "sy-2cd2986a1e771771e6b0",
-   "tags": [
-    "medical"
-   ],
-   "title": "Regional Business Director, Gulf Coast - Xenon Pharmaceuticals Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171255-regional-business-director-gulf-coast",
-   "url": "https://jobicy.com/jobs/171255-regional-business-director-gulf-coast"
-  },
-  {
-   "id": "sy-04d6cd1fa84e91a44142",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "Senior College Admissions Consultant - Inspira Education",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "About Inspira Education Inspira Education Group is one of the fastest-growing edtech startups in the US. We started with a simple mission to democratize access to high-quality coaching so that every student in the world has an equal opportunity to access the best opportunities. As the world’s leadin",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171256-senior-college-admissions-consultant",
-   "url": "https://jobicy.com/jobs/171256-senior-college-admissions-consultant"
-  },
-  {
-   "id": "sy-2dba71afd364ca06ed9e",
-   "tags": [
-    "medical"
-   ],
-   "title": "Regional Business Director, Mid-Atlantic North - Xenon Pharmaceuticals Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171258-regional-business-director-mid-atlantic-north",
-   "url": "https://jobicy.com/jobs/171258-regional-business-director-mid-atlantic-north"
-  },
-  {
-   "id": "sy-bec98a2593231fb48de2",
-   "tags": [
-    "construction"
-   ],
-   "title": "Head of Product and Technology Finance - Zoom",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "What You Can Expect As Head of Product & Technology Finance, you will shape how Zoom invests more than $1B each year across product, engineering, security, DevOps and infrastructure. Day to day, you will partner with senior Product and Technology leaders on strategic plans, budgets, forecasts and an",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-head-of-product-and-technology-finance-zoom-1139480",
-   "url": "https://remoteok.com/remote-jobs/remote-head-of-product-and-technology-finance-zoom-1139480"
-  },
-  {
-   "id": "sy-a9ef53986966003f339e",
-   "tags": [],
-   "title": "Associate Systems Admin - Unisys",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-23",
-   "deadline": "",
-   "summary": "What success looks like in this role: Systems Administration Familiarity : Gain familiarity with systems administration concepts, practices, and methodologies. Standard Duties : Perform standard systems administration duties with guidance, including: Performing daily administrative tasks such as dev",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
-   "url": "https://remoteok.com/remote-jobs/remote-associate-systems-admin-unisys-1139481"
   }
  ]
 }
