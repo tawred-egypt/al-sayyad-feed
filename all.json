@@ -1,7 +1,224 @@
 {
- "generatedAt": "2026-12-30T09:50:58.275Z",
+ "generatedAt": "2026-12-30T10:47:35.972Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-b3590750616b72b09a38",
+   "tags": [],
+   "title": "Accountant- Netsuite - Uvation",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Job Summary Uvation is looking for an Accountant with strong hands-on NetSuite experience to manage day-to-day accounting across Accounts Receivable, Accounts Payable and the General Ledger. The role covers month-end close, reconciliations and multi-currency and intercompany accounting, along with r",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
+   "url": "https://remoteok.com/remote-jobs/remote-accountant-netsuite-uvation-1139568"
+  },
+  {
+   "id": "sy-bba0dc4964cc02d9438b",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Engineer II, AI Experience (Remote Eligible) - Smartsheet",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173386-software-engineer-ii-ai-experience-remote-eligible",
+   "url": "https://jobicy.com/jobs/173386-software-engineer-ii-ai-experience-remote-eligible"
+  },
+  {
+   "id": "sy-5e11b53d9bbf3539f617",
+   "tags": [],
+   "title": "Product Lead, AI Underwriter (P&C) - Sixfold",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Product Lead, AI Underwriter (P&C) Sixfold builds AI for insurance underwriting. We help underwriters make decisions from complex, often incomplete information by doing the research and surfacing the evidence they need to act. You’ll lead Product and Design for a small engineering pod and own the us",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173389-product-lead-ai-underwriter-p-c",
+   "url": "https://jobicy.com/jobs/173389-product-lead-ai-underwriter-p-c"
+  },
+  {
+   "id": "sy-3a393534fa79f5ab9308",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Principal Manager, ML Solutions Architecture - Token Factory - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173390-principal-manager-ml-solutions-architecture-token-factory-2",
+   "url": "https://jobicy.com/jobs/173390-principal-manager-ml-solutions-architecture-token-factory-2"
+  },
+  {
+   "id": "sy-f5433ad7f6065862ad16",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Engineer I (Remote Eligible) - Smartsheet",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173391-software-engineer-i-remote-eligible-2",
+   "url": "https://jobicy.com/jobs/173391-software-engineer-i-remote-eligible-2"
+  },
+  {
+   "id": "sy-f07de88950478afa258f",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Product & Technology Communications Lead - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173395-product-technology-communications-lead",
+   "url": "https://jobicy.com/jobs/173395-product-technology-communications-lead"
+  },
+  {
+   "id": "sy-67279695938606969d1e",
+   "tags": [
+    "it"
+   ],
+   "title": "Solutions Architect - Smartsheet",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173396-solutions-architect",
+   "url": "https://jobicy.com/jobs/173396-solutions-architect"
+  },
+  {
+   "id": "sy-e433eac03e7c2c7d0419",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Project Development Manager- Data Centers, EMEA - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173399-project-development-manager-data-centers-emea",
+   "url": "https://jobicy.com/jobs/173399-project-development-manager-data-centers-emea"
+  },
+  {
+   "id": "sy-25bbe018c5f8d2259d22",
+   "tags": [],
+   "title": "Sr. Customer Success Manager - East - Smartsheet",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173400-sr-customer-success-manager-east",
+   "url": "https://jobicy.com/jobs/173400-sr-customer-success-manager-east"
+  },
+  {
+   "id": "sy-6463746322dd9502061c",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Application Security Engineer - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173402-senior-application-security-engineer-2",
+   "url": "https://jobicy.com/jobs/173402-senior-application-security-engineer-2"
+  },
+  {
+   "id": "sy-b28e5d52a24025c82d22",
+   "tags": [],
+   "title": "Sr. Data Scientist II (Remote Eligible) - Smartsheet",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173403-sr-data-scientist-ii-remote-eligible",
+   "url": "https://jobicy.com/jobs/173403-sr-data-scientist-ii-remote-eligible"
+  },
+  {
+   "id": "sy-6a9f1eb1f8a6ed03b13e",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Data Center Construction Project Manager - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173404-senior-data-center-construction-project-manager",
+   "url": "https://jobicy.com/jobs/173404-senior-data-center-construction-project-manager"
+  },
+  {
+   "id": "sy-9b6cde613840aab1d0a4",
+   "tags": [],
+   "title": "Qualitätssicherung (w/m/d) - Frugalis GmbH & Co. KG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "IHRE AUFGABEN Kontrolle der Qualität und Kennzeichnung von Obst & Gemüse hinsichtlich Vermarktungsnormen sowie deren Dokumentation Entscheidung über qualitative Verarbeitung und Verteilung der Ware Probenentnahmen im Rahmen unseres Rückstandsmonitorings Einlagerung der Ware unter Berücksichtigun",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/frugalis-gmbh-co-kg/qualitatssicherung-oberkirch-207055",
+   "url": "https://www.arbeitnow.com/jobs/companies/frugalis-gmbh-co-kg/qualitatssicherung-oberkirch-207055"
+  },
+  {
+   "id": "sy-ec6924e3ad9a12eac34b",
+   "tags": [],
+   "title": "Business Development & Institutional Outreach (m/w/d) - ClimateMind",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Position : Business Development & Institutional Outreach (m/w/d); Psychologie für Klima- und Biodiversitätstransformation Beginn: 25. Januar 2027 oder nach Vereinbarung Bewerbungsschluss: 13. Januar 2027, 12.00 Uhr Stunden: Ca. 8,5 pro Woche (max. 37,5 im Monat) Vergütung: 16 € pro Stunde, max. 600 ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/climatemind/business-development-institutional-outreach-berlin-133982",
+   "url": "https://www.arbeitnow.com/jobs/companies/climatemind/business-development-institutional-outreach-berlin-133982"
+  },
   {
    "id": "sy-f85467d66959a7fc6e4b",
    "tags": [],
@@ -30347,221 +30564,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lemon-markets/afc-kyc-operations-specialist-berlin-199174",
    "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/afc-kyc-operations-specialist-berlin-199174"
-  },
-  {
-   "id": "sy-e73a50a64a6bb3cbc3ad",
-   "tags": [
-    "metals",
-    "construction",
-    "it"
-   ],
-   "title": "Growth Strategist - Lio",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Lio Some of the most sophisticated things humanity has ever built — aircraft, automobiles, semiconductor fabrication plants — depend on people making thousands of interconnected procurement decisions every day. Yet much of this work is still done through emails, spreadsheets, and software buil",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844",
-   "url": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844"
-  },
-  {
-   "id": "sy-7b4b659c4555e0491259",
-   "tags": [
-    "metals",
-    "construction",
-    "it"
-   ],
-   "title": "Videographer & Creative Producer - Lio",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Lio Some of the most sophisticated things humanity has ever built — aircraft, automobiles, semiconductor fabrication plants — depend on people making thousands of interconnected procurement decisions every day. Yet much of this work is still done through emails, spreadsheets, and software buil",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lio/videographer-creative-producer-munich-498356",
-   "url": "https://www.arbeitnow.com/jobs/companies/lio/videographer-creative-producer-munich-498356"
-  },
-  {
-   "id": "sy-9aa3b9eac1a1778c8945",
-   "tags": [],
-   "title": "Founders Associate Internship - COO Office (all genders) - Lio",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "You’re not just supporting leadership; you’re amplifying the impact of the COO and shaping the operations that keep Lio running at scale. As a Founders Associate in the COO Office, you’ll work hands-on across operations, processes, and cross-functional initiatives to turn strategic priorities into a",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-all-genders-munich-246957",
-   "url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-coo-office-all-genders-munich-246957"
-  },
-  {
-   "id": "sy-c3e6c87fb2695a980cf8",
-   "tags": [],
-   "title": "Founders Associate Internship - CEO Office (all genders) - Lio",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "You’re not just supporting leadership; you’re amplifying the impact of the CEO and shaping the initiatives that drive Lio’s growth. As a Founders Associate Intern in the CEO Office, you’ll work hands-on with the Go-to-Market team and across the company to turn strategic decisions into action. What Y",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-ceo-office-all-genders-munich-460909",
-   "url": "https://www.arbeitnow.com/jobs/companies/lio/founders-associate-internship-ceo-office-all-genders-munich-460909"
-  },
-  {
-   "id": "sy-8f5e061897938a91a20d",
-   "tags": [],
-   "title": "Growth Associate Intern (all genders) - Lio",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Growth Associate Intern (Munich) AI is fundamentally changing how enterprises operate. For decades, procurement teams have relied on spreadsheets, emails and fragmented processes to manage billions in spend. As AI agents take over increasingly complex workflows, that’s about to change. Lio builds AI",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lio/growth-associate-intern-all-genders-munich-340220",
-   "url": "https://www.arbeitnow.com/jobs/companies/lio/growth-associate-intern-all-genders-munich-340220"
-  },
-  {
-   "id": "sy-1b3034ce348cb6717482",
-   "tags": [
-    "construction"
-   ],
-   "title": "SAP Ariba Expert – AI Procurement Integration (all genders) - Lio",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Lio At Lio, we're building the world's first multi-agent AI platform for enterprise procurement. Backed by Y Combinator (S23) and a16z, we're transforming how global enterprises manage their procurement processes through intelligent AI agents. We're looking for an experienced SAP Ariba Expert ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lio/sap-ariba-expert-ai-procurement-integration-all-genders-munich-339774",
-   "url": "https://www.arbeitnow.com/jobs/companies/lio/sap-ariba-expert-ai-procurement-integration-all-genders-munich-339774"
-  },
-  {
-   "id": "sy-2937137a6cfc542c4d8c",
-   "tags": [],
-   "title": "Client Services Manager - Ogury",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "The persona intelligence engine. Client Services Manager Cologne Client Services - / Full-Time / Hybrid About Ogury Ogury is a global adtech company powered by Persona Intelligence , its proprietary technology that enables brands and agencies to activate consistent persona-based strategies across ch",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ogury/client-services-manager-cologne-144479",
-   "url": "https://www.arbeitnow.com/jobs/companies/ogury/client-services-manager-cologne-144479"
-  },
-  {
-   "id": "sy-c2951deef66057769f20",
-   "tags": [],
-   "title": "A compléter",
-   "entity": "SAEM VENDEE - Vendée Globe",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-15",
-   "deadline": "2027-01-04",
-   "summary": "SAEM VENDEE - Vendée Globe - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110336",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110336"
-  },
-  {
-   "id": "sy-ebec3eb2d0a58758f620",
-   "tags": [],
-   "title": "Fourniture, la livraison, l’installation et la mise en service d’un système de convoyage destiné à l’atelier menuiserie ATIGIP RIEP de Toul (54).",
-   "entity": "ATIGIP SEP RIEP",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-15",
-   "deadline": "2027-01-11",
-   "summary": "ATIGIP SEP RIEP - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110490",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110490"
-  },
-  {
-   "id": "sy-f2cde87577983f9debce",
-   "tags": [],
-   "title": "Mission d'assistance à maitrise d'ouvrage pour l'accompagnement, l'animation et la mise en oeuvre du 6e Programme Local de l'Habitat en élaboration",
-   "entity": "Eurométropole de Strasbourg",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-15",
-   "deadline": "2027-01-05",
-   "summary": "Eurométropole de Strasbourg - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110514",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110514"
-  },
-  {
-   "id": "sy-e4796eeaee8b4c89f8c0",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Prestation de transport de corps intra et extra muros, conservation de corps, inhumation",
-   "entity": "GHT DE LA GUADELOUPE, Direction des achats (Cellule des marchés)",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-15",
-   "deadline": "2027-01-08",
-   "summary": "GHT DE LA GUADELOUPE, Direction des achats (Cellule des marchés) - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110616",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110616"
-  },
-  {
-   "id": "sy-adcd5ab414f894e4567f",
-   "tags": [],
-   "title": "Solution Architect - US - Stardog",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Stardog, the leading Enterprise Knowledge Graph platform, turns data into knowledge to power more effective digital transformations. Industry leaders including Bosch, NASA, and Raytheon use Stardog to create a flexible data layer that can support countless applications. One ofÂ Fast Company 's prest",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-solution-architect-us-stardog-1139488",
-   "url": "https://remoteok.com/remote-jobs/remote-solution-architect-us-stardog-1139488"
-  },
-  {
-   "id": "sy-19aa713aaf7ed731436a",
-   "tags": [
-    "construction",
-    "textiles",
-    "logistics",
-    "it"
-   ],
-   "title": "Senior Security Engineer - Think Ahead",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. Â AtÂ AHEAD, we prioritize creating a culture of belonging,Â where all perspective",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
-   "url": "https://remoteok.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489"
-  },
-  {
-   "id": "sy-2dd6cbb1dd09f870a479",
-   "tags": [
-    "it"
-   ],
-   "title": "Director, Demand Generation - Submittable",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "At Submittable, we are transforming how organizations create social impact. Our platform empowers thousands of mission-driven organizations, from nonprofits to government entities, to make a difference in their communities and beyond. In 2024, our innovative software helped organizations worldwide r",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171283-director-demand-generation-3",
-   "url": "https://jobicy.com/jobs/171283-director-demand-generation-3"
   }
  ]
 }
