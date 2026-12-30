@@ -1,7 +1,405 @@
 {
- "generatedAt": "2026-12-30T12:55:07.345Z",
+ "generatedAt": "2026-12-30T13:59:30.884Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-e5a4d95ada669205a9de",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Software Engineer, Product Engineering - EU - Ashby",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Hi I’m Abhik, Ashby's Co-Founder and CTO. We’re looking for a versatile, persistent product engineer who’s not afraid to set up reusable building blocks across the stack and advocate for the time and space to do so. At Ashby, all our engineers ship features end-to-end at a high pace. Example is the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173435-senior-software-engineer-product-engineering-eu-3",
+   "url": "https://jobicy.com/jobs/173435-senior-software-engineer-product-engineering-eu-3"
+  },
+  {
+   "id": "sy-a5aa4b475c81ce44ac74",
+   "tags": [
+    "it"
+   ],
+   "title": "Intermediate Backend Engineer, Pipeline Authoring - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173436-intermediate-backend-engineer-pipeline-authoring-2",
+   "url": "https://jobicy.com/jobs/173436-intermediate-backend-engineer-pipeline-authoring-2"
+  },
+  {
+   "id": "sy-3e777ba5691c4f09e159",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Staff Software Engineer, Product Engineering - EU - Ashby",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Hi I’m Abhik, Ashby's Co-Founder and CTO. We’re looking for a versatile, persistent product engineer who’s not afraid to set up reusable building blocks across the stack and advocate for the time and space to do so. At Ashby, all our engineers ship features end-to-end at a high pace. Example is the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173437-staff-software-engineer-product-engineering-eu-3",
+   "url": "https://jobicy.com/jobs/173437-staff-software-engineer-product-engineering-eu-3"
+  },
+  {
+   "id": "sy-ed3adc37a0a64aaeed06",
+   "tags": [
+    "it"
+   ],
+   "title": "Regional Director - Public Sector, UK/I - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173438-regional-director-public-sector-uk-i-2",
+   "url": "https://jobicy.com/jobs/173438-regional-director-public-sector-uk-i-2"
+  },
+  {
+   "id": "sy-67ce8cfbf31cff1d7ca8",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Staff Software Engineer, Product Engineering - UK - Ashby",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Hi I’m Abhik, Ashby's Co-Founder and CTO. We’re looking for a versatile, persistent product engineer who’s not afraid to set up reusable building blocks across the stack and advocate for the time and space to do so. At Ashby, all our engineers ship features end-to-end at a high pace. Example is the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173439-staff-software-engineer-product-engineering-uk-2",
+   "url": "https://jobicy.com/jobs/173439-staff-software-engineer-product-engineering-uk-2"
+  },
+  {
+   "id": "sy-5336953e4026092c808b",
+   "tags": [
+    "it"
+   ],
+   "title": "Regional Sales Director - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173440-regional-sales-director",
+   "url": "https://jobicy.com/jobs/173440-regional-sales-director"
+  },
+  {
+   "id": "sy-3d556668be058c1fd6c1",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Software Engineer, Product Engineering - UK - Ashby",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Hi I’m Abhik, Ashby's Co-Founder and CTO. We’re looking for a versatile, persistent product engineer who’s not afraid to set up reusable building blocks across the stack and advocate for the time and space to do so. At Ashby, all our engineers ship features end-to-end at a high pace. Example is the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173441-senior-software-engineer-product-engineering-uk-2",
+   "url": "https://jobicy.com/jobs/173441-senior-software-engineer-product-engineering-uk-2"
+  },
+  {
+   "id": "sy-49eeaa6d9100b7ba5d4b",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Account Executive - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173442-senior-account-executive-3",
+   "url": "https://jobicy.com/jobs/173442-senior-account-executive-3"
+  },
+  {
+   "id": "sy-eef07c2c3311e0496279",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Staff Platform Engineer - EU - Ashby",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "We’re looking for a curious, rigorous, problem-hungry platform software engineer (who codes!) to carry the ball as we bring Ashby to the big leagues. Ashby builds software that lets talent teams build an efficient, delightful, respectful hiring process. Similarly, you’re an engineer who wants to bui",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173443-staff-platform-engineer-eu-2",
+   "url": "https://jobicy.com/jobs/173443-staff-platform-engineer-eu-2"
+  },
+  {
+   "id": "sy-8b061eef2db28c5510a3",
+   "tags": [],
+   "title": "Sales Development Representative 2 - Twilio",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173445-sales-development-representative-2-3",
+   "url": "https://jobicy.com/jobs/173445-sales-development-representative-2-3"
+  },
+  {
+   "id": "sy-f8adcef8b6e7ff903819",
+   "tags": [],
+   "title": "Senior Manager, Customer Success - Twilio",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173446-senior-manager-customer-success",
+   "url": "https://jobicy.com/jobs/173446-senior-manager-customer-success"
+  },
+  {
+   "id": "sy-3a69c4962319cb5cd64d",
+   "tags": [],
+   "title": "Senior Endpoint Management Engineer - Fioneer",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "We are looking for a Senior Endpoint Management Engineer to own, maintain and evolve the platforms that manage our entire device fleet. You will be the technical authority for two complementary MDM ecosystems — Microsoft Intune (Windows laptops, iPhones, and iPads) and Iru, formerly Kandji (Apple Ma",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-senior-endpoint-management-engineer-germany-448314",
+   "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-senior-endpoint-management-engineer-germany-448314"
+  },
+  {
+   "id": "sy-0362cb76b17e2f35f045",
+   "tags": [],
+   "title": "Teamleitung Qualitätssicherung (w/m/d) - Frugalis GmbH & Co. KG",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "IHRE AUFGABEN Als Teamleitung Qualitätssicherung übernehmen Sie die Verantwortung für die operative Steuerung und kontinuierliche Weiterentwicklung unserer Qualitätssicherung am Standort Oberkirch. Neben der fachlichen und disziplinarischen Führung Ihres Teams bringen Sie Ihre fundierte Erfahrung ak",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/frugalis-gmbh-co-kg/teamleitung-qualitatssicherung-oberkirch-481168",
+   "url": "https://www.arbeitnow.com/jobs/companies/frugalis-gmbh-co-kg/teamleitung-qualitatssicherung-oberkirch-481168"
+  },
+  {
+   "id": "sy-be22e248255f639a3343",
+   "tags": [],
+   "title": "Junior Project Manager (all genders) - Retail Kampagnen - LIGANOVA GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "JOIN US Ab sofort suchen wir am Standort Berlin einen Junior Project Manager (all genders) im Bereich Retail Kampagnen - vorerst befristet auf 1 Jahr. Werde Teil unserer Community – wir freuen uns auf dich! WHAT YOU DO Als Junior Project Manager (all genders) unterstützt du das Team bei der ganzheit",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/liganova-gmbh/junior-project-manager-all-genders-retail-kampagnen-berlin-362894",
+   "url": "https://www.arbeitnow.com/jobs/companies/liganova-gmbh/junior-project-manager-all-genders-retail-kampagnen-berlin-362894"
+  },
+  {
+   "id": "sy-ba757644885df5681413",
+   "tags": [],
+   "title": "Agentic Performance Marketing Manager (m/w/d) | Vollzeit - IT Nunweiler GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Du baust Kampagnen nicht mehr von Hand. Du baust die KI-Agenten, die sie für dich bauen. Performance Marketing verändert sich gerade grundlegend. Anzeigentexte, Creatives, Analysen und Reports entstehen immer mehr mit KI. Wer KI-Agenten richtig einsetzt, liefert in einem Tag, wofür andere eine Woche",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/agentic-performance-marketing-manager-vollzeit-hannover-414157",
+   "url": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/agentic-performance-marketing-manager-vollzeit-hannover-414157"
+  },
+  {
+   "id": "sy-74d52c05aa0625e5429f",
+   "tags": [],
+   "title": "KI-Entwickler (m/w/d) - KI-Agenten & Schnittstellen | Vollzeit - IT Nunweiler GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Ein Chatfenster kann jeder öffnen. Du baust, was dahinter arbeitet. Wir entwickeln KI-Agenten und eigene Tools, für uns und für unsere Kunden. Du bringst sie vom Prototyp in den täglichen Einsatz: sicher, stabil und so, dass Menschen gern damit arbeiten. Die IT-Nunweiler GmbH ist ein Systemhaus für ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/ki-entwickler-ki-agenten-schnittstellen-vollzeit-hannover-167083",
+   "url": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/ki-entwickler-ki-agenten-schnittstellen-vollzeit-hannover-167083"
+  },
+  {
+   "id": "sy-d901f2e7c5ad69b5b838",
+   "tags": [],
+   "title": "Junior AI Engineer (m/w/d) | Vollzeit - IT Nunweiler GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Dein Nebenprojekt hat mehr mit KI zu tun als dein aktueller Job? Dann komm zu uns. Du kannst programmieren und willst mit Sprachmodellen arbeiten. Bei uns entwickelst du KI-Agenten und Tools, die wirklich eingesetzt werden, und lernst dabei, was es vom Prototyp bis zum stabilen Betrieb braucht. Die ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/junior-ai-engineer-vollzeit-hannover-27822",
+   "url": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/junior-ai-engineer-vollzeit-hannover-27822"
+  },
+  {
+   "id": "sy-b2dc99f2e89db8cc8a37",
+   "tags": [
+    "it"
+   ],
+   "title": "Ausbildung Fachinformatiker Anwendungsentwicklung (m/w/d) - KI | Start 2027 - IT Nunweiler GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Programmieren lernen, während sich Programmieren gerade neu erfindet. Bester Zeitpunkt. In dieser Ausbildung lernst du, wie Software entsteht: planen, programmieren, testen, verbessern. Bei uns kommt KI von Anfang an dazu. Du lernst das Handwerk und wie du KI als Werkzeug einsetzt. Die IT-Nunweiler ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/ausbildung-fachinformatiker-anwendungsentwicklung-ki-start-2027-hannover-477999",
+   "url": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/ausbildung-fachinformatiker-anwendungsentwicklung-ki-start-2027-hannover-477999"
+  },
+  {
+   "id": "sy-f40673e2c2670e3214c2",
+   "tags": [],
+   "title": "Werkstudent KI & Prozessautomatisierung (m/w/d) | Teilzeit - IT Nunweiler GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Kaffee kochen kann die Maschine. Du bringst ihr den Rest bei. Du studierst und willst KI nicht nur in der Vorlesung sehen? Bei uns setzt du KI-Prozesse mit um, die am nächsten Tag schon genutzt werden. Mit echten Aufgaben, kurzen Wegen und viel Raum für eigene Ideen. Die IT-Nunweiler GmbH ist ein Sy",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/werkstudent-ki-prozessautomatisierung-teilzeit-hannover-453163",
+   "url": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/werkstudent-ki-prozessautomatisierung-teilzeit-hannover-453163"
+  },
+  {
+   "id": "sy-8e1e3620167f39c532bf",
+   "tags": [],
+   "title": "Fachinformatiker Systemintegration (m/w/d) | Vollzeit - IT Nunweiler GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Du willst nicht nur Tickets abarbeiten. Du willst IT bauen, die sich selbst verwaltet. Bei uns läuft vieles, was anderswo noch Handarbeit ist, bereits automatisiert: Patches, Monitoring, Dokumentation, erste Fehleranalysen. KI-Agenten nehmen dir Routine ab, damit du dich um die spannenden Probleme k",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/fachinformatiker-systemintegration-vollzeit-hannover-68353",
+   "url": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/fachinformatiker-systemintegration-vollzeit-hannover-68353"
+  },
+  {
+   "id": "sy-fceb55c823cd8cbdf837",
+   "tags": [],
+   "title": "IT System Engineer (m/w/d) | Vollzeit - IT Nunweiler GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Du planst IT-Projekte, die andere nur umsetzen. Und du lässt KI die Routine erledigen. Als IT System Engineer bist du bei uns genau die Person, die Konzepte schreibt, Infrastruktur aufbaut und Kunden sicher durch Projekte bringt. Dokumentation, Skripte und Analysen meisterst du mit KI-Unterstützung ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/it-system-engineer-vollzeit-hannover-229419",
+   "url": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/it-system-engineer-vollzeit-hannover-229419"
+  },
+  {
+   "id": "sy-9f49616889799f688a22",
+   "tags": [
+    "it"
+   ],
+   "title": "Ausbildung Fachinformatiker Systemintegration (m/w/d) | Start 2027 - IT Nunweiler GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Du bastelst gern an Rechnern und möchtest verstehen, wie IT wirklich funktioniert? Dann lerne es bei uns, mit KI an deiner Seite. Bei uns lernst du Systemintegration so, wie sie heute läuft: Server, Netzwerke, Cloud und Security, unterstützt von KI-Assistenten und automatisierten Abläufen. Du bist v",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/ausbildung-fachinformatiker-systemintegration-start-2027-hannover-329175",
+   "url": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/ausbildung-fachinformatiker-systemintegration-start-2027-hannover-329175"
+  },
+  {
+   "id": "sy-1e53560f8cedc1a40574",
+   "tags": [
+    "logistics",
+    "it"
+   ],
+   "title": "Senior Python Backend Engineer (m/f/x) - Makersite GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Job Title: (Senior) Python Engineer (m/f/x) Location: EU (Remote) Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empower companies to make smarter, more sust",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-282242",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-282242"
+  },
+  {
+   "id": "sy-facc401bfec0d9dfc0eb",
+   "tags": [
+    "logistics"
+   ],
+   "title": "(Senior) Category Manager (m/f/d) - limehome",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Let’s shoot for the stars: Want to build something from the ground up? Here, you’ll shape Limehome’s procurement strategy across Europe — balancing costs, quality, and growth while working directly with our teams in 13 countries. How you’ll be hosting with heart: Category Ownership & Strategy Own an",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/limehome/senior-category-manager-munchen-30946",
+   "url": "https://www.arbeitnow.com/jobs/companies/limehome/senior-category-manager-munchen-30946"
+  },
+  {
+   "id": "sy-ab25a95b69f578f9f898",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Account-Based Marketing (ABM) Manager - Fieldguide",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Us Fieldguide is establishing a new state of trust for global commerce and capital markets through automating and streamlining the work of assurance and audit practitioners specifically within cybersecurity, privacy, and financial audit. Put simply, we build software and AI agents for the peop",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/fieldguide/remote-senior-account-based-marketing-abm-manager-278160",
+   "url": "https://www.arbeitnow.com/jobs/companies/fieldguide/remote-senior-account-based-marketing-abm-manager-278160"
+  },
+  {
+   "id": "sy-c237ad9e2dbb92ebe5b1",
+   "tags": [],
+   "title": "Financial Analyst (d/w/m) - Taxfix",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Our story: Every year millions of people are either filing their taxes in fear or giving up on their tax refund altogether. We're working on fixing that. Our intuitive app enables anyone, regardless of education or background, to file their taxes with newfound confidence. Spread across Germany, Spai",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/taxfix/financial-analyst-berlin-485874",
+   "url": "https://www.arbeitnow.com/jobs/companies/taxfix/financial-analyst-berlin-485874"
+  },
   {
    "id": "sy-208f33dccd0685980c1d",
    "tags": [
@@ -30128,399 +30526,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/planethome-group-gmbh/werkstudent-kundenakquise-immobilienbereich-koln-rheinauhafen-55617",
    "url": "https://www.arbeitnow.com/jobs/companies/planethome-group-gmbh/werkstudent-kundenakquise-immobilienbereich-koln-rheinauhafen-55617"
-  },
-  {
-   "id": "sy-c3db5b4bfccb627c728c",
-   "tags": [
-    "machinery",
-    "construction"
-   ],
-   "title": "Robotics Operator - Working Student (20hrs / week) - Sensmore",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "sensmore is a Berlin/Potsdam-based robotics startup delivering production-proven automation for industries where the world’s raw materials are extracted, moved, and processed. Its automation system transforms heavy machines into intelligent, automated robots powered by Physical AI and vertically int",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
-   "url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784"
-  },
-  {
-   "id": "sy-d2ca79bb3fd2e53935c3",
-   "tags": [],
-   "title": "Associate Principal/Pricing & Market Access (Life Sciences practice) - m/w/d - charlesriverassociates",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "<p><strong>About Charles River Associates</strong></p> <p><a href=\"https://www.crai.com/\"><strong>Charles River Associates</strong></a> is a leading global consulting firm that provides economic, financial, and business management expertise to major law firms, corporations and governments around the",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/associate-principal-pricing-market-access-life-sciences-practice-munich-371058",
-   "url": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/associate-principal-pricing-market-access-life-sciences-practice-munich-371058"
-  },
-  {
-   "id": "sy-98e13e4e7b656f8551cc",
-   "tags": [],
-   "title": "Senior Associate/Pricing & Market Access (Life Sciences practice) (m/w/d) - charlesriverassociates",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "<p><strong>About Charles River Associates</strong></p> <p><a href=\"https://www.crai.com/\"><strong>Charles River Associates</strong></a> is a leading global consulting firm that provides economic, financial, and business management expertise to major law firms, corporations and governments around the",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/senior-associate-pricing-market-access-life-sciences-practice-munich-109476",
-   "url": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/senior-associate-pricing-market-access-life-sciences-practice-munich-109476"
-  },
-  {
-   "id": "sy-432ccb0810d733387456",
-   "tags": [],
-   "title": "Senior Incident Response Technical Program Manager - NVIDIA",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "NVIDIA's Vulnerability Operations (VulnOps) team is searching for a passionate and innovative Principal Technical Program Manager to advance our product incident response program. In this role, you will manage security incidents and vulnerability remediation across NVIDIA's broad product range. You ",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-incident-response-technical-program-manager-nvidia-1139506",
-   "url": "https://remoteok.com/remote-jobs/remote-senior-incident-response-technical-program-manager-nvidia-1139506"
-  },
-  {
-   "id": "sy-944afe251bbd001f0c9c",
-   "tags": [
-    "packaging",
-    "it"
-   ],
-   "title": "CUDA Python Technical Product Manager - NVIDIA",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "Are you passionate as we are about distributing software and build system in production environments? CUDA Distribution makes NVIDIAâs CUDA Toolkit, libraries, and developer tools available across operating systems, CPU architectures, and package ecosystems! The work we focus on spans release stra",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
-   "url": "https://remoteok.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507"
-  },
-  {
-   "id": "sy-ddbc3a93b7753951091a",
-   "tags": [],
-   "title": "Paid Media Specialist - Kinsta",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Kinsta is one of the top providers of managed hosting for WordPress, with a growing club of 230,000+ businesses including startups, universities, and Fortune 500 firms. We're motivated by excellent quality and proud to have received a 97% satisfaction rating from our customers. That's because, to us",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171359-paid-media-specialist-2",
-   "url": "https://jobicy.com/jobs/171359-paid-media-specialist-2"
-  },
-  {
-   "id": "sy-8d447cb81f95488c16b2",
-   "tags": [],
-   "title": "Enterprise Sales Director, Germany - Semperis",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "At Semperis, our mission is to be a Force for Good. Starting with being a great place to work. We believe that when people feel valued, supported, and empowered, they do their best work. That’s why we focus on creating an employee experience rooted in purpose, growth, and balance. Semperis has been ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171360-enterprise-sales-director-germany-2",
-   "url": "https://jobicy.com/jobs/171360-enterprise-sales-director-germany-2"
-  },
-  {
-   "id": "sy-49845f21bec3a86aa9a1",
-   "tags": [
-    "machinery",
-    "construction"
-   ],
-   "title": "Talent Acquisition Partner - Keyfactor, Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Keyfactor Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world's largest enterprises and government agencies take control of the cryptographic identities that safeguard every digital inter",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171361-talent-acquisition-partner-3",
-   "url": "https://jobicy.com/jobs/171361-talent-acquisition-partner-3"
-  },
-  {
-   "id": "sy-2468225e49fca0ca580f",
-   "tags": [],
-   "title": "Support Engineer - EMEA - FTC - Kinsta",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Kinsta is one of the top providers of managed hosting for WordPress, with a growing club of 230,000+ businesses including startups, universities, and Fortune 500 firms. We’re motivated by excellent quality and proud to have received a 97% satisfaction rating from our customers. That's because, to us",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171364-support-engineer-emea-ftc",
-   "url": "https://jobicy.com/jobs/171364-support-engineer-emea-ftc"
-  },
-  {
-   "id": "sy-b7ce17201d01fd28bde2",
-   "tags": [],
-   "title": "Large Enterprise Sales Director, France - Semperis",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "At Semperis, our mission is to be a Force for Good. Starting with being a great place to work. We believe that when people feel valued, supported, and empowered, they do their best work. That’s why we focus on creating an employee experience rooted in purpose, growth, and balance. Semperis has been ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171365-large-enterprise-sales-director-france-2",
-   "url": "https://jobicy.com/jobs/171365-large-enterprise-sales-director-france-2"
-  },
-  {
-   "id": "sy-c6f2d1f64510997aa558",
-   "tags": [],
-   "title": "Director of Client Engagement - CAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Are You Ready? CAI is a professional services company established in 1996 that has grown year over year to nearly 750 people worldwide. For Life Sciences and Mission Critical industries that need to deliver critical solutions in high-stakes environments, we provide accelerated operational readiness ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171371-director-of-client-engagement",
-   "url": "https://jobicy.com/jobs/171371-director-of-client-engagement"
-  },
-  {
-   "id": "sy-3fa422713b8b4b7bd4eb",
-   "tags": [],
-   "title": "Growth Manager (Contract) - Reddit",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171372-growth-manager-contract",
-   "url": "https://jobicy.com/jobs/171372-growth-manager-contract"
-  },
-  {
-   "id": "sy-5c3c78baaa37b6dea72a",
-   "tags": [],
-   "title": "*Scout Junior Quality Coordinator - Portuguese (Brazil) - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "MAIN PURPOSE OF THE ROLE Are you a search engine guru? Can you find what you're looking for with just a few keywords? We have a unique opportunity for you to put your skills to the test! Welocalize is looking for an Portuguese (Brazil) speaker in Brazil to help support our client's project as Junior",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171373-scout-junior-quality-coordinator-portuguese-brazil-2",
-   "url": "https://jobicy.com/jobs/171373-scout-junior-quality-coordinator-portuguese-brazil-2"
-  },
-  {
-   "id": "sy-c154de59836c87d58ff5",
-   "tags": [
-    "construction"
-   ],
-   "title": "Operations & Strategy Manager (Mexico) - Dandy",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach globall",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171374-operations-strategy-manager-mexico-2",
-   "url": "https://jobicy.com/jobs/171374-operations-strategy-manager-mexico-2"
-  },
-  {
-   "id": "sy-ca7f8e8bb5bc3f985572",
-   "tags": [],
-   "title": "Senior Manager App Dev, APAC - Reddit",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171375-senior-manager-app-dev-apac",
-   "url": "https://jobicy.com/jobs/171375-senior-manager-app-dev-apac"
-  },
-  {
-   "id": "sy-906785a8bf20a9c39052",
-   "tags": [],
-   "title": "*Scout Junior Quality Coordinator - Spanish (Mexico) - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "MAIN PURPOSE OF THE ROLE Are you a search engine guru? Can you find what you're looking for with just a few keywords? We have a unique opportunity for you to put your skills to the test! Welocalize is looking for an Spanish (Mexico) speaker in Mexico to help support our client's project as Junior&he",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171376-scout-junior-quality-coordinator-spanish-mexico-2",
-   "url": "https://jobicy.com/jobs/171376-scout-junior-quality-coordinator-spanish-mexico-2"
-  },
-  {
-   "id": "sy-a257de97c8f3c8387b90",
-   "tags": [
-    "it"
-   ],
-   "title": "Security Advisor II, Falcon Complete (Remote) - CrowdStrike",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We ",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504",
-   "url": "https://remoteok.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504"
-  },
-  {
-   "id": "sy-3b2a0f0ef7ee623c035f",
-   "tags": [
-    "it"
-   ],
-   "title": "Associate General Counsel, Global Trade - NVIDIA",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-24",
-   "deadline": "",
-   "summary": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. A",
-   "sourceName": "RemoteOK",
-   "sourceUrl": "https://remoteok.com/remote-jobs/remote-associate-general-counsel-global-trade-nvidia-1139505",
-   "url": "https://remoteok.com/remote-jobs/remote-associate-general-counsel-global-trade-nvidia-1139505"
-  },
-  {
-   "id": "sy-5c08737efc7c19207976",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Manager, Solution Engineering - DocV - Socure",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Why Socure? Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time. Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and app",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171345-senior-manager-solution-engineering-docv-2",
-   "url": "https://jobicy.com/jobs/171345-senior-manager-solution-engineering-docv-2"
-  },
-  {
-   "id": "sy-2eb1362223e694ccc3cb",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Software Engineer, Trust & Safety - Vercel",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. Now we're scaling our products for both agents and people t",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171346-software-engineer-trust-safety",
-   "url": "https://jobicy.com/jobs/171346-software-engineer-trust-safety"
-  },
-  {
-   "id": "sy-226ec95375b1d7f46dbc",
-   "tags": [],
-   "title": "Options Trader - Asia Hours - Chicago Trading Company",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Chicago Trading Company (CTC) is a premier proprietary trading firm specializing in options market making. Our collaborative culture fuels innovation in quantitative research, systematic trading strategies, and cutting-edge trading technology. For over three decades CTC has provided critical liquidi",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171347-options-trader-asia-hours",
-   "url": "https://jobicy.com/jobs/171347-options-trader-asia-hours"
-  },
-  {
-   "id": "sy-215777285dcc3f642b1e",
-   "tags": [],
-   "title": "Founding Account Executive, New York - Flowhub",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "A note from Kyle Sherman, Founder and CEO: We're not a lifestyle company, and we're not an early startup that could be gone in two years. We're profitable, we're going from tens of millions in revenue to hundreds of millions with as few people as possible. That means every person here directs AI age",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171348-founding-account-executive-new-york",
-   "url": "https://jobicy.com/jobs/171348-founding-account-executive-new-york"
-  },
-  {
-   "id": "sy-a3de07ef53234d3aa8bc",
-   "tags": [
-    "construction",
-    "medical"
-   ],
-   "title": "Bilingual Clinical LVN/LPN (Spanish/English) - Foresight Health",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Foresight Health Foresight Health is an AI-native healthcare provider building the future of chronic care. We’ve raised $8.5M in seed funding from Quiet Capital, Susa Ventures, and Neo. In our first six months, we’ve partnered with 20 neurology, cardiology and endocrinology clinics across 10 s",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171349-bilingual-clinical-lvn-lpn-spanish-english",
-   "url": "https://jobicy.com/jobs/171349-bilingual-clinical-lvn-lpn-spanish-english"
-  },
-  {
-   "id": "sy-31bb3961796a47bcf9c3",
-   "tags": [
-    "energy",
-    "it"
-   ],
-   "title": "Senior Account Executive – Downstream - RigUp",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "RigUp is the source-to-pay solution built for energy. By combining purpose-built software with expert teams, we empower the world’s leading energy companies and their suppliers to work better, together. Learn more about how RigUp is equipping everyone in the energy ecosystem to operate with greater ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171351-senior-account-executive-downstream",
-   "url": "https://jobicy.com/jobs/171351-senior-account-executive-downstream"
-  },
-  {
-   "id": "sy-73869730caedfabea767",
-   "tags": [],
-   "title": "Account Executive - Outbound Partnership Integrations - saas.group",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "This role is part of our Juicer team, one of our growing brands at saas.group. Juicer brings a brand's best social media content together in one place. More than 200,000 customers use Juicer's no-code social walls to show posts from Instagram, TikTok, LinkedIn, YouTube and 15+ other sources on their",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171352-account-executive-outbound-partnership-integrations",
-   "url": "https://jobicy.com/jobs/171352-account-executive-outbound-partnership-integrations"
-  },
-  {
-   "id": "sy-edfcf8481a44bf976e80",
-   "tags": [
-    "construction"
-   ],
-   "title": "Senior Data Engineer - Socure",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Why Socure? Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time. Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and app",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171353-senior-data-engineer-16",
-   "url": "https://jobicy.com/jobs/171353-senior-data-engineer-16"
   }
  ]
 }
