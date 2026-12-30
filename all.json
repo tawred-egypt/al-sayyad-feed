@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-30T20:44:56.344Z",
+ "generatedAt": "2026-12-30T21:42:03.083Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-af7d7fc810253f9ad9e8",
+   "tags": [],
+   "title": "Actuarial Associate, UK - Lemonade",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "We’re looking for a technically savvy Actuarial Pricing Associate to join the UK team and support pricing adequacy, accuracy, and competitiveness of our European products. You will contribute your actuarial expertise as part of an interdisciplinary team that includes data scientists, insurance Produ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173543-actuarial-associate-uk-2",
+   "url": "https://jobicy.com/jobs/173543-actuarial-associate-uk-2"
+  },
   {
    "id": "sy-788bd4d7f7e456926934",
    "tags": [],
@@ -30498,24 +30512,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/171482-msr-project-french-france-quality-control",
    "url": "https://jobicy.com/jobs/171482-msr-project-french-france-quality-control"
-  },
-  {
-   "id": "sy-eb0f3f471f0e9ebbf438",
-   "tags": [
-    "construction",
-    "logistics",
-    "office"
-   ],
-   "title": "Customer Success & Support Manager | Full Time (m/w/d) - CONROO GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Who Are We? 🚧 Picture logistics that run like clockwork – fast, smart, and seamless. Autonomous logistics does not start with self-driving trucks. It starts with CONROO. At CONROO, we are building an intelligent infrastructure that drives terminals and depots towards autonomy by connecting truck dr",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/customer-success-support-manager-full-time-munich-217492",
-   "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/customer-success-support-manager-full-time-munich-217492"
   }
  ]
 }
