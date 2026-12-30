@@ -1,7 +1,224 @@
 {
- "generatedAt": "2026-12-30T15:50:23.465Z",
+ "generatedAt": "2026-12-30T16:47:54.031Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-977d2716fcda4236509f",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure - NVIDIA",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Sr Software Engineer - Distributed Systems Engineer, EDA Infrastructure NVIDIA is hiring engineers to build and scale the infrastructure that supports our Electronic Design Automation (EDA) workloads. We are looking for engineers with strong programming skills, a deep understanding of distributed sy",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576"
+  },
+  {
+   "id": "sy-32fa15e28a006f4d932b",
+   "tags": [
+    "logistics",
+    "medical",
+    "it"
+   ],
+   "title": "Staff DevOps Eng - Ad Hoc",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government. Work on things that matter Our collaborations have shaped some o",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+   "url": "https://remoteok.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577"
+  },
+  {
+   "id": "sy-ca9a824aed3bf045e7ed",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Founding Software Engineer - Neuroscale AI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI ag",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+   "url": "https://remoteok.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578"
+  },
+  {
+   "id": "sy-e096630438aa360f6e41",
+   "tags": [],
+   "title": "Principal Enterprise Strategist - Services Engagement - CDW",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "As a Principal Enterprise Strategist, you serve as the foremost authority in Pre-Sales - Services Engagement, defining strategic vision and advising senior leadership. This role engages executive clients to deliver high-impact solutions, while driving innovation and thought leadership across CDWâs",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579",
+   "url": "https://remoteok.com/remote-jobs/remote-principal-enterprise-strategist-services-engagement-cdw-1139579"
+  },
+  {
+   "id": "sy-ca98fc1d2129f3efcdc2",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Director, Channel Operations - 1Password",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive di",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173475-director-channel-operations",
+   "url": "https://jobicy.com/jobs/173475-director-channel-operations"
+  },
+  {
+   "id": "sy-0935b62a05a493b9df35",
+   "tags": [
+    "it"
+   ],
+   "title": "Sr. Software Engineer I, Agent Engineering (Remote Eligible) - Smartsheet",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173476-sr-software-engineer-i-agent-engineering-remote-eligible",
+   "url": "https://jobicy.com/jobs/173476-sr-software-engineer-i-agent-engineering-remote-eligible"
+  },
+  {
+   "id": "sy-3aa1a09497fede5922b3",
+   "tags": [],
+   "title": "Account Executive, SME - DailyPay",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Us:DailyPay is the leader in On-Demand Pay, helping employers modernize how people get their pay. DailyPay serves more than 1,900 employers and over 6 million employees, including many of the world's most recognized brands. By providing real-time access to earned pay and financial wellness too",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173478-account-executive-sme",
+   "url": "https://jobicy.com/jobs/173478-account-executive-sme"
+  },
+  {
+   "id": "sy-f94d7a72ecad6d8da2dc",
+   "tags": [],
+   "title": "Director of Product Marketing - Proof",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Proof is the world's first identity-assured transaction management platform and we are on a mission to digitize trust for all of life’s most critical transactions. Developed by the same market leaders and experts who brought notarization online with Notarize℠, Proof offers trust in a digital world b",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173479-director-of-product-marketing",
+   "url": "https://jobicy.com/jobs/173479-director-of-product-marketing"
+  },
+  {
+   "id": "sy-4a2a2953265530e203f8",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Manager, AI Transformation (HR & Operations) - 1Password",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive di",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173481-senior-manager-ai-transformation-hr-operations",
+   "url": "https://jobicy.com/jobs/173481-senior-manager-ai-transformation-hr-operations"
+  },
+  {
+   "id": "sy-413caf643d44ac17e037",
+   "tags": [
+    "plastics",
+    "it"
+   ],
+   "title": "Senior Staff AI Security Engineer, AI Platform (AI Native) - Life360",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver re",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173484-senior-staff-ai-security-engineer-ai-platform-ai-native",
+   "url": "https://jobicy.com/jobs/173484-senior-staff-ai-security-engineer-ai-platform-ai-native"
+  },
+  {
+   "id": "sy-a47aad9d31e27ea88c67",
+   "tags": [],
+   "title": "Senior Counsel - Product - DailyPay",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Us:DailyPay is the leader in On-Demand Pay, helping employers modernize how people get their pay. DailyPay serves more than 1,900 employers and over 6 million employees, including many of the world's most recognized brands. By providing real-time access to earned pay and financial wellness too",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173485-senior-counsel-product-2",
+   "url": "https://jobicy.com/jobs/173485-senior-counsel-product-2"
+  },
+  {
+   "id": "sy-e79d446aeea373032586",
+   "tags": [],
+   "title": "Enterprise Customer Success Manager - Proof",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Proof is the world's first identity-assured transaction management platform and we are on a mission to digitize trust for all of life’s most critical transactions. Developed by the same market leaders and experts who brought notarization online with Notarize℠, Proof offers trust in a digital world b",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173487-enterprise-customer-success-manager",
+   "url": "https://jobicy.com/jobs/173487-enterprise-customer-success-manager"
+  },
+  {
+   "id": "sy-a3c8eb668c4a01ef9056",
+   "tags": [],
+   "title": "Influencer Manager (m/w/d) - Fokus Schweizer Markt - TEVEO GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Deine Aufgaben Wir suchen einen erfahrenen Influencer Manager (m/w/d) - Fokus Schweizer Markt , der unser Team in Ansbach ab sofort verstärkt. Dein Bereich als Influencer Manager (m/w/d) - Fokus Schweizer Markt : Du unterstützt unser Management bei allen Social-Media-Aktivitäten mit Fokus auf die Sc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/teveo-gmbh/influencer-manager-fokus-schweizer-markt-ansbach-352675",
+   "url": "https://www.arbeitnow.com/jobs/companies/teveo-gmbh/influencer-manager-fokus-schweizer-markt-ansbach-352675"
+  },
+  {
+   "id": "sy-d0c828eb4f9df815c686",
+   "tags": [],
+   "title": "Traineeship (w/d/m): Projektkoordination \"Investment Biodiversität\" - Der Finanzoptimist",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Du willst Dein Wissen um Biodiversität wirksam einsetzen? Du hast das Gefühl, dass Herausforderungen am besten im Dialog mit Menschen, die sich bereits tiefergehend mit eine Materie auseinandergesetzt haben gelöst werden können? Dich beseelt der Wunsch, Menschen an einen Tisch zu bringen, die bereit",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/der-finanzoptimist/traineeship-projektkoordination-investment-biodiversitat-frankfurt-am-main-100069",
+   "url": "https://www.arbeitnow.com/jobs/companies/der-finanzoptimist/traineeship-projektkoordination-investment-biodiversitat-frankfurt-am-main-100069"
+  },
   {
    "id": "sy-da5430dbce6f6a487b23",
    "tags": [
@@ -30329,226 +30546,6 @@
    "sourceName": "RemoteOK",
    "sourceUrl": "https://remoteok.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
    "url": "https://remoteok.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508"
-  },
-  {
-   "id": "sy-0174c4eeec084f6b7a93",
-   "tags": [
-    "it"
-   ],
-   "title": "Research Engineer - Web Crawlers - Elevenlabs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171398-research-engineer-web-crawlers-2",
-   "url": "https://jobicy.com/jobs/171398-research-engineer-web-crawlers-2"
-  },
-  {
-   "id": "sy-8a1e5bc6981c47042d1a",
-   "tags": [
-    "it"
-   ],
-   "title": "Operations Analyst - Caylent",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171400-operations-analyst-5",
-   "url": "https://jobicy.com/jobs/171400-operations-analyst-5"
-  },
-  {
-   "id": "sy-7b886da14ed5e36a2340",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Staff Software Engineer - Cision",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "At Cision, we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you'll thrive in an environment that champions curiosity, collaboration, and innovation, all",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171401-senior-staff-software-engineer-2",
-   "url": "https://jobicy.com/jobs/171401-senior-staff-software-engineer-2"
-  },
-  {
-   "id": "sy-8809d060ac0fe64cceba",
-   "tags": [
-    "machinery",
-    "construction",
-    "it"
-   ],
-   "title": "Account Executive (EMEA) - Litmus",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Who is Litmus Litmus is building the data foundation that powers industrial AI. AI doesn’t work without real-world, contextualized data - Litmus makes that data usable. As AI adoption accelerates, most industrial environments still can’t access or use their operational data. We solve that gap. We’re",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171402-account-executive-emea-2",
-   "url": "https://jobicy.com/jobs/171402-account-executive-emea-2"
-  },
-  {
-   "id": "sy-fdb94b9c3f8ef6528e67",
-   "tags": [
-    "medical"
-   ],
-   "title": "Supervising Psychotherapist (UK) - Limbic",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Limbic Limbic is the leading clinical AI company for mental healthcare and the largest deployment of patient-facing mental health AI in the world. Our technology has supported over 900,000 patients across the UK and US, helping health systems deliver higher quality, more accessible, and more e",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171405-supervising-psychotherapist-uk",
-   "url": "https://jobicy.com/jobs/171405-supervising-psychotherapist-uk"
-  },
-  {
-   "id": "sy-31dce002abf17f1bc04d",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Research Engineer - Data Infrastructure - Elevenlabs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171406-research-engineer-data-infrastructure-2",
-   "url": "https://jobicy.com/jobs/171406-research-engineer-data-infrastructure-2"
-  },
-  {
-   "id": "sy-cd45e8b46187fde48a94",
-   "tags": [],
-   "title": "Audio Engineering (Freelance) - Elevenlabs",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About the role Productions is the 'done for you' managed services wing of ElevenLabs made for creators and media businesses. We bring together our AI audio tools and human experts to unlock human-edited dubs, audiobooks, and more in 15+ languages directly on the ElevenLabs platform. Here are a few r",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171409-audio-engineering-freelance-2",
-   "url": "https://jobicy.com/jobs/171409-audio-engineering-freelance-2"
-  },
-  {
-   "id": "sy-af151e5d9ed9f9d56dc3",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Senior Products Portfolio & Program Lead - T&W - Lingaro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Tasks: Product strategy and investment. Assess existing solutions, platform migrations and regional needs. Set priorities with both domain leads and regional operations teams. Recommend which products to scale, consolidate or retire, and make the business case for new investments. End-to-end process",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171412-senior-products-portfolio-program-lead-t-w",
-   "url": "https://jobicy.com/jobs/171412-senior-products-portfolio-program-lead-t-w"
-  },
-  {
-   "id": "sy-09103076cfce350d61bf",
-   "tags": [],
-   "title": "Senior Data Engineer - Nearform",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "This is a remote contract opportunity for those based in Poland. About NearformNearform is an independent team of data & AI experts, engineers, and designers who build intelligent digital solutions and capability at pace. We create AI-enabled solutions that enhance digital experiences, empower devel",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171414-senior-data-engineer-17",
-   "url": "https://jobicy.com/jobs/171414-senior-data-engineer-17"
-  },
-  {
-   "id": "sy-bfa0980bfe0c0df8f2f2",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Manager, Training and Enablement - Cloudbeds",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171415-manager-training-and-enablement-3",
-   "url": "https://jobicy.com/jobs/171415-manager-training-and-enablement-3"
-  },
-  {
-   "id": "sy-092cf6fa1d66b4490b1a",
-   "tags": [],
-   "title": "Performance Marketing Lead (User Acquisition) - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171416-performance-marketing-lead-user-acquisition-2",
-   "url": "https://jobicy.com/jobs/171416-performance-marketing-lead-user-acquisition-2"
-  },
-  {
-   "id": "sy-01d7df462cd25f5e8cc9",
-   "tags": [
-    "it"
-   ],
-   "title": "Mobile Application Developer - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171419-mobile-application-developer-2",
-   "url": "https://jobicy.com/jobs/171419-mobile-application-developer-2"
-  },
-  {
-   "id": "sy-3060af38bda45d20f27d",
-   "tags": [
-    "medical"
-   ],
-   "title": "Regulatory Manager / Senior Regulatory Manager - Precision Medicine Group",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Precision for Medicine is not your typical CRO. At Precision for Medicine we have brought together new technologies, expertise and operational scale to help the life sciences improve the speed, cost and success rate of bringing life-changing therapies to patients. What sets us apart is the way we in",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171420-regulatory-manager-senior-regulatory-manager-3",
-   "url": "https://jobicy.com/jobs/171420-regulatory-manager-senior-regulatory-manager-3"
-  },
-  {
-   "id": "sy-fc48af2872bb12469e41",
-   "tags": [],
-   "title": "Lead Recruiter (Corporate Functions) - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171421-lead-recruiter-corporate-functions-2",
-   "url": "https://jobicy.com/jobs/171421-lead-recruiter-corporate-functions-2"
   }
  ]
 }
