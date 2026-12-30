@@ -1,7 +1,210 @@
 {
- "generatedAt": "2026-12-30T14:53:35.649Z",
+ "generatedAt": "2026-12-30T15:50:23.465Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-da5430dbce6f6a487b23",
+   "tags": [
+    "it"
+   ],
+   "title": "System Software Engineer - NVIDIA",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. A",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+   "url": "https://remoteok.com/remote-jobs/remote-system-software-engineer-nvidia-1139573"
+  },
+  {
+   "id": "sy-7160ca85c2e3e4065acf",
+   "tags": [],
+   "title": "Senior Compliance & Risk Advisor, EMEA - Fiserv",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-29",
+   "deadline": "",
+   "summary": "Calling all innovators â find your future at Fiserv. Weâre Fiserv, a global leader in Fintech and payments, and we move money and information in a way that moves the world. We connect financial institutions, corporations, merchants, and consumers to one another millions of times a day â quickl",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-compliance-risk-advisor-emea-fiserv-1139575",
+   "url": "https://remoteok.com/remote-jobs/remote-senior-compliance-risk-advisor-emea-fiserv-1139575"
+  },
+  {
+   "id": "sy-9764abf68c2e274bf5a7",
+   "tags": [],
+   "title": "Senior Game Mathematician - Playson",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About the Role Playson is a leading online gaming supplier with worldwide recognition which was founded in 2012. We offer complete gaming solutions based on the latest technologies and detailed market analysis for the leading iGaming operators. Operating with growth and scalability, we are excited t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173464-senior-game-mathematician",
+   "url": "https://jobicy.com/jobs/173464-senior-game-mathematician"
+  },
+  {
+   "id": "sy-e07b76576cc2ef1420d3",
+   "tags": [
+    "construction"
+   ],
+   "title": "Research Staff, LLMs - Deepgram",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational voice AI on Deepgram ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173465-research-staff-llms-2",
+   "url": "https://jobicy.com/jobs/173465-research-staff-llms-2"
+  },
+  {
+   "id": "sy-b859a91a9dae754e35e7",
+   "tags": [
+    "medical"
+   ],
+   "title": "Intake Associate - Malaysia - Lyra Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Lyra Lyra Clinical Associates partners with Lyra Health, a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has delivered more t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173466-intake-associate-malaysia",
+   "url": "https://jobicy.com/jobs/173466-intake-associate-malaysia"
+  },
+  {
+   "id": "sy-df7505f0a0494556d027",
+   "tags": [],
+   "title": "Senior Data Engineer (TypeScript) - Real Estate - Mexico - Truelogic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their dig",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173467-senior-data-engineer-typescript-real-estate-mexico",
+   "url": "https://jobicy.com/jobs/173467-senior-data-engineer-typescript-real-estate-mexico"
+  },
+  {
+   "id": "sy-9c5996e5e256bcdb609e",
+   "tags": [
+    "medical"
+   ],
+   "title": "Intake Associate - Philippines - Lyra Health",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Lyra Lyra Clinical Associates partners with Lyra Health, a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has delivered more t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173468-intake-associate-philippines",
+   "url": "https://jobicy.com/jobs/173468-intake-associate-philippines"
+  },
+  {
+   "id": "sy-16b1ed6df8f188a1bc64",
+   "tags": [],
+   "title": "Senior Data Engineer (TypeScript) - Real Estate - Brazil - Truelogic",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their dig",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173469-senior-data-engineer-typescript-real-estate-brazil",
+   "url": "https://jobicy.com/jobs/173469-senior-data-engineer-typescript-real-estate-brazil"
+  },
+  {
+   "id": "sy-a41b1cee52ad3b241065",
+   "tags": [],
+   "title": "Strategic Account Executive (German Speaking) - Twilio",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, an",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173470-strategic-account-executive-german-speaking",
+   "url": "https://jobicy.com/jobs/173470-strategic-account-executive-german-speaking"
+  },
+  {
+   "id": "sy-11bd22acee9c97b4ae1c",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Infrastructure (Cloud) Security Engineer - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173471-senior-infrastructure-cloud-security-engineer-2",
+   "url": "https://jobicy.com/jobs/173471-senior-infrastructure-cloud-security-engineer-2"
+  },
+  {
+   "id": "sy-f44fedd659f974e50488",
+   "tags": [
+    "machinery",
+    "construction",
+    "it"
+   ],
+   "title": "Senior Machine Learning Engineer, LLM Inference Optimization - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173472-senior-machine-learning-engineer-llm-inference-optimization",
+   "url": "https://jobicy.com/jobs/173472-senior-machine-learning-engineer-llm-inference-optimization"
+  },
+  {
+   "id": "sy-b9be7b207faeb0567afe",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior ML Engineer (Agentic Search) - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173473-senior-ml-engineer-agentic-search",
+   "url": "https://jobicy.com/jobs/173473-senior-ml-engineer-agentic-search"
+  },
+  {
+   "id": "sy-d17ac8508d55f0b998e5",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Site Reliability Engineer (DevTools) - Nebius",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173474-senior-site-reliability-engineer-devtools",
+   "url": "https://jobicy.com/jobs/173474-senior-site-reliability-engineer-devtools"
+  },
   {
    "id": "sy-7f0f5480446c59f9bd56",
    "tags": [
@@ -30346,201 +30549,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/171421-lead-recruiter-corporate-functions-2",
    "url": "https://jobicy.com/jobs/171421-lead-recruiter-corporate-functions-2"
-  },
-  {
-   "id": "sy-a7f20f03b410db48181d",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Manager, Revenue Operations Systems - Karbon",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Karbon Karbon is the global leader in AI-powered practice management software for accounting firms. We provide an award-winning cloud platform that helps tens of thousands of accounting professionals work more efficiently and collaboratively every day. With customers in 40 countries, we have g",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171422-senior-manager-revenue-operations-systems-2",
-   "url": "https://jobicy.com/jobs/171422-senior-manager-revenue-operations-systems-2"
-  },
-  {
-   "id": "sy-747a952ffc81a8b44cd5",
-   "tags": [],
-   "title": "Senior Technical Recruiter (Global) - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171423-senior-technical-recruiter-global-2",
-   "url": "https://jobicy.com/jobs/171423-senior-technical-recruiter-global-2"
-  },
-  {
-   "id": "sy-92d5d4b78920a0681967",
-   "tags": [],
-   "title": "Global Recruiter - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171424-global-recruiter-3",
-   "url": "https://jobicy.com/jobs/171424-global-recruiter-3"
-  },
-  {
-   "id": "sy-2e952037d7c1d36aed73",
-   "tags": [],
-   "title": "Talent Acquisition Partner - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171425-talent-acquisition-partner-4",
-   "url": "https://jobicy.com/jobs/171425-talent-acquisition-partner-4"
-  },
-  {
-   "id": "sy-a40fff786b2e7c4fab2f",
-   "tags": [],
-   "title": "Recruiter (Global Hiring) - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK We build superior application platforms globally with the mission of creating successful businesses while contributing positively to society by making it more efficient. We developed the first and leading insurance platform in Southeast Asia to digitize the insurance industry, serving ove",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171426-recruiter-global-hiring-2",
-   "url": "https://jobicy.com/jobs/171426-recruiter-global-hiring-2"
-  },
-  {
-   "id": "sy-e41c989d3e7fdabb7629",
-   "tags": [],
-   "title": "Senior Recruiter (Corporate Functions) - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171427-senior-recruiter-corporate-functions-2",
-   "url": "https://jobicy.com/jobs/171427-senior-recruiter-corporate-functions-2"
-  },
-  {
-   "id": "sy-79f13140b8c8d89df871",
-   "tags": [],
-   "title": "1209 - Technical Business Analyst - GoFasti",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "We Make Remote Work Remarkable • TopTalent from LatAm Hello! We are GoFasti, a Talent-as-a-Service. GoFasti bridges the gap between world-class developers and designers from LatAm and first-class companies around the globe. We need an English-fluent Technical Business Analyst, based in Latin America",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171378-1209-technical-business-analyst",
-   "url": "https://jobicy.com/jobs/171378-1209-technical-business-analyst"
-  },
-  {
-   "id": "sy-52b62a99f6cdf1f7a1f2",
-   "tags": [
-    "it"
-   ],
-   "title": "AI/ML Data Scientist - MKS2 Technologies",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171382-ai-ml-data-scientist",
-   "url": "https://jobicy.com/jobs/171382-ai-ml-data-scientist"
-  },
-  {
-   "id": "sy-00f6bc0e65116a79661c",
-   "tags": [
-    "it"
-   ],
-   "title": "Developer Outreach Lead - Bay Area - Chainguard",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprise",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171383-developer-outreach-lead-bay-area-2",
-   "url": "https://jobicy.com/jobs/171383-developer-outreach-lead-bay-area-2"
-  },
-  {
-   "id": "sy-49e1978558959b27e833",
-   "tags": [],
-   "title": "MCO Business Development AVP - Waymark",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Waymark Waymark is a mission-driven team of healthcare providers, technologists, and builders working to transform care for people with Medicaid benefits. We partner with communities to deliver technology-enabled, human-centered support that helps patients stay healthy and thrive. We’re design",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171386-mco-business-development-avp",
-   "url": "https://jobicy.com/jobs/171386-mco-business-development-avp"
-  },
-  {
-   "id": "sy-f6b7b0dba75286c59526",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "AI Ops Engineer - MKS2 Technologies",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171387-ai-ops-engineer",
-   "url": "https://jobicy.com/jobs/171387-ai-ops-engineer"
-  },
-  {
-   "id": "sy-6a36610378cc89413a85",
-   "tags": [
-    "it"
-   ],
-   "title": "Federal Business Development Representative - Chainguard",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprise",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171388-federal-business-development-representative",
-   "url": "https://jobicy.com/jobs/171388-federal-business-development-representative"
-  },
-  {
-   "id": "sy-b76d018b87dd58d12290",
-   "tags": [
-    "it"
-   ],
-   "title": "Business Analyst/Scrum Master - MKS2 Technologies",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171392-business-analyst-scrum-master",
-   "url": "https://jobicy.com/jobs/171392-business-analyst-scrum-master"
   }
  ]
 }
