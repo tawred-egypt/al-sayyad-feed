@@ -1,7 +1,23 @@
 {
- "generatedAt": "2026-12-31T02:52:40.490Z",
+ "generatedAt": "2026-12-31T03:52:56.737Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-4fa8bcb648424ecd2879",
+   "tags": [
+    "medical"
+   ],
+   "title": "New Mexico | Mental Health Therapist | Telehealth - Affect",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Telehealth Mental Health Therapist – Remote Please note: This is a state-specific application. If you are not currently licensed in New Mexico, we encourage you to visit www.affect.com to view our active openings by state. If you do not see a current opportunity in your state, we still welcome you t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173654-new-mexico-mental-health-therapist-telehealth",
+   "url": "https://jobicy.com/jobs/173654-new-mexico-mental-health-therapist-telehealth"
+  },
   {
    "id": "sy-9d0b19c2fd25cb71b2d3",
    "tags": [
@@ -30481,23 +30497,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/171590-ai-applied-engineer",
    "url": "https://jobicy.com/jobs/171590-ai-applied-engineer"
-  },
-  {
-   "id": "sy-1681bc4c0ab511d7778e",
-   "tags": [
-    "machinery",
-    "logistics"
-   ],
-   "title": "Project Manager - Masabi",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket machine, or even by tap",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171591-project-manager-15",
-   "url": "https://jobicy.com/jobs/171591-project-manager-15"
   }
  ]
 }
