@@ -1,7 +1,255 @@
 {
- "generatedAt": "2026-12-31T01:58:48.919Z",
+ "generatedAt": "2026-12-31T02:52:40.490Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-9d0b19c2fd25cb71b2d3",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Database Administrator (Snowflake) - MKS2 Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173611-database-administrator-snowflake",
+   "url": "https://jobicy.com/jobs/173611-database-administrator-snowflake"
+  },
+  {
+   "id": "sy-74391cad7c286ffd3346",
+   "tags": [],
+   "title": "Associate Director, Paid Social - Wpromote",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "The Role We're looking for an Associate Director, Paid Social to provide hands-on strategic and tactical leadership across a portfolio of client accounts, with a strong focus on coaching and quality control for more junior team members' day-to-day work. This role is grounded in deep paid social expe",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173612-associate-director-paid-social",
+   "url": "https://jobicy.com/jobs/173612-associate-director-paid-social"
+  },
+  {
+   "id": "sy-d1d9dca1866ef1cb46ba",
+   "tags": [
+    "it"
+   ],
+   "title": "Data Engineer - MKS2 Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173616-data-engineer-3",
+   "url": "https://jobicy.com/jobs/173616-data-engineer-3"
+  },
+  {
+   "id": "sy-b7ba46e024f78a07b537",
+   "tags": [],
+   "title": "Associate Director, Performance Creative - Wpromote",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "The Role We are looking for a media-savvy creative leader who thrives at the intersection of storytelling, performance marketing, and emerging technology. As an individual contributor reporting to a seasoned Director, you will be owning a book of business focused on driving measurable growth through",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173617-associate-director-performance-creative",
+   "url": "https://jobicy.com/jobs/173617-associate-director-performance-creative"
+  },
+  {
+   "id": "sy-174d9fd45ad9ab88f763",
+   "tags": [],
+   "title": "B2B Account Director (ABM Focus) - Wpromote",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "The Role Wpromote is looking for a B2B Account Director (ABM Focus) to support the growth, retention, and strategic direction of some of our largest B2B clients. You will partner with clients both strategically and tactically, bringing deep experience in digital marketing, lead generation, and custo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173622-b2b-account-director-abm-focus-2",
+   "url": "https://jobicy.com/jobs/173622-b2b-account-director-abm-focus-2"
+  },
+  {
+   "id": "sy-ecfdd7c80df02767561a",
+   "tags": [],
+   "title": "Director, Earned and Owned Strategy (SEO and Content) - Wpromote",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "The Role We are looking for a Director of Earned & Owned Strategy to lead enterprise-level organic growth initiatives across a portfolio of brands, with a strong focus on local strategy and multi-location businesses. Reporting to the Senior Director, Earned & Owned Strategy, this individual contribu",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173626-director-earned-and-owned-strategy-seo-and-content",
+   "url": "https://jobicy.com/jobs/173626-director-earned-and-owned-strategy-seo-and-content"
+  },
+  {
+   "id": "sy-0b8625e8c896eb865f7e",
+   "tags": [
+    "it"
+   ],
+   "title": "Graph Engineer - MKS2 Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173625-graph-engineer",
+   "url": "https://jobicy.com/jobs/173625-graph-engineer"
+  },
+  {
+   "id": "sy-8c43cf1891920026b8f9",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Director, SEO - Wpromote",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "The Role We are looking for a Director of SEO to lead strategy and team development across key enterprise clients. Our ideal candidate will build strong client relationships, guide leaders and account teams through complex technical, international, local, and holistic search challenges, and evolve c",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173632-director-seo",
+   "url": "https://jobicy.com/jobs/173632-director-seo"
+  },
+  {
+   "id": "sy-736ce339b00b3834cef7",
+   "tags": [
+    "it"
+   ],
+   "title": "Junior DataOps Engineer - MKS2 Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173634-junior-dataops-engineer",
+   "url": "https://jobicy.com/jobs/173634-junior-dataops-engineer"
+  },
+  {
+   "id": "sy-28daa8ed4ef43eca4449",
+   "tags": [],
+   "title": "Account Executive - Glide",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Welcome to Glide! At Glide we’re reimagining the banking experience for the modern world. Our embedded fintech platform empowers legacy financial institutions, like community banks and credit unions, to pioneer novel digital experiences for their customers. You’ll be joining an all-star team with en",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173635-account-executive-6",
+   "url": "https://jobicy.com/jobs/173635-account-executive-6"
+  },
+  {
+   "id": "sy-dbb949d6203bf396ac3f",
+   "tags": [
+    "medical"
+   ],
+   "title": "Sr. Revenue Management Services Advisor - Model N",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Build What Matters At Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who like practical problem solving, cross-functional work, and seeing the impact of what ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173639-sr-revenue-management-services-advisor",
+   "url": "https://jobicy.com/jobs/173639-sr-revenue-management-services-advisor"
+  },
+  {
+   "id": "sy-0100ac50c6c15939ec2d",
+   "tags": [
+    "medical"
+   ],
+   "title": "Alaska | Addiction Counselor | Telehealth - Affect",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Telehealth Substance Use Disorder Counselor – Remote Please note: This is a state-specific application. If you are not currently licensed in Alaska we encourage you to visit www.affect.com to view our active openings by state. If you do not see a current opportunity in your state, we still welcome y",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173640-alaska-addiction-counselor-telehealth",
+   "url": "https://jobicy.com/jobs/173640-alaska-addiction-counselor-telehealth"
+  },
+  {
+   "id": "sy-bda3f9ea6072b9d0550c",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Autonomy Integration Engineer - webAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Us: webAI is pioneering the future of artificial intelligence by establishing the first distributed AI infrastructure dedicated to personalized AI. We recognize the evolving demands of a data-driven society for scalability and flexibility, and we firmly believe that the future of AI lies in di",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173645-autonomy-integration-engineer",
+   "url": "https://jobicy.com/jobs/173645-autonomy-integration-engineer"
+  },
+  {
+   "id": "sy-c2153b67d81f012e53c4",
+   "tags": [
+    "medical"
+   ],
+   "title": "Iowa | FNP or PMHNP – Telehealth Addiction & Mental Health Care - Affect",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Affect is transforming behavioral health care by combining mobile technology with counseling and medical services, offering 100% virtual treatment. We break down barriers to care, making it more accessible and effective for our members. Our innovative approach integrates a smartphone app with a dedi",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173647-iowa-fnp-or-pmhnp-telehealth-addiction-mental-health-care",
+   "url": "https://jobicy.com/jobs/173647-iowa-fnp-or-pmhnp-telehealth-addiction-mental-health-care"
+  },
+  {
+   "id": "sy-d10c9c43509cac8bebea",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Engineer - webAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "About Us: At webAI we firmly believe that the future of AI lies in distributed processing at the edge, bringing computation closer to the source of data generation. Our mission is to build a future where local and private is the default, servers and data centers are optional. Where valuable data and",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173648-software-engineer",
+   "url": "https://jobicy.com/jobs/173648-software-engineer"
+  },
+  {
+   "id": "sy-87ceef352ca482d5e150",
+   "tags": [
+    "medical"
+   ],
+   "title": "New Mexico | Addiction Counselor | Telehealth - Affect",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Telehealth Substance Use Disorder Counselor (Remote – New Mexico Licensed) Make a meaningful impact in recovery—without burning out. Affect is seeking compassionate, LCSW, LPCC, LMFT, LISW or LADAC licensed Substance Use Disorder (SUD) Counselors in New Mexico to provide fully remote, evidence-based",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173650-new-mexico-addiction-counselor-telehealth",
+   "url": "https://jobicy.com/jobs/173650-new-mexico-addiction-counselor-telehealth"
+  },
   {
    "id": "sy-55a654041e6584e4c622",
    "tags": [],
@@ -30250,248 +30498,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/171591-project-manager-15",
    "url": "https://jobicy.com/jobs/171591-project-manager-15"
-  },
-  {
-   "id": "sy-4948e8d011d0cd6092fd",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "Tech Lead / Manager - Merchant & API - Truemed",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Truemed Truemed lets health and wellness brands accept HSA/FSA funds at checkout. We sit directly in the merchant's payment flow — across Shopify, BigCommerce, and custom integrations — handle the Letter of Medical Necessity (LMN) and compliance workflow behind the scenes, and get partners liv",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171593-tech-lead-manager-merchant-api",
-   "url": "https://jobicy.com/jobs/171593-tech-lead-manager-merchant-api"
-  },
-  {
-   "id": "sy-dc7ee57d4830c9636968",
-   "tags": [],
-   "title": "Onboarding Specialist (Remote - Mexico) - Housecall Pro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Why Housecall Pro? Help us build solutions that build better lives. At Housecall Pro, we show up to work every day to make a difference for real people: the home service professionals that support America’s 100 million homes. We’re all about the Pro, and dedicate our days to helping them streamline ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171594-onboarding-specialist-remote-mexico-2",
-   "url": "https://jobicy.com/jobs/171594-onboarding-specialist-remote-mexico-2"
-  },
-  {
-   "id": "sy-2f955fbd65214ea60dfa",
-   "tags": [
-    "medical"
-   ],
-   "title": "Onboarding Project Manager - Acute Care - Regard",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "As an Onboarding Project Manager, you’ll be at the heart of Regard’s mission, leading customers through seamless implementations that drive rapid adoption and measurable impact. You will partner closely with hospital executives, physician leaders, and cross-functional Regard teams to deliver project",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171595-onboarding-project-manager-acute-care",
-   "url": "https://jobicy.com/jobs/171595-onboarding-project-manager-acute-care"
-  },
-  {
-   "id": "sy-231b12430fe3b66e0345",
-   "tags": [
-    "it"
-   ],
-   "title": "Sales, Channel - Regional Partners (Pacific Northwest) - Meter",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "For decades, Value-Added Resellers (VARs) and Managed Service Providers (MSPs) have been stuck on the same treadmill. They resell boxes from the big legacy networking vendors, fight over shrinking hardware margins, and start from zero every refresh cycle. Legacy network providers built their channel",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171596-sales-channel-regional-partners-pacific-northwest",
-   "url": "https://jobicy.com/jobs/171596-sales-channel-regional-partners-pacific-northwest"
-  },
-  {
-   "id": "sy-6b57ec859f232c26909c",
-   "tags": [
-    "it"
-   ],
-   "title": "Cloud Financial Analyst (FinOps) - Acquia, Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Acquia Acquia empowers the world’s most ambitious brands to create digital customer experiences that matter. With open source Drupal at its core, the Acquia Digital Experience Platform (DXP) enables marketers, developers, and IT operations teams at thousands of global organizations to rapidly ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171598-cloud-financial-analyst-finops",
-   "url": "https://jobicy.com/jobs/171598-cloud-financial-analyst-finops"
-  },
-  {
-   "id": "sy-4e795d6329fd09d16065",
-   "tags": [],
-   "title": "Werkstudent (m/w/d) Customer Success & Onboarding | KI-Startup für Arztpraxen - muunai GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Deine Aufgaben bei muunai muunai ist ein KI-Assistent, der im Patientengespräch mithört und die Dokumentation direkt ins Praxissystem schreibt. Du betreust die Arztpraxen, die damit arbeiten, und arbeitest dabei direkt mit dem Gründer zusammen. Du führst neue Praxen per Video-Call in muunai ein und ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/muunai-gmbh/werkstudent-customer-success-onboarding-ki-startup-fur-arztpraxen-munich-27307",
-   "url": "https://www.arbeitnow.com/jobs/companies/muunai-gmbh/werkstudent-customer-success-onboarding-ki-startup-fur-arztpraxen-munich-27307"
-  },
-  {
-   "id": "sy-e184e38282d5fe968d60",
-   "tags": [],
-   "title": "IT-Manager Vertrags- und Providermanagement (m/w/d) - MY Humancapital GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Im Auftrag unseres Partnerunternehmens in Köln suchen wir Sie zum nächstmöglichen Zeitpunkt als „IT-Manager Vertrags- und Providermanagement (m/w/d)“. Aufgaben Als IT Provider Manager (m/w/d) analysieren und bewerten Sie komplexe IT-Dienstleistungs- und Outsourcing-Verträge hinsichtlich Leistungsumf",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-manager-vertrags-und-providermanagement-cologne-480792",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-manager-vertrags-und-providermanagement-cologne-480792"
-  },
-  {
-   "id": "sy-35c3d2089b16af84d4ac",
-   "tags": [],
-   "title": "Prozessingenieur (m/w/d) - MY Humancapital GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Für unser Partnerunternehmen in Pfaffenhofen an der Ilm suchen wir Sie zum nächstmöglichen Zeitpunkt als Prozessingenieur (m/w/d) . Sie erwartet ein engagiertes Team mit kurzen Wegen und echter Gestaltungsmöglichkeit. Aufgaben Als Prozessingenieur (m/w/d) verbessern Sie laufende Fertigungsabläufe un",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-pfaffenhofen-an-der-ilm-316587",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-pfaffenhofen-an-der-ilm-316587"
-  },
-  {
-   "id": "sy-8f6324829b3b075c9dbe",
-   "tags": [],
-   "title": "Geschäftskundenberater (m/w/d) in der Bank - MY Humancapital GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt in Direktvermittlung als Geschäftskundenberater (m/w/d) . Sie erwartet ein engagiertes Team, das gemeinsam Kunden begeistert und langfristige Beziehungen aufbaut. Aufgaben Als Geschäftskundenberater (m/w/d) betreuen",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/geschaftskundenberater-in-der-bank-munich-102975",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/geschaftskundenberater-in-der-bank-munich-102975"
-  },
-  {
-   "id": "sy-2ae8c5f0f3e53a7522d3",
-   "tags": [],
-   "title": "Softwareentwickler Embedded Systems (m/w/d) - MY Humancapital GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Für unser Partnerunternehmen in Dresden suchen wir Sie zum nächstmöglichen Zeitpunkt als Softwareentwickler Embedded Systems (m/w/d) . Es erwartet Sie ein engagiertes Team, das Ihre Ideen schätzt und gemeinsam an innovativen Projekten wächst. Aufgaben Als Softwareentwickler Embedded Systems (m/w/d) ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-76154",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-76154"
-  },
-  {
-   "id": "sy-212d500fdeb6e32866a1",
-   "tags": [],
-   "title": "Application Engineer (m/w/d) - MY Humancapital GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Für unser Partnerunternehmen in Pfaffenhofen an der Ilm suchen wir Sie zum nächstmöglichen Zeitpunkt als Application Engineer (m/w/d) . Sie erwartet ein engagiertes Team mit kurzen Wegen und echter Gestaltungsmöglichkeit. Aufgaben Als Application Engineer (m/w/d) betreuen Sie Kundenprojekte von der ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/application-engineer-pfaffenhofen-an-der-ilm-282480",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/application-engineer-pfaffenhofen-an-der-ilm-282480"
-  },
-  {
-   "id": "sy-9aca5954270389bb5c1a",
-   "tags": [],
-   "title": "Prozessingenieur (m/w/d) - MY Humancapital GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Für unser Partnerunternehmen in Dresden suchen wir Sie zum nächstmöglichen Zeitpunkt als Prozessingenieur (m/w/d) . Sie erwartet ein engagiertes Team, das mit Ihnen spannende Prozessentwicklungen vorantreibt. Aufgaben Als Prozessingenieur (m/w/d) entwickeln und optimieren Sie Ätzprozesse für die Hal",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-dresden-127684",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-dresden-127684"
-  },
-  {
-   "id": "sy-dd0945b399189eb5d276",
-   "tags": [
-    "construction"
-   ],
-   "title": "Account Manager / Key Account Manager (m/w/d) - Cosuno",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Die Baubranche ist eine 14-Billionen-Euro-Industrie, die noch immer auf E-Mails, Excel-Tabellen und eingescannten PDFs läuft. Cosuno ersetzt das durch KI. Generalunternehmer schreiben ihre Projekte auf unserer Plattform an mehr als 250.000 Nachunternehmer aus, und unsere agentische KI findet die pas",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cosuno/account-manager-key-account-manager-berlin-344513",
-   "url": "https://www.arbeitnow.com/jobs/companies/cosuno/account-manager-key-account-manager-berlin-344513"
-  },
-  {
-   "id": "sy-23df81e34e5b16753332",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Systems & Infrastructure Engineer - Se3",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Join SE3 Labs as Senior Systems & Infrastructure Engineer Join our new Software Platform team and make the devices, networks and compute behind SE3's autonomy run reliably, so our engineers can focus on what they do best. About SE3 SE3 Labs builds spatial intelligence and autonomy software for unman",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/se3/senior-systems-infrastructure-engineer-munich-11756",
-   "url": "https://www.arbeitnow.com/jobs/companies/se3/senior-systems-infrastructure-engineer-munich-11756"
-  },
-  {
-   "id": "sy-f66f21d06d31994beb6f",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Project Manager EMEA, Production - LILT (Production)",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "RESPONSIBILITIES : Orchestrate complex workflows including translation, QA, DTP, multimedia, and linguistic sign-off for LILT’s largest enterprise customers. Engage directly with customers to clarify project requirements, ensure all assets are received, and provide accurate status updates and confir",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-project-manager-emea-production-409124",
-   "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-project-manager-emea-production-409124"
-  },
-  {
-   "id": "sy-80383dd0ffe4c044bdb0",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Software Engineer (GOlang, Engine) - workato",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><h1 style=\"text-align: justify;\"><strong>About Workato</strong></h1> <p style=\"text-align: justify;\">Workato is the leading Control and Execution Platform for Enterprise AI – the neutral platform enterprises trust to put AI to work across their business. Workato unifies da",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/workato/senior-software-engineer-golang-engine-berlin-frankfurt-munich-319492",
-   "url": "https://www.arbeitnow.com/jobs/companies/workato/senior-software-engineer-golang-engine-berlin-frankfurt-munich-319492"
   }
  ]
 }
