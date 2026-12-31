@@ -1,7 +1,392 @@
 {
- "generatedAt": "2026-12-31T11:45:14.515Z",
+ "generatedAt": "2026-12-31T12:54:00.673Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-e30b7e25da033598fdb1",
+   "tags": [
+    "it"
+   ],
+   "title": "Clinical Database Programmer - Alimentiv",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173783-clinical-database-programmer-2",
+   "url": "https://jobicy.com/jobs/173783-clinical-database-programmer-2"
+  },
+  {
+   "id": "sy-799fc0ed34dfdf9fbb4c",
+   "tags": [
+    "it"
+   ],
+   "title": "Mid-Market Account Manager (German Speaking) - Vonage",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Join Vonage and help us innovate cloud communications for businesses worldwide! Vonage Communications APIs As an emerging leader in the $10B+ communications API market, we empower global brands to connect better with their customers, employees, and partners through transformative communications expe",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173784-mid-market-account-manager-german-speaking-2",
+   "url": "https://jobicy.com/jobs/173784-mid-market-account-manager-german-speaking-2"
+  },
+  {
+   "id": "sy-d3ce2f0a51ed038cff41",
+   "tags": [
+    "it"
+   ],
+   "title": "General Counsel - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "We are hiring a General Counsel to lead Canonical’s global Legal and Compliance function and to build the legal architecture a public company needs — commercial contracting, corporate governance, intellectual property and compliance — in a software business that regularly does things the industry ha",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173785-general-counsel-6",
+   "url": "https://jobicy.com/jobs/173785-general-counsel-6"
+  },
+  {
+   "id": "sy-3d1ad0ec2b23698672b6",
+   "tags": [
+    "it"
+   ],
+   "title": "Golang Software Engineer, Commercial Systems - Canonical",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Canonical is a leading provider of open-source software and operating systems for global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173786-golang-software-engineer-commercial-systems-2",
+   "url": "https://jobicy.com/jobs/173786-golang-software-engineer-commercial-systems-2"
+  },
+  {
+   "id": "sy-0215e5cfa3f00bccaf1e",
+   "tags": [
+    "energy",
+    "it"
+   ],
+   "title": "Senior Design Engineer - Enode",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About Enode The grid was built for predictable, centralised power. Today it's absorbing intermittent supply from grid scale solar and wind, alongside dynamic demand from EVs, heat pumps, and home batteries. The missing piece is software that can connect and orchestrate these devices at scale. We’re ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173787-senior-design-engineer-2",
+   "url": "https://jobicy.com/jobs/173787-senior-design-engineer-2"
+  },
+  {
+   "id": "sy-846d01df979c28de8e54",
+   "tags": [
+    "packaging"
+   ],
+   "title": "SI-Native Ad Manager - Sticker Mule",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "ABOUT THE ROLE We're looking for a hands-on performance marketer who runs paid acquisition like an engineer using SI (our AI-native workflow and tooling). Sticker Mule sells custom printed products — stickers, labels, mailers, packaging, magnets, and more — to millions of small businesses, creators,",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173788-si-native-ad-manager",
+   "url": "https://jobicy.com/jobs/173788-si-native-ad-manager"
+  },
+  {
+   "id": "sy-a7e4f4ff47cbb36b688b",
+   "tags": [
+    "it"
+   ],
+   "title": "Product Marketing Lead - XBOW",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About XBOW XBOW is the autonomous offensive security company. The platform continuously tests applications, chains real attack paths, and proves exploitability with working evidence. Over 200 security teams, from Fortune 50 to high-growth software companies use XBOW to find exploitable vulnerabiliti",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173789-product-marketing-lead",
+   "url": "https://jobicy.com/jobs/173789-product-marketing-lead"
+  },
+  {
+   "id": "sy-5cf2fbfea10e3fd80f0b",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Named Account Manager - Tenable",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173790-named-account-manager",
+   "url": "https://jobicy.com/jobs/173790-named-account-manager"
+  },
+  {
+   "id": "sy-1a01acfade59aa3d70b4",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Named Account Manager - Federal DOW - Tenable",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173792-named-account-manager-federal-dow-2",
+   "url": "https://jobicy.com/jobs/173792-named-account-manager-federal-dow-2"
+  },
+  {
+   "id": "sy-22449c0c13faa1a60bbf",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Product Manager - Hexa AI - Tenable",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173793-product-manager-hexa-ai",
+   "url": "https://jobicy.com/jobs/173793-product-manager-hexa-ai"
+  },
+  {
+   "id": "sy-5301723398828c6b9337",
+   "tags": [
+    "machinery",
+    "it"
+   ],
+   "title": "Security Engineer (Pre-Sales) DFW Area - Tenable",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Who is Tenable? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173794-security-engineer-pre-sales-dfw-area-2",
+   "url": "https://jobicy.com/jobs/173794-security-engineer-pre-sales-dfw-area-2"
+  },
+  {
+   "id": "sy-07875a2b2de3dbf86c89",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Software Engineer, Tech Lead - NetBox Core - NetBox Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "NetBox Labs is seeking a Staff Software Engineer and Tech Lead for NetBox Core, a team in our Applications group. NetBox is a product that reaches people in a few ways: our open source community runs NetBox OSS; commercial customers use NetBox Cloud (SaaS) or NetBox Enterprise (self-managed). NetBox",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173795-staff-software-engineer-tech-lead-netbox-core-2",
+   "url": "https://jobicy.com/jobs/173795-staff-software-engineer-tech-lead-netbox-core-2"
+  },
+  {
+   "id": "sy-32d1dab5e379878f3c69",
+   "tags": [],
+   "title": "Enterprise Account Executive, SaaS Sales -- Great Lakes - DeleteMe",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About DeleteMe: DeleteMe is the leader in proactive privacy protection. We help security teams reduce their human attack surface by continuously monitoring and removing exposed personal data (PII) from the open web — the very data threat actors use to launch social engineering, phishing, Gen-AI deep",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173796-enterprise-account-executive-saas-sales-great-lakes",
+   "url": "https://jobicy.com/jobs/173796-enterprise-account-executive-saas-sales-great-lakes"
+  },
+  {
+   "id": "sy-1c134ae915d2c0fddf14",
+   "tags": [
+    "metals",
+    "logistics"
+   ],
+   "title": "Product Manager, Measurement Experience - Vantage",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Mission As a Product Manager, Measurement Experience, you will own the end-to-end design and delivery of Vantage’s measurement and reporting surface. You will define how campaign performance data flows from retailer data pipes through our platform and into the hands of brand and agency teams — surfa",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173797-product-manager-measurement-experience-2",
+   "url": "https://jobicy.com/jobs/173797-product-manager-measurement-experience-2"
+  },
+  {
+   "id": "sy-527148931e259c10bb38",
+   "tags": [
+    "construction"
+   ],
+   "title": "Staff Product Marketing Manager (PMM), Patient Growth - Headway.co",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone can access. We started by solving the biggest barrier to car",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173799-staff-product-marketing-manager-pmm-patient-growth-2",
+   "url": "https://jobicy.com/jobs/173799-staff-product-marketing-manager-pmm-patient-growth-2"
+  },
+  {
+   "id": "sy-b13b0ce2ae9364dc4983",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Localization Specialist - Bilingual Mexican Spanish - D2L",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "D2L is a cloud company that is modernizing education and building the Future of Work. The old models of teaching and learning are in the midst of the largest transformation in history, and D2L is at the heart of that fundamental shift. New models of teaching and learning enable a personalized, stude",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173800-localization-specialist-bilingual-mexican-spanish",
+   "url": "https://jobicy.com/jobs/173800-localization-specialist-bilingual-mexican-spanish"
+  },
+  {
+   "id": "sy-60771cf1d148a754e42b",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Head of Financial Planning & Analysis - NetBox Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About the role At NetBox Labs, we're building the future of network automation. Our products power network and infrastructure management for thousands of organizations, from fast-growing startups to global Fortune 500 enterprises. We're hiring a Head of FP&A to own how NetBox Labs plans, allocates c",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173802-head-of-financial-planning-analysis-2",
+   "url": "https://jobicy.com/jobs/173802-head-of-financial-planning-analysis-2"
+  },
+  {
+   "id": "sy-fb8b352aed0482beafec",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Construction Schedule Analyst - Doxel",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Construction is the second-largest industry in the world—nearly 4x the size of SaaS—yet it still operates without the automated feedback loops that modern software teams rely on. Without real-time observability, issues are detected too late, contributing to over $3 Trillion in annual global waste. D",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173798-construction-schedule-analyst",
+   "url": "https://jobicy.com/jobs/173798-construction-schedule-analyst"
+  },
+  {
+   "id": "sy-216745ee91a6388ff393",
+   "tags": [],
+   "title": "Product Manager, Consumer - DeleteMe",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About DeleteMe: DeleteMe is the leader in proactive privacy protection. We help Individuals, Families, Businesses and Security teams reduce their human attack surface by continuously monitoring and removing exposed personal data (PII) from the open web — the very data threat actors use to launch soc",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173803-product-manager-consumer-2",
+   "url": "https://jobicy.com/jobs/173803-product-manager-consumer-2"
+  },
+  {
+   "id": "sy-e50494dd315dcef619bf",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Director, Global Accounts - Vantage",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Vantage is looking for a Director, Global Accounts to lead how we grow and retain our enterprise client relationships. Reporting to the VP of Solutions & Delivery, you will be a dedicated member of our Senior Leadership Team (SLT) and own revenue growth across our existing client base, with a clear ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173804-director-global-accounts-2",
+   "url": "https://jobicy.com/jobs/173804-director-global-accounts-2"
+  },
+  {
+   "id": "sy-6a4cdb47881a2c588400",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Enterprise Account Executive - Doxel",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Construction is the second-largest industry in the world—nearly 4x the size of SaaS—yet it still operates without the automated feedback loops that modern software teams rely on. Without real-time observability, issues are detected too late, contributing to over $3 Trillion in annual global waste. D",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173805-enterprise-account-executive-6",
+   "url": "https://jobicy.com/jobs/173805-enterprise-account-executive-6"
+  },
+  {
+   "id": "sy-59ec159508398441c435",
+   "tags": [],
+   "title": "Social Media Manager & Videograf (m/w/d) - Vollzeit - EKIN IMMOBILIEN",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Content Creation | Online-Marketing | Webdesign | Personal Branding Standort: Schwerte | Ekin Immobilien Über uns Ekin Immobilien ist ein wachsendes Immobilienunternehmen mit Sitz in Schwerte. Wir sind in der Immobilienvermittlung, Immobilienverwaltung und Bestandsentwicklung im Großraum Dortmund tä",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ekin-immobilien/social-media-manager-videograf-vollzeit-schwerte-471694",
+   "url": "https://www.arbeitnow.com/jobs/companies/ekin-immobilien/social-media-manager-videograf-vollzeit-schwerte-471694"
+  },
+  {
+   "id": "sy-2376c92bce850ca5c91c",
+   "tags": [
+    "medical"
+   ],
+   "title": "staatlich geprüfte Kosmetiker:in - Marlene Beckhaus",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Über Marlene Beckhaus Bei Marlene Beckhaus in Mainz erwartet Sie ein Arbeitsplatz im Bereich Medical Beauty. Für den Standort in Mainz ist ab dem 1. März 2027 eine befristete Stelle für 12 Monate mit einer sechsmonatigen Probezeit zu besetzen. Ihre Aufgaben als staatlich geprüfte Kosmetiker:in Sie f",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/marlene-beckhaus/staatlich-geprufte-kosmetikerin-mainz-116178",
+   "url": "https://www.arbeitnow.com/jobs/companies/marlene-beckhaus/staatlich-geprufte-kosmetikerin-mainz-116178"
+  },
+  {
+   "id": "sy-4a9e891b2907292c56f3",
+   "tags": [
+    "it"
+   ],
+   "title": "Allrounder (m/w/d) - Mischok GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Über die Mischok GmbH Die Mischok GmbH ist ein Familienunternehmen aus Augsburg mit mehr als 30 Mitarbeitenden in Konzeption, Entwicklung, Architektur, Projektleitung und Beratung. Seit 2013 begleiten wir Unternehmen, deren Geschäftserfolg von Software abhängt, besonders bei der Weiterentwicklung, d",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mischok-gmbh/allrounder-augsburg-460676",
+   "url": "https://www.arbeitnow.com/jobs/companies/mischok-gmbh/allrounder-augsburg-460676"
+  },
   {
    "id": "sy-e14682c7039cee6c4fca",
    "tags": [],
@@ -30146,368 +30531,6 @@
    "sourceName": "Remotive",
    "sourceUrl": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
    "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306"
-  },
-  {
-   "id": "sy-4b3b23301d54b8865a89",
-   "tags": [
-    "machinery",
-    "it"
-   ],
-   "title": "General Manager, AI Test & Evaluation Products - CoVar",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "General Manager, AI Test & Evaluation Products About CoVar CoVar is a small AI/ML R&D software company with offices in Durham, NC and McLean, VA. We build AI/ML tools that help the Department of War (DoW) find threats, help researchers find new treatments, and help industry keep machinery safe. Our ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171716-general-manager-ai-test-evaluation-products",
-   "url": "https://jobicy.com/jobs/171716-general-manager-ai-test-evaluation-products"
-  },
-  {
-   "id": "sy-a37acb9813a34e574502",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff Native Apps Engineer - FloSports, Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "FloSports is a world-class sports media company strategically positioned to be the essential destination for passionate sports fans, delighting them with live event coverage, breaking news, highlights, stats, rankings, and team and player profiles. We are growing Our Sports every day by continuing t",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171717-staff-native-apps-engineer",
-   "url": "https://jobicy.com/jobs/171717-staff-native-apps-engineer"
-  },
-  {
-   "id": "sy-c39f209fc1e8fc4cafc7",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Territory Manager - Port Charlotte, FL - Mineralys Therapeutics",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "“Mineralys Therapeutics is a clinical-stage biopharmaceutical company focused on developing medicines to target hypertension and related comorbidities such as chronic kidney disease (CKD), obstructive sleep apnea (OSA) and other diseases driven by dysregulated aldosterone. Its initial product candid",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171720-territory-manager-port-charlotte-fl",
-   "url": "https://jobicy.com/jobs/171720-territory-manager-port-charlotte-fl"
-  },
-  {
-   "id": "sy-a34fdf60a6d70ab5ec59",
-   "tags": [
-    "construction"
-   ],
-   "title": "Virtual Tutor - Maryland - Amplify",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "About Amplify Amplify helps teachers bring delight and rigor to students every day. We have become a leader in K–12 literacy, biliteracy, math, and science by building inspiring teaching and learning experiences based on research. The Amplify Classroom platform combines curriculum, assessment, and s",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171721-virtual-tutor-maryland",
-   "url": "https://jobicy.com/jobs/171721-virtual-tutor-maryland"
-  },
-  {
-   "id": "sy-b1906a093954fbb0736b",
-   "tags": [],
-   "title": "Content Creator, FloElite - FloSports, Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "FloSports is a world-class sports media company strategically positioned to be the essential destination for passionate sports fans, delighting them with live event coverage, breaking news, highlights, stats, rankings, and team and player profiles. We are growing Our Sports every day by continuing t",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171722-content-creator-floelite",
-   "url": "https://jobicy.com/jobs/171722-content-creator-floelite"
-  },
-  {
-   "id": "sy-c2d7040b19dc46c26b67",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Project Manager - Career Team",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "Career Team is a leading workforce development organization on a mission to transform lives. We blend cutting-edge technology with compassionate, high-touch services to drive real, measurable outcomes in the lives of job seekers across the country. At Career Team, we’re solving today’s unemployment ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171723-senior-project-manager-4",
-   "url": "https://jobicy.com/jobs/171723-senior-project-manager-4"
-  },
-  {
-   "id": "sy-f58ddc2b34f4a4db0a77",
-   "tags": [
-    "medical"
-   ],
-   "title": "Regional Business Director, Midwest - Xenon Pharmaceuticals Inc.",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "Who We Are: Xenon Pharmaceuticals (NASDAQ:XENE) is a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need. We are looking for great people who thrive in a respectful, collaborative, ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171724-regional-business-director-midwest",
-   "url": "https://jobicy.com/jobs/171724-regional-business-director-midwest"
-  },
-  {
-   "id": "sy-cf7a0c7c5bdb111ad88e",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Manager, Pricing - Tines",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 ente",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171725-senior-manager-pricing-2",
-   "url": "https://jobicy.com/jobs/171725-senior-manager-pricing-2"
-  },
-  {
-   "id": "sy-4a3ec7711252bc3da62b",
-   "tags": [],
-   "title": "Territory Manager - Tacoma, WA - Mineralys Therapeutics",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "“Mineralys Therapeutics is a clinical-stage biopharmaceutical company focused on developing medicines to target hypertension and related comorbidities such as chronic kidney disease (CKD), obstructive sleep apnea (OSA) and other diseases driven by dysregulated aldosterone. Its initial product candid",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171726-territory-manager-tacoma-wa",
-   "url": "https://jobicy.com/jobs/171726-territory-manager-tacoma-wa"
-  },
-  {
-   "id": "sy-b3ec6e1278ae24c934ee",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Full-Stack Software Engineer - Amplify",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "About Amplify Amplify helps teachers bring delight and rigor to students every day. We have become a leader in K–12 literacy, biliteracy, math, and science by building inspiring teaching and learning experiences based on research. The Amplify Classroom platform combines curriculum, assessment, and s",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171727-senior-full-stack-software-engineer-4",
-   "url": "https://jobicy.com/jobs/171727-senior-full-stack-software-engineer-4"
-  },
-  {
-   "id": "sy-d4a06477000897421032",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Technical Support Engineer, EMEA - Horizon3.ai",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find, fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171699-senior-technical-support-engineer-emea-2",
-   "url": "https://jobicy.com/jobs/171699-senior-technical-support-engineer-emea-2"
-  },
-  {
-   "id": "sy-7a815740a8ca1c369e86",
-   "tags": [
-    "it"
-   ],
-   "title": "Salesforce Order Processing Specialist - LevelUp",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "Company Overview LevelUp is a specialized agency providing exceptional outsourcing solutions to agencies, software vendors, and website owners. For a decade, we have successfully collaborated with a wide variety of companies, providing valuable technical, operational, and back-office support. We boa",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171700-salesforce-order-processing-specialist",
-   "url": "https://jobicy.com/jobs/171700-salesforce-order-processing-specialist"
-  },
-  {
-   "id": "sy-7efad386a9ca2f193c4c",
-   "tags": [],
-   "title": "FDE - Tailscale",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break t",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171702-fde",
-   "url": "https://jobicy.com/jobs/171702-fde"
-  },
-  {
-   "id": "sy-5ff692aed4869b6f7a58",
-   "tags": [],
-   "title": "Senior Solutions Engineer, Enterprise - Tailscale",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break t",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171704-senior-solutions-engineer-enterprise",
-   "url": "https://jobicy.com/jobs/171704-senior-solutions-engineer-enterprise"
-  },
-  {
-   "id": "sy-619169c784f90413f90a",
-   "tags": [],
-   "title": "Director, Sales (Nordics & Eastern Europe) - Ping Identity",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a c",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171707-director-sales-nordics-eastern-europe-3",
-   "url": "https://jobicy.com/jobs/171707-director-sales-nordics-eastern-europe-3"
-  },
-  {
-   "id": "sy-0631dfa290580e019347",
-   "tags": [],
-   "title": "Sr Professional Services Engagement Manager - Ping Identity",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a c",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171708-sr-professional-services-engagement-manager",
-   "url": "https://jobicy.com/jobs/171708-sr-professional-services-engagement-manager"
-  },
-  {
-   "id": "sy-f761db4a7196b64c4422",
-   "tags": [],
-   "title": "Strategic Account Executive (Belgium) - Ping Identity",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a c",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171709-strategic-account-executive-belgium-2",
-   "url": "https://jobicy.com/jobs/171709-strategic-account-executive-belgium-2"
-  },
-  {
-   "id": "sy-3b5622d982cc096f3608",
-   "tags": [],
-   "title": "MSR Project - Japanese Quality Control - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "Note: If you have already completed and still active in following Project/Role Project Lyra Japanese Culture Expert, Japanese Quality Control Specialist - Project Lyra, please do not apply for this role, concurrent participation in this and the above projects is not allowed. Overview Are you passion",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171710-msr-project-japanese-quality-control",
-   "url": "https://jobicy.com/jobs/171710-msr-project-japanese-quality-control"
-  },
-  {
-   "id": "sy-e32a8cf6ab619444c3d6",
-   "tags": [],
-   "title": "Strategic Account Executive (Middle East) - Ping Identity",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a c",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171711-strategic-account-executive-middle-east-2",
-   "url": "https://jobicy.com/jobs/171711-strategic-account-executive-middle-east-2"
-  },
-  {
-   "id": "sy-d6535255a045b1809fcd",
-   "tags": [],
-   "title": "MSR Project - Korean Quality Control - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "Note: If you have already completed and still active in following Project/Role Project Lyra Korean Culture Expert, Korean Quality Control Specialist - Project Lyra, please do not apply for this role, concurrent participation in this and the above projects is not allowed. Overview Are you passionate ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171712-msr-project-korean-quality-control",
-   "url": "https://jobicy.com/jobs/171712-msr-project-korean-quality-control"
-  },
-  {
-   "id": "sy-3f65cd662ab5d1955fe5",
-   "tags": [],
-   "title": "MSR Project - Portuguese (Brazil) Quality Control - Welo Global",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "Note: If you have already completed and still active in following Project/Role Project Lyra Portuguese (Brazil) Culture Expert, Portuguese (Brazilian) Quality Control Specialist - Project Lyra, please do not apply for this role, concurrent participation in this and the above projects is not allowed.",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171713-msr-project-portuguese-brazil-quality-control",
-   "url": "https://jobicy.com/jobs/171713-msr-project-portuguese-brazil-quality-control"
-  },
-  {
-   "id": "sy-353ecacfe19202c53a8b",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Senior Decision Scientist - Pricing (m/f/x) - FINN",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "Your Role As Senior Decision Scientist for Pricing and Demand & Supply at FINN, you will be at the heart of how we price our cars and match demand with supply. You will focus on our highest-impact problems, where the right decision is worth millions of euros. By combining machine learning, statistic",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/finn/senior-decision-scientist-pricing-germany-469317",
-   "url": "https://www.arbeitnow.com/jobs/companies/finn/senior-decision-scientist-pricing-germany-469317"
-  },
-  {
-   "id": "sy-bf8ab4933c2d4ea5cdf6",
-   "tags": [],
-   "title": "AI Engineer (f/m/d) - Sonarsource",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "Position description Help engineers spend less time on repetitive work. You will choose a workflow with a squad, build a small AI-assisted tool and measure whether it saves time without reducing quality. What you will do Automate a recurring engineering task with a clear human review step. Connect m",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/sonarsource/ai-engineer-bochum-227251",
-   "url": "https://www.arbeitnow.com/jobs/companies/sonarsource/ai-engineer-bochum-227251"
-  },
-  {
-   "id": "sy-8c7f13cb934ba4322389",
-   "tags": [
-    "construction"
-   ],
-   "title": "Lead Engineer (gn) @ AI Venture, Berlin - atlantic.vc",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-26",
-   "deadline": "",
-   "summary": "About the Venture We are building AI infrastructure. Our pre-seed funding is secured, there is early customer demand and the product is already in production. We are now looking for a Lead Engineer to build the core of the product with us, set the technical direction and grow the engineering team. A",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/atlanticvc/lead-engineer-gn-at-ai-venture-berlin-476249",
-   "url": "https://www.arbeitnow.com/jobs/companies/atlanticvc/lead-engineer-gn-at-ai-venture-berlin-476249"
   }
  ]
 }
