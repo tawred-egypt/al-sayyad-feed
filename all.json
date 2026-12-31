@@ -1,7 +1,480 @@
 {
- "generatedAt": "2026-12-31T03:52:56.737Z",
+ "generatedAt": "2026-12-31T04:56:24.804Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-b8de2defb66bfacfcc44",
+   "tags": [
+    "it"
+   ],
+   "title": "Backend Engineer, Source Code: Repository Services (Ruby) - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173655-backend-engineer-source-code-repository-services-ruby",
+   "url": "https://jobicy.com/jobs/173655-backend-engineer-source-code-repository-services-ruby"
+  },
+  {
+   "id": "sy-db1f89ca168925942044",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Engineering Manager, Architecture Engineering: Async - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173658-engineering-manager-architecture-engineering-async-2",
+   "url": "https://jobicy.com/jobs/173658-engineering-manager-architecture-engineering-async-2"
+  },
+  {
+   "id": "sy-55309bee726551873e68",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Assigned Support Engineer (EMEA) - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173659-senior-assigned-support-engineer-emea-2",
+   "url": "https://jobicy.com/jobs/173659-senior-assigned-support-engineer-emea-2"
+  },
+  {
+   "id": "sy-03fc4170264f3dbf3fd8",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Backend Engineer, Core DevOps - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173660-senior-backend-engineer-core-devops-2",
+   "url": "https://jobicy.com/jobs/173660-senior-backend-engineer-core-devops-2"
+  },
+  {
+   "id": "sy-d095a056fda3ba0eaaec",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Support Engineer - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173661-senior-support-engineer",
+   "url": "https://jobicy.com/jobs/173661-senior-support-engineer"
+  },
+  {
+   "id": "sy-74fbe028c7b9bd63d4d3",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Threat Research Engineer, Security Factory: Threat Research - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173662-senior-threat-research-engineer-security-factory-threat-research-2",
+   "url": "https://jobicy.com/jobs/173662-senior-threat-research-engineer-security-factory-threat-research-2"
+  },
+  {
+   "id": "sy-d8736c20a62dba1bcb1b",
+   "tags": [],
+   "title": "Affiliate Business Development Manager, CIS - OKX",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173663-affiliate-business-development-manager-cis-2",
+   "url": "https://jobicy.com/jobs/173663-affiliate-business-development-manager-cis-2"
+  },
+  {
+   "id": "sy-8adee58411207e49ff87",
+   "tags": [],
+   "title": "Customer Success Manager - Smartling",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Overview Smartling is an AI-native translation platform that’s redefining how the world’s biggest brands go global, ranked #3 on Fast Company’s Most Innovative Companies list. We’re growing rapidly at scale and are backed by Vitruvian Partners, a global technology-focused investment firm. While most",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173664-customer-success-manager-3",
+   "url": "https://jobicy.com/jobs/173664-customer-success-manager-3"
+  },
+  {
+   "id": "sy-4cb72ade860e34718735",
+   "tags": [
+    "it"
+   ],
+   "title": "Customer Success Specialist - LevelUp",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Company Overview LevelUp is a specialist agency that provides outsourcing solutions to agencies, software vendors, and website owners. For over seven years, we have successfully collaborated with a variety of companies, providing valuable technical, operational, and back-office support. We have a la",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173665-customer-success-specialist-2",
+   "url": "https://jobicy.com/jobs/173665-customer-success-specialist-2"
+  },
+  {
+   "id": "sy-a539db4d75dea0fe1434",
+   "tags": [],
+   "title": "Freelance Senior Campaign Manager, Sportswear & Fashion (US) - Kyra",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About Kyra Kyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Ins",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173666-freelance-senior-campaign-manager-sportswear-fashion-us",
+   "url": "https://jobicy.com/jobs/173666-freelance-senior-campaign-manager-sportswear-fashion-us"
+  },
+  {
+   "id": "sy-5276ffb66474f3dc6800",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Engineer / Senior Software Engineer - Leadership Connect",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Who are we? At Leadership Connect, we believe that relationships are everything in business and in life. Founded by two former CEOs of S&P 500 companies and a former presidential press secretary, our premier information service is built for developing relationships that impact decisions in governmen",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173668-software-engineer-senior-software-engineer",
+   "url": "https://jobicy.com/jobs/173668-software-engineer-senior-software-engineer"
+  },
+  {
+   "id": "sy-014be3ca9764cbe5fb89",
+   "tags": [],
+   "title": "Director, Leadership Development - KnowBe4, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "KnowBe4 empowers the modern workforce to make smarter security decisions every day. Trusted by more than 70,000 organizations worldwide, KnowBe4 is the pioneer of digital workforce security, securing both AI agents and humans. The KnowBe4 Platform provides attack simulation and training, collaborati",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173669-director-leadership-development",
+   "url": "https://jobicy.com/jobs/173669-director-leadership-development"
+  },
+  {
+   "id": "sy-93ded5cc8a74cbada79d",
+   "tags": [],
+   "title": "Senior Accountant - US GAAP - WIN Home Inspection",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "ABOUT THE Senior Accountant - US GAAP ROLE:WIN is a leading proptech company, and we’re expanding our finance team! We’re looking for a Senior Accountant with strong expertise in US GAAP and full-cycle accounting. In this role, you’ll handle financial reporting, reconciliations, and audits - going b",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173670-senior-accountant-us-gaap",
+   "url": "https://jobicy.com/jobs/173670-senior-accountant-us-gaap"
+  },
+  {
+   "id": "sy-e9fe4bc766eec5e55561",
+   "tags": [],
+   "title": "Director, Web Strategy & Experience - KnowBe4, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "KnowBe4 empowers the modern workforce to make smarter security decisions every day. Trusted by more than 70,000 organizations worldwide, KnowBe4 is the pioneer of digital workforce security, securing both AI agents and humans. The KnowBe4 Platform provides attack simulation and training, collaborati",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173674-director-web-strategy-experience",
+   "url": "https://jobicy.com/jobs/173674-director-web-strategy-experience"
+  },
+  {
+   "id": "sy-9a736a3de49e9d28bdce",
+   "tags": [],
+   "title": "HR Business Partner - KnowBe4, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "KnowBe4 empowers the modern workforce to make smarter security decisions every day. Trusted by more than 70,000 organizations worldwide, KnowBe4 is the pioneer of digital workforce security, securing both AI agents and humans. The KnowBe4 Platform provides attack simulation and training, collaborati",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173676-hr-business-partner",
+   "url": "https://jobicy.com/jobs/173676-hr-business-partner"
+  },
+  {
+   "id": "sy-a3e589851e321bf18675",
+   "tags": [],
+   "title": "Snr. Commissions Analyst - KnowBe4, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "KnowBe4 empowers the modern workforce to make smarter security decisions every day. Trusted by more than 70,000 organizations worldwide, KnowBe4 is the pioneer of digital workforce security, securing both AI agents and humans. The KnowBe4 Platform provides attack simulation and training, collaborati",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173678-snr-commissions-analyst",
+   "url": "https://jobicy.com/jobs/173678-snr-commissions-analyst"
+  },
+  {
+   "id": "sy-ac502f61daba2babc455",
+   "tags": [],
+   "title": "Snr. Manager, Customer Lifecycle Marketing - KnowBe4, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "KnowBe4 empowers the modern workforce to make smarter security decisions every day. Trusted by more than 70,000 organizations worldwide, KnowBe4 is the pioneer of digital workforce security, securing both AI agents and humans. The KnowBe4 Platform provides attack simulation and training, collaborati",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173680-snr-manager-customer-lifecycle-marketing",
+   "url": "https://jobicy.com/jobs/173680-snr-manager-customer-lifecycle-marketing"
+  },
+  {
+   "id": "sy-2415b5167820cef6900a",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Engineer- Agentic AI & Integrations - WIN Home Inspection",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "ABOUT THE ROLE WIN is seeking highly skilled, hands-on Software Engineers to help build innovative digital applications, AI-powered solutions, and scalable technology platforms. WIN is investing heavily in agentic AI, intelligent automation, and advanced digital platforms to transform how customers ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2",
+   "url": "https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2"
+  },
+  {
+   "id": "sy-c89662e8570c8b0cc5f3",
+   "tags": [
+    "construction"
+   ],
+   "title": "Snr. Site Reliability Engineer - KnowBe4, Inc.",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "KnowBe4 empowers the modern workforce to make smarter security decisions every day. Trusted by more than 70,000 organizations worldwide, KnowBe4 is the pioneer of digital workforce security, securing both AI agents and humans. The KnowBe4 Platform provides attack simulation and training, collaborati",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173682-snr-site-reliability-engineer",
+   "url": "https://jobicy.com/jobs/173682-snr-site-reliability-engineer"
+  },
+  {
+   "id": "sy-5ecdc5754a1f55208a97",
+   "tags": [],
+   "title": "Director of Customer Success (DACH) - Creatio",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Creatio is an AI CRM and workflow platform where people and AI agents work together — with no limits on users, agents, or scale. We help midsize and large organizations run customer workflows in the AI era. Headquartered in Boston, MA, with a global team and a large ecosystem of partners, Creatio se",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/creatio/director-of-customer-success-dach-munich-54274",
+   "url": "https://www.arbeitnow.com/jobs/companies/creatio/director-of-customer-success-dach-munich-54274"
+  },
+  {
+   "id": "sy-844ed68614d2151cd227",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Principal Consultant (f/m/d) SAP IBP - Westernacher",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "We are looking for a Principal SAP IBP Consultant (f/m/d) to join our Supply Chain Planning team in Germany. In this senior consulting role, you will lead complex SAP Integrated Business Planning initiatives, advise customers on their planning strategy and help develop our SAP IBP capabilities. How ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/westernacher/principal-consultant-sap-ibp-heidelberg-germany-90483",
+   "url": "https://www.arbeitnow.com/jobs/companies/westernacher/principal-consultant-sap-ibp-heidelberg-germany-90483"
+  },
+  {
+   "id": "sy-dc54d41d37a8864f742a",
+   "tags": [
+    "machinery",
+    "it"
+   ],
+   "title": "Founding Robotics Engineer Navigation & Autonomy - Matchmatch",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "ABOUT NAXON Naxon Robotics deploys swarms of mobile robots, quadrupeds, wheeled robots and drones, for security and industrial inspection. The fleet patrols perimeters, detects anomalies and inspects assets as one coordinated system, covering more ground 24/7 , delivering more value and reaching ROI",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/matchmatch/founding-robotics-engineer-navigation-autonomy-munich-205767",
+   "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/founding-robotics-engineer-navigation-autonomy-munich-205767"
+  },
+  {
+   "id": "sy-c56e45e93686b699cc07",
+   "tags": [
+    "construction"
+   ],
+   "title": "(Senior) Implementation Consultant (m/w/d) - Cosuno",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Die Baubranche ist eine 14-Billionen-Euro-Industrie, die noch immer auf E-Mails, Excel-Tabellen und eingescannten PDFs läuft. Cosuno ersetzt das durch KI. Generalunternehmer schreiben ihre Projekte auf unserer Plattform an mehr als 250.000 Nachunternehmer aus, und unsere agentische KI findet die pas",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-implementation-consultant-berlin-223444",
+   "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-implementation-consultant-berlin-223444"
+  },
+  {
+   "id": "sy-00c553c855fca7b769c4",
+   "tags": [],
+   "title": "Senior Accountant (w/m/d) - AI-native Steuerkanzlei - Skalar",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "DEINE ROLLE Als Senior Accountant bei Skalar verantwortest du die Buchhaltung und Abschlüsse unserer Mandanten: schnell wachsende und mittelständische Unternehmen. Die Routine übernehmen unsere Agenten. Du prüfst, was sie liefern, und löst Sonderfälle sauber. Du baust Prozesse auf, triffst fachliche",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/skalar/senior-accountant-ai-native-steuerkanzlei-munich-70374",
+   "url": "https://www.arbeitnow.com/jobs/companies/skalar/senior-accountant-ai-native-steuerkanzlei-munich-70374"
+  },
+  {
+   "id": "sy-6e2b682cf2b52137c2de",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Talent & Growth Intern - Germany - Dryft",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "DRYFT Ideas only change the world when you build them at scale. That’s what Dryft is here for. Dryft builds models that automate complex human decisions in manufacturing operations. We capture the knowledge of experienced operators across supply chain, production planning, engineering and more, simu",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dryft/talent-growth-intern-germany-munich-178875",
+   "url": "https://www.arbeitnow.com/jobs/companies/dryft/talent-growth-intern-germany-munich-178875"
+  },
+  {
+   "id": "sy-250b9be69b6450efccc7",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Founders Associate Intern - Germany - Dryft",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "DRYFT Ideas only change the world when you build them at scale. That’s what Dryft is here for. Dryft builds models that automate complex human decisions in manufacturing operations. We capture the knowledge of experienced operators across supply chain, production planning, engineering and more, simu",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dryft/founders-associate-intern-germany-munich-302807",
+   "url": "https://www.arbeitnow.com/jobs/companies/dryft/founders-associate-intern-germany-munich-302807"
+  },
+  {
+   "id": "sy-996922cd3f304d9864bd",
+   "tags": [
+    "construction",
+    "energy"
+   ],
+   "title": "(Senior) Enterprise Account Executive (f/d/m) - Ceezer",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "A definitive shift is currently happening. Global enterprises are moving beyond sustainability reporting, actively investing in it as a core financial and strategic asset. At CEEZER, we build the infrastructure for enterprise-grade Climate Performance Asset procurement, transforming how leading comp",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/ceezer/senior-enterprise-account-executive-germany-209587",
+   "url": "https://www.arbeitnow.com/jobs/companies/ceezer/senior-enterprise-account-executive-germany-209587"
+  },
+  {
+   "id": "sy-bc4178daa720921df8cf",
+   "tags": [
+    "it"
+   ],
+   "title": "Regional Sales Director - Public Sector - Illumio",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Onwards Together! Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience. Powered by the Illumio AI Security Graph, our breach containment platform identifies and contains threats across hybrid multi-cloud envir",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/illumio/remote-regional-sales-director-public-sector-488732",
+   "url": "https://www.arbeitnow.com/jobs/companies/illumio/remote-regional-sales-director-public-sector-488732"
+  },
+  {
+   "id": "sy-00ea70cad83983702854",
+   "tags": [
+    "it"
+   ],
+   "title": "Senior Software Engineer m/w/d - proalphagroup",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "<p><img style=\"max-width: 100%;\" src=\"https://5039277.fs1.hubspotusercontent-na1.net/hubfs/5039277/PA-Group/logos/group/100h/png/BW-Logo-RGB-100h.png\" alt=\"\" width=\"282\"></p> <p><span data-contrast=\"none\">Als Arbeitgeber sind wir <strong>PRO YOU</strong> – weil bei uns der <strong>Mensch im Mittelpu",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/proalphagroup/senior-software-engineer-freiburg-im-breisgau-baden-wurttemberg-377238",
+   "url": "https://www.arbeitnow.com/jobs/companies/proalphagroup/senior-software-engineer-freiburg-im-breisgau-baden-wurttemberg-377238"
+  },
+  {
+   "id": "sy-6035aed50e77414ec54a",
+   "tags": [],
+   "title": "Senior CRM Lifecycle + Journeys Manager - Quince",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p><span style=\"text-decoration: underline;\"><strong>ABOUT QUINCE</strong></span></p> <p>Quince is a destination for builders, creators, innovators, and operators who want to come together and challenge the status quo. Our mission is simple: make really high quality essent",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quince/senior-crm-lifecycle-journeys-manager-498700",
+   "url": "https://www.arbeitnow.com/jobs/companies/quince/senior-crm-lifecycle-journeys-manager-498700"
+  },
+  {
+   "id": "sy-35fc0a542fca7aa9ca9e",
+   "tags": [],
+   "title": "Senior Manager, Paid Social - Quince",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p><span style=\"text-decoration: underline;\"><strong>ABOUT QUINCE</strong></span></p> <p>Quince is a destination for builders, creators, innovators, and operators who want to come together and challenge the status quo. Our mission is simple: make really high quality essent",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quince/senior-manager-paid-social-489777",
+   "url": "https://www.arbeitnow.com/jobs/companies/quince/senior-manager-paid-social-489777"
+  },
   {
    "id": "sy-4fa8bcb648424ecd2879",
    "tags": [
@@ -30028,475 +30501,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/171637-account-executive-mid-market-dach-2",
    "url": "https://jobicy.com/jobs/171637-account-executive-mid-market-dach-2"
-  },
-  {
-   "id": "sy-2aa44161139f4885fc9b",
-   "tags": [],
-   "title": "People Operations Manager (m/f/d) – Stuttgart, Germany - Flip GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "People Operations Manager (m/f/d) – Stuttgart, Germany People & Culture | Hybrid – Stuttgart base (2–3 days a week) | Minimum 3 years' experience Flip AI is the employee app that connects frontline and office teams, headquartered in Stuttgart, Germany. As we scale, we are hiring a People Operations ",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/flip-gmbh/people-operations-manager-stuttgart-germany-334100",
-   "url": "https://www.arbeitnow.com/jobs/companies/flip-gmbh/people-operations-manager-stuttgart-germany-334100"
-  },
-  {
-   "id": "sy-7e290a4e8721e7855fc8",
-   "tags": [],
-   "title": "Teamleiter (m/w/d) - Automation & Instandhaltung - Teampicnic",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "<section class=\"section vacancy-detail-intro-section\"> <div class=\"section-inner\"> <div class=\"entry-intro\"> <section class=\"section vacancy-detail-intro-section\"> <div class=\"section-inner\"> <div class=\"entry-intro\"> <h2><strong>Kurz und knapp</strong></h2> <p>Als Teamleiter (m/w/d) - Automation &a",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/teampicnic/teamleiter-automation-instandhaltung-berlin-berlin-417918",
-   "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/teamleiter-automation-instandhaltung-berlin-berlin-417918"
-  },
-  {
-   "id": "sy-fac1f37cc6e57c6ec0de",
-   "tags": [],
-   "title": "Teamleiter (m/w/d) - Automation & Instandhaltung - Teampicnic",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "<section class=\"section vacancy-detail-intro-section\"> <div class=\"section-inner\"> <div class=\"entry-intro\"> <section class=\"section vacancy-detail-intro-section\"> <div class=\"section-inner\"> <div class=\"entry-intro\"> <h2><strong>Kurz und knapp</strong></h2> <p>Als Teamleiter (m/w/d) - Automation &a",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/teampicnic/teamleiter-automation-instandhaltung-falkensee-brandenburg-152231",
-   "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/teamleiter-automation-instandhaltung-falkensee-brandenburg-152231"
-  },
-  {
-   "id": "sy-1fa283d3e68df37b2b3e",
-   "tags": [],
-   "title": "Senior Research Consultant (m/f/d) - appinio",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "<ul> <li>Location: Europe | Remote</li> <li>Department: Research Excellence</li> <li>Employment Type: Permanent | Full Time</li> </ul> <p>We’re Appinio - the real-time market research partner that supports global (and local) brands to make better consumer-facing decisions. Driven by our mission to d",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/appinio/senior-research-consultant-hamburg-hamburg-207308",
-   "url": "https://www.arbeitnow.com/jobs/companies/appinio/senior-research-consultant-hamburg-hamburg-207308"
-  },
-  {
-   "id": "sy-168a7945640f96f8db48",
-   "tags": [],
-   "title": "Staff Product Designer, Web Foundations - intercom",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p><a href=\"https://fin.ai/\">Fin</a>, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.</p> <p>Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/intercom/staff-product-designer-web-foundations-berlin-111629",
-   "url": "https://www.arbeitnow.com/jobs/companies/intercom/staff-product-designer-web-foundations-berlin-111629"
-  },
-  {
-   "id": "sy-14e723976767d7bcdf97",
-   "tags": [],
-   "title": "Manager, Forward Deployed Engineering - anthropic",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, eng",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/anthropic/manager-forward-deployed-engineering-munich-232777",
-   "url": "https://www.arbeitnow.com/jobs/companies/anthropic/manager-forward-deployed-engineering-munich-232777"
-  },
-  {
-   "id": "sy-9251ff4ed2c92053c21f",
-   "tags": [
-    "it"
-   ],
-   "title": "Strategic Pursuits Account Executive, DACH - gitlab",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-strategic-pursuits-account-executive-dach-271004",
-   "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-strategic-pursuits-account-executive-dach-271004"
-  },
-  {
-   "id": "sy-bca9d29e96add69fbd04",
-   "tags": [
-    "it"
-   ],
-   "title": "Sr. Project Manager (Texas) - Kontakt.io",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Kontakt.io Inside health systems, where every second can matter, operations are still spread across dozens of disconnected tools and platforms. Kontakt.io is changing that. We combine proprietary hardware, AI-powered intelligence, and deep integrations with the technology health systems alread",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171611-sr-project-manager-texas",
-   "url": "https://jobicy.com/jobs/171611-sr-project-manager-texas"
-  },
-  {
-   "id": "sy-09ceb5e65b9be90b7b94",
-   "tags": [],
-   "title": "Senior Product Designer - Popl Co",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Who We Are Popl is defining a new category we call In-Person Go-To-Market. We help revenue teams turn real-world interactions — trade shows, conferences, field events, and meetings — into measurable pipeline and revenue. Our AI-native platform powers event lead capture, enrichment, and real-time CRM",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171613-senior-product-designer-27",
-   "url": "https://jobicy.com/jobs/171613-senior-product-designer-27"
-  },
-  {
-   "id": "sy-6dae1f2e1934f8948d2b",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Founding Engineer - Atomic",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Atomic is building the clinical AI layer for specialists. Specialty care represents one of the most consequential and expensive decisions a patient makes, yet the infrastructure supporting specialist decisions remains fragmented, manual, and reactive. We’re changing that by building an AI-powered cl",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171614-founding-engineer-2",
-   "url": "https://jobicy.com/jobs/171614-founding-engineer-2"
-  },
-  {
-   "id": "sy-fa6c5693740e5b7977be",
-   "tags": [
-    "logistics",
-    "medical"
-   ],
-   "title": "Business & Operational Excellence Manager - Precision Medicine Group",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Position Summary: The Business & Operational Excellence Manager leverages expertise and knowledge to plan and manage initiatives and activities designed to improve the quality, efficiency and effectiveness of the delivery of studies to Sponsors. The Business & Operational Excellence Manager develops",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171616-business-operational-excellence-manager",
-   "url": "https://jobicy.com/jobs/171616-business-operational-excellence-manager"
-  },
-  {
-   "id": "sy-e9c4ba6ea0dd78a048ae",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Infrastructure Software Engineer - Nebius",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171617-infrastructure-software-engineer-4",
-   "url": "https://jobicy.com/jobs/171617-infrastructure-software-engineer-4"
-  },
-  {
-   "id": "sy-df3b36f82af0658636d8",
-   "tags": [
-    "it"
-   ],
-   "title": "Customer Success Manager, National Accounts (Western region) - Kontakt.io",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Kontakt.io Inside health systems, where every second can matter, operations are still spread across dozens of disconnected tools and platforms. Kontakt.io is changing that. We combine proprietary hardware, AI-powered intelligence, and deep integrations with the technology health systems alread",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171619-customer-success-manager-national-accounts-western-region",
-   "url": "https://jobicy.com/jobs/171619-customer-success-manager-national-accounts-western-region"
-  },
-  {
-   "id": "sy-3e8f4c1f5326a99808f6",
-   "tags": [],
-   "title": "Sales Development Representative (SDR) - Popl Co",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Who We Are Popl is defining a new category we call In-Person Go-To-Market. We help revenue teams turn real-world interactions — trade shows, conferences, field events, and meetings — into measurable pipeline and revenue. Our AI-native platform powers event lead capture, enrichment, and real-time CRM",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171621-sales-development-representative-sdr-6",
-   "url": "https://jobicy.com/jobs/171621-sales-development-representative-sdr-6"
-  },
-  {
-   "id": "sy-6bfcbf95474319f9574e",
-   "tags": [
-    "it"
-   ],
-   "title": "VP of Engineering - Atomic",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About Atomic Atomic is a venture studio and venture capital firm that builds and scales companies from the ground up. We partner with exceptional founders to launch transformative businesses across industries including AI, fintech, healthcare, consumer, enterprise software, and more. We've launched ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171622-vp-of-engineering-4",
-   "url": "https://jobicy.com/jobs/171622-vp-of-engineering-4"
-  },
-  {
-   "id": "sy-703555f7784fde7eaa5a",
-   "tags": [
-    "medical"
-   ],
-   "title": "Clinical Research Associate II - Precision Medicine Group",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Precision for Medicine is not your typical CRO. We are passionate about cultivating our culture and are proud to share extremely high CRA retention rates compared to industry averages. CRAs join us, love their jobs, and stay because of the amazing people and enjoyable quality of life. You will have ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171624-clinical-research-associate-ii-4",
-   "url": "https://jobicy.com/jobs/171624-clinical-research-associate-ii-4"
-  },
-  {
-   "id": "sy-5ba7048a9fdae171ab5b",
-   "tags": [],
-   "title": "Lead Recruiter (Commercial & Corporate Hiring) - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171599-lead-recruiter-commercial-corporate-hiring-2",
-   "url": "https://jobicy.com/jobs/171599-lead-recruiter-commercial-corporate-hiring-2"
-  },
-  {
-   "id": "sy-097246a7ee9f5a72fa13",
-   "tags": [],
-   "title": "Product Engineer - AI Finance - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171600-product-engineer-ai-finance-2",
-   "url": "https://jobicy.com/jobs/171600-product-engineer-ai-finance-2"
-  },
-  {
-   "id": "sy-31e06017aa471118df3c",
-   "tags": [
-    "it"
-   ],
-   "title": "Android Developer - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171601-android-developer-2",
-   "url": "https://jobicy.com/jobs/171601-android-developer-2"
-  },
-  {
-   "id": "sy-13044f3bda1913016c20",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff Software Engineer - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171602-staff-software-engineer-26",
-   "url": "https://jobicy.com/jobs/171602-staff-software-engineer-26"
-  },
-  {
-   "id": "sy-cd9a54797080eef0838d",
-   "tags": [
-    "it"
-   ],
-   "title": "Mobile Developer - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171604-mobile-developer-2",
-   "url": "https://jobicy.com/jobs/171604-mobile-developer-2"
-  },
-  {
-   "id": "sy-70574f2281940588ec86",
-   "tags": [
-    "it"
-   ],
-   "title": "Mobile Engineer - AI Finance Agent - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171605-mobile-engineer-ai-finance-agent-2",
-   "url": "https://jobicy.com/jobs/171605-mobile-engineer-ai-finance-agent-2"
-  },
-  {
-   "id": "sy-85560f6ed9e2ca5e3887",
-   "tags": [],
-   "title": "Product Owner, Technical - AI Finance - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171606-product-owner-technical-ai-finance-2",
-   "url": "https://jobicy.com/jobs/171606-product-owner-technical-ai-finance-2"
-  },
-  {
-   "id": "sy-688d7e9fa4c22a95869d",
-   "tags": [],
-   "title": "Lead Brand Designer - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171607-lead-brand-designer-3",
-   "url": "https://jobicy.com/jobs/171607-lead-brand-designer-3"
-  },
-  {
-   "id": "sy-dda34ef4a3c2b5c8f237",
-   "tags": [],
-   "title": "Product Designer (UI/UX) - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171608-product-designer-ui-ux-2",
-   "url": "https://jobicy.com/jobs/171608-product-designer-ui-ux-2"
-  },
-  {
-   "id": "sy-69c75c3d7a79e0ba2ae8",
-   "tags": [],
-   "title": "Mobile UI Designer - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171609-mobile-ui-designer-2",
-   "url": "https://jobicy.com/jobs/171609-mobile-ui-designer-2"
-  },
-  {
-   "id": "sy-309cce59aab1206eaa09",
-   "tags": [],
-   "title": "Product Lead - AI Neobank App - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171610-product-lead-ai-neobank-app-2",
-   "url": "https://jobicy.com/jobs/171610-product-lead-ai-neobank-app-2"
-  },
-  {
-   "id": "sy-4a1ddb437fc9a0fa65b2",
-   "tags": [],
-   "title": "PRESTATIONS DE DERATISATION ET DESINSECTISATION POUR LE GHT CEVENNES-GARD-CAMARGUE",
-   "entity": "GHT Cévennes-Gard-Camargue",
-   "country": "فرنسا",
-   "type": "tender",
-   "published": "2026-11-13",
-   "deadline": "2027-01-27",
-   "summary": "GHT Cévennes-Gard-Camargue - Avis de marché",
-   "sourceName": "BOAMP",
-   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-109795",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109795"
-  },
-  {
-   "id": "sy-569a8bcbab6ad3b4caee",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Cybersecurity Engineer - dscout",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "At Dscout, we’re building the most flexible and powerful UX research platform on the market—trusted by the world’s top brands in finance (JP Morgan Chase, Intuit, Charles Schwab, PayPal), healthcare (Aya, Headspace), consumer goods (Keen, Verizon, Target, Northface), and tech (Google, Amazon, Facebo",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171588-cybersecurity-engineer-3",
-   "url": "https://jobicy.com/jobs/171588-cybersecurity-engineer-3"
-  },
-  {
-   "id": "sy-3de6e1caf9d6e70818ed",
-   "tags": [
-    "logistics"
-   ],
-   "title": "Product Manager - Tillster",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Product Manager About Tillster Headquartered in the USA, Tillster is the global leader in digital ordering and customer engagement solutions. For over a decade, Tillster has powered enterprise restaurant brands through mobile ordering, web, kiosk, loyalty, delivery, and payment solutions that enable",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171589-product-manager-23",
-   "url": "https://jobicy.com/jobs/171589-product-manager-23"
-  },
-  {
-   "id": "sy-1702eb37d34396b44422",
-   "tags": [
-    "logistics",
-    "it"
-   ],
-   "title": "AI Applied Engineer - Harness",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding and is valued at $5.5B, backed by leading investors including Goldman Sachs, Menlo Ventures",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171590-ai-applied-engineer",
-   "url": "https://jobicy.com/jobs/171590-ai-applied-engineer"
   }
  ]
 }
