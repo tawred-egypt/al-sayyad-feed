@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-31T04:56:24.804Z",
+ "generatedAt": "2026-12-31T05:54:15.057Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-90b853d3dac5774465a1",
+   "tags": [],
+   "title": "Regional Director Enterprise - Zscaler",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-30",
+   "deadline": "",
+   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
+   "sourceName": "RemoteOK",
+   "sourceUrl": "https://remoteok.com/remote-jobs/remote-regional-director-enterprise-zscaler-1139588",
+   "url": "https://remoteok.com/remote-jobs/remote-regional-director-enterprise-zscaler-1139588"
+  },
   {
    "id": "sy-b8de2defb66bfacfcc44",
    "tags": [
@@ -30485,22 +30499,6 @@
    "sourceName": "Jobicy",
    "sourceUrl": "https://jobicy.com/jobs/171636-sales-driven-personal-assistant-freelance",
    "url": "https://jobicy.com/jobs/171636-sales-driven-personal-assistant-freelance"
-  },
-  {
-   "id": "sy-88f3c0c99f6542b170aa",
-   "tags": [
-    "it"
-   ],
-   "title": "Account Executive, Mid-Market - DACH - Samsara",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171637-account-executive-mid-market-dach-2",
-   "url": "https://jobicy.com/jobs/171637-account-executive-mid-market-dach-2"
   }
  ]
 }
