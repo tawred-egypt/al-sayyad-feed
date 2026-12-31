@@ -1,7 +1,344 @@
 {
- "generatedAt": "2026-12-31T05:54:15.057Z",
+ "generatedAt": "2026-12-31T07:07:17.239Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-3fedfcc32bea89f26e43",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Security Engineer - Airtm",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive. The problem is clear: in emerging markets, access",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173685-senior-security-engineer-3",
+   "url": "https://jobicy.com/jobs/173685-senior-security-engineer-3"
+  },
+  {
+   "id": "sy-e26118bcbcd6e5dae55a",
+   "tags": [
+    "it"
+   ],
+   "title": "AI Application Engineer, APJ - Arize AI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About Arize AI is rapidly transforming the world. As generative AI reshapes industries, teams need powerful ways to monitor, troubleshoot, and optimize their AI systems. That’s where we come in. Arize AI is the leading AI & Agent Engineering observability and evaluation platform, empowering AI engin",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173686-ai-application-engineer-apj-2",
+   "url": "https://jobicy.com/jobs/173686-ai-application-engineer-apj-2"
+  },
+  {
+   "id": "sy-180f5cd2ccdfce997bee",
+   "tags": [],
+   "title": "Territory Manager (Augathella) - Halter",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173687-territory-manager-augathella",
+   "url": "https://jobicy.com/jobs/173687-territory-manager-augathella"
+  },
+  {
+   "id": "sy-ca40ec2db1c6d658e4ed",
+   "tags": [
+    "machinery",
+    "logistics"
+   ],
+   "title": "Senior Legal Counsel - Masabi",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket machine, or even by tap",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173688-senior-legal-counsel",
+   "url": "https://jobicy.com/jobs/173688-senior-legal-counsel"
+  },
+  {
+   "id": "sy-3c299e967097e65334b4",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Territory Manager (Port Fairy, Beef) - Halter",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173690-territory-manager-port-fairy-beef-2",
+   "url": "https://jobicy.com/jobs/173690-territory-manager-port-fairy-beef-2"
+  },
+  {
+   "id": "sy-ab14200ab88c555750ac",
+   "tags": [],
+   "title": "Social & Content Manager - Binance",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173693-social-content-manager-2",
+   "url": "https://jobicy.com/jobs/173693-social-content-manager-2"
+  },
+  {
+   "id": "sy-ba74d5264b0d5d3bb58d",
+   "tags": [
+    "food"
+   ],
+   "title": "B2B Customer Onboarding & Success Specialist - CookUnity",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About CookUnity: Food has lost its soul to modern convenience. And with it, it has lost the power to nourish, inspire, and connect us. So in 2018, CookUnity was founded as the first-of-its-kind platform that connects the world with the source of truly great food: chefs. Today, CookUnity delivers 50 ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173694-b2b-customer-onboarding-success-specialist-2",
+   "url": "https://jobicy.com/jobs/173694-b2b-customer-onboarding-success-specialist-2"
+  },
+  {
+   "id": "sy-07d62afd5d84bd65ce7f",
+   "tags": [
+    "food",
+    "it"
+   ],
+   "title": "Senior Full Stack Software Engineer, Chef Marketing - CookUnity",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About CookUnity: Food has lost its soul to modern convenience. And with it, it has lost the power to nourish, inspire, and connect us. So in 2018, CookUnity was founded as the first-of-its-kind platform that connects the world with the source of truly great food: chefs. Today, CookUnity delivers 50 ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173695-senior-full-stack-software-engineer-chef-marketing-2",
+   "url": "https://jobicy.com/jobs/173695-senior-full-stack-software-engineer-chef-marketing-2"
+  },
+  {
+   "id": "sy-56c197f9078ed8db96ff",
+   "tags": [
+    "food"
+   ],
+   "title": "Temporary - B2B Transaction Review Specialist - CookUnity",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About CookUnity: Food has lost its soul to modern convenience. And with it, it has lost the power to nourish, inspire, and connect us. So in 2018, CookUnity was founded as the first-of-its-kind platform that connects the world with the source of truly great food: chefs. Today, CookUnity delivers 50 ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173696-temporary-b2b-transaction-review-specialist-2",
+   "url": "https://jobicy.com/jobs/173696-temporary-b2b-transaction-review-specialist-2"
+  },
+  {
+   "id": "sy-821bb89dfc0880fbf531",
+   "tags": [],
+   "title": "Event Coordinator - Mannheim - Fever",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. E",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173697-event-coordinator-mannheim-2",
+   "url": "https://jobicy.com/jobs/173697-event-coordinator-mannheim-2"
+  },
+  {
+   "id": "sy-2632def7e724ca7e31ff",
+   "tags": [
+    "it"
+   ],
+   "title": "Principal Software Engineer - NetDocuments",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "NetDocuments is committed to providing an excellent candidate experience and will never ask you to engage in recruitment activity without phone, video, and in person meetings and communications from emails using the domain. If you have any concerns or questions about communications you have received",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173698-principal-software-engineer-2",
+   "url": "https://jobicy.com/jobs/173698-principal-software-engineer-2"
+  },
+  {
+   "id": "sy-cbc8a0c91a4e5187c25a",
+   "tags": [
+    "medical"
+   ],
+   "title": "US Board-Certified Physician (with Medical License in multiple states) - Winona",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "About Winona: Winona is one of the leading telemedicine companies providing HRT for women in menopause. We’ve built all of our technology in house including an EHR, patient care admin system, patient portal, website, marketing technology etc. Winona has two compounding pharmacies and a team of in ho",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173699-us-board-certified-physician-with-medical-license-in-multiple-states",
+   "url": "https://jobicy.com/jobs/173699-us-board-certified-physician-with-medical-license-in-multiple-states"
+  },
+  {
+   "id": "sy-8f2ccda5e79ecb79e0d4",
+   "tags": [
+    "machinery",
+    "construction",
+    "medical"
+   ],
+   "title": "Senior Product Quality & Regulatory Specialist - PathAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "Following Roche’s acquisition of PathAI in May 2026, we are building an end-to-end digital pathology ecosystem designed to accelerate precision medicine, streamline clinical workflows, and bring life-changing diagnostics to patients faster. Our mission is to improve patient outcomes through AI-power",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173700-senior-product-quality-regulatory-specialist",
+   "url": "https://jobicy.com/jobs/173700-senior-product-quality-regulatory-specialist"
+  },
+  {
+   "id": "sy-04dafca7f6665e5aeff2",
+   "tags": [
+    "construction",
+    "medical"
+   ],
+   "title": "Staff Data Center Engineer - PathAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "PathAI's mission is to improve patient outcomes with AI-powered pathology. PathAI is transforming traditional pathology methods into powerful, new technologies. These innovations in pathology can help accelerate drug development, improve confidence in the accuracy of diagnosis, and get life-saving t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173701-staff-data-center-engineer",
+   "url": "https://jobicy.com/jobs/173701-staff-data-center-engineer"
+  },
+  {
+   "id": "sy-d94f2a54a37996e98775",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Staff Product Manager, AI Product - PathAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "PathAI's mission is to improve patient outcomes with AI-powered pathology. Our platform promises substantial improvements to the accuracy of diagnosis and the efficacy of treatment of diseases like cancer, leveraging modern approaches in machine learning and artificial intelligence. We have a track ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173703-staff-product-manager-ai-product",
+   "url": "https://jobicy.com/jobs/173703-staff-product-manager-ai-product"
+  },
+  {
+   "id": "sy-fa7f73dfc31f7956ed62",
+   "tags": [
+    "it"
+   ],
+   "title": "Ecosystem Sales Manager, Scale - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173704-ecosystem-sales-manager-scale",
+   "url": "https://jobicy.com/jobs/173704-ecosystem-sales-manager-scale"
+  },
+  {
+   "id": "sy-6cc42513b66e38679d56",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Staff Product Manager, BioPharma Platforms - PathAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "PathAI's mission is to improve patient outcomes with AI-powered pathology. Our platform promises substantial improvements to the accuracy of diagnosis and the efficacy of treatment of diseases like cancer, leveraging modern approaches in machine learning and artificial intelligence. We have a track ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173705-staff-product-manager-biopharma-platforms",
+   "url": "https://jobicy.com/jobs/173705-staff-product-manager-biopharma-platforms"
+  },
+  {
+   "id": "sy-1f69a11ba1cf440356c2",
+   "tags": [
+    "construction",
+    "medical"
+   ],
+   "title": "Staff Site Reliability Engineer - PathAI",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "PathAI's mission is to improve patient outcomes with AI-powered pathology. PathAI is transforming traditional pathology methods into powerful, new technologies. These innovations in pathology can help accelerate drug development, improve confidence in the accuracy of diagnosis, and get life-saving t",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173707-staff-site-reliability-engineer-2",
+   "url": "https://jobicy.com/jobs/173707-staff-site-reliability-engineer-2"
+  },
+  {
+   "id": "sy-b45a95d33d30b0605d3f",
+   "tags": [
+    "it"
+   ],
+   "title": "Enterprise Account Executive, Canada - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173708-enterprise-account-executive-canada",
+   "url": "https://jobicy.com/jobs/173708-enterprise-account-executive-canada"
+  },
+  {
+   "id": "sy-a17b7fa7084e4cd7149e",
+   "tags": [
+    "it"
+   ],
+   "title": "Executive Assistant, Office of the CTO - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173709-executive-assistant-office-of-the-cto",
+   "url": "https://jobicy.com/jobs/173709-executive-assistant-office-of-the-cto"
+  },
+  {
+   "id": "sy-aeb2af44b573acd5a4fd",
+   "tags": [
+    "it"
+   ],
+   "title": "Executive Assistant, Product and Marketing - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2026-12-31",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/173710-executive-assistant-product-and-marketing",
+   "url": "https://jobicy.com/jobs/173710-executive-assistant-product-and-marketing"
+  },
   {
    "id": "sy-90b853d3dac5774465a1",
    "tags": [],
@@ -30182,323 +30519,6 @@
    "sourceName": "BOAMP",
    "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-110809",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110809"
-  },
-  {
-   "id": "sy-66c082f1f97559c212e6",
-   "tags": [
-    "construction"
-   ],
-   "title": "Performance Marketer (Remote - Worldwide) - EverAI",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Our Vision & Products EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171638-performance-marketer-remote-worldwide-2",
-   "url": "https://jobicy.com/jobs/171638-performance-marketer-remote-worldwide-2"
-  },
-  {
-   "id": "sy-44b2d86ced3c44a56453",
-   "tags": [
-    "it"
-   ],
-   "title": "Enterprise Account Executive - South Korea - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171639-enterprise-account-executive-south-korea-2",
-   "url": "https://jobicy.com/jobs/171639-enterprise-account-executive-south-korea-2"
-  },
-  {
-   "id": "sy-f53bd1f703560f0d29a9",
-   "tags": [],
-   "title": "Enterprise Account Executive, New Business Development - Acceleration Partners",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Enterprise Account Executive, New Business Development Affiliate Marketing / MarTech — Acceleration Partners LOCATION This is a remote, work-from-home role, as are all positions at Acceleration Partners, a structure central to our culture and our vision to change the work/life paradigm. Some travel ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171640-enterprise-account-executive-new-business-development-3",
-   "url": "https://jobicy.com/jobs/171640-enterprise-account-executive-new-business-development-3"
-  },
-  {
-   "id": "sy-1f19d84215beb27b0ba2",
-   "tags": [],
-   "title": "Customer Success Producer (Japan) - Aghanim",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Aghanim is an integrated commerce, liveops automation, community engagement, and payments platform for video games. Mobile games have traditionally depended on app stores for distribution, payments, and player relationships. We believe there is a better way. Aghanim helps game studios build direct r",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171641-customer-success-producer-japan-2",
-   "url": "https://jobicy.com/jobs/171641-customer-success-producer-japan-2"
-  },
-  {
-   "id": "sy-b3b3a160c81c90196080",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Regional Marketing Manager - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171642-senior-regional-marketing-manager",
-   "url": "https://jobicy.com/jobs/171642-senior-regional-marketing-manager"
-  },
-  {
-   "id": "sy-472d152e79f34d6f2b06",
-   "tags": [],
-   "title": "Customer Success Producer (China) - Aghanim",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Aghanim is an integrated commerce, liveops automation, community engagement, and payments platform for video games. Mobile games have traditionally depended on app stores for distribution, payments, and player relationships. We believe there is a better way. Aghanim helps game studios build direct r",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171643-customer-success-producer-china-2",
-   "url": "https://jobicy.com/jobs/171643-customer-success-producer-china-2"
-  },
-  {
-   "id": "sy-6b133b067169ab1f9aec",
-   "tags": [],
-   "title": "Customer Success Producer (South Korea) - Aghanim",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Aghanim is an integrated commerce, liveops automation, community engagement, and payments platform for video games. Mobile games have traditionally depended on app stores for distribution, payments, and player relationships. We believe there is a better way. Aghanim helps game studios build direct r",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171644-customer-success-producer-south-korea-2",
-   "url": "https://jobicy.com/jobs/171644-customer-success-producer-south-korea-2"
-  },
-  {
-   "id": "sy-81c013a24164f3f4a26f",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171645-senior-staff-sre-architecture-engineering-hosted-runners-2",
-   "url": "https://jobicy.com/jobs/171645-senior-staff-sre-architecture-engineering-hosted-runners-2"
-  },
-  {
-   "id": "sy-19b4531afedd4360bb8b",
-   "tags": [],
-   "title": "Customer Success Producer (Vietnam) - Aghanim",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Aghanim is an integrated commerce, liveops automation, community engagement, and payments platform for video games. Mobile games have traditionally depended on app stores for distribution, payments, and player relationships. We believe there is a better way. Aghanim helps game studios build direct r",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171646-customer-success-producer-vietnam-2",
-   "url": "https://jobicy.com/jobs/171646-customer-success-producer-vietnam-2"
-  },
-  {
-   "id": "sy-301244256c8fc364a298",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff Backend Engineer (Go), Async - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171647-staff-backend-engineer-go-async",
-   "url": "https://jobicy.com/jobs/171647-staff-backend-engineer-go-async"
-  },
-  {
-   "id": "sy-25220ec599051aad8e50",
-   "tags": [
-    "it"
-   ],
-   "title": "Staff Product Designer, AI Automations and Events - GitLab",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171648-staff-product-designer-ai-automations-and-events",
-   "url": "https://jobicy.com/jobs/171648-staff-product-designer-ai-automations-and-events"
-  },
-  {
-   "id": "sy-c28a8962888cfff3a21e",
-   "tags": [],
-   "title": "Director of Data Science - Paddle",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "What do we do? Paddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence.As Merchant of Record, Paddle tak",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171626-director-of-data-science-3",
-   "url": "https://jobicy.com/jobs/171626-director-of-data-science-3"
-  },
-  {
-   "id": "sy-d46e88600171ccb8ac35",
-   "tags": [],
-   "title": "Senior Account Executive, APAC - Paddle",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "What do we do? Paddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence. As Merchant of Record, Paddle ta",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171627-senior-account-executive-apac-2",
-   "url": "https://jobicy.com/jobs/171627-senior-account-executive-apac-2"
-  },
-  {
-   "id": "sy-950ed247e3820afcbd39",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior Systems Engineer Belgium & Luxembourg - Veeam Software",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171628-senior-systems-engineer-belgium-luxembourg",
-   "url": "https://jobicy.com/jobs/171628-senior-systems-engineer-belgium-luxembourg"
-  },
-  {
-   "id": "sy-0797ca1341176f618441",
-   "tags": [],
-   "title": "Senior Product Manager (Seller Risk) - Paddle",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "What do we do? Paddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence.As Merchant of Record, Paddle tak",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171629-senior-product-manager-seller-risk",
-   "url": "https://jobicy.com/jobs/171629-senior-product-manager-seller-risk"
-  },
-  {
-   "id": "sy-9776128bc01cfdc973e9",
-   "tags": [
-    "it"
-   ],
-   "title": "Engineering Manager (Seller Risk) - Paddle",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "What do we do? Paddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence.As Merchant of Record, Paddle tak",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171630-engineering-manager-seller-risk",
-   "url": "https://jobicy.com/jobs/171630-engineering-manager-seller-risk"
-  },
-  {
-   "id": "sy-0f875c6000c080acdafb",
-   "tags": [],
-   "title": "Staff Data Scientist - Paddle",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "What do we do? Paddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence.As Merchant of Record, Paddle tak",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171631-staff-data-scientist-3",
-   "url": "https://jobicy.com/jobs/171631-staff-data-scientist-3"
-  },
-  {
-   "id": "sy-52c326e3e5098329574f",
-   "tags": [
-    "it"
-   ],
-   "title": "Senior AI Engineer - Paddle",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "What do we do? Paddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence.As Merchant of Record, Paddle tak",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171632-senior-ai-engineer-12",
-   "url": "https://jobicy.com/jobs/171632-senior-ai-engineer-12"
-  },
-  {
-   "id": "sy-fc1b4be4c5429518a5a5",
-   "tags": [
-    "it"
-   ],
-   "title": "IMMEDIATE HIRE-Ivalua Consultant - Distro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "• Position Summary: The Ivalua Consultant will be responsible for implementing, configuring, integrating, and optimizing Ivalua solutions for enterprise clients. • This is a highly client-facing role requiring a blend of technical expertise and consulting capabilities. • The successful candidate wil",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171634-immediate-hire-ivalua-consultant",
-   "url": "https://jobicy.com/jobs/171634-immediate-hire-ivalua-consultant"
-  },
-  {
-   "id": "sy-3614ee151a6d01f13d9e",
-   "tags": [
-    "it"
-   ],
-   "title": "Account Executive, Commercial - Mexico - Samsara",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171635-account-executive-commercial-mexico-3",
-   "url": "https://jobicy.com/jobs/171635-account-executive-commercial-mexico-3"
-  },
-  {
-   "id": "sy-faf998028617da7a7256",
-   "tags": [],
-   "title": "Sales-Driven Personal Assistant (Freelance) - Distro",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-25",
-   "deadline": "",
-   "summary": "• Position: Sales-Driven Personal Assistant (Freelance) • Requirements: English and Polish required | Flexible schedule | Performance bonuses • Who I’m Looking For: • A confident, energetic, and proactive person with real sales experience who can also handle personal assistant responsibilities. • So",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/171636-sales-driven-personal-assistant-freelance",
-   "url": "https://jobicy.com/jobs/171636-sales-driven-personal-assistant-freelance"
   }
  ]
 }
