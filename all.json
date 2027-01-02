@@ -1,7 +1,1314 @@
 {
- "generatedAt": "2027-01-01T23:32:15.463Z",
+ "generatedAt": "2027-01-02T05:53:59.753Z",
  "source": "al-sayyad-v2",
  "items": [
+  {
+   "id": "sy-727d1da68ce10b0deacb",
+   "tags": [
+    "construction"
+   ],
+   "title": "CENTRE TECHNIQUE MUNICIPAL JACQUARD - Travaux de construction du nouveau centre",
+   "entity": "VILLE DE GRENOBLE",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-20",
+   "deadline": "2027-01-25",
+   "summary": "VILLE DE GRENOBLE - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112149",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112149"
+  },
+  {
+   "id": "sy-7afbb2d0c1dbb0ece745",
+   "tags": [],
+   "title": "GN26P14_MISSION D'ACCOMPAGNEMENT SUR LES PROJETS DE REVITALISATION TERRITORIALE, DE RECYCLAGE DU BATI ET D'AMENAGEMENT D'ESPACES PUBLICS",
+   "entity": "Communauté d'agglomération du Grand Narbonne",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-20",
+   "deadline": "2027-01-04",
+   "summary": "Communauté d'agglomération du Grand Narbonne - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112134",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112134"
+  },
+  {
+   "id": "sy-71ff607075f4c922c752",
+   "tags": [],
+   "title": "1) Marché public portant sur des services d'assainissement collectif sur une partie du périmètre de la Communauté de communes Val de Cher Controis. 2) Prestations supplémentaires de facturation pour u",
+   "entity": "COMMUNAUTE DE COMMUNES VAL-DE-CHER-CONTROIS",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-20",
+   "deadline": "2027-01-04",
+   "summary": "COMMUNAUTE DE COMMUNES VAL-DE-CHER-CONTROIS - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112015",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112015"
+  },
+  {
+   "id": "sy-9271381d3a1c25dcc06d",
+   "tags": [
+    "construction"
+   ],
+   "title": "Centre de tri Construction d'un auvent de stockage pour balles de papier et rénovation de la toiture Lot 3 : Rénovation couverture bâtiment principal",
+   "entity": "Communauté d'agglomération du Boulonnais",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-20",
+   "deadline": "2027-01-04",
+   "summary": "Communauté d'agglomération du Boulonnais - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112848",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112848"
+  },
+  {
+   "id": "sy-504804b5c445c5a256af",
+   "tags": [],
+   "title": "Signalement des fonds patrimoniaux des médiathèques de Strasbourg",
+   "entity": "Ville de Strasbourg",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-20",
+   "deadline": "2027-01-12",
+   "summary": "Ville de Strasbourg - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-113041",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113041"
+  },
+  {
+   "id": "sy-81dbaa5013a10415ed61",
+   "tags": [
+    "construction"
+   ],
+   "title": "Assistance à maîtrise d'ouvrage pour la définition, la passation et le suivi du marché de construction d'un navire-école",
+   "entity": "RÉGION RÉUNION",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-11",
+   "summary": "RÉGION RÉUNION - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112186",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112186"
+  },
+  {
+   "id": "sy-f5827a10a1f67b29a58c",
+   "tags": [],
+   "title": "CONCEPTION-REALISATION portant sur les démolitions et le réaménagement d’un bâtiment en cuisine provisoire au lycée Younoussa Bamana à Mamoudzou",
+   "entity": "Rectorat de Mayotte",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-25",
+   "summary": "Rectorat de Mayotte - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112195",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112195"
+  },
+  {
+   "id": "sy-7589c29909775bb2a935",
+   "tags": [
+    "packaging",
+    "machinery"
+   ],
+   "title": "Marché de prestations d'hébergement de maintenance annuelle et évolutive des applicatifs Label Haie",
+   "entity": "Afac-Agroforesteries",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-20",
+   "summary": "Afac-Agroforesteries - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112500",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112500"
+  },
+  {
+   "id": "sy-8d26078d03f4c8bd218f",
+   "tags": [],
+   "title": "Renouvellement de la conduite de refoulement Aep (Dn1000) depuis l'usine Béquet jusqu'à la rue Léon Jouhaux - Villenave d'Ornon",
+   "entity": "Régie de l'Eau Bordeaux Métropole",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-08",
+   "summary": "Régie de l'Eau Bordeaux Métropole - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112716",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112716"
+  },
+  {
+   "id": "sy-dca1c4001c1c5afa8c32",
+   "tags": [],
+   "title": "Halle Du Repos - Travaux d'installation photovoltaïque",
+   "entity": "Ville De Grenoble",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-18",
+   "summary": "Ville De Grenoble - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112713",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112713"
+  },
+  {
+   "id": "sy-985ac2681d845fd3f051",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Marché de travaux de plomberie, sanitaire, CVC et maintenance (P2) sur les installations de l’Institut de France et de sa fondation Simone et Cino Del Duca.",
+   "entity": "Institut de France",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-20",
+   "summary": "Institut de France - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112281",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112281"
+  },
+  {
+   "id": "sy-aa7eb4ef9844fe018737",
+   "tags": [],
+   "title": "Marché de contrôles des dispositifs d'autosurveillance des systèmes d'assainissement collectifs de la Communauté de Communes Estuaire et Sillon",
+   "entity": "CC Estuaire et Sillon",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-07",
+   "summary": "CC Estuaire et Sillon - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112231",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112231"
+  },
+  {
+   "id": "sy-b011855ba48014650c59",
+   "tags": [],
+   "title": "Fourniture de générateurs de lumière polychromatique fixes et portatifs, et de tablettes portables multispectrales",
+   "entity": "MINISTERE DE L'INTERIEUR",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-02-04",
+   "summary": "MINISTERE DE L'INTERIEUR - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111677",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111677"
+  },
+  {
+   "id": "sy-e73af1efcdcb082476b7",
+   "tags": [],
+   "title": "Fourniture d'oeufs coquilles, ovoproduits dans le cadre d'une démarche d'approvisionnement en filière courte et avec considérations relatives à l'environnement",
+   "entity": "Département des Alpes de Haute Provence",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-19",
+   "summary": "Département des Alpes de Haute Provence - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112634",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112634"
+  },
+  {
+   "id": "sy-7c2293824bc048de87bb",
+   "tags": [],
+   "title": "ACQUISITION DE TITRES-RESTAURANT DEMATERIALISES POUR LES AGENTS DE LA COMMUNE DE THEOULE-SUR-MER",
+   "entity": "Commune de Théoule-sur-Mer",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-05",
+   "summary": "Commune de Théoule-sur-Mer - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111749",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111749"
+  },
+  {
+   "id": "sy-c5e8f9093a0e69ac632f",
+   "tags": [],
+   "title": "Travaux de gros entretien, renouvellement et modification en génie civil pour les voies rapides et les tunnels de la Métropole de Lyon (GERM)",
+   "entity": "Métropole de Lyon DGEEP",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-18",
+   "summary": "Métropole de Lyon DGEEP - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111698",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111698"
+  },
+  {
+   "id": "sy-0b991aefc12c7c61bec2",
+   "tags": [],
+   "title": "IMPRESSION DES SUPPORTS DE COMMUNICATION POUR LES BESOINS DE LA CAPL ET DE SA REGIE PALM BUS",
+   "entity": "Communauté d'Agglomération des Pays de Lérins (06)",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-11",
+   "summary": "Communauté d'Agglomération des Pays de Lérins (06) - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111753",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111753"
+  },
+  {
+   "id": "sy-524ed7e9c7b635eca6f8",
+   "tags": [],
+   "title": "Elagage, Abattage et dessouchage des arbres La présente consultation concerne l'exécution des prestations d'élagage, d'abattage et de dessouchage des arbres dans les espaces verts, parcs, jardin",
+   "entity": "Commune de Miramas",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-11",
+   "summary": "Commune de Miramas - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111696",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111696"
+  },
+  {
+   "id": "sy-8a1332fce36658a804cb",
+   "tags": [
+    "logistics"
+   ],
+   "title": "Mission de maîtrise d'oeuvre relative à la création d'un poste de navires rouliers à Bassens",
+   "entity": "Grand Port Maritime de Bordeaux",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-11",
+   "summary": "Grand Port Maritime de Bordeaux - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111759",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111759"
+  },
+  {
+   "id": "sy-4b54155988af35348c59",
+   "tags": [],
+   "title": "ACHAT DE FOURNITURES SCOLAIRES, FOURNITURES ADMINISTRATIVES ET PAPIER POUR LA VILLE ET LE CCAS",
+   "entity": "Commune De Limeil-Brevannes",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-05",
+   "summary": "Commune De Limeil-Brevannes - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111656",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111656"
+  },
+  {
+   "id": "sy-5b530f9acc1058adcb61",
+   "tags": [],
+   "title": "Assistance juridique, technique et financière à l'exécution des contrats de délégation de service public",
+   "entity": "METROPOLE NICE CÔTE D'AZUR",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-05",
+   "summary": "METROPOLE NICE CÔTE D'AZUR - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111671",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111671"
+  },
+  {
+   "id": "sy-3ecda5deba2e34785e3a",
+   "tags": [],
+   "title": "Collecte du verre et du papier sur le territoire du Sytraival",
+   "entity": "SYTRAIVAL",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-08",
+   "summary": "SYTRAIVAL - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111666",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111666"
+  },
+  {
+   "id": "sy-64c14b161a07df19374e",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Maintenance curative des enceintes froides et fourniture de consommable associés au profit de l'Institut de Recherche Biomédicale des Armées",
+   "entity": "DAPSA",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-06",
+   "summary": "DAPSA - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112400",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112400"
+  },
+  {
+   "id": "sy-077c812c957a9878c48e",
+   "tags": [
+    "medical"
+   ],
+   "title": "Mission de maitrise d'oeuvre pour un diagnostic patrimonial et architectural dans le cadre de la création d'un lieu de mémoire sur le site du CAFI",
+   "entity": "Mairie de Sainte livrade sur lot",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-08",
+   "summary": "Mairie de Sainte livrade sur lot - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112584",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112584"
+  },
+  {
+   "id": "sy-d2f93dc41740f0f333a7",
+   "tags": [],
+   "title": "Travaux de réhabilitation des collecteurs d'assainissement et de leurs branchements sur les Quai Jules Courmont et Quai Gailleton à Lyon 2ème arrondissement",
+   "entity": "Métropole de Lyon",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-15",
+   "summary": "Métropole de Lyon - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112550",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112550"
+  },
+  {
+   "id": "sy-e071f8d35547fba8ff59",
+   "tags": [],
+   "title": "TRAVAUX DE RESTAURATION DU BRAS MORT DE LA GRANDE SEUGNIERE A SORNAY (71)",
+   "entity": "EPAGE Seille et Affluents",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-29",
+   "summary": "EPAGE Seille et Affluents - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112391",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112391"
+  },
+  {
+   "id": "sy-3a913842523b543ef1e7",
+   "tags": [],
+   "title": "2026SMA168 - Implantations de totems sur les pistes cyclables du calvados",
+   "entity": "CONSEIL DEPARTEMENTAL DU CALVADOS (CD 14)",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-18",
+   "summary": "CONSEIL DEPARTEMENTAL DU CALVADOS (CD 14) - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112232",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112232"
+  },
+  {
+   "id": "sy-fef9422f6bc835cbecbf",
+   "tags": [],
+   "title": "RESTAURATION DES VASIERES INTERTIDALES DU GOLFE DU MORBIHAN PAR LE RETRAIT DE STRUCTURES OSTREICOLES DANS LE CADRE DU LIFE ESPÈCES MARINES MOBILES",
+   "entity": "Office français de la biodiversité",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-14",
+   "summary": "Office français de la biodiversité - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112302",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112302"
+  },
+  {
+   "id": "sy-b55db9a518d232bb82a6",
+   "tags": [],
+   "title": "Evaluation cycle 4 du Descripteur 6 « Intégrité des fonds marins » au titre de la directive-cadre stratégie pour le milieu marin",
+   "entity": "Office Français de la Biodiversité",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-04",
+   "summary": "Office Français de la Biodiversité - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-112449",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112449"
+  },
+  {
+   "id": "sy-b31c79d450566d6e9ffe",
+   "tags": [],
+   "title": "RECONSTRUCTION DE L'ECOLE MATERNELLE DU GROUPE SCOLAIRE JEAN FERRAT",
+   "entity": "Mairie de Trélivan",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-08",
+   "summary": "Mairie de Trélivan - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111665",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111665"
+  },
+  {
+   "id": "sy-1829e77bf2a7bc753e2a",
+   "tags": [],
+   "title": "Fourniture de dessert bio en vrac et location de distributeurs associés au profit des selfs du CHU de Bordeaux",
+   "entity": "CHU DE BORDEAUX",
+   "country": "فرنسا",
+   "type": "tender",
+   "published": "2026-11-19",
+   "deadline": "2027-01-08",
+   "summary": "CHU DE BORDEAUX - Avis de marché",
+   "sourceName": "BOAMP",
+   "sourceUrl": "https://www.boamp.fr/pages/avis/?q=idweb:26-111685",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111685"
+  },
+  {
+   "id": "sy-560555c7f40beea73a5c",
+   "tags": [],
+   "title": "Solutions Engineer, SLED - Serval",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Who We Are Serval is the AI-native enterprise service management platform that automates the work legacy IT service management tools only track. Our AI agents build the automations that power employee support, then resolve requests against them instantly—helping teams across IT, HR, finance, legal, ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174444-solutions-engineer-sled",
+   "url": "https://jobicy.com/jobs/174444-solutions-engineer-sled"
+  },
+  {
+   "id": "sy-4212a3ab92faafbd2399",
+   "tags": [
+    "construction"
+   ],
+   "title": "Managed Services Consultant - Salsify",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distributors, and retailers in over 80 countries collaborate to win on the digital shelf. As the market leade",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174445-managed-services-consultant-2",
+   "url": "https://jobicy.com/jobs/174445-managed-services-consultant-2"
+  },
+  {
+   "id": "sy-b4d29190d68b5b6e80c9",
+   "tags": [],
+   "title": "Product Design Lead - Carrot",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174448-product-design-lead-2",
+   "url": "https://jobicy.com/jobs/174448-product-design-lead-2"
+  },
+  {
+   "id": "sy-e8bdb48bef92276f032d",
+   "tags": [
+    "construction"
+   ],
+   "title": "Personal Injury Case Manager - Illinois - Finch",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "About Finch We’re building the applied AI platform for consumer law. Legal is the largest services market in the global economy, and consumer law drives tangible, customer outcomes. Our purpose-built platform combines AI agents and legal operators to reduce manual work, enabling firms to serve far m",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174449-personal-injury-case-manager-illinois",
+   "url": "https://jobicy.com/jobs/174449-personal-injury-case-manager-illinois"
+  },
+  {
+   "id": "sy-b4d4e7bfe608301d5180",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Network Program Manager - Salsify",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distributors, and retailers in over 80 countries collaborate to win on the digital shelf. As the market leade",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174450-senior-network-program-manager",
+   "url": "https://jobicy.com/jobs/174450-senior-network-program-manager"
+  },
+  {
+   "id": "sy-6673e2b0b8fbeba72431",
+   "tags": [
+    "it"
+   ],
+   "title": "Sr. Security Operations Manager - Carrot",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174452-sr-security-operations-manager-2",
+   "url": "https://jobicy.com/jobs/174452-sr-security-operations-manager-2"
+  },
+  {
+   "id": "sy-26b372ae85d13e7efe6d",
+   "tags": [
+    "construction"
+   ],
+   "title": "Personal Injury Case Manager - New Mexico - Finch",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "About Finch We’re building the applied AI platform for consumer law. Legal is the largest services market in the global economy, and consumer law drives tangible, customer outcomes. Our purpose-built platform combines AI agents and legal operators to reduce manual work, enabling firms to serve far m",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174453-personal-injury-case-manager-new-mexico",
+   "url": "https://jobicy.com/jobs/174453-personal-injury-case-manager-new-mexico"
+  },
+  {
+   "id": "sy-9994fc1eefd6b308eb60",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Account Executive (Enterprise) - PeakMetrics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "PeakMetrics is a narrative intelligence platform that protects enterprises and government agencies from social media manipulation, influence campaigns, and emerging narrative threats. Using advanced machine learning, our platform transforms millions of cross-channel media signals into actionable int",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174459-account-executive-enterprise-2",
+   "url": "https://jobicy.com/jobs/174459-account-executive-enterprise-2"
+  },
+  {
+   "id": "sy-d5e2f7abdd4e80c0e3c3",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Software Engineer, Reliability - Temporal Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Role Summary Join the Reliability team as a Senior Software Engineer, reporting to Tushar Roy, and help improve the reliability of operating Temporal Cloud end to end. You’ll build an AI-first reliability experience, including building a Reliability Agent from scratch that helps the SRE team triage ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174460-senior-software-engineer-reliability",
+   "url": "https://jobicy.com/jobs/174460-senior-software-engineer-reliability"
+  },
+  {
+   "id": "sy-b5e8973752e49996bbcd",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Enterprise Sales Development Representative - PeakMetrics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "PeakMetrics is a narrative intelligence platform that protects enterprises and government agencies from social media manipulation, influence campaigns, and emerging narrative threats. Using advanced machine learning, our platform transforms millions of cross-channel media signals into actionable int",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174463-enterprise-sales-development-representative",
+   "url": "https://jobicy.com/jobs/174463-enterprise-sales-development-representative"
+  },
+  {
+   "id": "sy-cea2cda24a150ee7faee",
+   "tags": [
+    "it"
+   ],
+   "title": "Staff Software Engineer, Test Systems & Tooling - Temporal Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Role Summary Temporal’s reliability is foundational to our value proposition, and as more customers run mission-critical workloads on Temporal, we need the ability to validate changes under production-like conditions and realistic failure modes before they reach production. As a Staff Software Engin",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174464-staff-software-engineer-test-systems-tooling",
+   "url": "https://jobicy.com/jobs/174464-staff-software-engineer-test-systems-tooling"
+  },
+  {
+   "id": "sy-94b126bb36cbdc2c9905",
+   "tags": [
+    "construction"
+   ],
+   "title": "Account Manager, Enterprise - Dandy",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach globall",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174465-account-manager-enterprise-4",
+   "url": "https://jobicy.com/jobs/174465-account-manager-enterprise-4"
+  },
+  {
+   "id": "sy-0cfdd84315c4cf499959",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Content Creator and Podcast Host - PeakMetrics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "PeakMetrics is a narrative intelligence platform that protects enterprises and government agencies from social media manipulation, influence campaigns, and emerging narrative threats. Using advanced machine learning, our platform transforms millions of cross-channel media signals into actionable int",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174466-content-creator-and-podcast-host",
+   "url": "https://jobicy.com/jobs/174466-content-creator-and-podcast-host"
+  },
+  {
+   "id": "sy-7dae798dda4f3215bced",
+   "tags": [],
+   "title": "Senior Account Executive, Majors - Temporal Technologies",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Role Summary Temporal is a paradigm shift in modern application development, and one of the fastest developer movements in recent memory. We recently raised our $550M Series E to power the future of durable applications, and have become the orchestrator of choice for production agentic workloads. In",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174467-senior-account-executive-majors",
+   "url": "https://jobicy.com/jobs/174467-senior-account-executive-majors"
+  },
+  {
+   "id": "sy-a1d1d6d2f9df0eb125d0",
+   "tags": [
+    "machinery"
+   ],
+   "title": "Customer Experience Manager - PeakMetrics",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "PeakMetrics is a narrative intelligence platform that protects enterprises and government agencies from social media manipulation, influence campaigns, and emerging narrative threats. Using advanced machine learning, our platform transforms millions of cross-channel media signals into actionable int",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174468-customer-experience-manager",
+   "url": "https://jobicy.com/jobs/174468-customer-experience-manager"
+  },
+  {
+   "id": "sy-702047b3909f157ca952",
+   "tags": [],
+   "title": "EMEA Partner & Alliances Lead - LaunchDarkly",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "About the Job: We're looking for an experienced partner leader to own and build LaunchDarkly's partner and alliances business across Europe, the Middle East, and Africa. Based in or near London, you'll develop and execute the regional strategy that turns our partner ecosystem into a meaningful drive",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174469-emea-partner-alliances-lead-2",
+   "url": "https://jobicy.com/jobs/174469-emea-partner-alliances-lead-2"
+  },
+  {
+   "id": "sy-59d646ae55a8d101c0b2",
+   "tags": [
+    "it"
+   ],
+   "title": "Software Engineer - Mobile iOS (Remote Eligible in Bulgaria) - Smartsheet",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create th",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174470-software-engineer-mobile-ios-remote-eligible-in-bulgaria-2",
+   "url": "https://jobicy.com/jobs/174470-software-engineer-mobile-ios-remote-eligible-in-bulgaria-2"
+  },
+  {
+   "id": "sy-ad89e34f478962bc15cd",
+   "tags": [
+    "it"
+   ],
+   "title": "Sr. Sales Operations Analyst - Samsara",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174471-sr-sales-operations-analyst-2",
+   "url": "https://jobicy.com/jobs/174471-sr-sales-operations-analyst-2"
+  },
+  {
+   "id": "sy-9377cda48a5a1b446205",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Professional Services Technical Architect, EMEA - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174472-professional-services-technical-architect-emea-2",
+   "url": "https://jobicy.com/jobs/174472-professional-services-technical-architect-emea-2"
+  },
+  {
+   "id": "sy-94144d97682243afbd32",
+   "tags": [
+    "it"
+   ],
+   "title": "Recruiter, Sales (APJ) - GitLab",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174473-recruiter-sales-apj-2",
+   "url": "https://jobicy.com/jobs/174473-recruiter-sales-apj-2"
+  },
+  {
+   "id": "sy-6462284a9c4ff6879740",
+   "tags": [],
+   "title": "Technical Manager (Kuala Lumpur, Malaysia) - Ajax Systems",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Ajax Systems is an international tech company and the largest manufacturer of security systems in Europe, with over 4.5 million end users and 330K PRO users in more than 180 countries worldwide. The company offers end-to-end solutions for protecting homes and businesses оf any scale. To date, Ajax p",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174474-technical-manager-kuala-lumpur-malaysia-2",
+   "url": "https://jobicy.com/jobs/174474-technical-manager-kuala-lumpur-malaysia-2"
+  },
+  {
+   "id": "sy-73232e6affc5a7dc9d0b",
+   "tags": [
+    "it"
+   ],
+   "title": "Enterprise Account Executive, Growth | Remote | Netherlands - Grafana Labs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174475-enterprise-account-executive-growth-remote-netherlands-2",
+   "url": "https://jobicy.com/jobs/174475-enterprise-account-executive-growth-remote-netherlands-2"
+  },
+  {
+   "id": "sy-a02a71c531094e7beb1a",
+   "tags": [],
+   "title": "Principal Sales Engineer - France - Zscaler",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174476-principal-sales-engineer-france-2",
+   "url": "https://jobicy.com/jobs/174476-principal-sales-engineer-france-2"
+  },
+  {
+   "id": "sy-09b418766ec6f08d86f6",
+   "tags": [],
+   "title": "Sales Account Executive Enterprise- Expansion - Zscaler",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174477-sales-account-executive-enterprise-expansion-2",
+   "url": "https://jobicy.com/jobs/174477-sales-account-executive-enterprise-expansion-2"
+  },
+  {
+   "id": "sy-38a4e44c46b66b214501",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "Senior Engineering Manager - Vonage",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Join Vonage and help us innovate cloud communications for businesses worldwide! Vonage Communications APIs As an emerging leader in the $10B+ communications API market, we empower global brands to connect better with their customers, employees, and partners through transformative communications expe",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174478-senior-engineering-manager",
+   "url": "https://jobicy.com/jobs/174478-senior-engineering-manager"
+  },
+  {
+   "id": "sy-4b68220959824daf8475",
+   "tags": [],
+   "title": "VIP & Institutional Sales - Binance",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an ",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174479-vip-institutional-sales",
+   "url": "https://jobicy.com/jobs/174479-vip-institutional-sales"
+  },
+  {
+   "id": "sy-836d9748c9081819ae6c",
+   "tags": [
+    "construction"
+   ],
+   "title": "Key Accounts Director - Okta",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world s",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174480-key-accounts-director",
+   "url": "https://jobicy.com/jobs/174480-key-accounts-director"
+  },
+  {
+   "id": "sy-4f50b88940094c4eefb3",
+   "tags": [
+    "energy"
+   ],
+   "title": "Channel Sales Manager - SEA - CloudSEK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "WHO ARE WE? We are a bunch of super enthusiastic, passionate, and highly driven people, working to achieve a common goal! We believe that work and the workplace should be joyful and always buzzing with energy! CloudSEK, one of India’s most trusted Cyber security product companies, is on a mission to",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174481-channel-sales-manager-sea",
+   "url": "https://jobicy.com/jobs/174481-channel-sales-manager-sea"
+  },
+  {
+   "id": "sy-267744f187dafbe4d8aa",
+   "tags": [],
+   "title": "Deal Operations Strategist - Elevenlabs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174482-deal-operations-strategist",
+   "url": "https://jobicy.com/jobs/174482-deal-operations-strategist"
+  },
+  {
+   "id": "sy-cb32c0e0076e0ac7c31f",
+   "tags": [
+    "energy"
+   ],
+   "title": "Senior ML Engineer - Quilter",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "About Quilter At Quilter, we are helping electrical engineers save time and accomplish more by automating the tedious and time-consuming task of designing printed circuit boards (PCBs). Our small team is composed of experts in electrical engineering, electromagnetic simulation, ML/AI, and high-perfo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174483-senior-ml-engineer-2",
+   "url": "https://jobicy.com/jobs/174483-senior-ml-engineer-2"
+  },
+  {
+   "id": "sy-dad04d2c84c632f97e0f",
+   "tags": [
+    "it"
+   ],
+   "title": "Product Engineer - GovSignals",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "GovSignals is next-gen acquisition for the Department of War. It can take the government longer to buy a capability than an adversary takes to field one, and we exist to close that gap. We're the only startup managing government contract data with AI in both FedRAMP High and DoW Impact Level 5 envir",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174485-product-engineer-5",
+   "url": "https://jobicy.com/jobs/174485-product-engineer-5"
+  },
+  {
+   "id": "sy-aa5c0eb6ec30860d07c6",
+   "tags": [],
+   "title": "L1 Support Engineer - Spanish Bilingual - Instructure",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "At Instructure, we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning and personal development, facilitate meaningful relationships, and inspire people to go further in their education and",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174486-l1-support-engineer-spanish-bilingual-2",
+   "url": "https://jobicy.com/jobs/174486-l1-support-engineer-spanish-bilingual-2"
+  },
+  {
+   "id": "sy-50cb86b95e56305b138d",
+   "tags": [
+    "construction"
+   ],
+   "title": "Regional Alliance Manager, Enterprise West - Okta",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world s",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174487-regional-alliance-manager-enterprise-west",
+   "url": "https://jobicy.com/jobs/174487-regional-alliance-manager-enterprise-west"
+  },
+  {
+   "id": "sy-9659d2dbadeb5fefaf4d",
+   "tags": [
+    "energy",
+    "it"
+   ],
+   "title": "Cybersecurity Consultant - USA - CloudSEK",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "WHO ARE WE? We are a bunch of super enthusiastic, passionate, and highly driven people, working to achieve a common goal! We believe that work and the workplace should be joyful and always buzzing with energy! CloudSEK, one of India’s most trusted Cyber security product companies, is on a mission to",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174488-cybersecurity-consultant-usa",
+   "url": "https://jobicy.com/jobs/174488-cybersecurity-consultant-usa"
+  },
+  {
+   "id": "sy-b00132dbd3d5bb6e8a5e",
+   "tags": [],
+   "title": "Account Executive - Enterprise - Healthcare - Elevenlabs",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174489-account-executive-enterprise-healthcare",
+   "url": "https://jobicy.com/jobs/174489-account-executive-enterprise-healthcare"
+  },
+  {
+   "id": "sy-3170e6687b9eaea25b1d",
+   "tags": [
+    "construction",
+    "energy"
+   ],
+   "title": "Staff MLOps Engineer - Quilter",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "About Quilter At Quilter, we are helping electrical engineers save time and accomplish more by automating the tedious and time-consuming task of designing printed circuit boards (PCBs). Our small team is composed of experts in electrical engineering, electromagnetic simulation, ML/AI, and high-perfo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174490-staff-mlops-engineer",
+   "url": "https://jobicy.com/jobs/174490-staff-mlops-engineer"
+  },
+  {
+   "id": "sy-bebbf7e00a98166042a9",
+   "tags": [],
+   "title": "Enterprise Partnership Sales Representative - LendingTree",
+   "entity": "",
+   "country": "",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Enterprise Partnership Sales Representative PLEASE NOTE: This position is Remote but open to a hybrid schedule in Seattle, WA, Denver, CO or Charlotte, NC Candidates must be legally authorized to work in the United States. LendingTree and its affiliates (“LendingTree”) will not provide or assume spo",
+   "sourceName": "Jobicy",
+   "sourceUrl": "https://jobicy.com/jobs/174491-enterprise-partnership-sales-representative",
+   "url": "https://jobicy.com/jobs/174491-enterprise-partnership-sales-representative"
+  },
+  {
+   "id": "sy-8c7c24fca8f187debc03",
+   "tags": [],
+   "title": "Lead Consultant Cyber Security (m/w/d) - Jamorie Consulting GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-01",
+   "deadline": "",
+   "summary": "Du möchtest Verantwortung übernehmen, Projekte zum Erfolg führen und innovative Lösungen aktiv umsetzen? Dann bist du bei uns genau richtig! Bei JAMORIE suchen wir motivierte Menschen, die Lust haben, neue Wege zu gehen und unser Unternehmen aktiv mitzugestalten. Aufgaben Als Lead Consultant bei JAM",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/jamorie-consulting-gmbh/lead-consultant-cyber-security-berlin-425697",
+   "url": "https://www.arbeitnow.com/jobs/companies/jamorie-consulting-gmbh/lead-consultant-cyber-security-berlin-425697"
+  },
+  {
+   "id": "sy-a2fe3bfe51849bcae407",
+   "tags": [],
+   "title": "IT Support Specialist 2nd Level (m/w/d) - MY Humancapital GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-01",
+   "deadline": "",
+   "summary": "Im Auftrag unseres Partnerunternehmens in München suchen wir Sie zum nächstmöglichen Zeitpunkt als „IT Support Specialist 2nd Level (m/w/d)“ . Aufgaben Als Technischer IT-Support (m/w/d) übernehmen den Second-Level-Support für Mitarbeitende sowie angebundene Außenstellen und Tochtergesellschaften be",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-support-specialist-2nd-level-munich-110664",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-support-specialist-2nd-level-munich-110664"
+  },
+  {
+   "id": "sy-42ed3afef23f502b0025",
+   "tags": [],
+   "title": "Konstrukteur Maschinenbau (m/w/d) - MY Humancapital GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-01",
+   "deadline": "",
+   "summary": "Im Auftrag unseres Partnerunternehmens in München suchen wir Sie zum nächstmöglichen Zeitpunkt als „Konstrukteur Maschinenbau (m/w/d)“. Aufgaben Als Konstrukteur Maschinenbau (m/w/d) entwickeln und konstruieren Sie elektromechanische Komponenten für Fahrzeuge unter Berücksichtigung technischer Anfor",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/konstrukteur-maschinenbau-munich-41721",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/konstrukteur-maschinenbau-munich-41721"
+  },
+  {
+   "id": "sy-ff29b7c3900cc4791dd9",
+   "tags": [],
+   "title": "Technischer Redakteur (m/w/d) - MY Humancapital GmbH",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-01",
+   "deadline": "",
+   "summary": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt als Technischer Redakteur (m/w/d) . Es erwartet Sie ein engagiertes Team mit spannenden Projekten und einer langfristigen Perspektive. Aufgaben Als Technischer Redakteur (m/w/d) erstellen und pflegen Sie Ersatzteild",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/technischer-redakteur-munich-484698",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/technischer-redakteur-munich-484698"
+  },
+  {
+   "id": "sy-e243a7b021d45ea82ac4",
+   "tags": [],
+   "title": "Werkstudentin oder Werkstudent Social Media und Content - MACHacademy",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-01",
+   "deadline": "",
+   "summary": "Werkstudentin oder Werkstudent Social Media und Content (m/w/d) MACHacademy und Deine Runde · Osnabrück · Start: oder · bis zu 20 Stunden pro Woche Über uns Bei der MACHacademy kommen Schülerinnen und Schüler, Auszubildende und Studierende nach Schule, Arbeit oder Uni zusammen, um unternehmerisches ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/machacademy/werkstudentin-oder-werkstudent-social-media-und-content-osnabruck-274908",
+   "url": "https://www.arbeitnow.com/jobs/companies/machacademy/werkstudentin-oder-werkstudent-social-media-und-content-osnabruck-274908"
+  },
+  {
+   "id": "sy-d746017ff09d66090b9e",
+   "tags": [],
+   "title": "Mechanical engineering / Composite Structures internship (m/f/d) - Stealthrocketrystartup",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Mechanical Engineering / Composite Structures Intern We are looking for a Mechanical Engineering / Composite Structures Intern to support the design, manufacture, testing, and improvement of the composite structures used in our launch vehicles. This is a hands-on opportunity to work closely with str",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/mechanical-engineering-composite-structures-internship-germany-447891",
+   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/mechanical-engineering-composite-structures-internship-germany-447891"
+  },
+  {
+   "id": "sy-51625e4c5b71f18d1838",
+   "tags": [
+    "it"
+   ],
+   "title": "Business Development Representative — VIE Germany - Alta Ares",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "About Alta Ares Alta Ares is an air defense Neoprime. We build AI-guided interceptors to counter drones and cruise missiles, along with the software platform that powers them. Our customers are NATO-aligned militaries and defense institutions, and our systems are regularly deployed during live exerc",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/alta-ares/business-development-representative-vie-germany-munich-322580",
+   "url": "https://www.arbeitnow.com/jobs/companies/alta-ares/business-development-representative-vie-germany-munich-322580"
+  },
+  {
+   "id": "sy-c16615f037d177472fc7",
+   "tags": [
+    "construction"
+   ],
+   "title": "SMB Account Executive - Dandy",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach globall",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dandy/smb-account-executive-berlin-25290",
+   "url": "https://www.arbeitnow.com/jobs/companies/dandy/smb-account-executive-berlin-25290"
+  },
+  {
+   "id": "sy-f898affb9cda81a39785",
+   "tags": [
+    "construction"
+   ],
+   "title": "Business Development Representative - Dandy",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach globall",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dandy/business-development-representative-berlin-134758",
+   "url": "https://www.arbeitnow.com/jobs/companies/dandy/business-development-representative-berlin-134758"
+  },
+  {
+   "id": "sy-26f3715be30a70e79573",
+   "tags": [],
+   "title": "Unsolicited Application / Initiativbewerbung (all genders) - væridion",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Your Mission: Would you like to become part of this exciting story and change the world of flying sustainably together with us? Even if the right position is not available on our career page right now, we are always looking for talents who can bring new ideas and perspectives to our team. Your Profi",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/unsolicited-application-initiativbewerbung-all-genders-munich-401253",
+   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/unsolicited-application-initiativbewerbung-all-genders-munich-401253"
+  },
+  {
+   "id": "sy-52fa4f5c81e781c1f757",
+   "tags": [
+    "construction",
+    "energy"
+   ],
+   "title": "Working Student Battery Testing (all genders) - væridion",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Your Mission: Be part of aviation history at VÆRIDION, where we’re building the world’s first electric 9-seater aircraft. As a Working Student in Battery Testing (all genders) within the Test Department, you will support the validation of our battery system across all levels, from cell to module to ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/working-student-battery-testing-all-genders-munich-69114",
+   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/working-student-battery-testing-all-genders-munich-69114"
+  },
+  {
+   "id": "sy-af5434f41dd040959a39",
+   "tags": [
+    "metals"
+   ],
+   "title": "Senior Mechanical Systems Test Engineer (all genders) - væridion",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Your Mission: As a Senior Mechanical Systems Test Engineer (all genders), you will be responsible for the development, implementation, and operation of the Flight Control System (FCS) test environment (“Iron Bird”) at VÆRIDION. You will lead a major engineering project with significant cost and prog",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-mechanical-systems-test-engineer-all-genders-munich-417737",
+   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-mechanical-systems-test-engineer-all-genders-munich-417737"
+  },
+  {
+   "id": "sy-c98cfc10a9fbfb59a54c",
+   "tags": [
+    "construction",
+    "it"
+   ],
+   "title": "(Senior) MSP Partner Manager Germany (m/f/x) - Eye Security",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "About the role: As an MSP Partner Manager, you will be responsible for building our partnership and sales network with security-oriented partnerships to sell with and through Managed Service Providers (MSPs). Throughout the process, the focus will be on building and maintaining relationships with ou",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/eye-security/senior-msp-partner-manager-germany-berlin-40499",
+   "url": "https://www.arbeitnow.com/jobs/companies/eye-security/senior-msp-partner-manager-germany-berlin-40499"
+  },
+  {
+   "id": "sy-5e2f800191ad60849a95",
+   "tags": [],
+   "title": "Senior Product Designer (m/f/d) - AI healthtech - Voize",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "Why voize? Because we're more than just a job! voize is the voice-based agentic operating system for care. Nurses speak, and voize documents, plans and takes work off their plate, so they get time back for the people they care for . More than 200,000 nurses already use voize across Germany, the US, ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/voize/senior-product-designer-ai-healthtech-berlin-364022",
+   "url": "https://www.arbeitnow.com/jobs/companies/voize/senior-product-designer-ai-healthtech-berlin-364022"
+  },
+  {
+   "id": "sy-38f325db92a84cf6b846",
+   "tags": [],
+   "title": "Senior Product Manager - Core Platform (Engine, Scale & Reliability) - N8N",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/n8n/senior-product-manager-core-platform-engine-scale-reliability-germany-224144",
+   "url": "https://www.arbeitnow.com/jobs/companies/n8n/senior-product-manager-core-platform-engine-scale-reliability-germany-224144"
+  },
+  {
+   "id": "sy-bc0dc4355f1108a54831",
+   "tags": [],
+   "title": "Head of Enterprise Product - N8N",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/n8n/head-of-enterprise-product-germany-344821",
+   "url": "https://www.arbeitnow.com/jobs/companies/n8n/head-of-enterprise-product-germany-344821"
+  },
+  {
+   "id": "sy-de0252e0586111e34d2f",
+   "tags": [],
+   "title": "Copywriter - Pergolux",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "As a Copywriter (m/w/d), you will own the words behind PERGOLUX campaigns across our global markets, writing and editing copy for Meta, Google, email, and web that turns product benefits into clear, persuasive messaging. You will shape headlines, product descriptions, campaign concepts, and calls to",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/pergolux/copywriter-berlin-15548",
+   "url": "https://www.arbeitnow.com/jobs/companies/pergolux/copywriter-berlin-15548"
+  },
+  {
+   "id": "sy-79035e4dab3d3da5b027",
+   "tags": [
+    "medical"
+   ],
+   "title": "Senior Clinical Research Associate - Precisionmedicinegroup",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "<p>At Precision for Medicine, we are always looking to connect with exceptional talents, and we are currently seeking <strong>Senior Clinical Research Associates</strong> in <strong>Poland, Hungary, United Kingdom, France and Germany</strong> to support a dedicated <strong>FSP partnership</strong>, ",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/precisionmedicinegroup/remote-senior-clinical-research-associate-193802",
+   "url": "https://www.arbeitnow.com/jobs/companies/precisionmedicinegroup/remote-senior-clinical-research-associate-193802"
+  },
+  {
+   "id": "sy-98f77befab4ab1e015c6",
+   "tags": [],
+   "title": "(Senior) Project Manager (m/w/d) / Print & Digital - Wppproduction",
+   "entity": "",
+   "country": "أوروبا",
+   "type": "job_global",
+   "published": "2027-01-02",
+   "deadline": "",
+   "summary": "<div class=\"content-intro\"><p class=\"ms-outlook-mobile-reference-message skipProofing\"><strong>About WPP Production</strong></p> <p class=\"ms-outlook-mobile-reference-message skipProofing\">We are WPP Production - the unified global production company that brings together all of WPP's content produce",
+   "sourceName": "Arbeitnow",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/wppproduction/senior-project-manager-print-digital-hamburg-316091",
+   "url": "https://www.arbeitnow.com/jobs/companies/wppproduction/senior-project-manager-print-digital-hamburg-316091"
+  },
   {
    "id": "sy-b87b03d1e211c50ac2c6",
    "tags": [],
@@ -29021,1379 +30328,6 @@
    "sourceName": "Arbeitnow",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/daylightsecurity/senior-account-executive-dach-austria-switzerland-250836",
    "url": "https://www.arbeitnow.com/jobs/companies/daylightsecurity/senior-account-executive-dach-austria-switzerland-250836"
-  },
-  {
-   "id": "sy-8238a639fa4089e646f3",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Procurement of Inflatable Pneumatic Frame Tent Sets with Additional Equipment",
-   "entity": "Chemonics International, Inc.",
-   "country": "المملكة المتحدة",
-   "type": "tender",
-   "published": "2026-12-24",
-   "deadline": "2027-01-08",
-   "summary": "Chemonics International, Inc. - Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Inflatable Pneu",
-   "sourceName": "UK Contracts Finder",
-   "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/b5d6201c-09b0-47ae-bf21-c2e04423e879",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/b5d6201c-09b0-47ae-bf21-c2e04423e879"
-  },
-  {
-   "id": "sy-e8c72469a397a8541dc0",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Accounting Specialist - Thailand - Cloudbeds",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172162-accounting-specialist-thailand",
-   "url": "https://jobicy.com/jobs/172162-accounting-specialist-thailand"
-  },
-  {
-   "id": "sy-3a9ec64100c7fbeecdb9",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Staff Software Engineer - Revenue Intelligence - Cloudbeds",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2",
-   "url": "https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2"
-  },
-  {
-   "id": "sy-da50390671d13de7ee68",
-   "tags": [],
-   "title": "Business Travel Consultant - English - Remote Portugal - TripActions",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Join Navan in Powering In-Person Connections with Relentless Innovation At Navan, our mission is to make travel seamless and empowering, so travelers can focus on being there, not getting there. Our Travel Experience team is at the heart of this mission! As a key member of our fast-growing Travel Ex",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172166-business-travel-consultant-english-remote-portugal-2",
-   "url": "https://jobicy.com/jobs/172166-business-travel-consultant-english-remote-portugal-2"
-  },
-  {
-   "id": "sy-fe1748e8b9cc2a869d8d",
-   "tags": [],
-   "title": "Business Travel Consultant - Hebrew - Portugal - TripActions",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Join Navan in Powering In-Person Connections with Relentless Innovation At Navan, our mission is to make travel seamless and empowering, so travelers can focus on being there, not getting there. Our Travel Experience team is at the heart of this mission! As a key member of our fast-growing Travel Ex",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172167-business-travel-consultant-hebrew-portugal-2",
-   "url": "https://jobicy.com/jobs/172167-business-travel-consultant-hebrew-portugal-2"
-  },
-  {
-   "id": "sy-5f39e20814400e6166fd",
-   "tags": [],
-   "title": "Technical Manager (North) - Ajax Systems",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Ajax Systems is an international tech company and the largest manufacturer of security systems in Europe, with over 4.5 million end users and 330K PRO users in more than 180 countries worldwide. The company offers end-to-end solutions for protecting homes and businesses оf any scale. To date, Ajax p",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172168-technical-manager-north-2",
-   "url": "https://jobicy.com/jobs/172168-technical-manager-north-2"
-  },
-  {
-   "id": "sy-21cbf8c28b64ec7b92e1",
-   "tags": [],
-   "title": "Technical Pre-Sales Engineer (Athens) - Ajax Systems",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Ajax Systems is an international tech company and the largest manufacturer of security systems in Europe, with over 4.5 million end users and 330K PRO users in more than 180 countries worldwide. The company offers end-to-end solutions for protecting homes and businesses оf any scale. To date, Ajax p",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172169-technical-pre-sales-engineer-athens",
-   "url": "https://jobicy.com/jobs/172169-technical-pre-sales-engineer-athens"
-  },
-  {
-   "id": "sy-d369354c54fa5c4a13d3",
-   "tags": [
-    "energy"
-   ],
-   "title": "Technical Sales Specialist (Electrical Market) - Ajax Systems",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Ajax Systems is an international tech company and the largest manufacturer of security systems in Europe, with over 4.5 million end users and 330K PRO users in more than 180 countries worldwide. The company offers end-to-end solutions for protecting homes and businesses оf any scale. To date, Ajax p",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172170-technical-sales-specialist-electrical-market-3",
-   "url": "https://jobicy.com/jobs/172170-technical-sales-specialist-electrical-market-3"
-  },
-  {
-   "id": "sy-a3c12ae33acd10cd41ee",
-   "tags": [],
-   "title": "Field Operations Team Lead - Halter",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards th",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172171-field-operations-team-lead-2",
-   "url": "https://jobicy.com/jobs/172171-field-operations-team-lead-2"
-  },
-  {
-   "id": "sy-57af354a1f6d66e571e9",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Senior Hypervisor Engineer - Nebius",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-hou",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172172-senior-hypervisor-engineer-3",
-   "url": "https://jobicy.com/jobs/172172-senior-hypervisor-engineer-3"
-  },
-  {
-   "id": "sy-136052a72074ea2d3361",
-   "tags": [
-    "construction"
-   ],
-   "title": "Enterprise Account Executive (f/m/d) - Cosuno",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Your mission Full-cycle Enterprise sales: Own prospecting, qualification, negotiations and closing. Sales motion: 6+ month cycles, €100K–€1M deal sizes. Account ownership: Manage 30–50 named enterprise accounts (large contractors, developers, construction groups). Outbound-driven: Self-generate pipe",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cosuno/enterprise-account-executive-berlin-192373",
-   "url": "https://www.arbeitnow.com/jobs/companies/cosuno/enterprise-account-executive-berlin-192373"
-  },
-  {
-   "id": "sy-98da3e57a30d728e9493",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "(Senior) AI Engineer (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Experten, die sich miteinander vernetzen, um als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen voranzutreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automo",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-ai-engineer-bautzen-78927",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-ai-engineer-bautzen-78927"
-  },
-  {
-   "id": "sy-fd316763264afe84704b",
-   "tags": [
-    "medical"
-   ],
-   "title": "Werkstudent - AI Manager Support (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/werkstudent-ai-manager-support-heidelberg-110083",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/werkstudent-ai-manager-support-heidelberg-110083"
-  },
-  {
-   "id": "sy-cf10356f74c0ed4f182e",
-   "tags": [
-    "medical"
-   ],
-   "title": "SAP Transformation Architect (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-transformation-architect-heidelberg-426302",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-transformation-architect-heidelberg-426302"
-  },
-  {
-   "id": "sy-99f825a428c9c9b97ae9",
-   "tags": [
-    "medical"
-   ],
-   "title": "Solution Architect SAP SuccessFactors (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/solution-architect-sap-successfactors-heidelberg-158562",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/solution-architect-sap-successfactors-heidelberg-158562"
-  },
-  {
-   "id": "sy-3ee2256371f509cafd35",
-   "tags": [
-    "medical"
-   ],
-   "title": "HR Business Architect – SuccessFactors (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/hr-business-architect-successfactors-heidelberg-137770",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/hr-business-architect-successfactors-heidelberg-137770"
-  },
-  {
-   "id": "sy-69ca364d50e9079e6a2d",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) SAP SuccessFactors Consultant – Compensation / Performance & Goals (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-compensation-performance-goals-heidelberg-221876",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-compensation-performance-goals-heidelberg-221876"
-  },
-  {
-   "id": "sy-2fbf89c9162387eef1a5",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) SAP SuccessFactors Consultant – Learning (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-learning-heidelberg-476101",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-learning-heidelberg-476101"
-  },
-  {
-   "id": "sy-2c36efced2ff2ba11762",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "(Senior) Cloud Integration Specialist (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-cloud-integration-specialist-heidelberg-468390",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-cloud-integration-specialist-heidelberg-468390"
-  },
-  {
-   "id": "sy-322a58af481239dccbb9",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) ABAP HCM Developer (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-abap-hcm-developer-heidelberg-51062",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-abap-hcm-developer-heidelberg-51062"
-  },
-  {
-   "id": "sy-234988449d65c031acb8",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) SAP HCM Allrounder (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-hcm-allrounder-heidelberg-121752",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-hcm-allrounder-heidelberg-121752"
-  },
-  {
-   "id": "sy-ab81556c6e0ec4e160ab",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) SAP SuccessFactors Consultant – Onboarding (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-sap-successfactors-consultant-onboarding-heidelberg-372148",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-sap-successfactors-consultant-onboarding-heidelberg-372148"
-  },
-  {
-   "id": "sy-5430fb23a8614e7b8079",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) SAP HCM Payroll Consultant (all genders) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-hcm-payroll-consultant-all-genders-heidelberg-392016",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-hcm-payroll-consultant-all-genders-heidelberg-392016"
-  },
-  {
-   "id": "sy-6be260f298be37b8521c",
-   "tags": [
-    "logistics",
-    "medical"
-   ],
-   "title": "Senior Consultant Supply Chain Performance Improvement (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-supply-chain-performance-improvement-heidelberg-454825",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-supply-chain-performance-improvement-heidelberg-454825"
-  },
-  {
-   "id": "sy-4b4e12add9cbddbf7ff1",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) Expert Material Master Data & End-to-End Product Data (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-expert-material-master-data-end-to-end-product-data-heidelberg-238115",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-expert-material-master-data-end-to-end-product-data-heidelberg-238115"
-  },
-  {
-   "id": "sy-439a50c05afdb92de7e5",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) Consultant SAP System Performance Optimisation (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-system-performance-optimisation-heidelberg-53633",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-system-performance-optimisation-heidelberg-53633"
-  },
-  {
-   "id": "sy-b1a0e78bf6c8afe0b595",
-   "tags": [
-    "medical"
-   ],
-   "title": "Senior Consultant SAP PPM/CPM/PS (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ppm-cpm-ps-heidelberg-126420",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ppm-cpm-ps-heidelberg-126420"
-  },
-  {
-   "id": "sy-8256cb450b809b78713a",
-   "tags": [
-    "medical"
-   ],
-   "title": "Werkstudent - SAP Beratung (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/werkstudent-sap-beratung-heidelberg-144578",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/werkstudent-sap-beratung-heidelberg-144578"
-  },
-  {
-   "id": "sy-be4d2eee31da10433855",
-   "tags": [
-    "machinery"
-   ],
-   "title": "Senior Automation & Process Specialist (pooling) - Thumbtack",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Thumbtack helps millions of people confidently care for their homes. Thumbtack is the one app you need to take care of and improve your home — from personalized guidance to AI tools and a best-in-class hiring experience. Every day in every county of the U.S., people turn to Thumbtack to complete urg",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172146-senior-automation-process-specialist-pooling",
-   "url": "https://jobicy.com/jobs/172146-senior-automation-process-specialist-pooling"
-  },
-  {
-   "id": "sy-23eee6fc5368a03a9f06",
-   "tags": [],
-   "title": "Technical Director UK&I - Ajax Systems",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Ajax Systems is an international tech company and the largest manufacturer of security systems in Europe, with over 4.5 million end users and 330K PRO users in more than 180 countries worldwide. The company offers end-to-end solutions for protecting homes and businesses оf any scale. To date, Ajax p",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172148-technical-director-uk-i",
-   "url": "https://jobicy.com/jobs/172148-technical-director-uk-i"
-  },
-  {
-   "id": "sy-8496ca3888f37a1b4773",
-   "tags": [
-    "construction"
-   ],
-   "title": "Account Executive - US, Remote - Eleos Health",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Who is Eleos Health? The people who deliver care in our communities and homes do some of the most important work in healthcare. But too often, theyʼre asked to spend their time navigating paperwork, administrative burden, and problems they only discover after something has already gone wrong. Eleos ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172149-account-executive-us-remote-2",
-   "url": "https://jobicy.com/jobs/172149-account-executive-us-remote-2"
-  },
-  {
-   "id": "sy-f8864779aff5710a4145",
-   "tags": [
-    "it"
-   ],
-   "title": "AI Engineer, Customer Experience - Boulevard",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Who is Boulevard? Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that matter most. Before launching in 2016, our founders spent months interviewing salon managers",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172150-ai-engineer-customer-experience",
-   "url": "https://jobicy.com/jobs/172150-ai-engineer-customer-experience"
-  },
-  {
-   "id": "sy-49a69ddb96d1cae8e16d",
-   "tags": [],
-   "title": "National Real Estate Practice Leader - IMA Financial Group",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "The National Real Estate Practice Leader is responsible for advancing IMA’s national presence, growth, and expertise across the real estate industry. This leader brings deep knowledge of real estate risks, sophisticated carrier and market relationships, and a strategic mindset oriented around comple",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172151-national-real-estate-practice-leader-2",
-   "url": "https://jobicy.com/jobs/172151-national-real-estate-practice-leader-2"
-  },
-  {
-   "id": "sy-56cdeeb9970f76bb9d3f",
-   "tags": [
-    "energy"
-   ],
-   "title": "Account Manager - Orennia",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Location: Texas, New York, California, Chicago or US RemotePosition Type: Full time, salariedReports to: Chief Commercial Officer About Orennia Orennia provides an all-in-one platform for accurate data, predictive analytics and actionable insights across the energy transition. We drive faster capita",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172153-account-manager-30",
-   "url": "https://jobicy.com/jobs/172153-account-manager-30"
-  },
-  {
-   "id": "sy-cbb0fd03ec7cca45a6c1",
-   "tags": [],
-   "title": "Firm-wide Science and Tech Market Leader - CannonDesign",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. This position may be filled anywhere in the United States with a preference to be filled in our Chicago, DC, Los Angeles or our St. Louis office. ABOUT THE ROLE Your role is focus",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172154-firm-wide-science-and-tech-market-leader",
-   "url": "https://jobicy.com/jobs/172154-firm-wide-science-and-tech-market-leader"
-  },
-  {
-   "id": "sy-46ff4adb087ce2bca6de",
-   "tags": [
-    "construction"
-   ],
-   "title": "Personal Lines Account Manager - IMA Financial Group",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "What We Have to Offer: The Richards Group an IMA Company is looking for a highly motivated Account Manager to join our Personal Lines team. If you have strong interpersonal skills, a passion for building relationships, and a commitment to exceptional service, we’d love to hear from you! This positio",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172156-personal-lines-account-manager-2",
-   "url": "https://jobicy.com/jobs/172156-personal-lines-account-manager-2"
-  },
-  {
-   "id": "sy-026c7b26b0a991da28b4",
-   "tags": [
-    "agriculture"
-   ],
-   "title": "Digital Product Design Lead - Bobbie",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "About Bobbie Bobbie makes European-style organic infant formula manufactured end-to-end in the U.S., because we believe every parent deserves to feed their baby with confidence, without judgment and without compromise. No mystery ingredients. No shortcuts. Just clean, thoughtfully made formula that ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172157-digital-product-design-lead-2",
-   "url": "https://jobicy.com/jobs/172157-digital-product-design-lead-2"
-  },
-  {
-   "id": "sy-04f337a657505a2fe2d5",
-   "tags": [],
-   "title": "Risk Program Manager - Boulevard",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Who is Boulevard? Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that matter most. Before launching in 2016, our founders spent months interviewing salon managers",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172159-risk-program-manager",
-   "url": "https://jobicy.com/jobs/172159-risk-program-manager"
-  },
-  {
-   "id": "sy-5da71e7ca4d69649ca2c",
-   "tags": [
-    "agriculture"
-   ],
-   "title": "Director of Innovation, New Ventures - Bobbie",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "About Bobbie Bobbie makes European-style organic infant formula manufactured end-to-end in the U.S., because we believe every parent deserves to feed their baby with confidence, without judgment and without compromise. No mystery ingredients. No shortcuts. Just clean, thoughtfully made formula that ",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172160-director-of-innovation-new-ventures-2",
-   "url": "https://jobicy.com/jobs/172160-director-of-innovation-new-ventures-2"
-  },
-  {
-   "id": "sy-f3d389c2a59ec485101b",
-   "tags": [
-    "it"
-   ],
-   "title": "Mechanical II - CannonDesign",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. Candidates must be located in or near a CannonDesign office. ABOUT THE ROLE You will be a member of our multi-disciplinary team and will work under the direction of a licensed eng",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172161-mechanical-ii",
-   "url": "https://jobicy.com/jobs/172161-mechanical-ii"
-  },
-  {
-   "id": "sy-1fb8899a5c902e96c752",
-   "tags": [
-    "medical"
-   ],
-   "title": "Senior Consultant SAP MM - S/4HANA Sourcing and Procurement (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-mm-s-4hana-sourcing-and-procurement-heidelberg-448450",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-mm-s-4hana-sourcing-and-procurement-heidelberg-448450"
-  },
-  {
-   "id": "sy-03b60b9822d198d12d25",
-   "tags": [
-    "medical"
-   ],
-   "title": "Senior Consultant SAP DM (m/w/d) Digital Manufacturing - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer : Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scien",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-dm-digital-manufacturing-heidelberg-91184",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-dm-digital-manufacturing-heidelberg-91184"
-  },
-  {
-   "id": "sy-7f61fcc3efdb409aead0",
-   "tags": [
-    "logistics",
-    "medical"
-   ],
-   "title": "(Senior) Consultant Business Process Management / Supply Chain Management (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-business-process-management-supply-chain-management-heidelberg-164391",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-business-process-management-supply-chain-management-heidelberg-164391"
-  },
-  {
-   "id": "sy-c22b30c2557cad580672",
-   "tags": [
-    "logistics",
-    "medical",
-    "it"
-   ],
-   "title": "(Senior) Consultant SAP PP/DS (m/w/d) Supply Chain Planning - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-ds-supply-chain-planning-heidelberg-36257",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-ds-supply-chain-planning-heidelberg-36257"
-  },
-  {
-   "id": "sy-17748681433c6c9c1f92",
-   "tags": [
-    "logistics",
-    "medical"
-   ],
-   "title": "Senior / Principal Consultant SAP IBP (m/w/d) Supply Chain Planning - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-principal-consultant-sap-ibp-supply-chain-planning-heidelberg-35128",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-principal-consultant-sap-ibp-supply-chain-planning-heidelberg-35128"
-  },
-  {
-   "id": "sy-d332595bef66617d7e14",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "(Senior) Consultant Global E-invoicing SAP FI (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-global-e-invoicing-sap-fi-heidelberg-436836",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-global-e-invoicing-sap-fi-heidelberg-436836"
-  },
-  {
-   "id": "sy-bb65159b67f3099c3751",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "Senior Consultant SAP Security (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-security-heidelberg-410376",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-security-heidelberg-410376"
-  },
-  {
-   "id": "sy-b00671170353f67021ca",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) Consultant SAP SuccessFactors – Employee Central (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-successfactors-employee-central-munchen-143412",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-successfactors-employee-central-munchen-143412"
-  },
-  {
-   "id": "sy-d40dcb6e61c3ddc826df",
-   "tags": [
-    "medical"
-   ],
-   "title": "SAP (Senior) Account Manager (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-senior-account-manager-heidelberg-12276",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-senior-account-manager-heidelberg-12276"
-  },
-  {
-   "id": "sy-7be3ca1e2d407f7a0257",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) Consultant SAP BI (m/w/d) im Application Management Support - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-bi-im-application-management-support-heidelberg-225840",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-bi-im-application-management-support-heidelberg-225840"
-  },
-  {
-   "id": "sy-420d6629c05648856429",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) Consultant SAP EWM für Application Management Support (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ewm-fur-application-management-support-heidelberg-114932",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ewm-fur-application-management-support-heidelberg-114932"
-  },
-  {
-   "id": "sy-f7fe4933effcce6a509c",
-   "tags": [
-    "medical"
-   ],
-   "title": "Senior Learning Consultant – Strategie, Transformation & Change (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-learning-consultant-strategie-transformation-change-heidelberg-90451",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-learning-consultant-strategie-transformation-change-heidelberg-90451"
-  },
-  {
-   "id": "sy-81bc406a2ae14318cdb7",
-   "tags": [
-    "medical"
-   ],
-   "title": "Salesforce CRM (Senior) Consultant (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/salesforce-crm-senior-consultant-heidelberg-258140",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/salesforce-crm-senior-consultant-heidelberg-258140"
-  },
-  {
-   "id": "sy-986e2f724ab43b37c13a",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) ABAP Entwickler (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-abap-entwickler-heidelberg-117436",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-abap-entwickler-heidelberg-117436"
-  },
-  {
-   "id": "sy-97c166214b095e1ab9e4",
-   "tags": [
-    "medical"
-   ],
-   "title": "SAP Technical Consultant / Solution Architect (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-technical-consultant-solution-architect-heidelberg-256901",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-technical-consultant-solution-architect-heidelberg-256901"
-  },
-  {
-   "id": "sy-ae462eef49039c857b58",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "Digital Architect Cloud (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/digital-architect-cloud-heidelberg-372859",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/digital-architect-cloud-heidelberg-372859"
-  },
-  {
-   "id": "sy-bbc1e1275b7361202849",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "Senior Consultant / Architect SAP Business Technology Platform (SAP BTP) (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-architect-sap-business-technology-platform-sap-btp-heidelberg-96585",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-architect-sap-business-technology-platform-sap-btp-heidelberg-96585"
-  },
-  {
-   "id": "sy-94331204cd61835cd891",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "Senior Consultant SAP Cloud und Process Integration (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-cloud-und-process-integration-heidelberg-464858",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-cloud-und-process-integration-heidelberg-464858"
-  },
-  {
-   "id": "sy-9b9afffd9132e4776240",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "(Senior) Solution Architect (m/w/d) SAP Datasphere/ SAP Business Data Cloud - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-datasphere-sap-business-data-cloud-heidelberg-279767",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-datasphere-sap-business-data-cloud-heidelberg-279767"
-  },
-  {
-   "id": "sy-4bb72a45acfe0884fde6",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) Manager – SAP S/4HANA Controlling (SAP CO) (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-s-4hana-controlling-sap-co-heidelberg-133777",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-s-4hana-controlling-sap-co-heidelberg-133777"
-  },
-  {
-   "id": "sy-142030f26f6e584971a8",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "(Senior) Consultant SAP S/4HANA Public Cloud Finance (w/m/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-s-4hana-public-cloud-finance-heidelberg-406587",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-s-4hana-public-cloud-finance-heidelberg-406587"
-  },
-  {
-   "id": "sy-cdfcc38dc9330ce90a58",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) Consultant (m/w/d) SAP Treasury & Risk Management - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-treasury-risk-management-heidelberg-648",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-treasury-risk-management-heidelberg-648"
-  },
-  {
-   "id": "sy-ab551a03c6144444af13",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) Consultant Change Management (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-change-management-heidelberg-5396",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-change-management-heidelberg-5396"
-  },
-  {
-   "id": "sy-ee1af1e92c25c0fe5a03",
-   "tags": [
-    "medical"
-   ],
-   "title": "Manager (m/w/d) Data & Analytics Consulting - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-data-analytics-consulting-heidelberg-445654",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-data-analytics-consulting-heidelberg-445654"
-  },
-  {
-   "id": "sy-29137a7b8509a4b95e2c",
-   "tags": [
-    "medical"
-   ],
-   "title": "Senior Consultant SAP Basis Technology (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-basis-technology-heidelberg-390897",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-basis-technology-heidelberg-390897"
-  },
-  {
-   "id": "sy-45571d3136307b3ea354",
-   "tags": [
-    "medical"
-   ],
-   "title": "Entwickler SAP Global Trade Services (GTS) (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/entwickler-sap-global-trade-services-gts-heidelberg-435396",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/entwickler-sap-global-trade-services-gts-heidelberg-435396"
-  },
-  {
-   "id": "sy-7b2487eb761502f9c9c6",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) Solution Architect SAP MDM (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-mdm-heidelberg-195631",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-mdm-heidelberg-195631"
-  },
-  {
-   "id": "sy-dd61855f32498164c900",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) Consultant SAP Authorizations / Berechtigungen (m/w/d) in Voll- oder Teilzeit - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-authorizations-berechtigungen-in-voll-oder-teilzeit-freiburg-im-breisgau-343390",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-authorizations-berechtigungen-in-voll-oder-teilzeit-freiburg-im-breisgau-343390"
-  },
-  {
-   "id": "sy-60fab5de83e4799a7ffa",
-   "tags": [
-    "medical",
-    "it"
-   ],
-   "title": "Senior Consultant SAP Analytics Cloud/ SAP Business Data Cloud (m/w/d) SAP BDC - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-analytics-cloud-sap-business-data-cloud-sap-bdc-heidelberg-374909",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-analytics-cloud-sap-business-data-cloud-sap-bdc-heidelberg-374909"
-  },
-  {
-   "id": "sy-ab635b41699e653a6501",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior Consultant) SAP GTS (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-gts-heidelberg-369097",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-gts-heidelberg-369097"
-  },
-  {
-   "id": "sy-a7fec9efac321eaf448f",
-   "tags": [
-    "medical"
-   ],
-   "title": "Senior Consultant SAP Data Transformation & Migration (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-data-transformation-migration-heidelberg-416540",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-data-transformation-migration-heidelberg-416540"
-  },
-  {
-   "id": "sy-53de3ef62ab3af854df4",
-   "tags": [
-    "medical"
-   ],
-   "title": "(Senior) Manager SAP FI/CO (m/w/d) – S/4HANA Finance - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-fi-co-s-4hana-finance-heidelberg-440724",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-fi-co-s-4hana-finance-heidelberg-440724"
-  },
-  {
-   "id": "sy-86f3969f201fded3685e",
-   "tags": [
-    "medical"
-   ],
-   "title": "Senior Consultant SAP FI/CO Application Management (m/w/d) - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-fi-co-application-management-heidelberg-23569",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-fi-co-application-management-heidelberg-23569"
-  },
-  {
-   "id": "sy-8c632f592a9aeba190b7",
-   "tags": [
-    "medical"
-   ],
-   "title": "Senior Consultant SAP FI/CO (m/w/d) S/4HANA Finance - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609"
-  },
-  {
-   "id": "sy-ad6e2578f15f80a7fb10",
-   "tags": [
-    "medical"
-   ],
-   "title": "Senior Consultant SAP SD (m/w/d) S/4HANA Sales - cbs Corporate Business Solutions GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Scienc",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447"
-  },
-  {
-   "id": "sy-6f95eece760c2a908e06",
-   "tags": [],
-   "title": "People Operations Specialist - Regional - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172138-people-operations-specialist-regional",
-   "url": "https://jobicy.com/jobs/172138-people-operations-specialist-regional"
-  },
-  {
-   "id": "sy-3746c1c51bf0c0a95e2e",
-   "tags": [],
-   "title": "People Operations Associate - Regional - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172139-people-operations-associate-regional",
-   "url": "https://jobicy.com/jobs/172139-people-operations-associate-regional"
-  },
-  {
-   "id": "sy-95596cb29ac7875735ce",
-   "tags": [],
-   "title": "People Operations Coordinator - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172140-people-operations-coordinator-2",
-   "url": "https://jobicy.com/jobs/172140-people-operations-coordinator-2"
-  },
-  {
-   "id": "sy-c4e92c6f7e21d1b22dd3",
-   "tags": [],
-   "title": "HR Operations Executive - BJAK",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172141-hr-operations-executive",
-   "url": "https://jobicy.com/jobs/172141-hr-operations-executive"
-  },
-  {
-   "id": "sy-9da1d6debca60f9e624c",
-   "tags": [],
-   "title": "EMEA Marketing Manager - Cresta",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172142-emea-marketing-manager-2",
-   "url": "https://jobicy.com/jobs/172142-emea-marketing-manager-2"
-  },
-  {
-   "id": "sy-7b8c16ba90388d747a75",
-   "tags": [],
-   "title": "Strategic Account Executive, Iberia - Cresta",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172143-strategic-account-executive-iberia-2",
-   "url": "https://jobicy.com/jobs/172143-strategic-account-executive-iberia-2"
-  },
-  {
-   "id": "sy-ce7e494fb3f4640d26ad",
-   "tags": [],
-   "title": "Strategic Sales Director, EMEA - Cresta",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172144-strategic-sales-director-emea-2",
-   "url": "https://jobicy.com/jobs/172144-strategic-sales-director-emea-2"
-  },
-  {
-   "id": "sy-e0b93672669359ba44ec",
-   "tags": [],
-   "title": "Analyst - FRENCH speaking - Cision",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "At Cision, we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you'll thrive in an environment that champions curiosity, collaboration, and innovation, all",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172145-analyst-french-speaking-2",
-   "url": "https://jobicy.com/jobs/172145-analyst-french-speaking-2"
-  },
-  {
-   "id": "sy-0c5cce29ea4f5a9da529",
-   "tags": [],
-   "title": "Management Associate (m/w/d) - Dr. Borsche GmbH",
-   "entity": "",
-   "country": "أوروبا",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Weiterkommen, wo Stahl auf KI trifft Sie haben erste Berufserfahrung gesammelt und möchten mehr bewegen als in einer einzelnen Abteilung? Bei uns arbeiten Sie für drei Industrieunternehmen: Agrartechnik Paul Plate, SSC Sägenstahlcenter und Edelstahl Service Center Burg. Sie arbeiten an der Seite der",
-   "sourceName": "Arbeitnow",
-   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/dr-borsche-gmbh/management-associate-hagen-242734",
-   "url": "https://www.arbeitnow.com/jobs/companies/dr-borsche-gmbh/management-associate-hagen-242734"
-  },
-  {
-   "id": "sy-38e40d6d33e62c779c1f",
-   "tags": [
-    "construction",
-    "it"
-   ],
-   "title": "Research Engineer - RL Infrastructure - Prime Intellect",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Own Your Intelligence Prime Intellect is building the open superintelligence stack: the infrastructure frontier AI labs build internally, made available to every ambitious AI team. We believe every company should own the entire process of building and improving its models. Teams working in scientifi",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172126-research-engineer-rl-infrastructure",
-   "url": "https://jobicy.com/jobs/172126-research-engineer-rl-infrastructure"
-  },
-  {
-   "id": "sy-3e11462b4c90255d5e16",
-   "tags": [
-    "construction"
-   ],
-   "title": "Strategic Partnerships - Abby Care",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "About Abby Care: Powering the future of care at home for all of America. Abby Care is building the leading AI-native platform for family-led care. America is facing a growing care crisis. Millions more people need care at home than ever. Over 50 million family caregivers support loved ones without t",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172127-strategic-partnerships-3",
-   "url": "https://jobicy.com/jobs/172127-strategic-partnerships-3"
-  },
-  {
-   "id": "sy-6b95fa01f5b3fbd0a23c",
-   "tags": [],
-   "title": "Account Executive - Thinkific",
-   "entity": "",
-   "country": "",
-   "type": "job_global",
-   "published": "2026-12-27",
-   "deadline": "",
-   "summary": "Who we are ⬇️ Thinkific (TSX:THNC) is an award-winning learning commerce platform built for scale. By bringing together community, courses, and content with commerce, we power transformative learning experiences and give businesses everything they need to grow their revenue — all from one AI-powered",
-   "sourceName": "Jobicy",
-   "sourceUrl": "https://jobicy.com/jobs/172128-account-executive-51",
-   "url": "https://jobicy.com/jobs/172128-account-executive-51"
   }
  ]
 }
